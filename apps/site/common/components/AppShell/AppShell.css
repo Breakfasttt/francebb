@@ -17,8 +17,11 @@ body {
 }
 
 @media (max-width: 1024px) {
+  /* Hauteur fixe, sans env(safe-area-inset-bottom) : le site ne demande pas l'affichage bord à bord
+     (viewport-fit=cover), cette marge vaut donc 0, et c'était la seule valeur de la barre qui pouvait varier pendant
+     le défilement. */
   body:has(.app-bottom-nav) {
-    --app-bottom-nav-space: calc(58px + env(safe-area-inset-bottom));
+    --app-bottom-nav-space: 58px;
   }
 
   html[data-typing] body {
@@ -26,8 +29,20 @@ body {
   }
 
   .app-bottom-nav {
-    padding-bottom: env(safe-area-inset-bottom);
     transition: transform 0.2s ease;
+  }
+
+  /* Fond de la barre prolongé sous l'écran. Firefox sur Android replace en retard les éléments fixés en bas quand sa
+     barre d'adresse se cache au défilement (bugs Mozilla 1797964 et 2007959) : la barre saute un instant et laissait
+     voir une bande de page dessous, comme si elle grandissait. Cette bande est désormais de la couleur de la barre. */
+  .app-bottom-nav::after {
+    content: "";
+    position: absolute;
+    inset-inline: 0;
+    top: 100%;
+    height: 120px;
+    background: var(--bb-nav-bg);
+    pointer-events: none;
   }
 
   html[data-typing] .app-bottom-nav {

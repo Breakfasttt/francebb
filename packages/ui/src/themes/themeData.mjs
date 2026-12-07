@@ -19,7 +19,7 @@
  *
  * Carte 218 : le responsable a gardé 5 thèmes sur les 35 de l'ADR-0009. « Sombre » est l'ancien Vestiaire (identifiant
  * `vestiaire`) et « Violet » l'ancien thème des Elfes noirs (identifiant `elfes-noirs`). Depuis le 22/11/2026, le thème
- * par défaut est « Saison 3 » : posé sur :root, il habille aussi les applications sans attribut data-theme (le hub).
+ * par défaut est « Saison 3 » : posé sur :root sans data-theme, il habille aussi les applications sans attribut data-theme (le hub).
  */
 
 /** Les thèmes, dans l'ordre d'affichage du sélecteur. */
@@ -63,8 +63,10 @@ export const THEMES = [
     id: "saison3",
     label: "Saison 3",
     comment: "/* Thème « Saison 3 », thème par défaut : les couleurs du livre de règles officiel (2025) — parchemin chaud, bandeaux bleu marine (pages d'histoire), titres rouges, jaune des pieds de page. */",
-    // Thème par défaut (22/11/2026) : il s'applique aussi sans attribut data-theme (:root), par exemple au hub
-    selector: ":root,\n[data-theme=\"saison3\"]",
+    // Thème par défaut (22/11/2026) : il s'applique aussi à une page sans attribut data-theme, par exemple le hub.
+    // `:root:not([data-theme])` et non `:root` : `:root` pèse autant que `[data-theme="vestiaire"]` et, chargé après,
+    // recouvrait le thème Sombre ; il laissait aussi le dégradé et la couleur du logo de Saison 3 aux autres thèmes.
+    selector: ":root:not([data-theme]),\n[data-theme=\"saison3\"]",
     vars: {
       "scheme": "light",
       "bg": "#ead9bf",
