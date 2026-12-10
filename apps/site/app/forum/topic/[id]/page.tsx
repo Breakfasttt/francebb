@@ -50,21 +50,38 @@ export default async function TopicPage({ params, searchParams }: { params: Prom
   const [session, { roles }] = await Promise.all([getActiveSession(), getForumAccess()]);
   const currentUserId = session?.user?.id;
 
-  // Récupérer les blocages de l'utilisateur courant
-  const blockedUserIds = await getBlockedUsersIds();
+  // Lectures indépendantes les unes des autres, lancées ensemble : chaque aller-retour vers la base attendu l'un après
+  // l'autre allongeait la page.
+  // - blocages du membre ;
+  // - position de lecture du membre dans ce sujet (carte 166) : celle de sa dernière lecture ou, s'il ne l'a jamais
+  //   ouvert, sa date « tout est lu avant le… ». Elle sert à l'envoyer sur son premier message non lu, puis à placer le
+  //   repère « Nouveaux messages » (lue avant que la page ne marque ces messages comme lus) ;
+  // - nombre de messages : le numéro de page demandé est ramené entre 1 et la dernière page AVANT la lecture des
+  //   messages, sinon une adresse comme « ?page=99 » (lien ancien ou mal recopié) affichait une liste vide sous une
+  //   pagination pointant sur la dernière page ;
+  // - modération de ce sujet : modération du site, ou modérateur de son forum (carte 225). La CDF et la gestion du
+  //   tournoi restent à la modération du site (isUserModerator) ;
+  // - libellés lisibles des rôles (y compris personnalisés), lus une seule fois pour tous les messages.
+  const [blockedUserIds, readState, totalPostCount, moderates, topicForum, roleConfigs] = await Promise.all([
+    getBlockedUsersIds(),
+    currentUserId
+      ? Promise.all([
+          prisma.topicView.findUnique({
+            where: { userId_topicId: { userId: currentUserId, topicId: id } },
+            select: { lastReadPostAt: true, lastPostId: true }
+          }),
+          prisma.user.findUnique({ where: { id: currentUserId }, select: { forumReadAllAt: true } })
+        ])
+      : null,
+    prisma.post.count({ where: { topicId: id } }),
+    forumModerationScope(session?.user?.id, session?.user?.role),
+    prisma.topic.findUnique({ where: { id }, select: { forumId: true } }),
+    prisma.roleConfig.findMany({ select: { name: true, label: true } })
+  ]);
 
-  // Position de lecture du membre dans ce sujet (carte 166) : celle de sa dernière lecture ou, s'il ne l'a jamais
-  // ouvert, sa date « tout est lu avant le… ». Elle sert à l'envoyer sur son premier message non lu, puis à placer le
-  // repère « Nouveaux messages » (lue avant que la page ne marque ces messages comme lus).
   let position: ReadPosition | null = null;
-  if (currentUserId) {
-    const [topicView, reader] = await Promise.all([
-      prisma.topicView.findUnique({
-        where: { userId_topicId: { userId: currentUserId, topicId: id } },
-        select: { lastReadPostAt: true, lastPostId: true }
-      }),
-      prisma.user.findUnique({ where: { id: currentUserId }, select: { forumReadAllAt: true } })
-    ]);
+  if (readState) {
+    const [topicView, reader] = readState;
     position = effectiveReadPosition(
       topicView && { at: topicView.lastReadPostAt, postId: topicView.lastPostId },
       reader?.forumReadAllAt ?? new Date(0)
@@ -95,20 +112,12 @@ export default async function TopicPage({ params, searchParams }: { params: Prom
     }
   }
 
-  // Le nombre de messages est lu d'abord : le numéro de page demandé est ramené entre 1 et la
-  // dernière page AVANT la lecture des messages, sinon une adresse comme « ?page=99 » (lien ancien
-  // ou mal recopié) affichait une liste vide sous une pagination pointant sur la dernière page.
-  const totalPostCount = await prisma.post.count({ where: { topicId: id } });
   const totalPages = Math.max(1, Math.ceil(totalPostCount / POSTS_PER_PAGE));
   const requestedPage = parseInt(pageStr || '1', 10) || 1;
   const safeCurrentPage = Math.min(Math.max(1, requestedPage), totalPages);
   const skip = (safeCurrentPage - 1) * POSTS_PER_PAGE;
 
   const isUserModerator = isModerator(session?.user?.role);
-  // Modération de ce sujet : modération du site, ou modérateur de son forum (carte 225). La CDF et la gestion du
-  // tournoi restent à la modération du site (isUserModerator).
-  const moderates = await forumModerationScope(session?.user?.id, session?.user?.role);
-  const topicForum = await prisma.topic.findUnique({ where: { id }, select: { forumId: true } });
   const canModerateHere = !!topicForum && moderates(topicForum.forumId);
 
   const [topic, lastPost, allForums] = await Promise.all([
@@ -178,20 +187,6 @@ export default async function TopicPage({ params, searchParams }: { params: Prom
     notFound();
   }
 
-  // Si c'est un tournoi et qu'on n'est pas sur la page 1, on récupère le premier message
-  let firstPostForTournament = null;
-  if (topic.tournament && safeCurrentPage > 1) {
-    firstPostForTournament = await prisma.post.findFirst({
-      where: { topicId: id },
-      orderBy: [{ createdAt: "asc" }, { id: "asc" }],
-      include: {
-        author: { select: POST_AUTHOR_SELECT },
-        moderator: { select: POST_MODERATOR_SELECT },
-        reactions: true
-      }
-    });
-  }
-
   const displayViews = topic.views || 0;
 
   // Droits sur le tournoi, écrits une seule fois (lib/tournamentRights.ts, carte 201). L'état de paiement des inscrits
@@ -199,18 +194,41 @@ export default async function TopicPage({ params, searchParams }: { params: Prom
   const canEditTournament = !!topic.tournament && canManageTournament({ id: currentUserId, isModerator: isUserModerator }, topic.tournament);
   const canManagePayments = !!topic.tournament && canPayTournament({ id: currentUserId }, topic.tournament);
 
+  // Le texte d'un message supprimé, ou masqué pour un lecteur qui n'est ni son auteur ni modérateur, est vidé ici,
+  // avant d'être confié aux composants : il ne doit pas apparaître dans le code de la page (carte 164)
+  const viewer = { id: currentUserId, isModerator: canModerateHere };
+  const posts = topic.posts.map(p => hidePostContent(p, viewer));
+
+  // Dernières lectures, lancées ensemble : le premier message d'un tournoi quand on n'est pas sur la page 1, l'état de
+  // paiement des inscrits (seulement pour l'organisateur et les commissaires) et l'état des citations de la page.
+  const [firstPostForTournament, [registrationPayments, teamPayments], quoteStatusMap] = await Promise.all([
+    topic.tournament && safeCurrentPage > 1
+      ? prisma.post.findFirst({
+          where: { topicId: id },
+          orderBy: [{ createdAt: "asc" }, { id: "asc" }],
+          include: {
+            author: { select: POST_AUTHOR_SELECT },
+            moderator: { select: POST_MODERATOR_SELECT },
+            reactions: true
+          }
+        })
+      : null,
+    topic.tournament && canManagePayments
+      ? Promise.all([
+          prisma.tournamentRegistration.findMany({ where: { tournamentId: topic.tournament.id }, select: { id: true, paymentStatus: true } }),
+          prisma.tournamentTeam.findMany({ where: { tournamentId: topic.tournament.id }, select: { id: true, paymentStatus: true } })
+        ])
+      : [[], []],
+    getQuoteStatusMap(posts.map(p => p.content))
+  ]);
+  const firstPost = firstPostForTournament ? hidePostContent(firstPostForTournament, viewer) : null;
+
   // Ce que reçoit le module d'inscription, qui s'exécute dans le navigateur (carte 174) : les quelques champs du
   // tournoi qu'il lit, et l'état de paiement de chaque inscription seulement pour l'organisateur et les commissaires
   // (même règle que l'action updateRegistrationStatus pour le paiement, carte 177).
   let registrationTournament = null;
   if (topic.tournament) {
     const t = topic.tournament;
-    const [registrationPayments, teamPayments] = canManagePayments
-      ? await Promise.all([
-          prisma.tournamentRegistration.findMany({ where: { tournamentId: t.id }, select: { id: true, paymentStatus: true } }),
-          prisma.tournamentTeam.findMany({ where: { tournamentId: t.id }, select: { id: true, paymentStatus: true } })
-        ])
-      : [[], []];
     registrationTournament = {
       id: t.id,
       date: t.date,
@@ -227,20 +245,9 @@ export default async function TopicPage({ params, searchParams }: { params: Prom
     };
   }
 
-  // Le texte d'un message supprimé, ou masqué pour un lecteur qui n'est ni son auteur ni modérateur, est vidé ici,
-  // avant d'être confié aux composants : il ne doit pas apparaître dans le code de la page (carte 164)
-  const viewer = { id: currentUserId, isModerator: canModerateHere };
-  const posts = topic.posts.map(p => hidePostContent(p, viewer));
-  const firstPost = firstPostForTournament ? hidePostContent(firstPostForTournament, viewer) : null;
-
   // Repère « Nouveaux messages » : devant le premier message non lu de la page (pas devant le premier du sujet)
   const newMarkerPostId = position ? firstUnreadPostId(posts, position, safeCurrentPage === 1 ? posts[0]?.id : null) : null;
 
-  const postContents = posts.map(p => p.content);
-  const quoteStatusMap = await getQuoteStatusMap(postContents);
-
-  // Libellés lisibles des rôles (y compris personnalisés), lus une seule fois pour tous les messages
-  const roleConfigs = await prisma.roleConfig.findMany({ select: { name: true, label: true } });
   const roleLabels: Record<string, string> = Object.fromEntries(roleConfigs.map(r => [r.name, r.label]));
 
   const regionLabels: Record<string, string> = {

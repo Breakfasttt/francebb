@@ -30,18 +30,49 @@ export default async function Home() {
   const session = await getActiveSession();
   const userId = session?.user?.id ?? null;
 
-  // Requêtes communes aux deux accueils (certaines sont cachées)
-  const [nextTournaments, discordInvite, tournamentForum, articlesCount] = await Promise.all([
-    getCachedTournaments(),
+  // Toutes les requêtes partent en même temps : chaque aller-retour vers la base attendu l'un après l'autre allonge la
+  // page. Seules restent enchaînées celles qui dépendent d'un résultat (l'article tiré au sort dépend du nombre
+  // d'articles, les inscriptions des tournois affichés, les ligues de la région du membre).
+  const tournamentsPromise = getCachedTournaments();
+  const commonPromise = Promise.all([
+    tournamentsPromise,
     getCachedDiscordInvite(),
     prisma.forum.findFirst({
       where: { isTournamentForum: true },
       select: { id: true }
     }),
-    prisma.article.count({ where: { isModerated: false } }),
+    // Sélection d'un article (on reste dynamique ici pour le hasard)
+    prisma.article.count({ where: { isModerated: false } }).then(pickRandomArticle),
   ]);
-  // Sélection d'un article (on reste dynamique ici pour le hasard)
-  const selectedArticle = await pickRandomArticle(articlesCount);
+  const year = new Date().getFullYear();
+  const memberPromise = userId
+    ? Promise.all([
+        getMemberForumTopics(userId),
+        prisma.user
+          .findUnique({ where: { id: userId }, select: { region: true } })
+          .then(async (member) => {
+            const region = member?.region || null;
+            return { region, ligues: await getMemberLigues(region) };
+          }),
+        tournamentsPromise.then((tournaments) =>
+          getMemberRegisteredTournamentIds(userId, tournaments.map((tournament) => tournament.id))
+        ),
+        getHomeRanking(year),
+        getHomeResources(),
+        getHomeMedia(),
+      ] as const)
+    : null;
+  // Visiteur : sujets récents, limités aux forums ouverts à tous ; dernières ligues (pas de région)
+  const visitorPromise = userId
+    ? null
+    : Promise.all([getRecentForumTopics(), getMemberLigues(null), getHomeRanking(year), getHomeResources(), getHomeMedia()] as const);
+
+  // Attendues ensemble : une erreur de l'une n'en laisse aucune autre sans réponse
+  const [[nextTournaments, discordInvite, tournamentForum, selectedArticle], memberData, visitorData] = await Promise.all([
+    commonPromise,
+    memberPromise,
+    visitorPromise,
+  ]);
 
   const tournamentCreateHref = tournamentForum
     ? userId
@@ -51,17 +82,8 @@ export default async function Home() {
   // Invitation Discord réglée dans l'administration ; sans elle, aucun bouton Discord n'est affiché (carte 189)
   const discordHref = discordInvite?.value?.trim() || null;
 
-  if (userId) {
-    const member = await prisma.user.findUnique({ where: { id: userId }, select: { region: true } });
-    const region = member?.region || null;
-    const [forum, ligues, registeredIds, ranking, resources, media] = await Promise.all([
-      getMemberForumTopics(userId),
-      getMemberLigues(region),
-      getMemberRegisteredTournamentIds(userId, nextTournaments.map((tournament) => tournament.id)),
-      getHomeRanking(new Date().getFullYear()),
-      getHomeResources(),
-      getHomeMedia(),
-    ]);
+  if (memberData) {
+    const [forum, { region, ligues }, registeredIds, ranking, resources, media] = memberData;
     return (
       <MemberHome
         discordHref={discordHref}
@@ -78,14 +100,7 @@ export default async function Home() {
     );
   }
 
-  // Visiteur : sujets récents, limités aux forums ouverts à tous ; dernières ligues (pas de région)
-  const [forum, ligues, ranking, resources, media] = await Promise.all([
-    getRecentForumTopics(),
-    getMemberLigues(null),
-    getHomeRanking(new Date().getFullYear()),
-    getHomeResources(),
-    getHomeMedia(),
-  ]);
+  const [forum, ligues, ranking, resources, media] = visitorData!;
 
   return (
     <VisitorHome

@@ -123,9 +123,25 @@ export default async function ForumDetailPage({ params, searchParams }: { params
     _count: { select: { posts: true } },
     tournament: { select: { date: true, endDate: true, isCancelled: true, isFinished: true } }
   } as const;
-  const [totalTopics, totalArchived, topics, unread] = await Promise.all([
-    prisma.topic.count({ where: listWhere }),
-    prisma.topic.count({ where: archivedWhere }),
+  // Lancées ensemble, après le contrôle d'accès : les sujets archivés, qui ne s'affichent que sur la dernière page,
+  // sont lus dès que les deux nombres sont connus, et le droit de modération (modération du site, ou modérateur de ce
+  // forum, carte 225 : peut écrire dans un forum verrouillé).
+  const [{ totalTopics, totalArchived, totalPages, showArchived, archivedTopics }, topics, unread, canModerate] = await Promise.all([
+    Promise.all([prisma.topic.count({ where: listWhere }), prisma.topic.count({ where: archivedWhere })]).then(
+      async ([totalTopics, totalArchived]) => {
+        const totalPages = Math.max(1, Math.ceil(totalTopics / TOPICS_PER_PAGE));
+        const showArchived = totalArchived > 0 && currentPage >= totalPages;
+        const archivedTopics = showArchived
+          ? await prisma.topic.findMany({
+              where: archivedWhere,
+              orderBy: [{ lastPostAt: "desc" }, { id: "desc" }],
+              take: MAX_ARCHIVED,
+              include: topicInclude
+            })
+          : [];
+        return { totalTopics, totalArchived, totalPages, showArchived, archivedTopics };
+      }
+    ),
     prisma.topic.findMany({
     where: listWhere,
     orderBy: [
@@ -139,17 +155,8 @@ export default async function ForumDetailPage({ params, searchParams }: { params
     include: topicInclude
     }),
     userId ? getUnreadState(userId) : null,
+    canModerateForum(session?.user?.id, session?.user?.role, id),
   ]);
-  const totalPages = Math.max(1, Math.ceil(totalTopics / TOPICS_PER_PAGE));
-  const showArchived = totalArchived > 0 && currentPage >= totalPages;
-  const archivedTopics = showArchived
-    ? await prisma.topic.findMany({
-        where: archivedWhere,
-        orderBy: [{ lastPostAt: "desc" }, { id: "desc" }],
-        take: MAX_ARCHIVED,
-        include: topicInclude
-      })
-    : [];
 
   const isUnread = (topicId: string) => unread?.unreadTopicIds.has(topicId) ?? false;
   // Point bleu du titre : ce forum contient un sujet non lu, sur cette page ou une autre
@@ -163,9 +170,6 @@ export default async function ForumDetailPage({ params, searchParams }: { params
     breadcrumbs.push({ label: forum.category.name, isCategory: true });
   }
   breadcrumbs.push({ label: forum.name });
-
-  // Modération du site, ou modérateur de ce forum (carte 225) : peut écrire dans un forum verrouillé
-  const canModerate = await canModerateForum(session?.user?.id, session?.user?.role, id);
 
   return (
     <SiteLayout
