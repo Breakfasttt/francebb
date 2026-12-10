@@ -116,6 +116,7 @@ Pour essayer Discord et Google en local, créer une seconde application chez cha
 | `BETTER_AUTH_URL` | `https://auth.<domaine>` (sans `/` final) |
 | `BETTER_AUTH_SECRET` | Un nouveau secret : `openssl rand -base64 32`. **Ne jamais le changer ensuite** : il chiffre les jetons Discord et Google et le secret d'événements du site |
 | `HUB_DATABASE_URL` | L'adresse Neon de la base `hub` |
+| `HUB_DIRECT_URL` | Facultative : l'adresse **directe** de la base `hub`, si `HUB_DATABASE_URL` est l'adresse « pooled » (`-pooler`, plus rapide pour le hub). Elle ne sert qu'aux migrations du déploiement |
 | `DISCORD_CLIENT_ID`, `DISCORD_CLIENT_SECRET` | Application Discord de l'étape 5 |
 | `GOOGLE_CLIENT_ID`, `GOOGLE_CLIENT_SECRET` | Application Google de l'étape 5 |
 | `SMTP_HOST`, `SMTP_PORT`, `SMTP_USER`, `SMTP_PASSWORD`, `EMAIL_FROM` | Service d'envoi de mails de l'étape 5 |
@@ -157,7 +158,8 @@ Le hub ne connaît que les applications enregistrées dans sa base. Depuis l'ord
 
 | Variable | Valeur |
 |---|---|
-| `DATABASE_URL` | L'adresse Neon de la base `site` |
+| `DATABASE_URL` | L'adresse Neon de la base `site`. Conseillé : l'adresse « pooled » (bouton **Connect** de Neon, option **Connection pooling**, `-pooler` dans l'adresse), plus rapide pour le site |
+| `DIRECT_URL` | L'adresse **directe** (sans `-pooler`) de la même base, si `DATABASE_URL` est l'adresse « pooled ». Elle ne sert qu'aux migrations du déploiement (`prisma migrate deploy`) |
 | `AUTH_SECRET` | Un nouveau secret : `openssl rand -base64 32` (pas le même que le hub) |
 | `AUTH_URL` et `NEXT_PUBLIC_SITE_URL` | `https://www.<domaine>` (sans `/` final), la même valeur pour les deux |
 | `ENCRYPTION_KEY` | `openssl rand -hex 32` (64 caractères). Elle chiffre les messages privés : **ne jamais la changer ni la perdre**, sinon ils deviennent illisibles |
@@ -224,7 +226,7 @@ Le compte ne peut plus se connecter et ses accès aux applications sont retirés
 ## En cas de problème
 
 - **Erreur 500 ou page blanche** : sur Vercel, onglet **Logs** du projet concerné, lire le message en rouge.
-- **La construction échoue à `prisma migrate deploy`** : vérifier `DATABASE_URL` (site) ou `HUB_DATABASE_URL` (hub) : adresse Neon complète, connexion directe et non « pooled », la bonne base.
+- **La construction échoue à `prisma migrate deploy`** : vérifier `DIRECT_URL` (ou `DATABASE_URL` sans elle) pour le site, `HUB_DIRECT_URL` (ou `HUB_DATABASE_URL`) pour le hub : adresse Neon complète, connexion directe et non « pooled », la bonne base.
 - **La migration `20261105150000_recherche_plein_texte` échoue sur `CREATE EXTENSION unaccent`** (recherche du forum) : lancer `CREATE EXTENSION IF NOT EXISTS unaccent;` dans l'éditeur SQL de Neon (base `site`), puis redéployer.
 - **« Invalid AUTH_SECRET »** : la variable manque ou fait moins de 32 caractères.
 - **« ENCRYPTION_KEY manquante ou trop courte »** : la variable manque sur le projet du site.
