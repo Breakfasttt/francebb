@@ -11,7 +11,8 @@ export default defineConfig({
   schema: "prisma/schema.prisma",
   migrations: { path: "prisma/migrations" },
   datasource: {
-    url: process.env.HUB_DATABASE_URL,
+    // Migrations : connexion directe (HUB_DIRECT_URL) si HUB_DATABASE_URL est l'adresse « -pooler » de Neon (voir DEPLOY.md)
+    url: process.env.HUB_DIRECT_URL || process.env.HUB_DATABASE_URL,
     // Base « fantôme » vide, utilisée seulement pour vérifier les migrations (prisma migrate diff, en CI)
     shadowDatabaseUrl: process.env.SHADOW_DATABASE_URL,
   },

@@ -91,10 +91,10 @@ const getCachedPostCounts = unstable_cache(
 );
 
 export default async function ForumPage() {
-  const session = await getActiveSession();
+  // Ensemble, comme les autres pages du forum : getForumAccess lit la session (mémorisée) puis les rôles en base
+  const [session, access] = await Promise.all([getActiveSession(), getForumAccess()]);
   const userId = session?.user?.id;
 
-  const access = await getForumAccess();
   const [categories, unread, recentTopics, postCounts] = await Promise.all([
     getCachedCategories(access.roles),
     userId ? getUnreadState(userId) : null,

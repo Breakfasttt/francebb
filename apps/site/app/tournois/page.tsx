@@ -144,8 +144,30 @@ export default async function TournamentsPage({
     where.id = { in: withEnoughPlaces.map((tournament) => tournament.id) };
   }
 
-  // Régions et départements de la liste de référence, la même que celle du formulaire de tournoi (carte 129)
-  const { REGION_FRANCE: regionRows, DEPARTEMENT_FRANCE: departmentRows, CHAMPIONSHIP: championshipRows } = await getReferenceLists(["REGION_FRANCE", "DEPARTEMENT_FRANCE", "CHAMPIONSHIP"] as const);
+  // Lectures lancées ensemble, une fois les filtres connus : listes de référence (régions et départements, les mêmes
+  // que celles du formulaire de tournoi, carte 129), nombre de tournois, forum des tournois et page demandée.
+  const [
+    { REGION_FRANCE: regionRows, DEPARTEMENT_FRANCE: departmentRows, CHAMPIONSHIP: championshipRows },
+    total,
+    tournamentForum,
+    tournaments,
+  ] = await Promise.all([
+    getReferenceLists(["REGION_FRANCE", "DEPARTEMENT_FRANCE", "CHAMPIONSHIP"] as const),
+    prisma.tournament.count({ where }),
+    prisma.forum.findFirst({ where: { isTournamentForum: true }, select: { id: true } }),
+    prisma.tournament.findMany({
+      where,
+      orderBy,
+      skip,
+      take: limit,
+      include: {
+        organizer: true,
+        topic: { select: { id: true } },
+        // Comptage des inscriptions pour l'affichage « x / y places » (carte 150)
+        _count: TAKEN_PLACES_COUNT,
+      }
+    }),
+  ]);
   // Liste de référence vide (base neuve) : on se rabat sur la liste des régions de lib/france.ts
   const places = {
     regions: regionRows.length > 0 ? regionRows : Object.keys(DEPARTMENTS_BY_REGION).map((key) => ({ key, label: key })),
@@ -155,29 +177,12 @@ export default async function TournamentsPage({
     championships: championshipRows.map((row) => ({ key: row.key, label: row.label })),
   };
 
-  const [total, tournamentForum] = await Promise.all([
-    prisma.tournament.count({ where }),
-    prisma.forum.findFirst({ where: { isTournamentForum: true }, select: { id: true } }),
-  ]);
   // Action principale de la rubrique : annoncer un tournoi (la connexion d'abord pour un visiteur)
   const createHref = tournamentForum ? `/forum/new-tournament?forumId=${tournamentForum.id}` : null;
   // Recherche, tri et filtres masqués quand il n'y a rien à filtrer (DESIGN.md)
   const hasFilters = Object.entries(params).some(([key, value]) => !["page", "view", "sort"].includes(key) && !!value);
   const showControls = total > 0 || hasFilters;
   const totalPages = Math.ceil(total / limit);
-
-  const tournaments = await prisma.tournament.findMany({
-    where,
-    orderBy,
-    skip,
-    take: limit,
-    include: {
-      organizer: true,
-      topic: { select: { id: true } },
-      // Comptage des inscriptions pour l'affichage « x / y places » (carte 150)
-      _count: TAKEN_PLACES_COUNT,
-    }
-  });
 
   // Pagination : l'adresse garde tous les filtres, le tri et l'affichage (avant, seul ?page= restait)
   const pageHref = (target: number) => {

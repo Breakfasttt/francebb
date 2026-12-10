@@ -105,9 +105,26 @@ function NotificationBell({ count, active }: { count: number; active: boolean })
   );
 }
 
+/** Clic ordinaire (pas d'ouverture dans un nouvel onglet) : la page va changer dans cet onglet. */
+function isPlainClick(event: React.MouseEvent): boolean {
+  return event.button === 0 && !event.metaKey && !event.ctrlKey && !event.shiftKey && !event.altKey;
+}
+
 export default function AppShell({ user, hubLogout, isAdmin, isMod, counts }: AppShellProps) {
   const { unreadCount, notificationCount, pendingModCount } = useNavCounts(counts);
   const pathname = usePathname();
+  // Rubrique touchée, allumée dès le clic sans attendre que le serveur envoie la page : l'appui est visible tout de
+  // suite. Elle s'efface quand la nouvelle adresse s'affiche. aria-current reste sur la page réellement affichée.
+  const [pendingPath, setPendingPath] = useState<string | null>(null);
+  const [settledPath, setSettledPath] = useState(pathname);
+  if (pathname !== settledPath) {
+    setSettledPath(pathname);
+    setPendingPath(null);
+  }
+  const shownPath = pendingPath ?? pathname;
+  const markPending = (href: string) => (event: React.MouseEvent) => {
+    if (isPlainClick(event) && href !== pathname) setPendingPath(href);
+  };
   // Sur la page de connexion, le bouton « Se connecter / S'inscrire » de la barre haute ne sert à rien (carte 190)
   const showLoginButton = !user && pathname !== "/auth/login";
   // Écrans plein écran sans barre basse : les écrans de rédaction du forum (carte 087). L'éditeur BBScheme, qui en
@@ -125,7 +142,7 @@ export default function AppShell({ user, hubLogout, isAdmin, isMod, counts }: Ap
   // Entre 1025 et 1279 pixels, Articles et Ressources passent dans « Plus » (la barre tient sur une ligne)
   const desktopMoreItemsNarrow = [...DESKTOP_NAV_WIDE_ONLY.map((item) => ({ label: item.label, href: item.href })), ...desktopMoreItems];
   const moreTriggerClass = "px-3 gap-1 font-bb-heading text-[0.95rem] text-bb-nav-text hover:bg-transparent hover:text-bb-nav-active";
-  const activeTab = activeBottomTab(pathname, moreOpen);
+  const activeTab = activeBottomTab(shownPath, moreOpen);
   // « Plus » porte aria-current seulement pour la page courante, pas pour un panneau simplement ouvert
   const morePageCurrent = activeBottomTab(pathname, false) === "more";
 
@@ -159,7 +176,8 @@ export default function AppShell({ user, hubLogout, isAdmin, isMod, counts }: Ap
                   key={item.href}
                   href={item.href}
                   aria-current={isActive(pathname, item.href) ? "page" : undefined}
-                  className={cn(navLinkClass(isActive(pathname, item.href)), "shrink-0 whitespace-nowrap", DESKTOP_NAV_WIDE_ONLY.includes(item) && "max-xl:hidden")}
+                  onClick={markPending(item.href)}
+                  className={cn(navLinkClass(isActive(shownPath, item.href)), "shrink-0 whitespace-nowrap", DESKTOP_NAV_WIDE_ONLY.includes(item) && "max-xl:hidden")}
                 >
                   {item.label}
                 </Link>
@@ -233,8 +251,9 @@ export default function AppShell({ user, hubLogout, isAdmin, isMod, counts }: Ap
               <Link
                 key={href}
                 href={href}
-                aria-current={active ? "page" : undefined}
+                aria-current={activeBottomTab(pathname, moreOpen) === href ? "page" : undefined}
                 aria-label={badge ? `${label}, ${badge} non lu(s)` : undefined}
+                onClick={markPending(href)}
                 className={cn("flex min-h-[52px] flex-col items-center justify-center gap-0.5 text-xs leading-tight", active ? "font-bold text-bb-nav-active" : "font-medium text-bb-nav-text")}
               >
                 <span className="relative flex" aria-hidden="true">

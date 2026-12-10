@@ -116,6 +116,7 @@ Pour essayer Discord et Google en local, créer une seconde application chez cha
 | `BETTER_AUTH_URL` | `https://auth.<domaine>` (sans `/` final) |
 | `BETTER_AUTH_SECRET` | Un nouveau secret : `openssl rand -base64 32`. **Ne jamais le changer ensuite** : il chiffre les jetons Discord et Google et le secret d'événements du site |
 | `HUB_DATABASE_URL` | L'adresse Neon de la base `hub` |
+| `HUB_DIRECT_URL` | Facultative : l'adresse **directe** de la base `hub`, si `HUB_DATABASE_URL` est l'adresse « pooled » (`-pooler`, plus rapide pour le hub). Elle ne sert qu'aux migrations du déploiement |
 | `DISCORD_CLIENT_ID`, `DISCORD_CLIENT_SECRET` | Application Discord de l'étape 5 |
 | `GOOGLE_CLIENT_ID`, `GOOGLE_CLIENT_SECRET` | Application Google de l'étape 5 |
 | `SMTP_HOST`, `SMTP_PORT`, `SMTP_USER`, `SMTP_PASSWORD`, `EMAIL_FROM` | Service d'envoi de mails de l'étape 5 |
@@ -157,7 +158,8 @@ Le hub ne connaît que les applications enregistrées dans sa base. Depuis l'ord
 
 | Variable | Valeur |
 |---|---|
-| `DATABASE_URL` | L'adresse Neon de la base `site` |
+| `DATABASE_URL` | L'adresse Neon de la base `site`. Conseillé : l'adresse « pooled » (bouton **Connect** de Neon, option **Connection pooling**, `-pooler` dans l'adresse), plus rapide pour le site |
+| `DIRECT_URL` | L'adresse **directe** (sans `-pooler`) de la même base, si `DATABASE_URL` est l'adresse « pooled ». Elle ne sert qu'aux migrations du déploiement (`prisma migrate deploy`) |
 | `AUTH_SECRET` | Un nouveau secret : `openssl rand -base64 32` (pas le même que le hub) |
 | `AUTH_URL` et `NEXT_PUBLIC_SITE_URL` | `https://www.<domaine>` (sans `/` final), la même valeur pour les deux |
 | `ENCRYPTION_KEY` | `openssl rand -hex 32` (64 caractères). Elle chiffre les messages privés : **ne jamais la changer ni la perdre**, sinon ils deviennent illisibles |
@@ -224,7 +226,7 @@ Le compte ne peut plus se connecter et ses accès aux applications sont retirés
 ## En cas de problème
 
 - **Erreur 500 ou page blanche** : sur Vercel, onglet **Logs** du projet concerné, lire le message en rouge.
-- **La construction échoue à `prisma migrate deploy`** : vérifier `DATABASE_URL` (site) ou `HUB_DATABASE_URL` (hub) : adresse Neon complète, connexion directe et non « pooled », la bonne base.
+- **La construction échoue à `prisma migrate deploy`** : vérifier `DIRECT_URL` (ou `DATABASE_URL` sans elle) pour le site, `HUB_DIRECT_URL` (ou `HUB_DATABASE_URL`) pour le hub : adresse Neon complète, connexion directe et non « pooled », la bonne base.
 - **La migration `20261105150000_recherche_plein_texte` échoue sur `CREATE EXTENSION unaccent`** (recherche du forum) : lancer `CREATE EXTENSION IF NOT EXISTS unaccent;` dans l'éditeur SQL de Neon (base `site`), puis redéployer.
 - **« Invalid AUTH_SECRET »** : la variable manque ou fait moins de 32 caractères.
 - **« ENCRYPTION_KEY manquante ou trop courte »** : la variable manque sur le projet du site.
@@ -237,9 +239,9 @@ Le compte ne peut plus se connecter et ses accès aux applications sont retirés
 
 L'ancienne bêta (base SQLite chez Turso) a été arrêtée le 4 novembre 2026. Sa copie, `docs/backup-db/bbfrance-db-backup-20261104.db`, reste sur le poste du responsable : elle contient des données personnelles et ne doit jamais être enregistrée dans git. Le script `apps/site/scripts/import-beta-backup.ts` en recopie les membres et les données utiles dans la base du site. Il ne se lance qu'une fois, par le responsable ou avec son accord exprès.
 
-**Ce qui est repris** : les membres, avec leur rôle, leur bannissement éventuel et leurs liaisons Discord ou Google ; les rôles, réglages et données de référence qui manqueraient ; les ligues, leurs membres et commissaires ; les ressources, les articles, leurs étiquettes et réactions ; les archives du classement. Tous les membres passent au thème « vestiaire ».
+**Ce qui est repris** : les membres, avec leur rôle, leur bannissement éventuel et leurs liaisons Discord ou Google ; les rôles qui manqueraient ; les ligues, leurs membres et commissaires ; le forum (sujets rangés dans le forum du même nom, messages, réactions, mentions, sujets suivis) ; les tournois, leurs commissaires et leurs inscriptions (anciennes cases NAF, CDF… converties en championnats) ; les ressources, les articles, leurs étiquettes et réactions ; les archives du classement. Un auteur non repris est remplacé par le compte « Système ».
 
-**Ce qui n'est pas repris** : les messages privés ; les sujets et messages du forum et ce qui en dépend (tournois, inscriptions, réactions, mentions, lectures) ; le journal de modération et les signalements ; les sessions de connexion ; les schémas BBScheme et le quiz (ils iront dans leurs propres applications).
+**Ce qui n'est pas repris** : les réglages du site et les données de référence (ceux de `firstSetup` sont gardés tels quels) ; les messages privés ; les états « lu / non lu » ; le journal de modération et les signalements ; les sessions de connexion ; les schémas BBScheme et le quiz.
 
 1. Après les étapes 8 et 9, sur Neon, créer une branche de sauvegarde (`avant-reprise-beta`).
 2. Depuis `apps/site` :
