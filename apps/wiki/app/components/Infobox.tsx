@@ -37,7 +37,7 @@ export default function Infobox({ title, type, fields, links, parent, source }: 
           </p>
         )}
         <EntryFields type={type} fields={fields} links={links} compact />
-        {source && <div className="border-t border-bb-border pt-2 text-xs text-bb-text-muted">{source}</div>}
+        {source && <div className="border-t border-bb-border pt-2 text-xs text-bb-text-muted [overflow-wrap:anywhere]">{source}</div>}
       </div>
     </aside>
   );

@@ -1,0 +1,14 @@
+---
+type: NAF
+title: NAF – Appuis Sûrs (1)
+sortKey: 96
+sourceKind: NAF
+sourceRef: https://www.thenaf.net/naf-recommendations-and-clarifications-for-bb2025/ — 4. Skills
+fields: {"nafKind": "FAQ", "nafSection": "Compétences", "bookPages": "63, 137", "nafDate": "9 décembre 2026", "clarifies": ["appuis-surs"]}
+---
+[b]Steady Footing[/b] — Page(s): 63, 137 — FAQ
+
+The decision to Follow-Up happens before any other dice are rolled.
+
+=== traduction ===
+La décision de Suivre se prend avant de jeter tout autre dé.

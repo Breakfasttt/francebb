@@ -1,0 +1,15 @@
+---
+type: FAQ
+title: FAQ – Blocage Multiple et Actions Spéciales
+sortKey: 53
+sourceKind: GW_FAQ
+sourceRef: Blood Bowl Designer's Commentary, novembre 2026 — https://assets.warhammer-community.com/eng_09-12_blood_bowl_faq_errata_designers_commentary_nov26-98nwzpmdtj-rdvqbkuvbg.pdf
+fields: {"faqKind": "Question-réponse", "faqStatus": "Déjà dans la FAQ de mai 2026", "bookPages": "132", "faqDate": "novembre 2026 (publiée le 9 décembre 2026)", "clarifies": ["blocage-multiple", "poignard", "tronconneuse"]}
+---
+[b]Q:[/b] Can I use Special Actions such as Stab or Chainsaw Attack to replace Blocks made with Multiple Block? (pg. 132)
+[b]A:[/b] No. Multiple Block triggers when you declare a Block Action. Stab and Chainsaw Attack are separate Special Actions that can be declared, or to replace the Block Action made as part of a Blitz Action.
+
+=== traduction ===
+Q : Puis-je utiliser des Actions Spéciales comme Poignard ou Attaque à la Tronçonneuse à la place des Blocages de Blocage Multiple ? (p. 132)
+
+R : Non. Blocage Multiple se déclenche quand on annonce une Action de Blocage. Poignard et Attaque à la Tronçonneuse sont des Actions Spéciales distinctes, qui peuvent être annoncées, ou remplacer l'Action de Blocage effectuée dans une Action de Blitz.

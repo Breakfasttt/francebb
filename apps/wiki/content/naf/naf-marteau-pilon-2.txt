@@ -1,0 +1,14 @@
+---
+type: NAF
+title: NAF – Marteau-pilon (2)
+sortKey: 85
+sourceKind: NAF
+sourceRef: https://www.thenaf.net/naf-recommendations-and-clarifications-for-bb2025/ — 4. Skills
+fields: {"nafKind": "FAQ", "nafSection": "Compétences", "bookPages": "39, 133", "nafDate": "9 décembre 2026", "clarifies": ["marteau-pilon"]}
+---
+[b]Pile Driver[/b] — Page(s): 39, 133 — FAQ
+
+Pile Driver may be used in the opponent’s turn on a failed Block.
+
+=== traduction ===
+Marteau-pilon peut être utilisé pendant le tour de l'adversaire sur un Blocage raté.

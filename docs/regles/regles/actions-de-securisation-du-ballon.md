@@ -14,3 +14,10 @@ Quand il effectue une Action de Sécurisation du Ballon, le joueur doit tenter d
 *Cette fois, le Receveur Chevalier Bretonnien veut annoncer une Action de Sécurisation du Ballon; toutefois, il y a un Trois-quart Squelette adverse à 2 cases du ballon. De fait, le Receveur Chevalier Bretonnien ne peut pas annoncer d'Action de Sécurisation du Ballon pour l'instant.*
 
 Notez qu'une Météo Averse modifie le jet du D6 pour ramasser le ballon lors d'une Action de Sécurisation du Ballon et que même si un joueur adverse se rapproche du ballon plus tard lors de cette activation, comme l'Action de Sécurisation du Ballon a déjà été annoncée, votre joueur peut l'effectuer. *[FAQ]*
+
+**Historique des règles (errata et FAQ)** :
+
+#### FAQ de mai 2026 (intégrée au livre de règles)
+Passages ajoutés ou corrigés par cette FAQ, signalés dans le texte (le livre ne donne pas le texte d'avant) :
+
+- Commentaire de conception : « Notez qu'une Météo Averse modifie le jet du D6 pour ramasser le ballon lors d'une Action de Sécurisation du Ballon et que même si un joueur adverse se rapproche du ballon plus tard lors de cette activation, comme l'Action de Sécurisation du Ballon a déjà été annoncée, votre joueur peut l'effectuer. »

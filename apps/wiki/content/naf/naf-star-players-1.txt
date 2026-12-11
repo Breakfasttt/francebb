@@ -1,0 +1,14 @@
+---
+type: NAF
+title: NAF – Star Players (1)
+sortKey: 26
+sourceKind: NAF
+sourceRef: https://www.thenaf.net/naf-recommendations-and-clarifications-for-bb2025/ — 3. General items
+fields: {"nafKind": "Changement depuis BB2020", "nafSection": "Règles générales", "bookPages": "89", "nafDate": "9 décembre 2026", "clarifies": ["les-star-players", "star-players"]}
+---
+[b][wiki=star-players]Star Players[/wiki][/b] — Page(s): 89 — Change
+
+Star Players count towards the minimum of 11 players.
+
+=== traduction ===
+Les Star Players comptent dans le minimum de 11 joueurs.

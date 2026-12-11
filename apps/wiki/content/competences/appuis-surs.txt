@@ -5,4 +5,21 @@ sourceKind: GW_BOOK
 sourceRef: page 123
 fields: {"category": "Générale", "usage": "Active"}
 ---
-Chaque fois que ce joueur est censé être Plaqué ou Chute [faq](Ex : Les Deux Plaqués ou Plaqué sur les dés de Blocage, Foncer, [wiki=esquive]Esquive[/wiki], etc.)[/faq], jetez un D6. Sur un 6, ce joueur n'est pas Plaqué ou ne Chute pas. Si ceci se produit pendant son activation, il peut continuer son activation normalement et aucun Turnover ne s'ensuit. [faq]Par exemple, une Action Spéciale d'Attaque de Tronçonneuse fait un Jet d'Armure directement, tandis que la Compétence [wiki=lutte]Lutte[/wiki] stipule que les deux joueurs sont Mis À Terre. Dans les deux cas, les règles ne disent pas que le joueur est Plaqué ou Chute, et il ne peut donc pas faire un jet d'Appuis Sûrs pour éviter les conséquences.[/faq]
+[errata=novembre 2026]Chaque fois que ce joueur est censé être Plaqué ou Chuter pendant son activation[/errata] [faq](Ex : Les Deux Plaqués ou Plaqué sur les dés de Blocage, Foncer, [wiki=esquive]Esquive[/wiki], etc.)[/faq][errata=novembre 2026], jetez un D6. Sur un 6, ce joueur n'est pas Plaqué ou ne Chute pas. Si ceci se produit, il peut continuer son activation normalement et aucun Turnover ne s'ensuit.[/errata] [faq]Par exemple, une Action Spéciale d'Attaque de Tronçonneuse fait un Jet d'Armure directement, tandis que la Compétence [wiki=lutte]Lutte[/wiki] stipule que les deux joueurs sont Mis À Terre. Dans les deux cas, les règles ne disent pas que le joueur est Plaqué ou Chute, et il ne peut donc pas faire un jet d'Appuis Sûrs pour éviter les conséquences.[/faq]
+
+=== historique ===
+[b]FAQ de novembre 2026 (Designer's Commentary publié le 9 décembre 2026, en anglais seulement)[/b]
+Errata : [wiki=faq-2026-11-errata-appuis-surs]fiche de la FAQ, texte anglais d'origine[/wiki].
+
+[table]
+[tr][th]Avant (livre, à jour de la FAQ de mai 2026)[/th][th]Après (traduction non officielle)[/th][/tr]
+[tr][td]Chaque fois que ce joueur est censé être Plaqué ou Chute[/td][td]Chaque fois que ce joueur est censé être Plaqué ou Chuter pendant son activation[/td][/tr]
+[tr][td], jetez un D6. Sur un 6, ce joueur n'est pas Plaqué ou ne Chute pas. Si ceci se produit pendant son activation, il peut continuer son activation normalement et aucun Turnover ne s'ensuit.[/td][td], jetez un D6. Sur un 6, ce joueur n'est pas Plaqué ou ne Chute pas. Si ceci se produit, il peut continuer son activation normalement et aucun Turnover ne s'ensuit.[/td][/tr]
+[/table]
+
+[b]FAQ de mai 2026 (intégrée au livre de règles)[/b]
+Passages ajoutés ou corrigés par cette FAQ, signalés dans le texte (le livre ne donne pas le texte d'avant) :
+[list]
+[*]Commentaire de conception : « (Ex : Les Deux Plaqués ou Plaqué sur les dés de Blocage, Foncer, [wiki=esquive]Esquive[/wiki], etc.) »
+[*]Commentaire de conception : « Par exemple, une Action Spéciale d'Attaque de Tronçonneuse fait un Jet d'Armure directement, tandis que la Compétence [wiki=lutte]Lutte[/wiki] stipule que les deux joueurs sont Mis À Terre. Dans les deux cas, les règles ne disent pas que le joueur est Plaqué ou Chute, et il ne peut donc pas faire un jet d'Appuis Sûrs pour éviter les conséquences. »
+[/list]

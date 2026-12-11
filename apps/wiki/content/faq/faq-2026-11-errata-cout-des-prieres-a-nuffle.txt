@@ -1,0 +1,13 @@
+---
+type: FAQ
+title: FAQ – Coût des Prières à Nuffle
+sortKey: 9
+sourceKind: GW_FAQ
+sourceRef: Blood Bowl Designer's Commentary, novembre 2026 — https://assets.warhammer-community.com/eng_09-12_blood_bowl_faq_errata_designers_commentary_nov26-98nwzpmdtj-rdvqbkuvbg.pdf
+fields: {"faqKind": "Errata", "faqStatus": "Nouveau en novembre 2026", "bookPages": "142", "faqDate": "novembre 2026 (publiée le 9 décembre 2026)", "clarifies": ["prieres-a-nuffle", "acheter-des-coups-de-pouce"]}
+---
+[b]Page 142 – Purchasing Inducements – 0-3 Prayers[/b]
+- Change the gold pieces cost to 25,000 gold pieces.
+
+=== traduction ===
+Page 142 – Acheter des Coups de Pouce – 0-3 Prières à Nuffle. Le coût passe à 25 000 pièces d'or.

@@ -1,0 +1,14 @@
+---
+type: FAQ
+title: FAQ – Receveur Chevalier Bretonnien
+sortKey: 17
+sourceKind: GW_FAQ
+sourceRef: Blood Bowl Designer's Commentary, novembre 2026 — https://assets.warhammer-community.com/eng_09-12_blood_bowl_faq_errata_designers_commentary_nov26-98nwzpmdtj-rdvqbkuvbg.pdf
+fields: {"faqKind": "Errata", "faqStatus": "Nouveau en novembre 2026", "bookPages": "162", "faqDate": "novembre 2026 (publiée le 9 décembre 2026)", "clarifies": ["bretonniens", "bretonniens-receveur-chevalier"]}
+---
+[b]Page 162 – Bretonnian Teams – Knight Catcher[/b]
+- Add the Hit and Run Skill.
+- Change Cost to 90,000
+
+=== traduction ===
+Page 162 – Équipes de Bretonniens – Receveur Chevalier. Ajouter la Compétence Frappe-et-court. Le coût passe à 90 000.

@@ -1,0 +1,14 @@
+---
+type: FAQ
+title: FAQ – Bras Musclé
+sortKey: 8
+sourceKind: GW_FAQ
+sourceRef: Blood Bowl Designer's Commentary, novembre 2026 — https://assets.warhammer-community.com/eng_09-12_blood_bowl_faq_errata_designers_commentary_nov26-98nwzpmdtj-rdvqbkuvbg.pdf
+fields: {"faqKind": "Errata", "faqStatus": "Nouveau en novembre 2026", "bookPages": "136", "faqDate": "novembre 2026 (publiée le 9 décembre 2026)", "clarifies": ["bras-muscle"]}
+---
+[b]Page 136 – Skills and Traits – Strong Arm[/b]
+- Change the second paragraph to the following:
+"A player without the Throw Team-mate Trait or the Kick Team- mate Trait cannot have this Skill."
+
+=== traduction ===
+Page 136 – Compétences et Traits – Bras Musclé. Remplacer le deuxième paragraphe par : « Un joueur qui n'a ni le Trait Lancer de Coéquipier ni le Trait Botter de Coéquipier ne peut pas avoir cette Compétence. »

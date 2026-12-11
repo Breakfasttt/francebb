@@ -1,0 +1,20 @@
+---
+type: LORE
+title: Spike! Journal 22 – Blood Bowl Sevens
+sortKey: 953
+sourceKind: COMMUNITY
+sourceRef: Sommaire d'après Blood Bowl Base (bloodbowlbase.ru/bb2025/spike_journal/issue_22) et les fiches des boutiques
+---
+
+=== notes ===
+[b]Spike! Journal 22[/b] – Blood Bowl Sevens (août 2026). Magazine de Games Workshop, en anglais, vendu en boutique.
+
+[b]Contenu de jeu :[/b]
+[list]
+[*]Le terrain du Sevens et les fosses
+[*]Recruter une équipe de Sevens : budget, nombre de joueurs, postes, relances, personnel (Coachs Assistants, Cheerleaders, Apothicaire, Fans Dévoués)
+[*]Jouer au Sevens : placement, coup d'envoi et tableau d'événements, blessures (tableaux du Sevens et des Minus), arbitres amateurs, remises en jeu, Vétérans
+[*][wiki=jeu-en-ligue]Jeu en Ligue[/wiki] : séquence d'avant-match, Journaliers, [wiki=acheter-des-coups-de-pouce]Coups de Pouce[/wiki]
+[/list]
+
+[b]Dans le wiki :[/b] [wiki=sevens-le-terrain]le terrain[/wiki], [wiki=sevens-recruter-une-equipe]recruter une équipe[/wiki], [wiki=sevens-jouer-un-match]jouer un match[/wiki], [wiki=sevens-jeu-en-ligue]Jeu en Ligue[/wiki], [wiki=sevens-jeu-egal]Jeu Égal[/wiki], [wiki=sevens-categories-d-equipe]catégories d'équipe[/wiki], et les [wiki=recommandations-naf-bb2025]recommandations NAF[/wiki] pour le Sevens. Texte anglais repris du site communautaire Blood Bowl Base, avec une traduction non officielle ; à vérifier avec le magazine.

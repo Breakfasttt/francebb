@@ -1,0 +1,14 @@
+---
+type: NAF
+title: NAF – Revenir sur un mouvement
+sortKey: 28
+sourceKind: NAF
+sourceRef: https://www.thenaf.net/naf-recommendations-and-clarifications-for-bb2025/ — 3. General items
+fields: {"nafKind": "Errata", "nafSection": "Règles générales", "bookPages": "33", "nafDate": "9 décembre 2026", "clarifies": ["principes-generaux"]}
+---
+[b]Take Backs[/b] — Page(s): 33 — Errata
+
+The last move may be taken back if no dice have been rolled.
+
+=== traduction ===
+On peut revenir sur le dernier mouvement si aucun dé n'a été jeté.

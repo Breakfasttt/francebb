@@ -1,0 +1,15 @@
+---
+type: FAQ
+title: FAQ – Insignifiant : remplacer des joueurs
+sortKey: 48
+sourceKind: GW_FAQ
+sourceRef: Blood Bowl Designer's Commentary, novembre 2026 — https://assets.warhammer-community.com/eng_09-12_blood_bowl_faq_errata_designers_commentary_nov26-98nwzpmdtj-rdvqbkuvbg.pdf
+fields: {"faqKind": "Question-réponse", "faqStatus": "Déjà dans la FAQ de mai 2026", "bookPages": "129, 99", "faqDate": "novembre 2026 (publiée le 9 décembre 2026)", "clarifies": ["insignifiant", "jeu-en-ligue"]}
+---
+[b]Q:[/b] When Drafting a team, a maximum of half my players can have the Insignificant Trait. In a league, can I fire all non- Insignificant players after the first game and replace them with Insignificant players? (pg. 129)
+[b]A:[/b] Yes, so long as firing players does not bring you below 11 players (see pg. 99). We would suggest chatting with your League Commissioner before doing so, however.
+
+=== traduction ===
+Q : En établissant une équipe, au plus la moitié de mes joueurs peuvent avoir le Trait Insignifiant. En ligue, puis-je renvoyer tous les joueurs non Insignifiants après le premier match et les remplacer par des joueurs Insignifiants ? (p. 129)
+
+R : Oui, tant que les renvois ne vous font pas passer sous 11 joueurs (voir p. 99). Nous vous conseillons toutefois d'en parler d'abord avec le Commissaire de votre ligue.

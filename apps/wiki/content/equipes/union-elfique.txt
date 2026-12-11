@@ -3,7 +3,7 @@ type: TEAM
 title: Union Elfique
 sourceKind: GW_BOOK
 sourceRef: page 189
-fields: {"tier": "1", "rerollCost": 50000, "apothecary": true, "specialRules": [], "leagues": ["Ligue des Royaumes Elfiques"]}
+fields: {"tier": "2", "rerollCost": 50000, "apothecary": true, "specialRules": [], "leagues": ["Ligue des Royaumes Elfiques"]}
 ---
 [b]ÉQUIPES CÉLÈBRES : ELFHEIM EAGLES, CELESTIAL COMETS, SAPHERY SKYHAWKS[/b]
 Les équipes de l'Union Elfique furent créées après la chute de la NAF, qui a eu pour conséquence de jeter de nombreux joueurs elfiques à la rue, expulsés comme des malpropres de leurs équipes, ou, en raison des petits caractères de leurs contrats, forcés à jouer aux côtés d'autres races pour rembourser les dettes de leur manager. Ces Elfes fondèrent alors leur propre fédération où tous ceux qui, comme eux, n'avaient pas été traités à leur juste valeur (du moins à leurs yeux) pouvaient jouer aux côtés d'autres Elfes. Ces équipes de l'Union Elfique rassemblent des joueurs capables d'émuler les meilleurs aspects des autres équipes: la grande vélocité des [wiki=elfes-sylvains]Elfes Sylvains[/wiki], la violence des [wiki=elfes-noirs]Elfes Noirs[/wiki] et le jeu de passe précis des [wiki=hauts-elfes]Hauts Elfes[/wiki]. Elles forment donc des équipes polyvalentes et efficaces en toute circonstance.
@@ -12,3 +12,6 @@ Les équipes de l'Union Elfique furent créées après la chute de la NAF, qui a
 [b]RÈGLES SPÉCIALES :[/b] Néant
 
 0-8 relances d'équipe : 50 000 pièces d'or chacune. Apothicaire : OUI
+
+=== notes ===
+Catégorie d'équipe ([wiki=jeu-egal]Jeu Égal[/wiki]) : 2, d'après la liste officielle de Games Workshop ([url=https://assets.warhammer-community.com/eng_20-05_blood_bowl_teamtiers-rhnqpyom8r-4rpfatdubw.pdf]Team Tiers[/url], mai 2026).

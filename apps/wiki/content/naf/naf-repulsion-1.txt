@@ -1,0 +1,14 @@
+---
+type: NAF
+title: NAF – Répulsion (1)
+sortKey: 67
+sourceKind: NAF
+sourceRef: https://www.thenaf.net/naf-recommendations-and-clarifications-for-bb2025/ — 4. Skills
+fields: {"nafKind": "Changement depuis BB2020", "nafSection": "Compétences", "bookPages": "128", "nafDate": "9 décembre 2026", "clarifies": ["repulsion"]}
+---
+[b]Foul Appearance[/b] — Page(s): 128 — Change
+
+Takes effect when performing a block, not when declaring it.
+
+=== traduction ===
+Prend effet quand un blocage est effectué, pas quand il est annoncé.

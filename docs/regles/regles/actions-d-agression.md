@@ -26,3 +26,10 @@ Quand un joueur est Expulsé, quelle qu'en soit la raison, son Coach peut tenter
 | 6 | **"AH OUI, PRÉSENTÉ COMME ÇA..." :** Certains de vos arguments font mouche, et l'arbitre se laisse influencer. Le joueur est replacé sur la case où il était et n'est pas Expulsé, même si cela provoque quand même un Turnover. |
 
 *En continuant notre exemple, le Blitzeur des Rois des Tombes fait un Jet d'Armure pour l'Écuyer Bretonnien qu'il agresse, et obtient un 6 et un 3, ce qui pénètre son armure. Puis il fait un Jet de Blessure et obtient un double 2, provoquant l'Expulsion du Blitzeur des Rois des Tombes, tandis que l'Écuyer Bretonnien devient Sonné. Le Coach des Rois des Tombes tente de Contester la Décision et obtient un 1, ce qui signifie que non seulement le Blitzeur des Rois des Tombes est quand même Expulsé mais aussi que le Coach ne peut plus Contester la Décision pour le restant du match !*
+
+**Historique des règles (errata et FAQ)** :
+
+#### FAQ de mai 2026 (intégrée au livre de règles)
+Passages ajoutés ou corrigés par cette FAQ, signalés dans le texte (le livre ne donne pas le texte d'avant) :
+
+- Commentaire de conception : « avant d'effectuer le jet de dés, »

@@ -1,0 +1,14 @@
+---
+type: NAF
+title: NAF – Pro
+sortKey: 87
+sourceKind: NAF
+sourceRef: https://www.thenaf.net/naf-recommendations-and-clarifications-for-bb2025/ — 4. Skills
+fields: {"nafKind": "Changement depuis BB2020", "nafSection": "Compétences", "bookPages": "33, 126, 133", "nafDate": "9 décembre 2026", "clarifies": ["pro"]}
+---
+[b]Pro[/b] — Page(s): 33, 126, 133 — Change
+
+Pro cannot be used together with Brawler to reroll two dice of a pool.
+
+=== traduction ===
+Pro ne peut pas être utilisé avec Bagarreur pour relancer deux dés d'un même lot.

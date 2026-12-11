@@ -1,0 +1,44 @@
+---
+type: RULE
+title: Sevens : catégories d'équipe
+sortKey: 235
+sourceKind: COMMUNITY
+sourceRef: Spike! Journal 22 (août 2026), texte repris par Blood Bowl Base (bloodbowlbase.ru/bb2025/spike_journal/issue_22)
+---
+Here we present an updated tier list for Blood Bowl Sevens, a variant of Blood Bowl. If an event organised by Games Workshop makes use of tiers as part of its rulespack, then it will use the tiers listed here. When a team has changed tiers from the previous update they will be highlighted in [b]magenta[/b].
+
+[table]
+[tr][th]Tier 1[/th][th]Tier 2[/th][th]Tier 3[/th][th]Tier 4[/th][/tr]
+[tr][td]Amazon[/td][td]Bretonnian[/td][td]Black Orc[/td][td]Gnome[/td][/tr]
+[tr][td]Chaos Dwarf[/td][td]Dwarf[/td][td]Chaos Chosen[/td][td]Goblin[/td][/tr]
+[tr][td]Dark Elf[/td][td]Imperial Nobility[/td][td]Chaos Renegade[/td][td]Ogre[/td][/tr]
+[tr][td]Elven Union[/td][td]Lizardmen[/td][td]Halfling[/td][td]Snotling[/td][/tr]
+[tr][td]Human[/td][td]Nurgle[/td][td]Khorne[/td][/tr]
+[tr][td]High Elf[/td][td]Orc[/td][td]Underworld Denizens[/td][/tr]
+[tr][td]Necromantic Horror[/td][td]Shambling Undead[/td][/tr]
+[tr][td]Norse[/td][td]Tomb Kings[/td][/tr]
+[tr][td]Old World Alliance[/td][td]Vampire[/td][/tr]
+[tr][td]Skaven[/td][/tr]
+[tr][td]Wood Elf[/td][/tr]
+[/table]
+
+=== traduction ===
+Voici une liste des Catégories mise à jour pour le Blood Bowl Sevens, une variante de Blood Bowl. Si un événement organisé par Games Workshop utilise les Catégories dans son pack de règles, alors il utilisera les Catégories listées ici. Quand une équipe a changé de Catégorie depuis la mise à jour précédente, elle est mise en évidence en [b]magenta[/b].
+
+[table]
+[tr][th]Catégorie 1[/th][th]Catégorie 2[/th][th]Catégorie 3[/th][th]Catégorie 4[/th][/tr]
+[tr][td]Amazones[/td][td]Bretonniens[/td][td]Orques Noirs[/td][td]Gnomes[/td][/tr]
+[tr][td]Nains du Chaos[/td][td]Nains[/td][td]Élus du Chaos[/td][td]Gobelins[/td][/tr]
+[tr][td]Elfes Noirs[/td][td]Noblesse Impériale[/td][td]Renégats du Chaos[/td][td]Ogres[/td][/tr]
+[tr][td]Union Elfique[/td][td]Hommes-lézards[/td][td]Halflings[/td][td]Snotlings[/td][/tr]
+[tr][td]Humains[/td][td]Nurgle[/td][td]Khorne[/td][/tr]
+[tr][td]Hauts Elfes[/td][td]Orques[/td][td]Bas-fonds[/td][/tr]
+[tr][td]Horreurs Nécromantiques[/td][td]Morts Ambulants[/td][/tr]
+[tr][td]Nordiques[/td][td]Rois des Tombes[/td][/tr]
+[tr][td]Alliance du Vieux Monde[/td][td]Vampires[/td][/tr]
+[tr][td]Skavens[/td][/tr]
+[tr][td]Elfes Sylvains[/td][/tr]
+[/table]
+
+=== notes ===
+Contenu du [wiki=spike-journal-22]Spike! Journal 22[/wiki] (Blood Bowl Sevens), en anglais seulement ; texte repris du site communautaire Blood Bowl Base, à vérifier avec le magazine.

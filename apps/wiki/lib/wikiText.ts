@@ -22,18 +22,25 @@ export function extractWikiSlugs(text: string): string[] {
   return [...slugs];
 }
 
-const FAQ_TAG = /\[(faq|errata)\]([\s\S]*?)\[\/\1\]/gi;
+const FAQ_TAG = /\[(faq|errata)(?:=([^\]]{1,40}))?\]([\s\S]*?)\[\/\1\]/gi;
 
-/** Remplace [faq] et [errata] par un passage surligné suivi de sa mention. */
+/**
+ * Remplace [faq] et [errata] par un passage surligné suivi de sa mention. Avec une date (`[errata=novembre 2026]…`),
+ * le passage vient d'une FAQ plus récente que le livre, publiée en anglais seulement : c'est une traduction non
+ * officielle, et la mention le dit.
+ */
 export function expandFaqMarks(text: string): string {
-  return text.replace(FAQ_TAG, (_match, kind: string, inner: string) =>
-    kind.toLowerCase() === "faq" ? `[mark]${inner}[/mark][sup]FAQ[/sup]` : `[mark][i]${inner}[/i][/mark][sup]Errata[/sup]`
-  );
+  return text.replace(FAQ_TAG, (_match, kind: string, date: string | undefined, inner: string) => {
+    const isFaq = kind.toLowerCase() === "faq";
+    // Une mention datée renvoie à l'historique de la page, qui montre l'avant et l'après
+    const label = date ? `[goto=historique-regles]${isFaq ? "FAQ" : "Errata"} ${date.trim()}, traduction non officielle[/goto]` : isFaq ? "FAQ" : "Errata";
+    return isFaq ? `[mark]${inner}[/mark][sup]${label}[/sup]` : `[mark][i]${inner}[/i][/mark][sup]${label}[/sup]`;
+  });
 }
 
 /** Le texte contient-il des ajouts de la FAQ ? */
 export function hasFaqMarks(text: string): boolean {
-  return /\[(faq|errata)\]/i.test(text);
+  return /\[(faq|errata)(=[^\]]*)?\]/i.test(text);
 }
 
 /** Toutes les conversions propres au wiki, avant le rendu BBCode. */

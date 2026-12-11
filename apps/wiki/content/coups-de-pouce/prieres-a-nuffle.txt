@@ -4,7 +4,7 @@ title: Prières à Nuffle
 sortKey: 1
 sourceKind: GW_BOOK
 sourceRef: page 142
-fields: {"max": "0-3", "cost": 10000, "access": "Toute équipe"}
+fields: {"max": "0-3", "cost": 25000, "access": "Toute équipe"}
 ---
 [i]Il n'est pas rare que les équipes, les coachs et les fans en appellent à une intervention divine lors d'un match de Blood Bowl, en particulier si leur équipe affronte un adversaire manifestement supérieur! Bien que cela ait rarement un impact significatif, il semble qu'avec une petite obole supplémentaire, Nuffle soit plus enclin à exaucer les prières qui lui sont adressées ![/i]
 
@@ -28,4 +28,16 @@ Pour chaque Prière à Nuffle qu'une équipe achète, jetez un D16 (en relançan
 [tr][td]14[/td][td][wiki=lancer-de-pierre]Lancer de Pierre[/wiki][/td][/tr]
 [tr][td]15[/td][td][wiki=sous-surveillance]Sous Surveillance[/wiki][/td][/tr]
 [tr][td]16[/td][td][wiki=entrainement-intensif]Entraînement Intensif[/wiki][/td][/tr]
+[/table]
+
+=== notes ===
+Errata de la FAQ de novembre 2026 appliqué à cette fiche : coût passé de 10 000 à 25 000 pièces d'or. Voir [wiki=faq-2026-11-errata-cout-des-prieres-a-nuffle]la fiche de l'errata[/wiki].
+
+=== historique ===
+[b]FAQ de novembre 2026 (Designer's Commentary publié le 9 décembre 2026, en anglais seulement)[/b]
+Errata : [wiki=faq-2026-11-errata-cout-des-prieres-a-nuffle]fiche de la FAQ, texte anglais d'origine[/wiki].
+
+[table]
+[tr][th]Champ[/th][th]Avant (livre)[/th][th]Après (errata)[/th][/tr]
+[tr][td]Coût[/td][td]10 000 po[/td][td]25 000 po[/td][/tr]
 [/table]

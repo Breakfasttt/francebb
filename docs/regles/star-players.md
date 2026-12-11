@@ -162,6 +162,35 @@
 
 ---
 
+## Da Red Gobbo's Squigmobile
+
+*Source : , Carte de Star Player, d'après Blood Bowl Base (bloodbowlbase.ru/bb2025/starplayers/Da_Red_Gobbos_Squigmobile)*
+
+- **Caractéristiques** : M 5, F 6, AG 5+, CP -, AR 10+
+- **Coût** : 200 000 po
+- **Compétences et traits** : Arme Secrète, Bombardier, Châtaigne, Esquive en Force, Haine (Nain), Joueur Déloyal, Juggernaut, Passe Désespérée, Sans Ballon, Solitaire (4+), Stabilité
+- **Joue pour** : Toute équipe sauf les équipes de Nains
+- **Règle spéciale** : Have a Present, Ya Git
+- **Mots-clés** : Gros Bras, Gobelin, Spécial
+
+#### Have a Present, Ya Git
+A team with the Red Gobbo gains an additional Bribe for each half. If the Bribe is not used in a half, it is lost.
+
+#### Exhibition Play Only
+If both coaches agree, Da Red Gobbo's Squigmobile can be hired as a Star Player during Exhibition Play. He cannot be used in either League Play or Matched Play.
+
+**Traduction non officielle** :
+
+**Have a Present, Ya Git** : une équipe qui a le Red Gobbo gagne un Pot-de-vin supplémentaire à chaque mi-temps. Un Pot-de-vin non utilisé pendant la mi-temps est perdu.
+
+Jeu Hors-concours seulement : si les deux Coachs sont d'accord, Da Red Gobbo's Squigmobile peut être engagée comme Star Player en Jeu Hors-concours. Elle ne peut pas être utilisée en Jeu en Ligue ni en Jeu Égal.
+
+**Notes du wiki (pas le texte officiel)** :
+
+Réservé au Jeu Hors-concours. Données de la communauté (site Blood Bowl Base), reprises d'une carte de Games Workshop : à vérifier avec le magazine. Les noms français sont des traductions provisoires, le Spike! n'étant pas publié en français.
+
+---
+
 ## Deeproot Strongbranch
 
 *Source : Livre de règles 2025 (à jour de la FAQ de mai 2026), page 197*
@@ -370,9 +399,14 @@
 - **Joue pour** : Classique du Vieux Monde
 - **Règle spéciale** : Grand Professionnel
 - **Mots-clés** : Humain, Blitzeur
+- **megaStar** : oui
 
 #### RÈGLE SPÉCIALE
 **Grand Professionnel :** Une fois par match, Griff peut appliquer un modificateur de +1 à un jet d'Agilité qu'il a effectué. Ce modificateur peut être appliqué après que le jet ait été effectué.
+
+**Notes du wiki (pas le texte officiel)** :
+
+Méga-star en Jeu Égal (4 Points de Compétence au lieu de 2, une seule par équipe ; voir Jeu Égal), d'après la liste de Games Workshop (Team Tiers et Méga-stars, mai 2026).
 
 ---
 
@@ -391,6 +425,13 @@
 
 #### RÈGLE SPÉCIALE
 **Tueur :** Une fois par match, quand un **Gros Bras** adverse est Plaqué en résultat d'un Blocage de Grim, vous pouvez appliquer un modificateur additionnel de +1 au jet d'Armure ou de Blessure. Ce modificateur peut être appliqué après que le jet de dés a été effectué.
+
+**Historique des règles (errata et FAQ)** :
+
+#### FAQ de mai 2026 (intégrée au livre de règles)
+Passages ajoutés ou corrigés par cette FAQ, signalés dans le texte (le livre ne donne pas le texte d'avant) :
+
+- Commentaire de conception : « ou »
 
 ---
 
@@ -436,9 +477,14 @@
 - **Joue pour** : Bagarre des Terres Arides, Favoris de Hashut
 - **Règle spéciale** : Élan Implacable
 - **Mots-clés** : Nain, Blitzeur
+- **megaStar** : oui
 
 #### RÈGLE SPÉCIALE
 **Élan Implacable :** Chaque fois que H'Thark effectue une Action de Blocage dans le cadre d'une Action de Blitz, il peut relancer un unique Dé de Blocage.
+
+**Notes du wiki (pas le texte officiel)** :
+
+Méga-star en Jeu Égal (4 Points de Compétence au lieu de 2, une seule par équipe ; voir Jeu Égal), d'après la liste de Games Workshop (Team Tiers et Méga-stars, mai 2026).
 
 ---
 
@@ -452,9 +498,14 @@
 - **Joue pour** : Défi des Bas-fonds
 - **Règle spéciale** : Traître
 - **Mots-clés** : Skaven, Coureur
+- **megaStar** : oui
 
 #### RÈGLE SPÉCIALE
 **Traître :** Une fois par match, si Hakflem est adjacent à un coéquipier qui est en possession du ballon quand il est activé, Hakflem a le droit d'entrer en possession du ballon. S'il le fait, le coéquipier est immédiatement Plaqué. Cela n'entraîne pas de Turnover même si le coéquipier est Éliminé.
+
+**Notes du wiki (pas le texte officiel)** :
+
+Méga-star en Jeu Égal (4 Points de Compétence au lieu de 2, une seule par équipe ; voir Jeu Égal), d'après la liste de Games Workshop (Team Tiers et Méga-stars, mai 2026).
 
 ---
 
@@ -484,9 +535,14 @@
 - **Joue pour** : Spot de Sylvanie
 - **Règle spéciale** : Fléau des Nains
 - **Mots-clés** : Humain, Mort-vivant, Squelette, Blitzeur
+- **megaStar** : oui
 
 #### RÈGLE SPÉCIALE
 **Fléau des Nains :** Une fois par match, quand un joueur adverse est Plaqué suite à une Action de Blocage effectuée par Ivan, vous pouvez appliquer un modificateur supplémentaire de +1 au Jet d'Armure ou au Jet de Blessure. Si c'est contre un joueu **Nain**, ce peut être un modificateur de +2 à la place.
+
+**Notes du wiki (pas le texte officiel)** :
+
+Méga-star en Jeu Égal (4 Points de Compétence au lieu de 2, une seule par équipe ; voir Jeu Égal), d'après la liste de Games Workshop (Team Tiers et Méga-stars, mai 2026).
 
 ---
 
@@ -714,9 +770,14 @@ Ce Star Player ne figure pas dans le livre de règles de 2025 (pages 195 à 211)
 - **Joue pour** : Toute équipe sauf Spot de Sylvanie
 - **Règle spéciale** : La Baliste
 - **Mots-clés** : Ogre, Gros Bras
+- **megaStar** : oui
 
 #### RÈGLE SPÉCIALE
 **La Baliste :** Une fois par match, quand Morg effectue une Action de Lancer de Coéquipier, il peut relancer le Jet de Passe.
+
+**Notes du wiki (pas le texte officiel)** :
+
+Méga-star en Jeu Égal (4 Points de Compétence au lieu de 2, une seule par équipe ; voir Jeu Égal), d'après la liste de Games Workshop (Team Tiers et Méga-stars, mai 2026).
 
 ---
 

@@ -1,0 +1,14 @@
+---
+type: FAQ
+title: FAQ – Bloqueur Kosto (Orques)
+sortKey: 15
+sourceKind: GW_FAQ
+sourceRef: Blood Bowl Designer's Commentary, novembre 2026 — https://assets.warhammer-community.com/eng_09-12_blood_bowl_faq_errata_designers_commentary_nov26-98nwzpmdtj-rdvqbkuvbg.pdf
+fields: {"faqKind": "Errata", "faqStatus": "Nouveau en novembre 2026", "bookPages": "181", "faqDate": "novembre 2026 (publiée le 9 décembre 2026)", "clarifies": ["orques", "orques-bloqueur-kosto"]}
+---
+[b]Page 181 – Orc Teams – Big Un Blocker[/b]
+- Remove General (G) from Primary Skills
+- Add General (G) to Secondary Skills.
+
+=== traduction ===
+Page 181 – Équipes d'Orques – Bloqueur Kosto. Retirer Générales (G) de ses Compétences Principales et ajouter Générales (G) à ses Compétences Secondaires.

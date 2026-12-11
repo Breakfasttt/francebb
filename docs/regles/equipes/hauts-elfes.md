@@ -2,7 +2,7 @@
 
 *Source : Livre de règles 2025 (à jour de la FAQ de mai 2026), page 170*
 
-- **Palier** : 1
+- **Catégorie** : 1
 - **Coût d'une relance** : 50 000 po
 - **Apothicaire** : oui
 - **Ligues** : Ligue des Royaumes Elfiques
@@ -14,6 +14,10 @@ La première fois que le Blood Bowl est arrivé en Ulthuan, il fut accueilli par
 **RÈGLES SPÉCIALES :** Néant
 
 0-8 relances d'équipe : 50 000 pièces d'or chacune. Apothicaire : OUI
+
+**Notes du wiki (pas le texte officiel)** :
+
+Catégorie d'équipe (Jeu Égal) : 1, d'après la liste officielle de Games Workshop (Team Tiers, mai 2026).
 
 ## Joueurs
 

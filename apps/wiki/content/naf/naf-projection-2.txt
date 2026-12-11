@@ -1,0 +1,16 @@
+---
+type: NAF
+title: NAF – Projection (2)
+sortKey: 70
+sourceKind: NAF
+sourceRef: https://www.thenaf.net/naf-recommendations-and-clarifications-for-bb2025/ — 4. Skills
+fields: {"nafKind": "Errata", "nafSection": "Compétences", "bookPages": "63, 128, FAQ", "nafDate": "9 décembre 2026", "clarifies": ["projection"]}
+---
+[b]Grab[/b] — Page(s): 63, 128, FAQ — Errata
+
+[b]May not be used on a Blitz Action to choose a target square, but still cancels Sidestep.[/b]
+
+=== traduction ===
+Ne peut pas être utilisée lors d'une Action de Blitz pour choisir une case cible, mais annule quand même Glissade Contrôlée.
+
+[i]En gras sur la page de la NAF : changement depuis la version d'août 2026.[/i]

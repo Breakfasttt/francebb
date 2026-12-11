@@ -1,0 +1,16 @@
+---
+type: NAF
+title: NAF – Temporiser (Sevens)
+sortKey: 119
+sourceKind: NAF
+sourceRef: https://www.thenaf.net/naf-recommendations-and-clarifications-for-bb2025/ — 6. BB2025 Sevens
+fields: {"nafKind": "FAQ", "nafSection": "Sevens", "bookPages": "80", "nafDate": "26 septembre 2026", "clarifies": ["sevens-jouer-un-match", "touchdown"]}
+---
+[b]Stalling[/b] — Page(s): 80 — FAQ
+
+Stalling applies as per Core Rules. At the end of a Stalling player’s activation roll a D6; if the result equals or exceeds the team’s current Turn number the player is Knocked Down and a Turnover occurs. Turn numbers are not adjusted for the six-turn half. A TO may opt out as per [b]NAF Regulations 4.3.7(c)[/b]. This has to be explicitly stated in the ruleset.
+
+=== traduction ===
+Temporiser s'applique comme dans les règles de base. À la fin de l'activation d'un joueur qui Temporise, jetez un D6 ; si le résultat est supérieur ou égal au numéro du tour en cours de l'équipe, le joueur est Plaqué et un Turnover s'ensuit. Les numéros de tour ne sont pas ajustés pour la mi-temps de six tours. Un organisateur peut y renoncer selon les Règlements NAF 4.3.7(c), ce qui doit être écrit explicitement dans le règlement.
+
+[i]En gras sur la page de la NAF : changement depuis la version d'août 2026.[/i]

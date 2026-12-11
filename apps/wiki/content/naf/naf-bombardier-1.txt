@@ -1,0 +1,14 @@
+---
+type: NAF
+title: NAF – Bombardier (1)
+sortKey: 45
+sourceKind: NAF
+sourceRef: https://www.thenaf.net/naf-recommendations-and-clarifications-for-bb2025/ — 4. Skills
+fields: {"nafKind": "Changement depuis BB2020", "nafSection": "Compétences", "bookPages": "125", "nafDate": "9 décembre 2026", "clarifies": ["bombardier"]}
+---
+[b][wiki=bombardier]Bombardier[/wiki][/b] — Page(s): 125 — Change
+
+All skills applicable to resolving a Pass action (e.g. Catch) are applicable to the Throw Bomb action, except On the Ball.
+
+=== traduction ===
+Toutes les compétences applicables à la résolution d'une Action de Passe (ex. Réception) s'appliquent à l'action Lancer une Bombe, sauf Sur le Ballon.

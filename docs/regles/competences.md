@@ -11,6 +11,13 @@ Quand ce joueur effectue une Action d'Agression, s'il n'y a aucun joueur fournis
 
 Notez que seul le résultat final est pris en compte, un double sur le premier jet sera ignoré. *[FAQ]*
 
+**Historique des règles (errata et FAQ)** :
+
+#### FAQ de mai 2026 (intégrée au livre de règles)
+Passages ajoutés ou corrigés par cette FAQ, signalés dans le texte (le livre ne donne pas le texte d'avant) :
+
+- Commentaire de conception : « Notez que seul le résultat final est pris en compte, un double sur le premier jet sera ignoré. »
+
 ---
 
 ## Agression Éclair
@@ -31,7 +38,23 @@ L'activation de ce joueur ne prend pas fin après qu'il a effectué une Action d
 - **Catégorie** : Générale
 - **Type** : Active
 
-Chaque fois que ce joueur est censé être Plaqué ou Chute (Ex : Les Deux Plaqués ou Plaqué sur les dés de Blocage, Foncer, Esquive, etc.) *[FAQ]*, jetez un D6. Sur un 6, ce joueur n'est pas Plaqué ou ne Chute pas. Si ceci se produit pendant son activation, il peut continuer son activation normalement et aucun Turnover ne s'ensuit. Par exemple, une Action Spéciale d'Attaque de Tronçonneuse fait un Jet d'Armure directement, tandis que la Compétence Lutte stipule que les deux joueurs sont Mis À Terre. Dans les deux cas, les règles ne disent pas que le joueur est Plaqué ou Chute, et il ne peut donc pas faire un jet d'Appuis Sûrs pour éviter les conséquences. *[FAQ]*
+Chaque fois que ce joueur est censé être Plaqué ou Chuter pendant son activation *[Errata novembre 2026, traduction non officielle]* (Ex : Les Deux Plaqués ou Plaqué sur les dés de Blocage, Foncer, Esquive, etc.) *[FAQ]*, jetez un D6. Sur un 6, ce joueur n'est pas Plaqué ou ne Chute pas. Si ceci se produit, il peut continuer son activation normalement et aucun Turnover ne s'ensuit. *[Errata novembre 2026, traduction non officielle]* Par exemple, une Action Spéciale d'Attaque de Tronçonneuse fait un Jet d'Armure directement, tandis que la Compétence Lutte stipule que les deux joueurs sont Mis À Terre. Dans les deux cas, les règles ne disent pas que le joueur est Plaqué ou Chute, et il ne peut donc pas faire un jet d'Appuis Sûrs pour éviter les conséquences. *[FAQ]*
+
+**Historique des règles (errata et FAQ)** :
+
+**FAQ de novembre 2026 (Designer's Commentary publié le 9 décembre 2026, en anglais seulement)**
+Errata : fiche de la FAQ, texte anglais d'origine.
+
+| Avant (livre, à jour de la FAQ de mai 2026) | Après (traduction non officielle) |
+|---|---|
+| Chaque fois que ce joueur est censé être Plaqué ou Chute | Chaque fois que ce joueur est censé être Plaqué ou Chuter pendant son activation |
+| , jetez un D6. Sur un 6, ce joueur n'est pas Plaqué ou ne Chute pas. Si ceci se produit pendant son activation, il peut continuer son activation normalement et aucun Turnover ne s'ensuit. | , jetez un D6. Sur un 6, ce joueur n'est pas Plaqué ou ne Chute pas. Si ceci se produit, il peut continuer son activation normalement et aucun Turnover ne s'ensuit. |
+
+#### FAQ de mai 2026 (intégrée au livre de règles)
+Passages ajoutés ou corrigés par cette FAQ, signalés dans le texte (le livre ne donne pas le texte d'avant) :
+
+- Commentaire de conception : « (Ex : Les Deux Plaqués ou Plaqué sur les dés de Blocage, Foncer, Esquive, etc.) »
+- Commentaire de conception : « Par exemple, une Action Spéciale d'Attaque de Tronçonneuse fait un Jet d'Armure directement, tandis que la Compétence Lutte stipule que les deux joueurs sont Mis À Terre. Dans les deux cas, les règles ne disent pas que le joueur est Plaqué ou Chute, et il ne peut donc pas faire un jet d'Appuis Sûrs pour éviter les conséquences. »
 
 ---
 
@@ -55,7 +78,21 @@ Quand ce joueur effectue une Action de Blocage contre un joueur adverse en posse
 
 Une fois par activation, *[FAQ]* quand ce joueur annonce une Action de Blocage, il peut relancer un résultat Les Deux Plaqués.
 
-Cette Compétence ne peut pas être utilisée durant une Action de Blitz. *[FAQ]*
+Cette Compétence ne peut pas être utilisée durant une Action de Blitz : elle prend effet à l'annonce d'une Action de Blocage, alors que lors d'un Blitz on annonce une Action de Blitz et on effectue une Action de Blocage dans son cadre. *[FAQ novembre 2026, traduction non officielle]*
+
+**Historique des règles (errata et FAQ)** :
+
+**FAQ de novembre 2026 (Designer's Commentary publié le 9 décembre 2026, en anglais seulement)**
+Réponse de la FAQ modifiée : fiche de la FAQ, texte anglais d'origine.
+
+| Avant (livre, à jour de la FAQ de mai 2026) | Après (traduction non officielle) |
+|---|---|
+| Cette Compétence ne peut pas être utilisée durant une Action de Blitz. | Cette Compétence ne peut pas être utilisée durant une Action de Blitz : elle prend effet à l'annonce d'une Action de Blocage, alors que lors d'un Blitz on annonce une Action de Blitz et on effectue une Action de Blocage dans son cadre. |
+
+#### FAQ de mai 2026 (intégrée au livre de règles)
+Passages ajoutés ou corrigés par cette FAQ, signalés dans le texte (le livre ne donne pas le texte d'avant) :
+
+- Commentaire de conception : « Une fois par activation, »
 
 ---
 
@@ -88,6 +125,15 @@ Cette compétence ne peut pas être utilisée durant une Action de Blitz. *[FAQ]
 
 Un joueur ayant cette Compétence ne peut pas aussi avoir la Compétence Frénésie.
 
+**Historique des règles (errata et FAQ)** :
+
+#### FAQ de mai 2026 (intégrée au livre de règles)
+Passages ajoutés ou corrigés par cette FAQ, signalés dans le texte (le livre ne donne pas le texte d'avant) :
+
+- Commentaire de conception : « Un joueur ciblé par une Action de Blocage d'un joueur utilisant Blocage Multiple peut toujours apporter des Soutiens Défensifs. »
+- Commentaire de conception : « L'Action de Blocage ne peut pas être remplacée par une Action Spéciale de Poignard ou de Tronçonneuse. »
+- Commentaire de conception : « Cette compétence ne peut pas être utilisée durant une Action de Blitz. »
+
 ---
 
 ## Bras Musclé
@@ -99,7 +145,16 @@ Un joueur ayant cette Compétence ne peut pas aussi avoir la Compétence Fréné
 
 Quand ce joueur effectue une Action de Lancer de Coéquipier, il peut appliquer un modificateur de +1 au Test de Capacité de Passe.
 
-Un joueur sans le Trait Lancer de Coéquipier ne peut pas avoir cette Compétence.
+Un joueur sans le Trait Lancer de Coéquipier ni le Trait Botter de Coéquipier ne peut pas avoir cette Compétence. *[Errata novembre 2026, traduction non officielle]*
+
+**Historique des règles (errata et FAQ)** :
+
+**FAQ de novembre 2026 (Designer's Commentary publié le 9 décembre 2026, en anglais seulement)**
+Errata : fiche de la FAQ, texte anglais d'origine.
+
+| Avant (livre, à jour de la FAQ de mai 2026) | Après (traduction non officielle) |
+|---|---|
+| Un joueur sans le Trait Lancer de Coéquipier ne peut pas avoir cette Compétence. | Un joueur sans le Trait Lancer de Coéquipier ni le Trait Botter de Coéquipier ne peut pas avoir cette Compétence. |
 
 ---
 
@@ -205,9 +260,19 @@ Quand on fait un Jet de Blessure pour ce joueur, il n'est K.-O. que sur un jet d
 - **Catégorie** : Force
 - **Type** : Active
 
-Quand ce joueur effectue une Action de Lancer de Coéquipier, si le résultat du lancer est un Lancer Superbe, alors le joueur lancé ne Valdingue pas avant d'atterrir et il atterrit sur la case cible.
+Quand ce joueur effectue une Action de Lancer de Coéquipier, il peut relancer un seul Valdingue. De plus, si le résultat du lancer est un Lancer Superbe, le joueur lancé Valdingue (2) au lieu de (3). *[Errata novembre 2026, traduction non officielle]*
 
-Un joueur sans le Trait Lancer de Coéquipier ne peut pas avoir cette Compétence.
+Un joueur sans le Trait Lancer de Coéquipier ni le Trait Botter de Coéquipier ne peut pas avoir cette Compétence. *[Errata novembre 2026, traduction non officielle]*
+
+**Historique des règles (errata et FAQ)** :
+
+**FAQ de novembre 2026 (Designer's Commentary publié le 9 décembre 2026, en anglais seulement)**
+Errata : fiche de la FAQ, texte anglais d'origine.
+
+| Avant (livre, à jour de la FAQ de mai 2026) | Après (traduction non officielle) |
+|---|---|
+| Quand ce joueur effectue une Action de Lancer de Coéquipier, si le résultat du lancer est un Lancer Superbe, alors le joueur lancé ne Valdingue pas avant d'atterrir et il atterrit sur la case cible. | Quand ce joueur effectue une Action de Lancer de Coéquipier, il peut relancer un seul Valdingue. De plus, si le résultat du lancer est un Lancer Superbe, le joueur lancé Valdingue (2) au lieu de (3). |
+| Un joueur sans le Trait Lancer de Coéquipier ne peut pas avoir cette Compétence. | Un joueur sans le Trait Lancer de Coéquipier ni le Trait Botter de Coéquipier ne peut pas avoir cette Compétence. |
 
 ---
 
@@ -259,6 +324,14 @@ Quand on effectue une Action Spéciale de Dégagement, aucun Turnover ne s'ensui
 
 Chaque fois qu'un joueur adverse tente d'effectuer une Action de Blocage contre ce joueur, ou une Action Spéciale qui cible directement ce joueur, et si ce joueur est en possession du ballon, *[FAQ]* ce joueur peut utiliser cette Compétence. En ce cas, ce joueur peut immédiatement effectuer une Passe Rapide avant qu'on résolve l'Action qui le cible (juste avant que les dés de l'Action de Blocage ou de l'Action Spéciale ne soient lancés) *[FAQ]* . Cette Passe Rapide ne peut pas provoquer de Turnover, mais suit autrement les règles normales pour faire une Passe Rapide. Une fois la Passe Rapide résolue, l'Action qui cible ce joueur continue.
 
+**Historique des règles (errata et FAQ)** :
+
+#### FAQ de mai 2026 (intégrée au livre de règles)
+Passages ajoutés ou corrigés par cette FAQ, signalés dans le texte (le livre ne donne pas le texte d'avant) :
+
+- Commentaire de conception : « et si ce joueur est en possession du ballon, »
+- Commentaire de conception : « (juste avant que les dés de l'Action de Blocage ou de l'Action Spéciale ne soient lancés) »
+
 ---
 
 ## Esquive
@@ -293,6 +366,14 @@ Une fois par Tour, quand ce joueur tente d'Esquiver, il peut appliquer un modifi
 
 Quand un joueur adverse, qui est la cible d'une Action de Blocage de ce joueur,  *[FAQ]* est Repoussé par ce joueur, le joueur adverse ne peut plus fournir de Soutien Offensif ni Défensif pour les Actions de Blocage et d'Agression *[FAQ]* jusqu'à la fin de sa prochaine activation.
 
+**Historique des règles (errata et FAQ)** :
+
+#### FAQ de mai 2026 (intégrée au livre de règles)
+Passages ajoutés ou corrigés par cette FAQ, signalés dans le texte (le livre ne donne pas le texte d'avant) :
+
+- Commentaire de conception : « , qui est la cible d'une Action de Blocage de ce joueur, »
+- Commentaire de conception : « pour les Actions de Blocage et d'Agression »
+
 ---
 
 ## Frappe Précise
@@ -316,6 +397,13 @@ Si ce joueur est désigné comme le joueur qui engage, alors quand le coup d'env
 Quand un joueur ayant cette Compétence effectue une Action de Blocage ou une Action Spéciale de Poignard (même lors d'une Action de Blitz) *[FAQ]*, après avoir entièrement résolu l'Action avec succès, il peut immédiatement se déplacer de 1 case gratuitement en ignorant les Zones de Tacle, tant qu'il est toujours Debout. Le joueur doit s'assurer qu'après ce mouvement gratuit, il ne Marque ni n'est Marqué par aucun joueur adverse.
 
 Un joueur ayant cette Compétence ne peut pas aussi avoir la Compétence Frénésie.
+
+**Historique des règles (errata et FAQ)** :
+
+#### FAQ de mai 2026 (intégrée au livre de règles)
+Passages ajoutés ou corrigés par cette FAQ, signalés dans le texte (le livre ne donne pas le texte d'avant) :
+
+- Commentaire de conception : « (même lors d'une Action de Blitz) »
 
 ---
 
@@ -487,6 +575,14 @@ Ce joueur ignore tous les modificateurs négatifs quand il tente de ramasser le 
 
 Quand un joueur adverse est Plaqué par ce joueur durant une Action de Blocage, ce joueur peut effectuer une Action d'Agression gratuite supplémentaire *[FAQ]* contre le joueur adverse tant qu'il est toujours Debout et qu'il Marque toujours le joueur adverse. Puis ce joueur est Mis À Terre et son activation prend immédiatement fin. Toute Compétence ou Trait qui entre en jeu quand un joueur effectue une Action d'Agression s'applique aussi à cette Action d'Agression. Si les conditions sont remplies, chaque joueur avec la Compétence Marteau-pilon peut efffectuer une Action d'Agression gratuite. *[FAQ]*
 
+**Historique des règles (errata et FAQ)** :
+
+#### FAQ de mai 2026 (intégrée au livre de règles)
+Passages ajoutés ou corrigés par cette FAQ, signalés dans le texte (le livre ne donne pas le texte d'avant) :
+
+- Commentaire de conception : « supplémentaire »
+- Commentaire de conception : « Toute Compétence ou Trait qui entre en jeu quand un joueur effectue une Action d'Agression s'applique aussi à cette Action d'Agression. Si les conditions sont remplies, chaque joueur avec la Compétence Marteau-pilon peut efffectuer une Action d'Agression gratuite. »
+
 ---
 
 ## Nerfs d'Acier
@@ -618,11 +714,25 @@ Une fois qu'un joueur a tenté d'utiliser cette Compétence, il ne peut utiliser
 
 Quand ce joueur annonce une Action de Blocage, si le joueur adverse est Repoussé, alors le Coach de ce joueur peut choisir n'importe quelle case inoccupée adjacente à la cible pour l'y Repousser. S'il n'y a pas de case adjacente inoccupée, alors on ne peut pas utiliser cette Compétence.
 
-Cette Compétence ne peut pas être utilisée durant une Action de Blitz. *[FAQ]*
+Pendant une Action de Blitz, cette Compétence ne permet pas de choisir la case où la cible est Repoussée (on effectue un Blocage, on ne l'annonce pas), mais elle empêche quand même la cible d'utiliser Glissade Contrôlée. *[FAQ novembre 2026, traduction non officielle]*
 
 De plus, quand ce joueur effectue une Action de Blocage, les joueurs adverses ciblés par cette Action de Blocage *[FAQ]* ne peuvent pas utiliser la Compétence Glissade Contrôlée.
 
 Un joueur ayant cette Compétence ne peut pas aussi avoir la Compétence Frénésie.
+
+**Historique des règles (errata et FAQ)** :
+
+**FAQ de novembre 2026 (Designer's Commentary publié le 9 décembre 2026, en anglais seulement)**
+Réponse de la FAQ modifiée : fiche de la FAQ, texte anglais d'origine.
+
+| Avant (livre, à jour de la FAQ de mai 2026) | Après (traduction non officielle) |
+|---|---|
+| Cette Compétence ne peut pas être utilisée durant une Action de Blitz. | Pendant une Action de Blitz, cette Compétence ne permet pas de choisir la case où la cible est Repoussée (on effectue un Blocage, on ne l'annonce pas), mais elle empêche quand même la cible d'utiliser Glissade Contrôlée. |
+
+#### FAQ de mai 2026 (intégrée au livre de règles)
+Passages ajoutés ou corrigés par cette FAQ, signalés dans le texte (le livre ne donne pas le texte d'avant) :
+
+- Commentaire de conception : « ciblés par cette Action de Blocage »
 
 ---
 
@@ -781,6 +891,13 @@ Quand ce joueur effectue une Action de Mouvement, il peut tenter de Foncer une f
 
 Quand ce joueur est censé être Repoussé lors d'une Action de Blocage, y compris lors d'une Poussée à la Chaîne, il peut choisir de ne pas être Repoussé et de rester dans sa case. Utiliser cette Compétence n'empêche pas un joueur ayant la Compétence Frénésie d'effectuer une deuxième Action de Blocage, tant que ce joueur est toujours Debout. De plus, utiliser cette Compétence immunise contre la Compétence Fourchette car le joueur n'est pas repoussé. *[FAQ]*
 
+**Historique des règles (errata et FAQ)** :
+
+#### FAQ de mai 2026 (intégrée au livre de règles)
+Passages ajoutés ou corrigés par cette FAQ, signalés dans le texte (le livre ne donne pas le texte d'avant) :
+
+- Commentaire de conception : « De plus, utiliser cette Compétence immunise contre la Compétence Fourchette car le joueur n'est pas repoussé. »
+
 ---
 
 ## Sur le Ballon
@@ -869,6 +986,13 @@ De plus, ce joueur ignore la Compétence Perce-nuages.
 Quand ce joueur est lancé dans le cadre d'une Action de Lancer de Coéquipier, s'il atterrit sur une case occupée par un joueur adverse, y compris s'il Rebondit sur une case occupée par un joueur adverse, et si le joueur adverse est Plaqué, alors il peut appliquer un modificateur de +1 soit au Jet d'Armure, soit au Jet de Blessure. On peut appliquer ce modificateur après avoir fait le jet. Si un joueur adverse subit une Élimination après avoir été Plaqué par le joueur lancé ayant cette Compétence, alors ce joueur compte comme ayant causé cette Élimination et reçoit les Points de Star Player correspondants.
 
 Un joueur sans le Trait Poids Plume *[FAQ]* ne peut pas avoir cette Compétence.
+
+**Historique des règles (errata et FAQ)** :
+
+#### FAQ de mai 2026 (intégrée au livre de règles)
+Passages ajoutés ou corrigés par cette FAQ, signalés dans le texte (le livre ne donne pas le texte d'avant) :
+
+- Commentaire de conception : « Poids Plume »
 
 ---
 

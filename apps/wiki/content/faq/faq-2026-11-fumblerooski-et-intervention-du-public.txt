@@ -1,0 +1,15 @@
+---
+type: FAQ
+title: FAQ – Fumblerooski et Intervention du Public
+sortKey: 45
+sourceKind: GW_FAQ
+sourceRef: Blood Bowl Designer's Commentary, novembre 2026 — https://assets.warhammer-community.com/eng_09-12_blood_bowl_faq_errata_designers_commentary_nov26-98nwzpmdtj-rdvqbkuvbg.pdf
+fields: {"faqKind": "Question-réponse", "faqStatus": "Déjà dans la FAQ de mai 2026", "bookPages": "128", "faqDate": "novembre 2026 (publiée le 9 décembre 2026)", "clarifies": ["fumblerooski"]}
+---
+[b]Q:[/b] If a player with [wiki=fumblerooski]Fumblerooski[/wiki] has the ball and can score a [wiki=touchdown]Touchdown[/wiki] without having to roll any dice but places it on the ground during their activation, do you still determine if the Crowd Takes Action? (pg. 128)
+[b]A:[/b] Yes. If anything, constantly putting down the ball is just Stalling by showing off!
+
+=== traduction ===
+Q : Si un joueur avec Fumblerooski a le ballon et peut marquer un Touchdown sans jeter de dé, mais pose le ballon au sol pendant son activation, faut-il quand même déterminer si le Public Intervient ? (p. 128)
+
+R : Oui. Poser sans cesse le ballon, c'est juste Temporiser en faisant le malin !

@@ -1,0 +1,16 @@
+---
+type: FAQ
+title: FAQ – Traits et Actions Spéciales à Terre
+sortKey: 4
+sourceKind: GW_FAQ
+sourceRef: Blood Bowl Designer's Commentary, novembre 2026 — https://assets.warhammer-community.com/eng_09-12_blood_bowl_faq_errata_designers_commentary_nov26-98nwzpmdtj-rdvqbkuvbg.pdf
+fields: {"faqKind": "Errata", "faqStatus": "Déjà dans la FAQ de mai 2026", "bookPages": "", "faqDate": "novembre 2026 (publiée le 9 décembre 2026)", "clarifies": ["traits"]}
+---
+[b]Page 122 – Traits![/b]
+- Add the following sentence to the end of the second paragraph "If an Active Trait allows a player to declare a Special Action, then they may still declare the Special Action whilst Prone, so long as the Special Action allows them to first make a free Move Action to use the Special Action."
+Designers’ Note: The above change clarifies that Prone players can use Special Actions such as Punt or Hypnotic Gaze.
+
+=== traduction ===
+Page 122 – Traits ! Ajouter à la fin du deuxième paragraphe : « Si un Trait Actif permet à un joueur d'annoncer une Action Spéciale, il peut l'annoncer même À Terre, à condition que l'Action Spéciale lui permette d'abord de faire une Action de Mouvement gratuite pour l'utiliser. »
+
+Note des concepteurs : ce changement précise que des joueurs À Terre peuvent utiliser des Actions Spéciales comme Dégagement ou Regard Hypnotique.

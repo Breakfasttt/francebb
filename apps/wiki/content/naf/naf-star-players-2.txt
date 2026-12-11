@@ -1,0 +1,14 @@
+---
+type: NAF
+title: NAF – Star Players (2)
+sortKey: 27
+sourceKind: NAF
+sourceRef: https://www.thenaf.net/naf-recommendations-and-clarifications-for-bb2025/ — 3. General items
+fields: {"nafKind": "FAQ", "nafSection": "Règles générales", "bookPages": "148", "nafDate": "9 décembre 2026", "clarifies": ["les-star-players", "star-players"]}
+---
+[b][wiki=star-players]Star Players[/wiki][/b] — Page(s): 148 — FAQ
+
+Both teams may hire the same Star Player.
+
+=== traduction ===
+Les deux équipes peuvent engager le même Star Player.

@@ -1,0 +1,14 @@
+---
+type: NAF
+title: NAF – Temporiser
+sortKey: 24
+sourceKind: NAF
+sourceRef: https://www.thenaf.net/naf-recommendations-and-clarifications-for-bb2025/ — 3. General items
+fields: {"nafKind": "FAQ", "nafSection": "Règles générales", "bookPages": "33, 81", "nafDate": "9 décembre 2026", "clarifies": ["touchdown"]}
+---
+[b]Stalling[/b] — Page(s): 33, 81 — FAQ
+
+The Crowd Takes Action roll may not be rerolled.
+
+=== traduction ===
+Le jet d'Intervention du Public ne peut pas être relancé.

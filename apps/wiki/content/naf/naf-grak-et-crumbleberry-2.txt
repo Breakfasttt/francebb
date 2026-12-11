@@ -1,0 +1,14 @@
+---
+type: NAF
+title: NAF – Grak et Crumbleberry (2)
+sortKey: 107
+sourceKind: NAF
+sourceRef: https://www.thenaf.net/naf-recommendations-and-clarifications-for-bb2025/ — 5. Star Player Abilities (Best of)
+fields: {"nafKind": "Errata", "nafSection": "Star Players", "bookPages": "PDF", "nafDate": "9 décembre 2026", "clarifies": ["grak", "crumbleberry"]}
+---
+[b][wiki=grak]Grak[/wiki] and [wiki=crumbleberry]Crumbleberry[/wiki][/b] — Page(s): PDF — Errata
+
+Picking up Crumbleberry carrying the ball is not a Turnover.
+
+=== traduction ===
+Ramasser Crumbleberry quand il porte le ballon n'est pas un Turnover.

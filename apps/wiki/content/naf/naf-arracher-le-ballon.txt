@@ -1,0 +1,14 @@
+---
+type: NAF
+title: NAF – Arracher le Ballon
+sortKey: 98
+sourceKind: NAF
+sourceRef: https://www.thenaf.net/naf-recommendations-and-clarifications-for-bb2025/ — 4. Skills
+fields: {"nafKind": "Errata", "nafSection": "Compétences", "bookPages": "80, 136", "nafDate": "9 décembre 2026", "clarifies": ["arracher-le-ballon"]}
+---
+[b]Strip Ball[/b] — Page(s): 80, 136 — Errata
+
+No touchdown is scored if the ball carrier is pushed into the end zone.
+
+=== traduction ===
+Aucun touchdown n'est marqué si le porteur du ballon est repoussé dans la Zone d'En-but.

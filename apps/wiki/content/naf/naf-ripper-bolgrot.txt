@@ -1,0 +1,14 @@
+---
+type: NAF
+title: NAF – Ripper Bolgrot
+sortKey: 110
+sourceKind: NAF
+sourceRef: https://www.thenaf.net/naf-recommendations-and-clarifications-for-bb2025/ — 5. Star Player Abilities (Best of)
+fields: {"nafKind": "Errata", "nafSection": "Star Players", "bookPages": "195", "nafDate": "9 décembre 2026", "clarifies": ["bolgrot-l-ecrabouilleur-ripper"]}
+---
+[b][wiki=bolgrot-l-ecrabouilleur-ripper]Ripper Bolgrot[/wiki][/b] — Page(s): 195 — Errata
+
+This can only be applied to his personal dice rolls, not globally.
+
+=== traduction ===
+Ceci ne s'applique qu'à ses propres jets de dés, pas à tous les jets.

@@ -1,0 +1,14 @@
+---
+type: NAF
+title: NAF – Frappe Précise (2)
+sortKey: 76
+sourceKind: NAF
+sourceRef: https://www.thenaf.net/naf-recommendations-and-clarifications-for-bb2025/ — 4. Skills
+fields: {"nafKind": "Errata", "nafSection": "Compétences", "bookPages": "26, 130", "nafDate": "9 décembre 2026", "clarifies": ["frappe-precise"]}
+---
+[b]Kick[/b] — Page(s): 26, 130 — Errata
+
+The choice between a D3 or D6 is made after the roll.
+
+=== traduction ===
+Le choix entre un D3 et un D6 se fait après le jet.

@@ -2,7 +2,6 @@
 
 *Source : Livre de règles 2025 (à jour de la FAQ de mai 2026), page 187*
 
-- **Palier** : 1
 - **Coût d'une relance** : 50 000 po
 - **Apothicaire** : oui
 - **Ligues** : Super-ligue de Lustrie
@@ -16,6 +15,10 @@ Les Slanns sont une ancienne race qui, par le passé, parcourait la matière du 
 **RÈGLES SPÉCIALES :** Néant
 
 0-8 relances d'équipe : 50 000 pièces d'or chacune. Apothicaire : OUI
+
+**Notes du wiki (pas le texte officiel)** :
+
+Cette équipe n'est pas dans la liste des catégories de Games Workshop (Team Tiers, mai 2026) : c'est une équipe reconnue par la NAF seulement.
 
 ## Joueurs
 

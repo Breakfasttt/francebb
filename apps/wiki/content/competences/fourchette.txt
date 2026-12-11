@@ -6,3 +6,11 @@ sourceRef: page 128
 fields: {"category": "Scélérate", "usage": "Active"}
 ---
 Quand un joueur adverse[faq], qui est la cible d'une [wiki=actions-de-blocage]Action de Blocage[/wiki] de ce joueur, [/faq] est Repoussé par ce joueur, le joueur adverse ne peut plus fournir de Soutien Offensif ni Défensif [faq]pour les Actions de Blocage et d'Agression[/faq] jusqu'à la fin de sa prochaine activation.
+
+=== historique ===
+[b]FAQ de mai 2026 (intégrée au livre de règles)[/b]
+Passages ajoutés ou corrigés par cette FAQ, signalés dans le texte (le livre ne donne pas le texte d'avant) :
+[list]
+[*]Commentaire de conception : « , qui est la cible d'une [wiki=actions-de-blocage]Action de Blocage[/wiki] de ce joueur, »
+[*]Commentaire de conception : « pour les Actions de Blocage et d'Agression »
+[/list]

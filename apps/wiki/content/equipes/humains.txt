@@ -3,7 +3,7 @@ type: TEAM
 title: Humains
 sourceKind: GW_BOOK
 sourceRef: page 173
-fields: {"tier": "1", "rerollCost": 50000, "apothecary": true, "specialRules": ["Capitaine"], "leagues": ["Classique du Vieux Monde"]}
+fields: {"tier": "2", "rerollCost": 50000, "apothecary": true, "specialRules": ["Capitaine"], "leagues": ["Classique du Vieux Monde"]}
 ---
 [b]ÉQUIPES CÉLÈBRES : REIKLAND REAVERS, BRIGHT CRUSADERS, ALTDORF ACOLYTES[/b]
 Les équipes d'Humains sont souvent considérées comme les plus polyvalentes du Blood Bowl. Faute d'égaler la force des [wiki=orques]Orques[/wiki], l'agilité des Elfes, la robustesse des [wiki=nains]Nains[/wiki], la rapidité des [wiki=skavens]Skavens[/wiki] ou la frénésie des équipes du Chaos, les humains ne pâtissent point des diverses lacunes associées à ces races, ce qui représente un avantage de taille ! La polyvalence des équipes d'Humains leur permet de s'adapter à n'importe quelle situation et à se spécialiser dans n'importe quel style de jeu. Face à une équipe de Skavens ultra rapides, les Humains peuvent adopter un jeu d'agression. À l'inverse, face à une équipe de Nains tentant d'engluer le jeu, ils peuvent essayer de déborder leurs adversaires et de les prendre de vitesse. Bien qu'elles ne soient les meilleures en rien, les équipes d'Humains sont bonnes en tout !
@@ -12,3 +12,6 @@ Les équipes d'Humains sont souvent considérées comme les plus polyvalentes du
 [b]RÈGLES SPÉCIALES :[/b] [wiki=capitaine]Capitaine[/wiki]
 
 0-8 relances d'équipe : 50 000 pièces d'or chacune. Apothicaire : OUI
+
+=== notes ===
+Catégorie d'équipe ([wiki=jeu-egal]Jeu Égal[/wiki]) : 2, d'après la liste officielle de Games Workshop ([url=https://assets.warhammer-community.com/eng_20-05_blood_bowl_teamtiers-rhnqpyom8r-4rpfatdubw.pdf]Team Tiers[/url], mai 2026).

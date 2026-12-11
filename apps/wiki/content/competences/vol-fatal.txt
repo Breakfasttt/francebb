@@ -8,3 +8,10 @@ fields: {"category": "Scélérate", "usage": "Active"}
 Quand ce joueur est lancé dans le cadre d'une [wiki=actions-de-lancer-de-coequipier]Action de Lancer de Coéquipier[/wiki], s'il atterrit sur une case occupée par un joueur adverse, y compris s'il Rebondit sur une case occupée par un joueur adverse, et si le joueur adverse est Plaqué, alors il peut appliquer un modificateur de +1 soit au Jet d'Armure, soit au Jet de Blessure. On peut appliquer ce modificateur après avoir fait le jet. Si un joueur adverse subit une Élimination après avoir été Plaqué par le joueur lancé ayant cette Compétence, alors ce joueur compte comme ayant causé cette Élimination et reçoit les Points de Star Player correspondants.
 
 Un joueur sans le Trait [faq][wiki=poids-plume]Poids Plume[/wiki][/faq] ne peut pas avoir cette Compétence.
+
+=== historique ===
+[b]FAQ de mai 2026 (intégrée au livre de règles)[/b]
+Passages ajoutés ou corrigés par cette FAQ, signalés dans le texte (le livre ne donne pas le texte d'avant) :
+[list]
+[*]Commentaire de conception : « [wiki=poids-plume]Poids Plume[/wiki] »
+[/list]

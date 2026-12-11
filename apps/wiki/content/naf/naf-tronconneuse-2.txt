@@ -1,0 +1,14 @@
+---
+type: NAF
+title: NAF – Tronçonneuse (2)
+sortKey: 53
+sourceKind: NAF
+sourceRef: https://www.thenaf.net/naf-recommendations-and-clarifications-for-bb2025/ — 4. Skills
+fields: {"nafKind": "FAQ", "nafSection": "Compétences", "bookPages": "126", "nafDate": "9 décembre 2026", "clarifies": ["tronconneuse"]}
+---
+[b]Chainsaw[/b] — Page(s): 126 — FAQ
+
+No +3 modifier applies on a failed Block against a Chainsaw player.
+
+=== traduction ===
+Aucun modificateur de +3 ne s'applique lors d'un Blocage raté contre un joueur avec Tronçonneuse.

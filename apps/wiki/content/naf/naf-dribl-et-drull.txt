@@ -1,0 +1,14 @@
+---
+type: NAF
+title: NAF – Dribl et Drull
+sortKey: 105
+sourceKind: NAF
+sourceRef: https://www.thenaf.net/naf-recommendations-and-clarifications-for-bb2025/ — 5. Star Player Abilities (Best of)
+fields: {"nafKind": "Errata", "nafSection": "Star Players", "bookPages": "PDF", "nafDate": "9 décembre 2026", "clarifies": ["dribl", "drull"]}
+---
+[b][wiki=dribl]Dribl[/wiki] and [wiki=drull]Drull[/wiki][/b] — Page(s): PDF — Errata
+
+The +1 modifier is applied to the Injury roll.
+
+=== traduction ===
+Le modificateur de +1 s'applique au jet de Blessure.

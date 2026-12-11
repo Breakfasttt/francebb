@@ -97,3 +97,10 @@ test("[wiki] : sans adresse du wiki ou avec une adresse piégée, le texte reste
   assert.equal(parseBBCode("[wiki=esquive]x[/wiki]", undefined, undefined, { wikiBaseUrl: "javascript:alert(1)//" }).includes("<a"), false);
   assert.equal(parseBBCode('[wiki=esquive]" onmouseover="alert(1)[/wiki]', undefined, undefined, { wikiBaseUrl: "" }).includes(' onmouseover="'), false);
 });
+
+test("[anchor] et [goto] : repère et renvoi dans la même page (carte 229)", () => {
+  assert.match(parseBBCode("Note[anchor=note-1]"), /<span id="note-1" class="bb-anchor"><\/span>/);
+  assert.match(parseBBCode("Voir [goto=note-1]la note[/goto]"), /<a href="#note-1" class="bb-goto">la note<\/a>/);
+  assert.equal(parseBBCode('[anchor=x" onmouseover="alert(1)]').includes("onmouseover=\""), false);
+  assert.equal(parseBBCode("[goto=javascript:alert(1)]x[/goto]").includes("<a"), false);
+});

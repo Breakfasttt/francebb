@@ -2,7 +2,7 @@
 
 *Source : Livre de règles 2025 (à jour de la FAQ de mai 2026), page 166*
 
-- **Palier** : 1
+- **Catégorie** : 3
 - **Coût d'une relance** : 50 000 po
 - **Apothicaire** : oui
 - **Règles spéciales** : Favoris de (au choix)
@@ -17,6 +17,10 @@ Le Blood Bowl semble encore plus populaire chez les adorateurs des Dieux du Chao
 Une équipe d'Élus du Chaos peut inclure un seul Gros Bras, choisi parmi les suivants :
 
 0-8 relances d'équipes : 50 000 pièces d'or chacune. Apothicaire : OUI
+
+**Notes du wiki (pas le texte officiel)** :
+
+Catégorie d'équipe (Jeu Égal) : 3, d'après la liste officielle de Games Workshop (Team Tiers, mai 2026).
 
 ## Joueurs
 

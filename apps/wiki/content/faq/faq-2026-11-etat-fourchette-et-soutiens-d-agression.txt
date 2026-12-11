@@ -1,0 +1,15 @@
+---
+type: FAQ
+title: FAQ – État Fourchette et soutiens d'Agression
+sortKey: 44
+sourceKind: GW_FAQ
+sourceRef: Blood Bowl Designer's Commentary, novembre 2026 — https://assets.warhammer-community.com/eng_09-12_blood_bowl_faq_errata_designers_commentary_nov26-98nwzpmdtj-rdvqbkuvbg.pdf
+fields: {"faqKind": "Question-réponse", "faqStatus": "Déjà dans la FAQ de mai 2026", "bookPages": "128", "faqDate": "novembre 2026 (publiée le 9 décembre 2026)", "clarifies": ["fourchette", "actions-d-agression"]}
+---
+[b]Q:[/b] Can a player with the Eye Gouge condition provide Offensive or Defensive Assists for a Foul? (pg. 128)
+[b]A:[/b] No.
+
+=== traduction ===
+Q : Un joueur sous l'état Fourchette peut-il fournir des Soutiens Offensifs ou Défensifs pour une Agression ? (p. 128)
+
+R : Non.

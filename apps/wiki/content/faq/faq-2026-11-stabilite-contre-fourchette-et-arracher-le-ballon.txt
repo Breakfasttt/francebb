@@ -1,0 +1,15 @@
+---
+type: FAQ
+title: FAQ – Stabilité contre Fourchette et Arracher le Ballon
+sortKey: 60
+sourceKind: GW_FAQ
+sourceRef: Blood Bowl Designer's Commentary, novembre 2026 — https://assets.warhammer-community.com/eng_09-12_blood_bowl_faq_errata_designers_commentary_nov26-98nwzpmdtj-rdvqbkuvbg.pdf
+fields: {"faqKind": "Question-réponse", "faqStatus": "Déjà dans la FAQ de mai 2026", "bookPages": "136", "faqDate": "novembre 2026 (publiée le 9 décembre 2026)", "clarifies": ["stabilite", "fourchette", "arracher-le-ballon"]}
+---
+[b]Q:[/b] With Stand Firm, if I choose for my player not to be Pushed Back does this prevent the Eye Gouged condition from being applied or the Strip Ball Skill from working? (pg. 136)
+[b]A:[/b] Yes. As the player hasn’t been Pushed Back, those Skills do not trigger, and so have no effect.
+
+=== traduction ===
+Q : Avec Stabilité, si je choisis que mon joueur ne soit pas Repoussé, cela empêche-t-il l'état Fourchette d'être appliqué ou la Compétence Arracher le Ballon de fonctionner ? (p. 136)
+
+R : Oui. Comme le joueur n'a pas été Repoussé, ces Compétences ne se déclenchent pas et n'ont aucun effet.

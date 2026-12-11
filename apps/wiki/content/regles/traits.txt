@@ -58,3 +58,10 @@ Les Traits sont indiqués par ce symbole :
 [*][wiki=toujours-affame]Toujours Affamé*[/wiki]
 [*][wiki=tronconneuse]Tronçonneuse*[/wiki]
 [/list]
+
+=== historique ===
+[b]FAQ de mai 2026 (intégrée au livre de règles)[/b]
+Passages ajoutés ou corrigés par cette FAQ, signalés dans le texte (le livre ne donne pas le texte d'avant) :
+[list]
+[*]Errata (règle corrigée) : « Si un Trait Actif permet à un joueur d'annoncer une Action Spéciale, alors il peut annoncer l'Action Spéciale même s'il est À Terre, tant que l'Action Spéciale lui permet de d'abord faire une [wiki=actions-de-mouvement]Action de Mouvement[/wiki] gratuite pour utiliser l'Action Spéciale. »
+[/list]

@@ -1,0 +1,14 @@
+---
+type: NAF
+title: NAF – Sauvagerie Animale (2)
+sortKey: 39
+sourceKind: NAF
+sourceRef: https://www.thenaf.net/naf-recommendations-and-clarifications-for-bb2025/ — 4. Skills
+fields: {"nafKind": "Changement depuis BB2020", "nafSection": "Compétences", "bookPages": "123", "nafDate": "9 décembre 2026", "clarifies": ["sauvagerie-animale"]}
+---
+[b]Animal Savagery[/b] — Page(s): 123 — Change
+
+When lashing out, Mighty Blow must be used on the Armour Roll.
+
+=== traduction ===
+Quand il se défoule, Châtaigne doit être utilisée sur le Jet d'Armure.

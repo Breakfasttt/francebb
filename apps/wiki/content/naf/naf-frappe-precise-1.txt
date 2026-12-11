@@ -1,0 +1,14 @@
+---
+type: NAF
+title: NAF – Frappe Précise (1)
+sortKey: 75
+sourceKind: NAF
+sourceRef: https://www.thenaf.net/naf-recommendations-and-clarifications-for-bb2025/ — 4. Skills
+fields: {"nafKind": "Changement depuis BB2020", "nafSection": "Compétences", "bookPages": "47, 130", "nafDate": "9 décembre 2026", "clarifies": ["frappe-precise"]}
+---
+[b]Kick[/b] — Page(s): 47, 130 — Change
+
+The kicking player may be on the LoS with fewer than 4 players.
+
+=== traduction ===
+Le joueur qui engage peut être sur la Ligne d'Engagement avec moins de 4 joueurs.

@@ -1,0 +1,50 @@
+---
+type: NAF
+title: Recommandations NAF pour BB2025
+sortKey: 0
+sourceKind: NAF
+sourceRef: https://www.thenaf.net/naf-recommendations-and-clarifications-for-bb2025/ — 1. About this document, 2. Legend
+fields: {"nafDate": "9 décembre 2026"}
+---
+[b]1. About this document[/b]
+
+This document provides recommendations and clarifications for the Third Season ruleset (BB2025) in the context of NAF-sanctioned tournaments. Its purpose is to offer a quick, practical reference for coaches and tournament organisers (TOs) when rules are unclear, ambiguous, incomplete, or lead to undesirable outcomes.
+
+The adoption of any errata or NAF rulings is optional. However, TOs should clearly state in their rules pack if this document, or parts of it, are in use!
+
+Please refer to this website for the most recent version of this document.
+Changes from this document's August version are in bold.
+
+Last updated December 9th 2026; 15:00 CET.
+
+[b]2. Legend[/b]
+
+[list]
+[*]FAQ – A clarification of a commonly asked rule.
+[*]Errata – A correction or clarification where the rule is ambiguous or produces an unintended result.
+[*]NAF Ruling – The rule is clear as written, but the NAF recommends a different handling.
+[*]Change – A rule that is different from BB2020 and potentially misplayed by experienced coaches.
+[/list]
+
+=== traduction ===
+[b]1. À propos de ce document[/b]
+
+Ce document donne des recommandations et des précisions sur les règles de la Troisième Saison (BB2025) pour les tournois homologués par la NAF. Il sert de référence rapide et pratique aux coachs et aux organisateurs de tournois quand une règle est floue, ambiguë, incomplète ou mène à un résultat indésirable.
+
+L'adoption des errata et des décisions de la NAF est facultative. Les organisateurs doivent toutefois indiquer clairement dans leur règlement si ce document, ou une partie, est utilisé !
+
+Reportez-vous au site de la NAF pour la version la plus récente de ce document. Les changements depuis la version d'août sont en gras.
+
+Dernière mise à jour : 9 décembre 2026, 15 h (heure de Paris).
+
+[b]2. Légende[/b]
+
+[list]
+[*]FAQ – Précision sur une règle souvent demandée.
+[*]Errata – Correction ou précision quand la règle est ambiguë ou produit un résultat involontaire.
+[*]Décision NAF – La règle est claire telle qu'écrite, mais la NAF recommande de la jouer autrement.
+[*]Changement – Règle différente de BB2020, que des coachs expérimentés risquent de mal jouer.
+[/list]
+
+=== notes ===
+Chaque recommandation a sa fiche dans la rubrique Recommandations NAF, avec le texte anglais d'origine, une traduction non officielle, et un lien vers les règles qu'elle précise (la recommandation s'affiche aussi en encadré sur ces règles). Les recommandations pour le Sevens (section 6, mise à jour le 26 septembre 2026) en font partie. La page de la NAF renvoie aussi à un tableau détaillé (Google Sheets) et à des PDF de la version d'août, non repris ici.

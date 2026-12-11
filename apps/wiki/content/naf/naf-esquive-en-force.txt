@@ -1,0 +1,14 @@
+---
+type: NAF
+title: NAF – Esquive en Force
+sortKey: 50
+sourceKind: NAF
+sourceRef: https://www.thenaf.net/naf-recommendations-and-clarifications-for-bb2025/ — 4. Skills
+fields: {"nafKind": "FAQ", "nafSection": "Compétences", "bookPages": "126", "nafDate": "9 décembre 2026", "clarifies": ["esquive-en-force"]}
+---
+[b]Break Tackle[/b] — Page(s): 126 — FAQ
+
+Break Tackle can be used after the Dodge roll, before Diving Tackle.
+
+=== traduction ===
+Esquive en Force peut être utilisée après le jet d'Esquive, avant Tacle Plongeant.

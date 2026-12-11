@@ -1,0 +1,16 @@
+---
+type: FAQ
+title: FAQ – Agression gratuite de Marteau-pilon
+sortKey: 55
+sourceKind: GW_FAQ
+sourceRef: Blood Bowl Designer's Commentary, novembre 2026 — https://assets.warhammer-community.com/eng_09-12_blood_bowl_faq_errata_designers_commentary_nov26-98nwzpmdtj-rdvqbkuvbg.pdf
+fields: {"faqKind": "Question-réponse", "faqStatus": "Déjà dans la FAQ de mai 2026", "bookPages": "133", "faqDate": "novembre 2026 (publiée le 9 décembre 2026)", "clarifies": ["marteau-pilon", "actions-d-agression"]}
+---
+[b]Q:[/b] Is a free Foul performed as part of the Pile Driver Skill in addition to my one Foul per turn? Can I perform a normal Foul Action in addition to the Pile Driver Foul? Can multiple players perform free Fouls granted by the Pile Driver Skill in the same turn? Do rules that benefit a Foul Action (e.g., Sneaky Git or Lone Fouler) work for a Foul granted by the Pile Driver Skill?
+(pg. 133)
+[b]A:[/b] Yes to all.
+
+=== traduction ===
+Q : L'Agression gratuite de Marteau-pilon s'ajoute-t-elle à mon Agression du tour ? Puis-je faire une Agression normale en plus ? Plusieurs joueurs peuvent-ils faire des Agressions gratuites de Marteau-pilon dans le même tour ? Les règles qui avantagent une Action d'Agression (ex. Joueur Déloyal ou Agresseur Solitaire) fonctionnent-elles pour une Agression accordée par Marteau-pilon ? (p. 133)
+
+R : Oui à tout.

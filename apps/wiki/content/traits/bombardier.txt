@@ -18,3 +18,10 @@ Si un joueur réussit à Réceptionner ou Intercepter une bombe lancée, il doit
 [i]Par exemple : ce Bomba a annoncé une Action Spéciale de Lancer de Bombe, et a annoncé comme cible d'une Passe Courte la case occupée par l'Écuyer Bretonnien. Le Bomba fait le Test de Capacité de Passe, obtient un [?] et donc une Passe Précise. Comme il n'y a pas de joueur adverse sous la Réglette, il n'y a pas de tentative d'interception de la bombe et la bombe atterrit sur la case de l'Écuyer Bretonnien, qui peut tenter de la Réceptionner.[/i]
 
 L'Écuyer Bretonnien obtient un 4 pour Réceptionner la bombe, ce qui est une réussite. Comme l'Écuyer a réceptionné la bombe, il doit immédiatement la relancer. Hélas, l'Écuyer obtient un 1 et provoque une Maladresse, si bien que la bombe explose sur sa case.
+
+=== historique ===
+[b]FAQ de mai 2026 (intégrée au livre de règles)[/b]
+Passages ajoutés ou corrigés par cette FAQ, signalés dans le texte (le livre ne donne pas le texte d'avant) :
+[list]
+[*]Commentaire de conception : « et [wiki=delestage]Délestage[/wiki] »
+[/list]

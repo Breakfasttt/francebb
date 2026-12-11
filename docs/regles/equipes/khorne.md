@@ -2,7 +2,7 @@
 
 *Source : Livre de règles 2025 (à jour de la FAQ de mai 2026), page 174*
 
-- **Palier** : 1
+- **Catégorie** : 3
 - **Coût d'une relance** : 60 000 po
 - **Apothicaire** : oui
 - **Règles spéciales** : Bagarreurs Brutaux, Favoris de Khorne
@@ -15,6 +15,10 @@ De toutes les équipes qui vénèrent le Chaos, celles de Khorne sont de loin le
 **RÈGLES SPÉCIALES :** Bagarreurs Brutaux, Favoris de Khorne
 
 0-8 relances d'équipe : 60 000 pièces d'or chacune. Apothicaire : OUI
+
+**Notes du wiki (pas le texte officiel)** :
+
+Catégorie d'équipe (Jeu Égal) : 3, d'après la liste officielle de Games Workshop (Team Tiers, mai 2026).
 
 ## Joueurs
 

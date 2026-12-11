@@ -1,0 +1,14 @@
+---
+type: NAF
+title: NAF – Sauvagerie Animale (1)
+sortKey: 38
+sourceKind: NAF
+sourceRef: https://www.thenaf.net/naf-recommendations-and-clarifications-for-bb2025/ — 4. Skills
+fields: {"nafKind": "Errata", "nafSection": "Compétences", "bookPages": "123, FAQ", "nafDate": "9 décembre 2026", "clarifies": ["sauvagerie-animale"]}
+---
+[b]Animal Savagery[/b] — Page(s): 123, FAQ — Errata
+
+When lashing out, the player may perform the declared action.
+
+=== traduction ===
+Quand il se défoule, le joueur peut effectuer l'action annoncée.

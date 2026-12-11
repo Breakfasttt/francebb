@@ -8,3 +8,10 @@ fields: {"category": "Scélérate", "usage": "Active"}
 Quand ce joueur effectue une [wiki=actions-d-agression]Action d'Agression[/wiki], s'il n'y a aucun joueur fournissant un Soutien Offensif ni Défensif, alors ce joueur peut relancer un Jet d'Armure raté.
 
 [faq]Notez que seul le résultat final est pris en compte, un double sur le premier jet sera ignoré.[/faq]
+
+=== historique ===
+[b]FAQ de mai 2026 (intégrée au livre de règles)[/b]
+Passages ajoutés ou corrigés par cette FAQ, signalés dans le texte (le livre ne donne pas le texte d'avant) :
+[list]
+[*]Commentaire de conception : « Notez que seul le résultat final est pris en compte, un double sur le premier jet sera ignoré. »
+[/list]

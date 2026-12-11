@@ -1,0 +1,14 @@
+---
+type: NAF
+title: NAF – Bombardier (3)
+sortKey: 47
+sourceKind: NAF
+sourceRef: https://www.thenaf.net/naf-recommendations-and-clarifications-for-bb2025/ — 4. Skills
+fields: {"nafKind": "Changement depuis BB2020", "nafSection": "Compétences", "bookPages": "35, 125", "nafDate": "9 décembre 2026", "clarifies": ["bombardier"]}
+---
+[b][wiki=bombardier]Bombardier[/wiki][/b] — Page(s): 35, 125 — Change
+
+Knocking Down team mates with the explosion causes a Turnover.
+
+=== traduction ===
+Plaquer des coéquipiers avec l'explosion cause un Turnover.

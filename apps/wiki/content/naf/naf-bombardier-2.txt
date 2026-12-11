@@ -1,0 +1,14 @@
+---
+type: NAF
+title: NAF – Bombardier (2)
+sortKey: 46
+sourceKind: NAF
+sourceRef: https://www.thenaf.net/naf-recommendations-and-clarifications-for-bb2025/ — 4. Skills
+fields: {"nafKind": "Errata", "nafSection": "Compétences", "bookPages": "125, FAQ", "nafDate": "9 décembre 2026", "clarifies": ["bombardier"]}
+---
+[b][wiki=bombardier]Bombardier[/wiki][/b] — Page(s): 125, FAQ — Errata
+
+Bombs immediately explode when hitting the ground, a prone or stunned player, or land in the crowd. They never bounce.
+
+=== traduction ===
+Les bombes explosent dès qu'elles touchent le sol, un joueur À Terre ou Sonné, ou qu'elles atterrissent dans le public. Elles ne rebondissent jamais.

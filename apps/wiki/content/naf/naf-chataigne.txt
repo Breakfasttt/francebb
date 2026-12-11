@@ -1,0 +1,14 @@
+---
+type: NAF
+title: NAF – Châtaigne
+sortKey: 81
+sourceKind: NAF
+sourceRef: https://www.thenaf.net/naf-recommendations-and-clarifications-for-bb2025/ — 4. Skills
+fields: {"nafKind": "Changement depuis BB2020", "nafSection": "Compétences", "bookPages": "62, 131", "nafDate": "9 décembre 2026", "clarifies": ["chataigne"]}
+---
+[b]Mighty Blow[/b] — Page(s): 62, 131 — Change
+
+Mighty Blow may be used in the opponent’s turn.
+
+=== traduction ===
+Châtaigne peut être utilisée pendant le tour de l'adversaire.

@@ -1,0 +1,15 @@
+---
+type: TEAM
+title: Gobelins de la Nuit
+sourceKind: COMMUNITY
+sourceRef: Spike! Journal 23 (novembre 2026), d'après Blood Bowl Base (bloodbowlbase.ru/bb2025/teams/Night_Goblin)
+fields: {"rerollCost": 70000, "apothecary": true, "specialRules": ["Chantage et Corruption"], "leagues": ["Défi des Bas-fonds"]}
+---
+
+
+=== notes ===
+Données de la communauté (site Blood Bowl Base), reprises du Spike! Journal 23 : à vérifier avec le magazine. Les noms français sont des traductions provisoires, le Spike! n'étant pas publié en français.
+
+Équipe parue dans le [wiki=spike-journal-23]Spike! Journal 23[/wiki] (novembre 2026). Personnel : Cheerleader 10 000 po, Coach Assistant 10 000 po, Apothicaire 50 000 po, Relance d'Équipe 70 000 po. Pas encore de catégorie : elle n'est pas dans la liste des catégories de Games Workshop (mai 2026), parue avant l'équipe.
+
+EN : Night Goblin team — Underworld Challenge (league), Bribery and Corruption (special rule).

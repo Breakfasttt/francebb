@@ -1,0 +1,23 @@
+---
+type: INDUCEMENT
+title: Pâtisseries Bretonniennes
+sortKey: 250
+sourceKind: COMMUNITY
+sourceRef: Spike! Journal 19 (2025), texte repris par Blood Bowl Base (bloodbowlbase.ru/bb2025/spike_journal/issue_19)
+fields: {"cost": 15000, "max": "0-1", "access": "Jolly Jouster Cup (ligue à thème, Spike! 19)"}
+---
+[b]0-1 Bretonnian Pastries[/b]
+
+[b](15,000 gold pieces) Available to any team[/b]
+
+Once per game, if a team has Bretonnian Pastries and a player on the team has been Knocked-out, the Coach may declare they are using Bretonnian Pastries. The Coach rolls a D6, and on a 2+ the player is placed in the Reserves Box of their Dugout instead. On a natural 1, the player awakens, eats the pastry and promptly enters a food coma - they are still Knocked-out and the Pastries are lost.
+
+=== traduction ===
+[b]0-1 Pâtisseries Bretonniennes[/b]
+
+[b](15 000 pièces d'or) Disponible pour toute équipe[/b]
+
+Une fois par match, si une équipe a des Pâtisseries Bretonniennes et qu'un joueur de l'équipe a été mis K.-O., le Coach peut annoncer qu'il utilise les Pâtisseries Bretonniennes. Le Coach jette un D6 et, sur 2+, le joueur est placé à la place dans le Box des Réserves de sa Fosse. Sur un 1 naturel, le joueur se réveille, mange la pâtisserie et sombre aussitôt dans un coma digestif : il reste K.-O. et les Pâtisseries sont perdues.
+
+=== notes ===
+Contenu du [wiki=spike-journal-19]Spike! Journal 19[/wiki] ([wiki=bretonniens]Bretonniens[/wiki]), en anglais seulement ; texte repris du site communautaire Blood Bowl Base, à vérifier avec le magazine. [wiki=acheter-des-coups-de-pouce]Coup de Pouce[/wiki] de la ligue à thème [wiki=jolly-jouster-cup]Jolly Jouster Cup[/wiki], si le Commissaire de la ligue le permet.

@@ -1,0 +1,13 @@
+---
+type: FAQ
+title: FAQ – Trois-quarts Gobelin (Orques)
+sortKey: 14
+sourceKind: GW_FAQ
+sourceRef: Blood Bowl Designer's Commentary, novembre 2026 — https://assets.warhammer-community.com/eng_09-12_blood_bowl_faq_errata_designers_commentary_nov26-98nwzpmdtj-rdvqbkuvbg.pdf
+fields: {"faqKind": "Errata", "faqStatus": "Déjà dans la FAQ de mai 2026", "bookPages": "181", "faqDate": "novembre 2026 (publiée le 9 décembre 2026)", "clarifies": ["orques"]}
+---
+[b]Page 181 – Orc Teams – Goblin Lineman[/b]
+- Change PA 3+ to PA 4+
+
+=== traduction ===
+Page 181 – Équipes d'Orques – Trois-quarts Gobelin. CP 3+ devient CP 4+.

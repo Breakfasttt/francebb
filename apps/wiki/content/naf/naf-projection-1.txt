@@ -1,0 +1,14 @@
+---
+type: NAF
+title: NAF – Projection (1)
+sortKey: 69
+sourceKind: NAF
+sourceRef: https://www.thenaf.net/naf-recommendations-and-clarifications-for-bb2025/ — 4. Skills
+fields: {"nafKind": "Errata", "nafSection": "Compétences", "bookPages": "63, 128, FAQ", "nafDate": "9 décembre 2026", "clarifies": ["projection"]}
+---
+[b]Grab[/b] — Page(s): 63, 128, FAQ — Errata
+
+Only the immediate Block target cannot use Sidestep.
+
+=== traduction ===
+Seule la cible directe du Blocage ne peut pas utiliser Glissade Contrôlée.

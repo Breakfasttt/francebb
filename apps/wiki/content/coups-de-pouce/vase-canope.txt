@@ -1,0 +1,47 @@
+---
+type: INDUCEMENT
+title: Vase Canope
+sortKey: 260
+sourceKind: COMMUNITY
+sourceRef: Spike! Journal 20 (novembre 2025), texte repris par Blood Bowl Base (bloodbowlbase.ru/bb2025/spike_journal/issue_20)
+fields: {"cost": 50000, "max": "0-1", "access": "Khemri Classic Cup (ligue à thème, Spike! 20)"}
+---
+[b]0-1 Canopic Jar[/b]
+
+[b](50,000 gold pieces) Available to any team[/b]
+
+Liche priests use canopic jars to store everything, from bottled plagues to their personal scarab collection. Unfortunately, all the labels have rubbed off over the millennia!
+
+Once per game, at the start of their team turn, a team that has purchased a Canopic Jar may open it. Roll a D6 and consult the chart on the next page.
+
+[table]
+[tr][th]D6[/th][th]Result[/th][/tr]
+[tr][td]1[/td][td][b]Unholy Curse:[/b] Randomly select two of your players on the pitch. For the duration of the Drive, those players reduce their MA and AV by 1.[/td][/tr]
+[tr][td]2[/td][td][b]Blessing of Ptra:[/b] Randomly select two of your players on the pitch. For the duration of the Drive, those players gain the Disturbing Presence Skill.[/td][/tr]
+[tr][td]3[/td][td][b]Blessing of Basth:[/b] Choose one of your players on the pitch. Once during the Drive, when that player fails a Dodge Roll, you may choose to pass it instead.[/td][/tr]
+[tr][td]4[/td][td][b]Blessing of Qu'aph:[/b] Randomly select one of your players on the pitch. For the duration of the Drive, that player gains the Trickster Trait.[/td][/tr]
+[tr][td]5[/td][td][b]Blessing of Gehep:[/b] Randomly select one of your players on the pitch. For the duration of the Drive, those players increase their AV by 1 and gain the Mighty Blow Skill.[/td][/tr]
+[tr][td]6[/td][td][b]Blessings of Khsar:[/b] Until the end of the team turn, all players on your team increase their MA by 1. However, at the end of the Drive, randomly select a player that was on the pitch when the Drive ended. The selected player is placed in the Reserves Box and cannot be set up on the pitch for the next Drive.[/td][/tr]
+[/table]
+
+=== traduction ===
+[b]0-1 Vase Canope[/b]
+
+[b](50 000 pièces d'or) Disponible pour toute équipe[/b]
+
+Les Prêtres-liches utilisent des vases canopes pour tout ranger, des fléaux en bouteille à leur collection personnelle de scarabées. Malheureusement, toutes les étiquettes se sont effacées au fil des millénaires !
+
+Une fois par match, au début de son tour d'équipe, une équipe qui a acheté un Vase Canope peut l'ouvrir. Jetez un D6 et consultez le tableau de la page suivante.
+
+[table]
+[tr][th]D6[/th][th]Résultat[/th][/tr]
+[tr][td]1[/td][td][b]Malédiction Impie :[/b] Désignez au hasard deux de vos joueurs sur le terrain. Pour la durée de la Phase, ces joueurs réduisent leur M et leur AR de 1.[/td][/tr]
+[tr][td]2[/td][td][b]Bénédiction de Ptra :[/b] Désignez au hasard deux de vos joueurs sur le terrain. Pour la durée de la Phase, ces joueurs gagnent la Compétence Présence Perturbante.[/td][/tr]
+[tr][td]3[/td][td][b]Bénédiction de Basth :[/b] Choisissez un de vos joueurs sur le terrain. Une fois pendant la Phase, quand ce joueur rate un Jet d'Esquive, vous pouvez choisir de le réussir à la place.[/td][/tr]
+[tr][td]4[/td][td][b]Bénédiction de Qu'aph :[/b] Désignez au hasard un de vos joueurs sur le terrain. Pour la durée de la Phase, ce joueur gagne le Trait Farceur.[/td][/tr]
+[tr][td]5[/td][td][b]Bénédiction de Gehep :[/b] Désignez au hasard un de vos joueurs sur le terrain. Pour la durée de la Phase, ces joueurs augmentent leur AR de 1 et gagnent la Compétence Châtaigne.[/td][/tr]
+[tr][td]6[/td][td][b]Bénédictions de Khsar :[/b] Jusqu'à la fin du tour d'équipe, tous les joueurs de votre équipe augmentent leur M de 1. Cependant, à la fin de la Phase, désignez au hasard un joueur qui était sur le terrain à la fin de la Phase. Le joueur désigné est placé dans le Box des Réserves et ne peut pas être placé sur le terrain à la Phase suivante.[/td][/tr]
+[/table]
+
+=== notes ===
+Contenu du [wiki=spike-journal-20]Spike! Journal 20[/wiki] ([wiki=rois-des-tombes]Rois des Tombes[/wiki]), en anglais seulement ; texte repris du site communautaire Blood Bowl Base, à vérifier avec le magazine. [wiki=acheter-des-coups-de-pouce]Coup de Pouce[/wiki] de la ligue à thème [wiki=khemri-classic-cup]Khemri Classic Cup[/wiki], si le Commissaire de la ligue le permet.

@@ -1,0 +1,14 @@
+---
+type: NAF
+title: NAF – Frappe Précise (Sevens)
+sortKey: 115
+sourceKind: NAF
+sourceRef: https://www.thenaf.net/naf-recommendations-and-clarifications-for-bb2025/ — 6. BB2025 Sevens
+fields: {"nafKind": "FAQ", "nafSection": "Sevens", "bookPages": "SJ22 p10; 26, 130", "nafDate": "26 septembre 2026", "clarifies": ["frappe-precise", "sevens-jouer-un-match"]}
+---
+[b]Kick[/b] — Page(s): SJ22 p10; 26, 130 — FAQ
+
+A player with Kick rolls 2D6, taking the lower and then decides to interpret the die as either a D6 or D3.
+
+=== traduction ===
+Un joueur avec Frappe Précise jette 2D6, garde le plus faible, puis décide de l'interpréter comme un D6 ou un D3.

@@ -1,0 +1,15 @@
+---
+type: FAQ
+title: FAQ – Agresseur Solitaire et double relancé
+sortKey: 49
+sourceKind: GW_FAQ
+sourceRef: Blood Bowl Designer's Commentary, novembre 2026 — https://assets.warhammer-community.com/eng_09-12_blood_bowl_faq_errata_designers_commentary_nov26-98nwzpmdtj-rdvqbkuvbg.pdf
+fields: {"faqKind": "Question-réponse", "faqStatus": "Déjà dans la FAQ de mai 2026", "bookPages": "130", "faqDate": "novembre 2026 (publiée le 9 décembre 2026)", "clarifies": ["agresseur-solitaire"]}
+---
+[b]Q:[/b] A player with the Lone Fouler Skill rolls a double for the Armour Roll. If I re-roll this, and the re-roll is not a double, does the player still get sent off? (pg. 130)
+[b]A:[/b] No. The double result has been re-rolled and therefore does not exist for the purposes of the outcome.
+
+=== traduction ===
+Q : Un joueur avec Agresseur Solitaire obtient un double sur le Jet d'Armure. Si je le relance et que la relance n'est pas un double, le joueur est-il quand même Expulsé ? (p. 130)
+
+R : Non. Le double a été relancé et n'existe donc plus pour déterminer le résultat.

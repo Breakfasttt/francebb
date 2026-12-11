@@ -1,0 +1,14 @@
+---
+type: NAF
+title: NAF – Grak et Crumbleberry (1)
+sortKey: 106
+sourceKind: NAF
+sourceRef: https://www.thenaf.net/naf-recommendations-and-clarifications-for-bb2025/ — 5. Star Player Abilities (Best of)
+fields: {"nafKind": "Errata", "nafSection": "Star Players", "bookPages": "PDF", "nafDate": "9 décembre 2026", "clarifies": ["grak", "crumbleberry"]}
+---
+[b][wiki=grak]Grak[/wiki] and [wiki=crumbleberry]Crumbleberry[/wiki][/b] — Page(s): PDF — Errata
+
+If Grak goes down while carrying Crumbleberry, or ends his activation with no open square around, Bounce Crumbleberry from Grak’s square (similar to a fumbled TTM).
+
+=== traduction ===
+Si Grak tombe en portant Crumbleberry, ou finit son activation sans case libre autour de lui, Crumbleberry Rebondit depuis la case de Grak (comme un Lancer de Coéquipier raté).

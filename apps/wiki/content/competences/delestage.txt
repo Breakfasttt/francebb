@@ -6,3 +6,11 @@ sourceRef: page 127
 fields: {"category": "Passe", "usage": "Active"}
 ---
 Chaque fois qu'un joueur adverse tente d'effectuer une [wiki=actions-de-blocage]Action de Blocage[/wiki] contre ce joueur, ou une Action Spéciale qui cible directement ce joueur, [faq]et si ce joueur est en possession du ballon,[/faq] ce joueur peut utiliser cette Compétence. En ce cas, ce joueur peut immédiatement effectuer une Passe Rapide avant qu'on résolve l'Action qui le cible [faq](juste avant que les dés de l'Action de Blocage ou de l'Action Spéciale ne soient lancés)[/faq] . Cette Passe Rapide ne peut pas provoquer de Turnover, mais suit autrement les règles normales pour faire une Passe Rapide. Une fois la Passe Rapide résolue, l'Action qui cible ce joueur continue.
+
+=== historique ===
+[b]FAQ de mai 2026 (intégrée au livre de règles)[/b]
+Passages ajoutés ou corrigés par cette FAQ, signalés dans le texte (le livre ne donne pas le texte d'avant) :
+[list]
+[*]Commentaire de conception : « et si ce joueur est en possession du ballon, »
+[*]Commentaire de conception : « (juste avant que les dés de l'Action de Blocage ou de l'Action Spéciale ne soient lancés) »
+[/list]

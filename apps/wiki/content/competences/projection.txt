@@ -7,8 +7,23 @@ fields: {"category": "Force", "usage": "Active"}
 ---
 Quand ce joueur annonce une [wiki=actions-de-blocage]Action de Blocage[/wiki], si le joueur adverse est Repoussé, alors le Coach de ce joueur peut choisir n'importe quelle case inoccupée adjacente à la cible pour l'y Repousser. S'il n'y a pas de case adjacente inoccupée, alors on ne peut pas utiliser cette Compétence.
 
-[faq]Cette Compétence ne peut pas être utilisée durant une [wiki=actions-de-blitz]Action de Blitz[/wiki].[/faq]
+[faq=novembre 2026]Pendant une [wiki=actions-de-blitz]Action de Blitz[/wiki], cette Compétence ne permet pas de choisir la case où la cible est Repoussée (on effectue un [wiki=blocage]Blocage[/wiki], on ne l'annonce pas), mais elle empêche quand même la cible d'utiliser [wiki=glissade-controlee]Glissade Contrôlée[/wiki].[/faq]
 
 De plus, quand ce joueur effectue une Action de Blocage, les joueurs adverses [faq]ciblés par cette Action de Blocage[/faq] ne peuvent pas utiliser la Compétence [wiki=glissade-controlee]Glissade Contrôlée[/wiki].
 
 Un joueur ayant cette Compétence ne peut pas aussi avoir la Compétence [wiki=frenesie]Frénésie[/wiki].
+
+=== historique ===
+[b]FAQ de novembre 2026 (Designer's Commentary publié le 9 décembre 2026, en anglais seulement)[/b]
+Réponse de la FAQ modifiée : [wiki=faq-2026-11-projection-pendant-un-blitz]fiche de la FAQ, texte anglais d'origine[/wiki].
+
+[table]
+[tr][th]Avant (livre, à jour de la FAQ de mai 2026)[/th][th]Après (traduction non officielle)[/th][/tr]
+[tr][td]Cette Compétence ne peut pas être utilisée durant une [wiki=actions-de-blitz]Action de Blitz[/wiki].[/td][td]Pendant une [wiki=actions-de-blitz]Action de Blitz[/wiki], cette Compétence ne permet pas de choisir la case où la cible est Repoussée (on effectue un Blocage, on ne l'annonce pas), mais elle empêche quand même la cible d'utiliser [wiki=glissade-controlee]Glissade Contrôlée[/wiki].[/td][/tr]
+[/table]
+
+[b]FAQ de mai 2026 (intégrée au livre de règles)[/b]
+Passages ajoutés ou corrigés par cette FAQ, signalés dans le texte (le livre ne donne pas le texte d'avant) :
+[list]
+[*]Commentaire de conception : « ciblés par cette Action de Blocage »
+[/list]

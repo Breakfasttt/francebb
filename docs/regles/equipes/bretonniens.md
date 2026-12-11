@@ -2,7 +2,7 @@
 
 *Source : Livre de règles 2025 (à jour de la FAQ de mai 2026), page 163*
 
-- **Palier** : 1
+- **Catégorie** : 2
 - **Coût d'une relance** : 60 000 po
 - **Apothicaire** : oui
 - **Ligues** : Classique du Vieux Monde
@@ -15,11 +15,15 @@ La Bretonnie est une terre où la chevalerie, les serments d'honneur et les haut
 
 0-8 relances d'équipe : 60 000 pièces d'or chacune. Apothicaire : OUI
 
+**Notes du wiki (pas le texte officiel)** :
+
+Catégorie d'équipe (Jeu Égal) : 2, d'après la liste officielle de Games Workshop (Team Tiers, mai 2026).
+
 ## Joueurs
 
 | Nb | Joueur | M | F | AG | CP | AR | Compétences | Accès principal | Accès secondaire | Coût |
 |---|---|---|---|---|---|---|---|---|---|---|
-| 0-2 | Chevalier du Graal | 7 | 3 | 3+ | 4+ | 10+ | Appuis Sûrs, Blocage, Intrépide | F, G | A | 95 000 po |
+| 0-2 | Chevalier du Graal | 7 | 4 | 3+ | 4+ | 10+ | Appuis Sûrs, Blocage, Intrépide | F, G | A | 100 000 po |
 | 0-2 | Lanceur Chevalier Bretonnien | 6 | 3 | 3+ | 3+ | 9+ | Intrépide, Nerfs d'Acier, Passe | G, P | A, F | 80 000 po |
-| 0-2 | Receveur Chevalier Bretonnien | 7 | 3 | 3+ | 4+ | 9+ | Intrépide, Nerfs d'Acier, Réception | A, G | F | 85 000 po |
+| 0-2 | Receveur Chevalier Bretonnien | 7 | 3 | 3+ | 4+ | 9+ | Frappe-et-court, Intrépide, Nerfs d'Acier, Réception | A, G | F | 90 000 po |
 | 0-16 | Écuyer Bretonnien | 6 | 3 | 3+ | 4+ | 8+ | Lutte | G | A, F | 50 000 po |

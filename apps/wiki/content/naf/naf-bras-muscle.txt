@@ -1,0 +1,16 @@
+---
+type: NAF
+title: NAF – Bras Musclé
+sortKey: 99
+sourceKind: NAF
+sourceRef: https://www.thenaf.net/naf-recommendations-and-clarifications-for-bb2025/ — 4. Skills
+fields: {"nafKind": "Errata", "nafSection": "Compétences", "bookPages": "136, 137, FAQ", "nafDate": "9 décembre 2026", "clarifies": ["bras-muscle"]}
+---
+[b]Strong Arm[/b] — Page(s): 136, 137, FAQ — Errata
+
+[b]A player with neither Throw Team-mate nor Kick Team-Mate trait cannot have this skill.[/b]
+
+=== traduction ===
+Un joueur qui n'a ni le Trait Lancer de Coéquipier ni le Trait Botter de Coéquipier ne peut pas avoir cette compétence.
+
+[i]En gras sur la page de la NAF : changement depuis la version d'août 2026.[/i]

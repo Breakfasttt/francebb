@@ -1,0 +1,14 @@
+---
+type: NAF
+title: NAF – Blocage Multiple (2)
+sortKey: 83
+sourceKind: NAF
+sourceRef: https://www.thenaf.net/naf-recommendations-and-clarifications-for-bb2025/ — 4. Skills
+fields: {"nafKind": "Errata", "nafSection": "Compétences", "bookPages": "132, FAQ", "nafDate": "9 décembre 2026", "clarifies": ["blocage-multiple"]}
+---
+[b]Multiple Block[/b] — Page(s): 132, FAQ — Errata
+
+Targets of Multiple Block provide assists to each other.
+
+=== traduction ===
+Les cibles de Blocage Multiple se soutiennent mutuellement.

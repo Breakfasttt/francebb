@@ -3,7 +3,7 @@ type: TEAM
 title: Slanns
 sourceKind: GW_BOOK
 sourceRef: page 187
-fields: {"tier": "1", "rerollCost": 50000, "apothecary": true, "specialRules": [], "leagues": ["Super-ligue de Lustrie"]}
+fields: {"rerollCost": 50000, "apothecary": true, "specialRules": [], "leagues": ["Super-ligue de Lustrie"]}
 ---
 [b]APPROUVÉ PAR LA NAF[/b]
 
@@ -14,3 +14,6 @@ Les Slanns sont une ancienne race qui, par le passé, parcourait la matière du 
 [b]RÈGLES SPÉCIALES :[/b] Néant
 
 0-8 relances d'équipe : 50 000 pièces d'or chacune. Apothicaire : OUI
+
+=== notes ===
+Cette équipe n'est pas dans la liste des catégories de Games Workshop (Team Tiers, mai 2026) : c'est une équipe reconnue par la NAF seulement.

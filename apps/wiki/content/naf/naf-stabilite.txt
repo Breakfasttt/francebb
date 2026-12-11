@@ -1,0 +1,14 @@
+---
+type: NAF
+title: NAF – Stabilité
+sortKey: 95
+sourceKind: NAF
+sourceRef: https://www.thenaf.net/naf-recommendations-and-clarifications-for-bb2025/ — 4. Skills
+fields: {"nafKind": "Changement depuis BB2020", "nafSection": "Compétences", "bookPages": "128, 136, FAQ", "nafDate": "9 décembre 2026", "clarifies": ["stabilite"]}
+---
+[b]Stand Firm[/b] — Page(s): 128, 136, FAQ — Change
+
+Stand Firm prevents the use of Eye Gouge and Strip Ball.
+
+=== traduction ===
+Stabilité empêche l'utilisation de Fourchette et d'Arracher le Ballon.

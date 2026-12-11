@@ -1,0 +1,14 @@
+---
+type: NAF
+title: NAF – Foncer
+sortKey: 19
+sourceKind: NAF
+sourceRef: https://www.thenaf.net/naf-recommendations-and-clarifications-for-bb2025/ — 3. General items
+fields: {"nafKind": "Errata", "nafSection": "Règles générales", "bookPages": "58", "nafDate": "9 décembre 2026", "clarifies": ["actions-de-mouvement"]}
+---
+[b]Rushing[/b] — Page(s): 58 — Errata
+
+You may Rush only after regular movement.
+
+=== traduction ===
+On ne peut Foncer qu'après le mouvement normal.

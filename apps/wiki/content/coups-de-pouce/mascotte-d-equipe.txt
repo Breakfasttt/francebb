@@ -13,3 +13,10 @@ Une équipe ayant une Mascotte d'Équipe gagne une Relance d'Équipe supplément
 [faq]La règle du [wiki=capitaine]Capitaine[/wiki] d'Équipe s'applique aussi à la Mascotte d'Équipe.[/faq]
 
 De plus, une équipe ayant une Mascotte d'Équipe peut relancer tout jet de 1 naturel lorsqu'elle jette le D6 pour le résultat Fans en Folie sur le Tableau d'Événement de Coup d'Envoi.
+
+=== historique ===
+[b]FAQ de mai 2026 (intégrée au livre de règles)[/b]
+Passages ajoutés ou corrigés par cette FAQ, signalés dans le texte (le livre ne donne pas le texte d'avant) :
+[list]
+[*]Commentaire de conception : « La règle du [wiki=capitaine]Capitaine[/wiki] d'Équipe s'applique aussi à la Mascotte d'Équipe. »
+[/list]

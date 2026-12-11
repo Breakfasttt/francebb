@@ -1,0 +1,15 @@
+---
+type: FAQ
+title: FAQ – Action Spéciale à la place du Blocage d'un Blitz
+sortKey: 27
+sourceKind: GW_FAQ
+sourceRef: Blood Bowl Designer's Commentary, novembre 2026 — https://assets.warhammer-community.com/eng_09-12_blood_bowl_faq_errata_designers_commentary_nov26-98nwzpmdtj-rdvqbkuvbg.pdf
+fields: {"faqKind": "Question-réponse", "faqStatus": "Déjà dans la FAQ de mai 2026", "bookPages": "64", "faqDate": "novembre 2026 (publiée le 9 décembre 2026)", "clarifies": ["actions-de-blitz"]}
+---
+[b]Q:[/b] If a player declares a Blitz Action and replaces the Block part of it with a Special Action such as Stab or Chainsaw Attack, does the Special Action cost a point of Move Allowance like the Block would? (pg. 64)
+[b]A:[/b] Yes. To perform the action will cost the player a point of Move Allowance as normal.
+
+=== traduction ===
+Q : Si un joueur annonce une Action de Blitz et remplace le Blocage par une Action Spéciale comme Poignard ou Attaque à la Tronçonneuse, l'Action Spéciale coûte-t-elle un point de Mouvement comme le Blocage ? (p. 64)
+
+R : Oui. Effectuer l'action coûte au joueur un point de Mouvement, comme d'habitude.

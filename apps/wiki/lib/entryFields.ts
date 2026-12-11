@@ -41,7 +41,7 @@ const TYPE_FIELDS: Record<EntryTypeName, FieldSpec[]> = {
     { key: "mandatory", label: "Obligatoire (*)", kind: "flag", onlyWhenTrue: true, hint: "Le joueur doit toujours l'utiliser s'il le peut" },
   ],
   TEAM: [
-    { key: "tier", label: "Palier", kind: "text" },
+    { key: "tier", label: "Catégorie", kind: "text", hint: "Catégorie d'équipe pour le Jeu Égal (1 à 4), d'après la liste de Games Workshop" },
     { key: "rerollCost", label: "Coût d'une relance", kind: "number", hint: "En pièces d'or, ex. 60000" },
     { key: "apothecary", label: "Apothicaire autorisé", kind: "flag" },
     { key: "leagues", label: "Ligues", kind: "list", hint: "Une par ligne" },
@@ -63,6 +63,7 @@ const TYPE_FIELDS: Record<EntryTypeName, FieldSpec[]> = {
     { key: "playsFor", label: "Joue pour", kind: "list", hint: "Une équipe ou une règle spéciale par ligne" },
     { key: "specialRule", label: "Règle spéciale", kind: "text" },
     { key: "pairCost", label: "Coût de la paire", kind: "number", hint: "Seulement pour les Star Players recrutés à deux" },
+    { key: "megaStar", label: "Méga-star (Jeu Égal)", kind: "flag", onlyWhenTrue: true, hint: "D'après la liste des Méga-stars de Games Workshop : 4 Points de Compétence en Jeu Égal" },
     { key: "keywords", label: "Mots-clés", kind: "list", hint: "Un par ligne" },
   ],
   PRAYER: [{ key: "roll", label: "Résultat du dé", kind: "text", hint: "ex. 1 ou 1-2" }],
@@ -76,10 +77,16 @@ const TYPE_FIELDS: Record<EntryTypeName, FieldSpec[]> = {
   KICKOFF: [{ key: "roll", label: "Résultat des dés", kind: "text", hint: "ex. 2" }],
   CASUALTY: [{ key: "roll", label: "Résultat du dé", kind: "text" }],
   FAQ: [
+    { key: "faqKind", label: "Type", kind: "text", hint: "Errata ou Question-réponse" },
+    { key: "faqStatus", label: "Statut", kind: "text", hint: "Nouveau, Modifié ou Déjà dans la FAQ précédente" },
+    { key: "bookPages", label: "Pages du livre", kind: "text" },
     { key: "faqDate", label: "Date de la FAQ", kind: "text", hint: "ex. mai 2026" },
     { key: "clarifies", label: "Règles précisées", kind: "list", hint: "Adresse d'une page par ligne, ex. esquive" },
   ],
   NAF: [
+    { key: "nafKind", label: "Type", kind: "text", hint: "FAQ, Errata, Décision NAF ou Changement depuis BB2020" },
+    { key: "nafSection", label: "Section", kind: "text", hint: "Règles générales, Compétences, Star Players ou Sevens" },
+    { key: "bookPages", label: "Pages du livre", kind: "text" },
     { key: "nafDate", label: "Date de la recommandation", kind: "text" },
     { key: "clarifies", label: "Règles précisées", kind: "list", hint: "Adresse d'une page par ligne, ex. esquive" },
   ],

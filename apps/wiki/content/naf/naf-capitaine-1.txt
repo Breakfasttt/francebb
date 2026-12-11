@@ -1,0 +1,14 @@
+---
+type: NAF
+title: NAF – Capitaine (1)
+sortKey: 29
+sourceKind: NAF
+sourceRef: https://www.thenaf.net/naf-recommendations-and-clarifications-for-bb2025/ — 3. General items
+fields: {"nafKind": "FAQ", "nafSection": "Règles générales", "bookPages": "112, 155", "nafDate": "9 décembre 2026", "clarifies": ["capitaine"]}
+---
+[b]Team Captain[/b] — Page(s): 112, 155 — FAQ
+
+[wiki=star-players]Star Players[/wiki] cannot be nominated as Team Captain.
+
+=== traduction ===
+Les Star Players ne peuvent pas être désignés comme Capitaine.

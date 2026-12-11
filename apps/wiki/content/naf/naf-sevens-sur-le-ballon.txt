@@ -1,0 +1,14 @@
+---
+type: NAF
+title: NAF – Sur le Ballon
+sortKey: 118
+sourceKind: NAF
+sourceRef: https://www.thenaf.net/naf-recommendations-and-clarifications-for-bb2025/ — 6. BB2025 Sevens
+fields: {"nafKind": "Errata", "nafSection": "Sevens", "bookPages": "SJ22 p10; 132", "nafDate": "26 septembre 2026", "clarifies": ["sur-le-ballon", "sevens-jouer-un-match"]}
+---
+[b]On the Ball[/b] — Page(s): SJ22 p10; 132 — Errata
+
+A player using On the Ball during the Start of Drive Sequence may not move into No Man’s Land.
+
+=== traduction ===
+Un joueur qui utilise Sur le Ballon pendant la séquence de début de phase ne peut pas entrer dans le No Man's Land.

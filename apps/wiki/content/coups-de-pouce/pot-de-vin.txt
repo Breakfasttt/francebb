@@ -9,3 +9,10 @@ fields: {"cost": 100000, "max": "0-3 (0-6 pour les équipes avec la règle spéc
 [i]Un sac d'or bien rempli peut transformer le plus évident des coups à la gorge en honnête plaquage en bonne et due forme, du moins aux yeux de l'arbitre qui reçoit ledit sac. En effet, quoi de mieux qu'une grosse quantité d'espèces pour apaiser un officiel en colère et l'aider à voir les choses à votre façon ?[/i]
 
 Quand un joueur est Expulsé, après avoir tenté de Contester la Décision, vous pouvez utiliser un Pot-de-vin tant que vous en êtes capable. [faq]Si vous ne pouvez plus Contester la Décision, vous pouvez toujours utiliser un Pot-de-vin.[/faq] Quand vous utilisez un Pot-de-vin, jetez un D6. Sur 2+, le joueur n'est pas Expulsé (et aucun Turnover ne survient). Sur un 1 naturel, l'arbitre empoche le Pot-de-vin mais expulse quand même le joueur: le joueur est quand même Expulsé et le Pot-de-vin est perdu.
+
+=== historique ===
+[b]FAQ de mai 2026 (intégrée au livre de règles)[/b]
+Passages ajoutés ou corrigés par cette FAQ, signalés dans le texte (le livre ne donne pas le texte d'avant) :
+[list]
+[*]Commentaire de conception : « Si vous ne pouvez plus Contester la Décision, vous pouvez toujours utiliser un Pot-de-vin. »
+[/list]

@@ -2,7 +2,7 @@
 
 *Source : Livre de règles 2025 (à jour de la FAQ de mai 2026), page 176*
 
-- **Palier** : 1
+- **Catégorie** : 2
 - **Coût d'une relance** : 60 000 po
 - **Apothicaire** : oui
 - **Règles spéciales** : Bagarreurs Brutaux, Chantage et Corruption
@@ -16,12 +16,16 @@ Les Nains furent l'une des premières races à jouer à la version moderne du Bl
 
 0-8 relances d'équipe : 60 000 pièces d'or chacune. Apothicaire : OUI
 
+**Notes du wiki (pas le texte officiel)** :
+
+Catégorie d'équipe (Jeu Égal) : 2, d'après la liste officielle de Games Workshop (Team Tiers, mai 2026). Les Nains changent de catégorie dans cette liste (passage en Catégorie 2).
+
 ## Joueurs
 
 | Nb | Joueur | M | F | AG | CP | AR | Compétences | Accès principal | Accès secondaire | Coût |
 |---|---|---|---|---|---|---|---|---|---|---|
 | 0-2 | Blitzeur Nain | 5 | 3 | 4+ | 4+ | 10+ | Blocage, Crâne Épais, Tacle, Tacle Plongeant | F, G | P | 100 000 po |
 | 0-2 | Coureur Nain | 6 | 3 | 3+ | 4+ | 9+ | Crâne Épais, Prise Sûre, Sprint | G, P | A, F | 80 000 po |
-| 0-1 | Roule-mort | 5 | 7 | 5+ | - | 11+ | Arme Secrète, Châtaigne, Esquive en Force, Joueur Déloyal, Juggernaut, Sans Ballon, Solitaire (4+), Stabilité | F, S | G | 170 000 po |
+| 0-1 | Roule-mort | 5 | 7 | 5+ | - | 11+ | Arme Secrète, Châtaigne, Esquive en Force, Joueur Déloyal, Juggernaut, Sans Ballon, Solitaire (4+), Stabilité | F, S | G | 120 000 po |
 | 0-16 | Trois-quarts Nain | 4 | 3 | 4+ | 5+ | 10+ | Blocage, Crâne Épais, Défenseur | G, S | F | 70 000 po |
 | 0-2 | Tueur de Trolls | 5 | 3 | 4+ | 5+ | 9+ | Blocage, Crâne Épais, Frénésie, Haine (Troll), Intrépide | F, G | S | 95 000 po |

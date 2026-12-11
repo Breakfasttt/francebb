@@ -2,7 +2,7 @@
 
 *Source : Livre de règles 2025 (à jour de la FAQ de mai 2026), page 175*
 
-- **Palier** : 1
+- **Catégorie** : 2
 - **Coût d'une relance** : 70 000 po
 - **Règles spéciales** : Maîtres de la Non-vie
 - **Ligues** : Spot de Sylvanie
@@ -14,6 +14,10 @@ Cela risque d'en surprendre certains, mais les équipes de Morts ambulants sont 
 **RÈGLES SPÉCIALES :** Maîtres de la Non-vie
 
 0-8 relances d'équipe : 70 000 pièces d'or chacune. Apothicaire : NON
+
+**Notes du wiki (pas le texte officiel)** :
+
+Catégorie d'équipe (Jeu Égal) : 2, d'après la liste officielle de Games Workshop (Team Tiers, mai 2026).
 
 ## Joueurs
 

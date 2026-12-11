@@ -1,0 +1,14 @@
+---
+type: NAF
+title: NAF – Chef (2)
+sortKey: 78
+sourceKind: NAF
+sourceRef: https://www.thenaf.net/naf-recommendations-and-clarifications-for-bb2025/ — 4. Skills
+fields: {"nafKind": "Errata", "nafSection": "Compétences", "bookPages": "130", "nafDate": "9 décembre 2026", "clarifies": ["chef"]}
+---
+[b]Leader[/b] — Page(s): 130 — Errata
+
+The re-roll is usable whenever a Leader is on the pitch (also returning from KO or after successful apothecary or regeneration).
+
+=== traduction ===
+La relance est utilisable dès qu'un joueur avec Chef est sur le terrain (y compris de retour de K.-O. ou après un Apothicaire ou une Régénération réussis).

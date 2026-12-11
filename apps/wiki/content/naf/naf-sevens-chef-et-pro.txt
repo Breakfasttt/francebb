@@ -1,0 +1,14 @@
+---
+type: NAF
+title: NAF – Chef et Pro
+sortKey: 117
+sourceKind: NAF
+sourceRef: https://www.thenaf.net/naf-recommendations-and-clarifications-for-bb2025/ — 6. BB2025 Sevens
+fields: {"nafKind": "FAQ", "nafSection": "Sevens", "bookPages": "SJ22 p16", "nafDate": "26 septembre 2026", "clarifies": ["chef", "pro", "sevens-jeu-egal"]}
+---
+[b]Leader & Pro[/b] — Page(s): SJ22 p16 — FAQ
+
+Leader and Pro may be purchased with Skill Points in Matched Play.
+
+=== traduction ===
+Chef et Pro peuvent être achetés avec des Points de Compétence en Jeu Égal.

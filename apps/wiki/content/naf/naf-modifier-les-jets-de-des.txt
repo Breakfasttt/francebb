@@ -1,0 +1,14 @@
+---
+type: NAF
+title: NAF – Modifier les jets de dés
+sortKey: 15
+sourceKind: NAF
+sourceRef: https://www.thenaf.net/naf-recommendations-and-clarifications-for-bb2025/ — 3. General items
+fields: {"nafKind": "Errata", "nafSection": "Règles générales", "bookPages": "33, FAQ", "nafDate": "9 décembre 2026", "clarifies": ["principes-generaux"]}
+---
+[b]Modifying Dice Rolls[/b] — Page(s): 33, FAQ — Errata
+
+Dice may be modified below 1, or above 6.
+
+=== traduction ===
+Les dés peuvent être modifiés en dessous de 1 ou au-dessus de 6.

@@ -1,0 +1,14 @@
+---
+type: NAF
+title: NAF – Régénération (2)
+sortKey: 92
+sourceKind: NAF
+sourceRef: https://www.thenaf.net/naf-recommendations-and-clarifications-for-bb2025/ — 4. Skills
+fields: {"nafKind": "Changement depuis BB2020", "nafSection": "Compétences", "bookPages": "33, 135", "nafDate": "9 décembre 2026", "clarifies": ["regeneration"]}
+---
+[b]Regeneration[/b] — Page(s): 33, 135 — Change
+
+Team rerolls may be used for Regeneration in your own turn.
+
+=== traduction ===
+Les relances d'équipe peuvent être utilisées pour la Régénération pendant votre propre tour.

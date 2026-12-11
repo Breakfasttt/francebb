@@ -1,0 +1,15 @@
+---
+type: FAQ
+title: FAQ – Sécurisation du Ballon et adversaire qui s'approche
+sortKey: 25
+sourceKind: GW_FAQ
+sourceRef: Blood Bowl Designer's Commentary, novembre 2026 — https://assets.warhammer-community.com/eng_09-12_blood_bowl_faq_errata_designers_commentary_nov26-98nwzpmdtj-rdvqbkuvbg.pdf
+fields: {"faqKind": "Question-réponse", "faqStatus": "Déjà dans la FAQ de mai 2026", "bookPages": "59, 52", "faqDate": "novembre 2026 (publiée le 9 décembre 2026)", "clarifies": ["actions-de-securisation-du-ballon"]}
+---
+[b]Q:[/b] If a player declares a Secure the Ball Action, but an opposition player is within two squares of the ball when they attempt to pick it up (e.g., having moved closer due to Shadowing), can they still finish performing the action and pick up the ball? (pg. 59)
+[b]A:[/b] Yes. To declare a Secure the Ball Action, no opposition player can be within two squares of the ball. An action is declared at the start of your player’s activation (see Declare vs Perform on pg. 52). If an opposition player moves closer to the ball later in the activation, the Secure the Ball Action has already been declared and your player may perform it.
+
+=== traduction ===
+Q : Si un joueur annonce une Action de Sécurisation du Ballon mais qu'un adversaire est à deux cases ou moins du ballon au moment de le ramasser (par exemple après s'être approché grâce à Poursuite), peut-il quand même finir l'action et ramasser le ballon ? (p. 59)
+
+R : Oui. Pour annoncer une Action de Sécurisation du Ballon, aucun adversaire ne doit être à deux cases ou moins du ballon. Une action est annoncée au début de l'activation du joueur (voir Annoncer et Effectuer, p. 52). Si un adversaire s'approche du ballon plus tard dans l'activation, l'action a déjà été annoncée et le joueur peut l'effectuer.

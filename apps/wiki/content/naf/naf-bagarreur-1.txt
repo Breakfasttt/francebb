@@ -1,0 +1,14 @@
+---
+type: NAF
+title: NAF – Bagarreur (1)
+sortKey: 48
+sourceKind: NAF
+sourceRef: https://www.thenaf.net/naf-recommendations-and-clarifications-for-bb2025/ — 4. Skills
+fields: {"nafKind": "Errata", "nafSection": "Compétences", "bookPages": "126, FAQ", "nafDate": "9 décembre 2026", "clarifies": ["bagarreur"]}
+---
+[b]Brawler[/b] — Page(s): 126, FAQ — Errata
+
+Brawler can only be used once per activation and not on a Blitz Action.
+
+=== traduction ===
+Bagarreur ne peut être utilisé qu'une fois par activation, et pas lors d'une Action de Blitz.

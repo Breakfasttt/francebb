@@ -1,0 +1,14 @@
+---
+type: NAF
+title: NAF – Libération Contrôlée
+sortKey: 93
+sourceKind: NAF
+sourceRef: https://www.thenaf.net/naf-recommendations-and-clarifications-for-bb2025/ — 4. Skills
+fields: {"nafKind": "Errata", "nafSection": "Compétences", "bookPages": "135, 136", "nafDate": "9 décembre 2026", "clarifies": ["liberation-controlee"]}
+---
+[b]Safe Pair of Hands[/b] — Page(s): 135, 136 — Errata
+
+Cannot be used when knocked down by a Strip Ball player.
+
+=== traduction ===
+Ne peut pas être utilisée quand le joueur est Plaqué par un joueur ayant Arracher le Ballon.

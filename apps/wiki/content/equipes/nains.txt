@@ -3,7 +3,7 @@ type: TEAM
 title: Nains
 sourceKind: GW_BOOK
 sourceRef: page 176
-fields: {"tier": "1", "rerollCost": 60000, "apothecary": true, "specialRules": ["Bagarreurs Brutaux", "Chantage et Corruption"], "leagues": ["Super-ligue du Bord du Monde"]}
+fields: {"tier": "2", "rerollCost": 60000, "apothecary": true, "specialRules": ["Bagarreurs Brutaux", "Chantage et Corruption"], "leagues": ["Super-ligue du Bord du Monde"]}
 ---
 [b]ÉQUIPES CÉLÈBRES : DWARF GIANTS, WARHAMMERERS, GRUDGE BEARERS[/b]
 Les Nains furent l'une des premières races à jouer à la version moderne du Blood Bowl; après tout, ce fut l'un des leurs, le légendaire Roze-El, qui a traduit l'antique Grimoire de Nuffle. En conséquence, de nombreux Nains jugent qu'eux, et eux seuls, ont le droit de modifier les règles selon leur bon vouloir, afin de favoriser leur style de jeu, bien entendu. Plus petits et bien plus lents que les autres races, les Nains adoptent une stratégie de déplacement méthodique d'un bord à l'autre du terrain, en faisant bon usage de leur robustesse naturelle pour faire brouter la pelouse aux lignes adverses. Les équipes de Nains sont loin d'être les plus spectaculaires sur le terrain, mais si vous êtes amateurs de bonne baston à l'ancienne, vous serez émerveillés de voir ces Nains se frayer un chemin sanglant par la seule force de leur obstination !
@@ -12,3 +12,6 @@ Les Nains furent l'une des premières races à jouer à la version moderne du Bl
 [b]RÈGLES SPÉCIALES :[/b] [wiki=bagarreurs-brutaux]Bagarreurs Brutaux[/wiki], [wiki=chantage-et-corruption]Chantage & Corruption[/wiki]
 
 0-8 relances d'équipe : 60 000 pièces d'or chacune. Apothicaire : OUI
+
+=== notes ===
+Catégorie d'équipe ([wiki=jeu-egal]Jeu Égal[/wiki]) : 2, d'après la liste officielle de Games Workshop ([url=https://assets.warhammer-community.com/eng_20-05_blood_bowl_teamtiers-rhnqpyom8r-4rpfatdubw.pdf]Team Tiers[/url], mai 2026). Les Nains changent de catégorie dans cette liste (passage en Catégorie 2).

@@ -1,0 +1,15 @@
+---
+type: FAQ
+title: FAQ – Soutiens offensifs d'une Agression
+sortKey: 58
+sourceKind: GW_FAQ
+sourceRef: Blood Bowl Designer's Commentary, novembre 2026 — https://assets.warhammer-community.com/eng_09-12_blood_bowl_faq_errata_designers_commentary_nov26-98nwzpmdtj-rdvqbkuvbg.pdf
+fields: {"faqKind": "Question-réponse", "faqStatus": "Déjà dans la FAQ de mai 2026", "bookPages": "136", "faqDate": "novembre 2026 (publiée le 9 décembre 2026)", "clarifies": ["actions-d-agression", "joueur-deloyal"]}
+---
+[b]Q:[/b] Can I choose not to add Offensive Assists to a Foul’s Armour Roll? This could let me avoid a player with Sneaky Git being sent off if I roll a Double. (pg. 136)
+[b]A:[/b] You may choose not to add Offensive Assists to a Foul’s Armour Roll, as they are a "may apply" but this choice is made as you are making the Armour Roll. You must declare which Assists are applying a +1 modifier before rolling and therefore before you know the result. Note, that Defensive Assists modifiers are not a "may" and so are always applied.
+
+=== traduction ===
+Q : Puis-je choisir de ne pas ajouter les Soutiens Offensifs au Jet d'Armure d'une Agression ? Cela éviterait l'Expulsion d'un joueur avec Joueur Déloyal sur un double. (p. 136)
+
+R : Vous pouvez choisir de ne pas ajouter les Soutiens Offensifs au Jet d'Armure d'une Agression, car ils « peuvent s'appliquer », mais ce choix se fait en faisant le Jet d'Armure : vous devez annoncer quels Soutiens donnent un modificateur de +1 avant de jeter les dés, donc avant de connaître le résultat. Notez que les modificateurs de Soutiens Défensifs ne sont pas facultatifs et s'appliquent toujours.

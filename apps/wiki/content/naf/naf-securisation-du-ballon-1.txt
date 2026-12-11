@@ -1,0 +1,14 @@
+---
+type: NAF
+title: NAF – Sécurisation du Ballon (1)
+sortKey: 20
+sourceKind: NAF
+sourceRef: https://www.thenaf.net/naf-recommendations-and-clarifications-for-bb2025/ — 3. General items
+fields: {"nafKind": "Errata", "nafSection": "Règles générales", "bookPages": "46, 59, FAQ", "nafDate": "9 décembre 2026", "clarifies": ["actions-de-securisation-du-ballon"]}
+---
+[b]Secure the Ball[/b] — Page(s): 46, 59, FAQ — Errata
+
+The -1 modifier from Pouring Rain applies to Secure the Ball.
+
+=== traduction ===
+Le modificateur de -1 de l'Averse s'applique à la Sécurisation du Ballon.

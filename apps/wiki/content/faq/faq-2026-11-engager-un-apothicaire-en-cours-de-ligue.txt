@@ -1,0 +1,15 @@
+---
+type: FAQ
+title: FAQ – Engager un Apothicaire en cours de ligue
+sortKey: 28
+sourceKind: GW_FAQ
+sourceRef: Blood Bowl Designer's Commentary, novembre 2026 — https://assets.warhammer-community.com/eng_09-12_blood_bowl_faq_errata_designers_commentary_nov26-98nwzpmdtj-rdvqbkuvbg.pdf
+fields: {"faqKind": "Question-réponse", "faqStatus": "Déjà dans la FAQ de mai 2026", "bookPages": "90", "faqDate": "novembre 2026 (publiée le 9 décembre 2026)", "clarifies": ["recruter-une-equipe"]}
+---
+[b]Q:[/b] If I don’t hire an Apothecary at the start of a league, can I hire one later on? (pg. 90)
+[b]A:[/b] Yes.
+
+=== traduction ===
+Q : Si je n'engage pas d'Apothicaire au début d'une ligue, puis-je en engager un plus tard ? (p. 90)
+
+R : Oui.

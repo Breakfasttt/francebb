@@ -2,7 +2,7 @@
 
 *Source : Livre de règles 2025 (à jour de la FAQ de mai 2026), page 169*
 
-- **Palier** : 1
+- **Catégorie** : 4
 - **Coût d'une relance** : 60 000 po
 - **Apothicaire** : oui
 - **Ligues** : Coupe Dé à Coudre Halfling, Ligue Sylvestre
@@ -14,6 +14,10 @@ C'est un euphémisme de dire que les Halflings ne sont pas faits pour le Blood B
 **RÈGLES SPÉCIALES :** Néant
 
 0-8 relances d'équipe : 60 000 pièces d'or chacune. Apothicaire : OUI
+
+**Notes du wiki (pas le texte officiel)** :
+
+Catégorie d'équipe (Jeu Égal) : 4, d'après la liste officielle de Games Workshop (Team Tiers, mai 2026).
 
 ## Joueurs
 

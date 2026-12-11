@@ -2,7 +2,7 @@
 
 *Source : Livre de règles 2025 (à jour de la FAQ de mai 2026), page 161*
 
-- **Palier** : 1
+- **Catégorie** : 1
 - **Coût d'une relance** : 60 000 po
 - **Apothicaire** : oui
 - **Ligues** : Super-ligue de Lustrie
@@ -14,6 +14,10 @@ Les équipes d'Amazones viennent du plus profond des jungles de Lustrie, et ces 
 **RÈGLES SPÉCIALES :** Néant
 
 0-8 relances d'équipe : 60 000 pièces d'or chacune. Apothicaire : OUI
+
+**Notes du wiki (pas le texte officiel)** :
+
+Catégorie d'équipe (Jeu Égal) : 1, d'après la liste officielle de Games Workshop (Team Tiers, mai 2026).
 
 ## Joueurs
 

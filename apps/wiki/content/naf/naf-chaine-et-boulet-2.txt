@@ -1,0 +1,14 @@
+---
+type: NAF
+title: NAF – Chaîne et Boulet (2)
+sortKey: 42
+sourceKind: NAF
+sourceRef: https://www.thenaf.net/naf-recommendations-and-clarifications-for-bb2025/ — 4. Skills
+fields: {"nafKind": "Errata", "nafSection": "Compétences", "bookPages": "124, 131, FAQ", "nafDate": "9 décembre 2026", "clarifies": ["chaines-et-boulet"]}
+---
+[b]Ball & Chain[/b] — Page(s): 124, 131, FAQ — Errata
+
+Chomped does not stop Ball & Chain player from moving.
+
+=== traduction ===
+L'état Croqué n'empêche pas le joueur avec Chaîne et Boulet de se déplacer.

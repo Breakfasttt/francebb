@@ -1,0 +1,14 @@
+---
+type: NAF
+title: NAF – Action de Blitz
+sortKey: 2
+sourceKind: NAF
+sourceRef: https://www.thenaf.net/naf-recommendations-and-clarifications-for-bb2025/ — 3. General items
+fields: {"nafKind": "Changement depuis BB2020", "nafSection": "Règles générales", "bookPages": "64", "nafDate": "9 décembre 2026", "clarifies": ["actions-de-blitz"]}
+---
+[b]Blitz Action[/b] — Page(s): 64 — Change
+
+The declared target must be in reach.
+
+=== traduction ===
+La cible annoncée doit être à portée.

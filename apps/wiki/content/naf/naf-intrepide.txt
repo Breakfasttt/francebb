@@ -1,0 +1,14 @@
+---
+type: NAF
+title: NAF – Intrépide
+sortKey: 55
+sourceKind: NAF
+sourceRef: https://www.thenaf.net/naf-recommendations-and-clarifications-for-bb2025/ — 4. Skills
+fields: {"nafKind": "Changement depuis BB2020", "nafSection": "Compétences", "bookPages": "127, 129", "nafDate": "9 décembre 2026", "clarifies": ["intrepide"]}
+---
+[b]Dauntless[/b] — Page(s): 127, 129 — Change
+
+Dauntless is resolved before modifiers like e.g. Horns.
+
+=== traduction ===
+Intrépide est résolu avant les modificateurs comme, par exemple, Cornes.

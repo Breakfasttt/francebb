@@ -1,0 +1,14 @@
+---
+type: NAF
+title: NAF – Vétéran
+sortKey: 122
+sourceKind: NAF
+sourceRef: https://www.thenaf.net/naf-recommendations-and-clarifications-for-bb2025/ — 6. BB2025 Sevens
+fields: {"nafKind": "FAQ", "nafSection": "Sevens", "bookPages": "SJ22 p13; 33, 126, 133, 137", "nafDate": "26 septembre 2026", "clarifies": ["sevens-jouer-un-match"]}
+---
+[b]Veteran[/b] — Page(s): SJ22 p13; 33, 126, 133, 137 — FAQ
+
+Veteran re-rolls the entire dice pool (e.g. all Block dice), not a single die. The re-roll may be triggered by selecting a Block result that would Knock the Veteran Down, even if another result is available.
+
+=== traduction ===
+Vétéran relance tout le lot de dés (ex. tous les dés de Blocage), pas un seul dé. La relance peut être déclenchée en choisissant un résultat de Blocage qui Plaquerait le Vétéran, même si un autre résultat est disponible.

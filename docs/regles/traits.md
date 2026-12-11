@@ -44,6 +44,13 @@ Si un joueur réussit à Réceptionner ou Intercepter une bombe lancée, il doit
 
 L'Écuyer Bretonnien obtient un 4 pour Réceptionner la bombe, ce qui est une réussite. Comme l'Écuyer a réceptionné la bombe, il doit immédiatement la relancer. Hélas, l'Écuyer obtient un 1 et provoque une Maladresse, si bien que la bombe explose sur sa case.
 
+**Historique des règles (errata et FAQ)** :
+
+#### FAQ de mai 2026 (intégrée au livre de règles)
+Passages ajoutés ou corrigés par cette FAQ, signalés dans le texte (le livre ne donne pas le texte d'avant) :
+
+- Commentaire de conception : « et Délestage »
+
 ---
 
 ## Botter de Coéquipier
@@ -100,6 +107,15 @@ Si ce joueur est Plaqué, Chute ou est Mis À Terre quelle qu'en soit la raison,
 Un joueur ayant ce Trait ne peut avoir aucune des Compétences suivantes : Tacle Plongeant, Fourchette, Frénésie, Projection, Frappe-et-court, Saut, Blocage Multiple, Sur le Ballon, Poursuite, Appuis Sûrs.
 
 *Par exemple : le Fanatique a le Trait Chaîne et Boulet et annonce une Action Spéciale de Chaîne et Boulet. Il place le Gabarit de Renvoi face à la Zone d'En-but adverse et jette un D6, obtient un 1 et se déplace sur la case indiquée. Puis il souhaite se déplacer à nouveau et pointe le Gabarit de Renvoi en direction de la Ligne de Touche du haut sur le schéma, obtient cette fois un 3 et se déplace comme indiqué. Comme ceci amène le Fanatique sur une case occupée par un joueur adverse, il effectue immédiatement une Action de Blocage contre lui, et obtient ici un Défenseur Plaqué. Pour le dernier point de Mouvement du Fanatique, il place le Gabarit de Renvoi à nouveau face à la Zone d'En-but adverse et obtient cette fois un 5. Le Fanatique se déplace alors sur la case d'un joueur adverse À Terre, il Repousse donc immédiatement le joueur et fait un Jet d'Armure pour lui. Si le Fanatique veut continuer de se déplacer, il doit tenter de Foncer.*
+
+**Historique des règles (errata et FAQ)** :
+
+#### FAQ de mai 2026 (intégrée au livre de règles)
+Passages ajoutés ou corrigés par cette FAQ, signalés dans le texte (le livre ne donne pas le texte d'avant) :
+
+- Errata (règle corrigée) : « Un joueur qui effectue une Action de Chaîne & Boulet ne peut pas voir son déplacement empêché en raison de l'état Croqué. »
+- Commentaire de conception : « Néanmoins, la compétence Stabilité empêchera ce joueur de se déplacer dans la case cible. Dans ce cas, cela comptera tout de même comme une case de Mouvement. »
+- Commentaire de conception : « (sauf s'il est Blessé par le Public) »
 
 ---
 
@@ -240,6 +256,26 @@ Ce joueur peut annoncer l'Action Lancer de Coéquipier comme décrit en page 76.
 
 ---
 
+## Maîtrise des Squigs
+
+*Source : , Spike! Journal 23 (novembre 2026), texte anglais repris par Blood Bowl Base (bloodbowlbase.ru)*
+
+- **Type** : Passif
+- **Obligatoire (*)** : oui
+
+**SQUIG RESTRAINT* (PASSIVE)**
+Team-mates within 3 squares of a Standing player with this Trait do not roll for their Squig Rage Trait at the start of their activation and may activate as normal.
+
+**Traduction non officielle** :
+
+Les coéquipiers situés à 3 cases ou moins d'un joueur Debout ayant ce Trait ne jettent pas le dé de leur Trait Rage de Squig au début de leur activation et peuvent s'activer normalement.
+
+**Notes du wiki (pas le texte officiel)** :
+
+Nom anglais : Squig Restraint. Trait des Gobelins de la Nuit. Données de la communauté (site Blood Bowl Base), reprises du Spike! Journal 23 : à vérifier avec le magazine. Les noms français sont des traductions provisoires, le Spike! n'étant pas publié en français.
+
+---
+
 ## Microbe
 
 *Source : Livre de règles 2025 (à jour de la FAQ de mai 2026), pages 130-131*
@@ -353,6 +389,26 @@ Un joueur Enraciné cesse immédiatement d'être Enraciné à la fin d'une Phase
 
 ---
 
+## Rage de Squig
+
+*Source : , Spike! Journal 23 (novembre 2026), texte anglais repris par Blood Bowl Base (bloodbowlbase.ru)*
+
+- **Type** : Passif
+- **Obligatoire (*)** : oui
+
+**SQUIG RAGE* (PASSIVE)**
+Whenever this player is activated, before declaring their action, they must roll a D6. On a 3+, the player may activate as normal. On a 1-2, the player must declare a Block Action targeting an opposition player they are Marking if able (using the Jump Up Skill if applicable) – they may do this even if they have the Ball & Chain Trait and couldn't normally do so. If the player cannot declare a Block Action against an opposition player, but are adjacent to at least one team-mate, then they may choose an adjacent team-mate to be immediately Knocked Down (this will not cause a Turnover unless the chosen team-mate was holding the ball); this player may then continue their activation as normal. If this player cannot declare a Block Action against an opposition player, is not adjacent to a team-mate, or chooses to not Knock Down a team-mate, then this player becomes Distracted.
+
+**Traduction non officielle** :
+
+Chaque fois que ce joueur est activé, avant d'annoncer son action, il doit jeter un D6. Sur 3+, il s'active normalement. Sur 1-2, il doit, si possible, annoncer une Action de Blocage contre un adversaire qu'il Marque (en utilisant Rétablissement si besoin) – il le peut même s'il a le Trait Chaîne et Boulet et ne le pourrait pas normalement. S'il ne peut pas annoncer d'Action de Blocage contre un adversaire mais est adjacent à au moins un coéquipier, il peut choisir un coéquipier adjacent qui est aussitôt Plaqué (pas de Turnover, sauf si ce coéquipier portait le ballon) ; le joueur continue ensuite son activation normalement. S'il ne peut pas bloquer d'adversaire, n'est adjacent à aucun coéquipier, ou choisit de ne pas en Plaquer, il devient Déconcentré.
+
+**Notes du wiki (pas le texte officiel)** :
+
+Nom anglais : Squig Rage. Trait des Gobelins de la Nuit. Données de la communauté (site Blood Bowl Base), reprises du Spike! Journal 23 : à vérifier avec le magazine. Les noms français sont des traductions provisoires, le Spike! n'étant pas publié en français.
+
+---
+
 ## Regard Hypnotique
 
 *Source : Livre de règles 2025 (à jour de la FAQ de mai 2026), page 134*
@@ -402,6 +458,14 @@ Chaque fois qu'on active ce joueur, après avoir annoncé son action, il doit je
 Sur un 1-3, ce joueur se déchaîne sur un de ses coéquipiers. Choisissez 1 coéquipier Debout et adjacent à ce joueur; le joueur choisi est immédiatement Plaqué. Ceci ne provoque pas de Turnover sauf si le joueur Plaqué était en possession du ballon. Après avoir fait un jet d'Armure (pouvant donner lieu à un jet de Blessure) contre le joueur Plaqué, ce joueur peut continuer son activation et effectuer l'action annoncée s'il le peut. *[FAQ]* Si le joueur avec ce Trait a la Compétence Griffes ou Châtaigne, il doit les utiliser lors du Jet d'Armure pour le joueur Plaqué.
 
 Si ce joueur obtient un 1-3 et s'il n'y a pas de coéquipier Debout adjacent, alors il est Déconcentré, ce qui termine son activation *[FAQ]*.
+
+**Historique des règles (errata et FAQ)** :
+
+#### FAQ de mai 2026 (intégrée au livre de règles)
+Passages ajoutés ou corrigés par cette FAQ, signalés dans le texte (le livre ne donne pas le texte d'avant) :
+
+- Commentaire de conception : « Après avoir fait un jet d'Armure (pouvant donner lieu à un jet de Blessure) contre le joueur Plaqué, ce joueur peut continuer son activation et effectuer l'action annoncée s'il le peut. »
+- Commentaire de conception : « , ce qui termine son activation »
 
 ---
 
@@ -467,6 +531,13 @@ Si ce joueur a un Mouvement de 2 ou moins et tente de se relever, appliquez un m
 Chaque fois que ce joueur effectue une Action de Lancer de Coéquipier, avant de faire le Test de Capacité de Passe, il doit jeter un D6. Sur 2+, il peut continuer l'Action Lancer de Coéquipier normalement. Sur un 1, le joueur tente de manger son coéquipier: il doit jeter un autre D6.
 
 Sur 2+, le coéquipier s'échappe et l'Action Lancer de Coéquipier résulte automatiquement en une Maladresse sur Lancer. Sur un 1, le joueur mange son coéquipier : retirez celui-ci immédiatement de votre Liste d'Équipe. On ne peut pas utiliser d'Apothicaire pour le sauver, ni faire de jet de Régénération. Si le coéquipier était en possession du ballon, celui-ci Rebondit depuis la case que ce joueur Toujours Affamé occupe et un *[FAQ]* Turnover s'ensuit.
+
+**Historique des règles (errata et FAQ)** :
+
+#### FAQ de mai 2026 (intégrée au livre de règles)
+Passages ajoutés ou corrigés par cette FAQ, signalés dans le texte (le livre ne donne pas le texte d'avant) :
+
+- Commentaire de conception : « et un »
 
 ---
 

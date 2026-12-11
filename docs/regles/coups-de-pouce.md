@@ -5,7 +5,7 @@
 *Source : Livre de règles 2025 (à jour de la FAQ de mai 2026), page 142*
 
 - **Nombre maximum** : 0-3
-- **Coût** : 10 000 po
+- **Coût** : 25 000 po
 - **Accès** : Toute équipe
 
 *Il n'est pas rare que les équipes, les coachs et les fans en appellent à une intervention divine lors d'un match de Blood Bowl, en particulier si leur équipe affronte un adversaire manifestement supérieur! Bien que cela ait rarement un impact significatif, il semble qu'avec une petite obole supplémentaire, Nuffle soit plus enclin à exaucer les prières qui lui sont adressées !*
@@ -30,6 +30,19 @@ Pour chaque Prière à Nuffle qu'une équipe achète, jetez un D16 (en relançan
 | 14 | Lancer de Pierre |
 | 15 | Sous Surveillance |
 | 16 | Entraînement Intensif |
+
+**Notes du wiki (pas le texte officiel)** :
+
+Errata de la FAQ de novembre 2026 appliqué à cette fiche : coût passé de 10 000 à 25 000 pièces d'or. Voir la fiche de l'errata.
+
+**Historique des règles (errata et FAQ)** :
+
+**FAQ de novembre 2026 (Designer's Commentary publié le 9 décembre 2026, en anglais seulement)**
+Errata : fiche de la FAQ, texte anglais d'origine.
+
+| Champ | Avant (livre) | Après (errata) |
+|---|---|---|
+| Coût | 10 000 po | 25 000 po |
 
 ---
 
@@ -77,6 +90,13 @@ La règle du Capitaine d'Équipe s'applique aussi à la Mascotte d'Équipe. *[FA
 
 De plus, une équipe ayant une Mascotte d'Équipe peut relancer tout jet de 1 naturel lorsqu'elle jette le D6 pour le résultat Fans en Folie sur le Tableau d'Événement de Coup d'Envoi.
 
+**Historique des règles (errata et FAQ)** :
+
+#### FAQ de mai 2026 (intégrée au livre de règles)
+Passages ajoutés ou corrigés par cette FAQ, signalés dans le texte (le livre ne donne pas le texte d'avant) :
+
+- Commentaire de conception : « La règle du Capitaine d'Équipe s'applique aussi à la Mascotte d'Équipe. »
+
 ---
 
 ## Mage Météo
@@ -118,6 +138,13 @@ Pour la durée du match, pour chaque Fût de Blitz Premium acheté, appliquez un
 *Un sac d'or bien rempli peut transformer le plus évident des coups à la gorge en honnête plaquage en bonne et due forme, du moins aux yeux de l'arbitre qui reçoit ledit sac. En effet, quoi de mieux qu'une grosse quantité d'espèces pour apaiser un officiel en colère et l'aider à voir les choses à votre façon ?*
 
 Quand un joueur est Expulsé, après avoir tenté de Contester la Décision, vous pouvez utiliser un Pot-de-vin tant que vous en êtes capable. Si vous ne pouvez plus Contester la Décision, vous pouvez toujours utiliser un Pot-de-vin. *[FAQ]* Quand vous utilisez un Pot-de-vin, jetez un D6. Sur 2+, le joueur n'est pas Expulsé (et aucun Turnover ne survient). Sur un 1 naturel, l'arbitre empoche le Pot-de-vin mais expulse quand même le joueur: le joueur est quand même Expulsé et le Pot-de-vin est perdu.
+
+**Historique des règles (errata et FAQ)** :
+
+#### FAQ de mai 2026 (intégrée au livre de règles)
+Passages ajoutés ou corrigés par cette FAQ, signalés dans le texte (le livre ne donne pas le texte d'avant) :
+
+- Commentaire de conception : « Si vous ne pouvez plus Contester la Décision, vous pouvez toujours utiliser un Pot-de-vin. »
 
 ---
 
@@ -330,6 +357,120 @@ Une Grenouille a le profil suivant :
 | **Grenouille** (Grenouille, Spécial) | 5 | 1 | 2+ | - | 5+ | Esquive, Microbe, Minus, Sans Ballon, Saut, Très Longues Jambes |
 
 Si une Grenouille subit une Élimination, ne faites pas de Jet d'Élimination pour elle. À la place, elle subit automatiquement le résultat Commotion. On ne peut pas utiliser d'Apothicaire sur une Grenouille. À la fin de la Phase en cours, le joueur changé en Grenouille revient à la normale, sans effet secondaire, et est placé dans le Box des Réserves prêt pour la Phase suivante.
+
+---
+
+## Damoiselle Bretonnienne
+
+*Source : , Spike! Journal 19 (2025), texte repris par Blood Bowl Base (bloodbowlbase.ru/bb2025/spike_journal/issue_19)*
+
+- **Coût** : 150 000 po
+- **Nombre maximum** : 0-1
+- **Accès** : Jolly Jouster Cup (ligue à thème, Spike! 19)
+
+#### 0-1 Bretonnian Damsel
+
+#### (150,000 gold pieces) Available to any team
+
+Once per game, a Bretonnian Damsel can cast either Zap! (see page 149 of the Blood Bowl rulebook) or High Winds:
+
+#### High Winds
+
+At the end of any Turn, before the next Turn begins, you may select any square on the pitch. Roll a D6 for any player that is in or adjacent to the selected square. For adjacent players, on a roll of a 2+, the player is Pushed Back away from the chosen square into a square of your choice. For a player in the selected square, on a roll of a 4+, they are immediately Knocked Down. On any other result, nothing happens.
+
+**Traduction non officielle** :
+
+#### 0-1 Damoiselle Bretonnienne
+
+#### (150 000 pièces d'or) Disponible pour toute équipe
+
+Une fois par match, une Damoiselle Bretonnienne peut lancer soit Zap ! (voir page 149 du livre de règles de Blood Bowl), soit Vents Violents :
+
+#### Vents Violents
+
+À la fin de n'importe quel Tour, avant que le Tour suivant ne commence, vous pouvez choisir n'importe quelle case du terrain. Jetez un D6 pour chaque joueur qui se trouve dans la case choisie ou qui lui est adjacent. Pour les joueurs adjacents, sur un résultat de 2+, le joueur est Repoussé en s'éloignant de la case choisie, dans une case de votre choix. Pour un joueur dans la case choisie, sur un résultat de 4+, il est immédiatement Plaqué. Sur tout autre résultat, il ne se passe rien.
+
+**Notes du wiki (pas le texte officiel)** :
+
+Contenu du Spike! Journal 19 (Bretonniens), en anglais seulement ; texte repris du site communautaire Blood Bowl Base, à vérifier avec le magazine. Coup de Pouce de la ligue à thème Jolly Jouster Cup, si le Commissaire de la ligue le permet.
+
+---
+
+## Pâtisseries Bretonniennes
+
+*Source : , Spike! Journal 19 (2025), texte repris par Blood Bowl Base (bloodbowlbase.ru/bb2025/spike_journal/issue_19)*
+
+- **Coût** : 15 000 po
+- **Nombre maximum** : 0-1
+- **Accès** : Jolly Jouster Cup (ligue à thème, Spike! 19)
+
+#### 0-1 Bretonnian Pastries
+
+#### (15,000 gold pieces) Available to any team
+
+Once per game, if a team has Bretonnian Pastries and a player on the team has been Knocked-out, the Coach may declare they are using Bretonnian Pastries. The Coach rolls a D6, and on a 2+ the player is placed in the Reserves Box of their Dugout instead. On a natural 1, the player awakens, eats the pastry and promptly enters a food coma - they are still Knocked-out and the Pastries are lost.
+
+**Traduction non officielle** :
+
+#### 0-1 Pâtisseries Bretonniennes
+
+#### (15 000 pièces d'or) Disponible pour toute équipe
+
+Une fois par match, si une équipe a des Pâtisseries Bretonniennes et qu'un joueur de l'équipe a été mis K.-O., le Coach peut annoncer qu'il utilise les Pâtisseries Bretonniennes. Le Coach jette un D6 et, sur 2+, le joueur est placé à la place dans le Box des Réserves de sa Fosse. Sur un 1 naturel, le joueur se réveille, mange la pâtisserie et sombre aussitôt dans un coma digestif : il reste K.-O. et les Pâtisseries sont perdues.
+
+**Notes du wiki (pas le texte officiel)** :
+
+Contenu du Spike! Journal 19 (Bretonniens), en anglais seulement ; texte repris du site communautaire Blood Bowl Base, à vérifier avec le magazine. Coup de Pouce de la ligue à thème Jolly Jouster Cup, si le Commissaire de la ligue le permet.
+
+---
+
+## Vase Canope
+
+*Source : , Spike! Journal 20 (novembre 2025), texte repris par Blood Bowl Base (bloodbowlbase.ru/bb2025/spike_journal/issue_20)*
+
+- **Coût** : 50 000 po
+- **Nombre maximum** : 0-1
+- **Accès** : Khemri Classic Cup (ligue à thème, Spike! 20)
+
+#### 0-1 Canopic Jar
+
+#### (50,000 gold pieces) Available to any team
+
+Liche priests use canopic jars to store everything, from bottled plagues to their personal scarab collection. Unfortunately, all the labels have rubbed off over the millennia!
+
+Once per game, at the start of their team turn, a team that has purchased a Canopic Jar may open it. Roll a D6 and consult the chart on the next page.
+
+| D6 | Result |
+|---|---|
+| 1 | **Unholy Curse:** Randomly select two of your players on the pitch. For the duration of the Drive, those players reduce their MA and AV by 1. |
+| 2 | **Blessing of Ptra:** Randomly select two of your players on the pitch. For the duration of the Drive, those players gain the Disturbing Presence Skill. |
+| 3 | **Blessing of Basth:** Choose one of your players on the pitch. Once during the Drive, when that player fails a Dodge Roll, you may choose to pass it instead. |
+| 4 | **Blessing of Qu'aph:** Randomly select one of your players on the pitch. For the duration of the Drive, that player gains the Trickster Trait. |
+| 5 | **Blessing of Gehep:** Randomly select one of your players on the pitch. For the duration of the Drive, those players increase their AV by 1 and gain the Mighty Blow Skill. |
+| 6 | **Blessings of Khsar:** Until the end of the team turn, all players on your team increase their MA by 1. However, at the end of the Drive, randomly select a player that was on the pitch when the Drive ended. The selected player is placed in the Reserves Box and cannot be set up on the pitch for the next Drive. |
+
+**Traduction non officielle** :
+
+#### 0-1 Vase Canope
+
+#### (50 000 pièces d'or) Disponible pour toute équipe
+
+Les Prêtres-liches utilisent des vases canopes pour tout ranger, des fléaux en bouteille à leur collection personnelle de scarabées. Malheureusement, toutes les étiquettes se sont effacées au fil des millénaires !
+
+Une fois par match, au début de son tour d'équipe, une équipe qui a acheté un Vase Canope peut l'ouvrir. Jetez un D6 et consultez le tableau de la page suivante.
+
+| D6 | Résultat |
+|---|---|
+| 1 | **Malédiction Impie :** Désignez au hasard deux de vos joueurs sur le terrain. Pour la durée de la Phase, ces joueurs réduisent leur M et leur AR de 1. |
+| 2 | **Bénédiction de Ptra :** Désignez au hasard deux de vos joueurs sur le terrain. Pour la durée de la Phase, ces joueurs gagnent la Compétence Présence Perturbante. |
+| 3 | **Bénédiction de Basth :** Choisissez un de vos joueurs sur le terrain. Une fois pendant la Phase, quand ce joueur rate un Jet d'Esquive, vous pouvez choisir de le réussir à la place. |
+| 4 | **Bénédiction de Qu'aph :** Désignez au hasard un de vos joueurs sur le terrain. Pour la durée de la Phase, ce joueur gagne le Trait Farceur. |
+| 5 | **Bénédiction de Gehep :** Désignez au hasard un de vos joueurs sur le terrain. Pour la durée de la Phase, ces joueurs augmentent leur AR de 1 et gagnent la Compétence Châtaigne. |
+| 6 | **Bénédictions de Khsar :** Jusqu'à la fin du tour d'équipe, tous les joueurs de votre équipe augmentent leur M de 1. Cependant, à la fin de la Phase, désignez au hasard un joueur qui était sur le terrain à la fin de la Phase. Le joueur désigné est placé dans le Box des Réserves et ne peut pas être placé sur le terrain à la Phase suivante. |
+
+**Notes du wiki (pas le texte officiel)** :
+
+Contenu du Spike! Journal 20 (Rois des Tombes), en anglais seulement ; texte repris du site communautaire Blood Bowl Base, à vérifier avec le magazine. Coup de Pouce de la ligue à thème Khemri Classic Cup, si le Commissaire de la ligue le permet.
 
 ---
 

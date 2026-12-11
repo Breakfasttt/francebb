@@ -1,0 +1,14 @@
+---
+type: NAF
+title: NAF – Esquive (2)
+sortKey: 61
+sourceKind: NAF
+sourceRef: https://www.thenaf.net/naf-recommendations-and-clarifications-for-bb2025/ — 4. Skills
+fields: {"nafKind": "Errata", "nafSection": "Compétences", "bookPages": "39, 127", "nafDate": "9 décembre 2026", "clarifies": ["esquive"]}
+---
+[b]Dodge[/b] — Page(s): 39, 127 — Errata
+
+The use of Dodge is optional when being blocked.
+
+=== traduction ===
+L'utilisation d'Esquive est facultative quand on est bloqué.

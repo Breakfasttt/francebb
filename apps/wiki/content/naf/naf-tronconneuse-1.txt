@@ -1,0 +1,14 @@
+---
+type: NAF
+title: NAF – Tronçonneuse (1)
+sortKey: 52
+sourceKind: NAF
+sourceRef: https://www.thenaf.net/naf-recommendations-and-clarifications-for-bb2025/ — 4. Skills
+fields: {"nafKind": "Changement depuis BB2020", "nafSection": "Compétences", "bookPages": "126, 131", "nafDate": "9 décembre 2026", "clarifies": ["tronconneuse"]}
+---
+[b]Chainsaw[/b] — Page(s): 126, 131 — Change
+
+Mighty Blow can be applied to armor or injury roll when blocking a player with Chainsaw, in addition to +3 modifier.
+
+=== traduction ===
+Châtaigne peut s'appliquer au jet d'Armure ou de Blessure quand on bloque un joueur avec Tronçonneuse, en plus du modificateur de +3.

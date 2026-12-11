@@ -1,0 +1,14 @@
+---
+type: NAF
+title: NAF – Sauter par-dessus des joueurs (2)
+sortKey: 9
+sourceKind: NAF
+sourceRef: https://www.thenaf.net/naf-recommendations-and-clarifications-for-bb2025/ — 3. General items
+fields: {"nafKind": "Changement depuis BB2020", "nafSection": "Règles générales", "bookPages": "56, FAQ", "nafDate": "9 décembre 2026", "clarifies": ["actions-de-mouvement"]}
+---
+[b]Jumping over Players[/b] — Page(s): 56, FAQ — Change
+
+Jumping is not limited to once per activation.
+
+=== traduction ===
+Sauter n'est pas limité à une fois par activation.

@@ -1,0 +1,15 @@
+---
+type: FAQ
+title: FAQ – Toujours Affamé et Turnover
+sortKey: 32
+sourceKind: GW_FAQ
+sourceRef: Blood Bowl Designer's Commentary, novembre 2026 — https://assets.warhammer-community.com/eng_09-12_blood_bowl_faq_errata_designers_commentary_nov26-98nwzpmdtj-rdvqbkuvbg.pdf
+fields: {"faqKind": "Question-réponse", "faqStatus": "Déjà dans la FAQ de mai 2026", "bookPages": "123", "faqDate": "novembre 2026 (publiée le 9 décembre 2026)", "clarifies": ["toujours-affame"]}
+---
+[b]Q:[/b] If my player with the Always Hungry Trait eats another one of my players, does that cause a Turnover? (pg. 123)
+[b]A:[/b] Only if that eaten player was in possession of the ball.
+
+=== traduction ===
+Q : Si mon joueur avec le Trait Toujours Affamé mange un autre de mes joueurs, est-ce un Turnover ? (p. 123)
+
+R : Seulement si le joueur mangé était en possession du ballon.

@@ -1,0 +1,15 @@
+---
+type: TRAIT
+title: Maîtrise des Squigs
+sourceKind: COMMUNITY
+sourceRef: Spike! Journal 23 (novembre 2026), texte anglais repris par Blood Bowl Base (bloodbowlbase.ru)
+fields: {"usage": "Passif", "mandatory": true}
+---
+[b]SQUIG RESTRAINT* (PASSIVE)[/b]
+Team-mates within 3 squares of a Standing player with this Trait do not roll for their Squig Rage Trait at the start of their activation and may activate as normal.
+
+=== traduction ===
+Les coéquipiers situés à 3 cases ou moins d'un joueur Debout ayant ce Trait ne jettent pas le dé de leur Trait Rage de Squig au début de leur activation et peuvent s'activer normalement.
+
+=== notes ===
+Nom anglais : Squig Restraint. Trait des [wiki=gobelins-de-la-nuit]Gobelins de la Nuit[/wiki]. Données de la communauté (site Blood Bowl Base), reprises du Spike! Journal 23 : à vérifier avec le magazine. Les noms français sont des traductions provisoires, le Spike! n'étant pas publié en français.

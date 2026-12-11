@@ -92,3 +92,7 @@ Notez que les équipes sont toujours limitées à un maximum de deux Star Player
 | **Catégorie 4** | Pas de Limite | Maximum 4 | Maximum 2 | Maximum 1 |
 
 ***Exemple de Points de Compétence :** Jay prend une Équipe d'Elfes Sylvains pour un tournoi. Comme il s'agit d'une équipe de Catégorie 1, Jay a 6 Points de Compétence à dépenser. Il donne comme Compétences Principales Arracher le Ballon à un de ses Danseurs de Guerre pour 1 Point de Compétence, et Glissade Contrôlée à un autre Danseur de Guerre pour 1 Point de Compétence. Puis il donne à son Homme-arbre de la Forêt de Loren Projection pour 1 Point de Compétence, et Chef à un de ses Lanceurs Elfes Sylvains pour 1 Point de Compétence. Jay dépense ses 2 Points de Compétence restants pour prendre Akhorne l'Écureuil en Star Player.*
+
+**Notes du wiki (pas le texte officiel)** :
+
+Liste officielle de Games Workshop (Team Tiers et Méga-stars, mai 2026). Méga-stars : Griff Oberwald, Hakflem Skuttlespike, H'Thark l'Implacable, Ivan 'l'Animal' Deathshroud, Morg 'n' Thorg. Catégories d'équipe : voir la rubrique Équipes (colonne Catégorie) et Catégories d'Équipe.

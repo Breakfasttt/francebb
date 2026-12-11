@@ -1,0 +1,14 @@
+---
+type: NAF
+title: NAF – Déconcentré
+sortKey: 6
+sourceKind: NAF
+sourceRef: https://www.thenaf.net/naf-recommendations-and-clarifications-for-bb2025/ — 3. General items
+fields: {"nafKind": "FAQ", "nafSection": "Règles générales", "bookPages": "39, FAQ", "nafDate": "9 décembre 2026", "clarifies": ["etat-des-joueurs"]}
+---
+[b]Distracted[/b] — Page(s): 39, FAQ — FAQ
+
+Upon activation, Distracted is removed before declaring an action.
+
+=== traduction ===
+À l'activation, l'état Déconcentré est retiré avant d'annoncer une action.

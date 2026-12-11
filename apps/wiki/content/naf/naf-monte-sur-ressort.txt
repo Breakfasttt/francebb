@@ -1,0 +1,14 @@
+---
+type: NAF
+title: NAF – Monté sur Ressort
+sortKey: 86
+sourceKind: NAF
+sourceRef: https://www.thenaf.net/naf-recommendations-and-clarifications-for-bb2025/ — 4. Skills
+fields: {"nafKind": "FAQ", "nafSection": "Compétences", "bookPages": "56, 133", "nafDate": "9 décembre 2026", "clarifies": ["monte-sur-ressort"]}
+---
+[b]Pogo[/b] — Page(s): 56, 133 — FAQ
+
+Pogo is not limited to once per activation.
+
+=== traduction ===
+Monté sur Ressort n'est pas limité à une fois par activation.

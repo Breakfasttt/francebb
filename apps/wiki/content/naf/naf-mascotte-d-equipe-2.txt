@@ -1,0 +1,14 @@
+---
+type: NAF
+title: NAF – Mascotte d'équipe (2)
+sortKey: 14
+sourceKind: NAF
+sourceRef: https://www.thenaf.net/naf-recommendations-and-clarifications-for-bb2025/ — 3. General items
+fields: {"nafKind": "FAQ", "nafSection": "Règles générales", "bookPages": "144", "nafDate": "9 décembre 2026", "clarifies": ["mascotte-d-equipe"]}
+---
+[b]Mascot[/b] — Page(s): 144 — FAQ
+
+The Mascot is not affected by the Halfling Master Chef.
+
+=== traduction ===
+La Mascotte n'est pas affectée par le Chef Cuistot Halfling.

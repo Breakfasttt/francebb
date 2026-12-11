@@ -1,0 +1,11 @@
+---
+type: KEYWORD
+title: Squig
+sourceKind: COMMUNITY
+sourceRef: Spike! Journal 23 (novembre 2026), d'après Blood Bowl Base (bloodbowlbase.ru/bb2025/teams/Night_Goblin)
+fields: {"keywordKind": "Peuple"}
+---
+
+
+=== notes ===
+Mot-clé de peuple des Squigs de l'équipe des [wiki=gobelins-de-la-nuit]Gobelins de la Nuit[/wiki] (Spike! Journal 23). Les joueurs qui le portent sont listés plus bas, d'après leurs fiches.

@@ -1,0 +1,14 @@
+---
+type: NAF
+title: NAF – Pots-de-vin (2)
+sortKey: 4
+sourceKind: NAF
+sourceRef: https://www.thenaf.net/naf-recommendations-and-clarifications-for-bb2025/ — 3. General items
+fields: {"nafKind": "Changement depuis BB2020", "nafSection": "Règles générales", "bookPages": "69, 144, FAQ", "nafDate": "9 décembre 2026", "clarifies": ["pot-de-vin", "actions-d-agression"]}
+---
+[b]Bribes[/b] — Page(s): 69, 144, FAQ — Change
+
+Bribes may be used after rolling a 1 for Argue the Call.
+
+=== traduction ===
+Les Pots-de-vin peuvent être utilisés après avoir obtenu un 1 en Contestant la Décision.

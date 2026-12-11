@@ -1,0 +1,14 @@
+---
+type: NAF
+title: NAF – Fourchette (2)
+sortKey: 65
+sourceKind: NAF
+sourceRef: https://www.thenaf.net/naf-recommendations-and-clarifications-for-bb2025/ — 4. Skills
+fields: {"nafKind": "FAQ", "nafSection": "Compétences", "bookPages": "128, FAQ", "nafDate": "9 décembre 2026", "clarifies": ["fourchette"]}
+---
+[b]Eye Gouge[/b] — Page(s): 128, FAQ — FAQ
+
+Foul assists are also affected by Eye Gouge.
+
+=== traduction ===
+Les soutiens d'une Agression sont aussi affectés par Fourchette.

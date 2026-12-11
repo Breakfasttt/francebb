@@ -1,0 +1,15 @@
+---
+type: FAQ
+title: FAQ – Chaîne et Boulet Repoussé dans le Public
+sortKey: 36
+sourceKind: GW_FAQ
+sourceRef: Blood Bowl Designer's Commentary, novembre 2026 — https://assets.warhammer-community.com/eng_09-12_blood_bowl_faq_errata_designers_commentary_nov26-98nwzpmdtj-rdvqbkuvbg.pdf
+fields: {"faqKind": "Question-réponse", "faqStatus": "Déjà dans la FAQ de mai 2026", "bookPages": "124", "faqDate": "novembre 2026 (publiée le 9 décembre 2026)", "clarifies": ["chaines-et-boulet"]}
+---
+[b]Q:[/b] If my Ball & Chain player is Pushed Into the Crowd and the Stunned result is rolled, are they KO’d like normal? (pg. 124)
+[b]A:[/b] No. This only applies when they are Knocked Down or Placed Prone – in this case, we presume the team’s sideline staff have deployed the Fanatic nets to stop the destruction early!
+
+=== traduction ===
+Q : Si mon joueur avec Chaîne et Boulet est Repoussé dans le Public et qu'on obtient le résultat Sonné, est-il K.-O. comme d'habitude ? (p. 124)
+
+R : Non. Cela ne s'applique que s'il est Plaqué ou Mis À Terre – dans ce cas, on suppose que le staff de l'équipe a déployé les filets à Fanatique pour arrêter le carnage plus tôt !

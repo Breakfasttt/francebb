@@ -1,0 +1,14 @@
+---
+type: NAF
+title: NAF – Apothicaire
+sortKey: 1
+sourceKind: NAF
+sourceRef: https://www.thenaf.net/naf-recommendations-and-clarifications-for-bb2025/ — 3. General items
+fields: {"nafKind": "Changement depuis BB2020", "nafSection": "Règles générales", "bookPages": "32, 68", "nafDate": "9 décembre 2026", "clarifies": ["armure-et-blessures", "apothicaire-ambulant"]}
+---
+[b]Apothecary[/b] — Page(s): 32, 68 — Change
+
+Apothecaries may be used on any player, also [wiki=star-players]Star Players[/wiki].
+
+=== traduction ===
+Les Apothicaires peuvent être utilisés sur n'importe quel joueur, y compris les Star Players.

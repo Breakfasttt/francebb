@@ -1,0 +1,14 @@
+---
+type: NAF
+title: NAF – Esquive (1)
+sortKey: 60
+sourceKind: NAF
+sourceRef: https://www.thenaf.net/naf-recommendations-and-clarifications-for-bb2025/ — 4. Skills
+fields: {"nafKind": "Errata", "nafSection": "Compétences", "bookPages": "39, 62, 127, FAQ", "nafDate": "9 décembre 2026", "clarifies": ["esquive"]}
+---
+[b]Dodge[/b] — Page(s): 39, 62, 127, FAQ — Errata
+
+Distracted players cannot use Dodge against Stumble.
+
+=== traduction ===
+Les joueurs Déconcentrés ne peuvent pas utiliser Esquive contre le résultat Trébuche.

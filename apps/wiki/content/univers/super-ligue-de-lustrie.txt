@@ -6,7 +6,7 @@ sourceKind: GW_BOOK
 sourceRef: page 153
 ---
 [b]SUPER-LIGUE DE LUSTRIE[/b]
-De loin la plus ancienne compétition du monde connu, la Super-ligue de Lustrie accueille certaines des plus anciennes équipes de la discipline. Lors des premiers millénaires, la compétition ne rassemblait que des Hommes-lézards; plus récemment, la Super-ligue de Lustrie s'est mise à accueillir d'autres peuples venus de la jungle.
+De loin la plus ancienne compétition du monde connu, la Super-ligue de Lustrie accueille certaines des plus anciennes équipes de la discipline. Lors des premiers millénaires, la compétition ne rassemblait que des [wiki=hommes-lezards]Hommes-lézards[/wiki]; plus récemment, la Super-ligue de Lustrie s'est mise à accueillir d'autres peuples venus de la jungle.
 
 === notes ===
 

@@ -1,0 +1,13 @@
+---
+type: POSITIONAL
+title: Squig Wrangler
+sortKey: 4
+parent: gobelins-de-la-nuit
+sourceKind: COMMUNITY
+sourceRef: Spike! Journal 23 (novembre 2026), d'après Blood Bowl Base (bloodbowlbase.ru/bb2025/teams/Night_Goblin)
+fields: {"qty": "0-2", "ma": "3", "st": "7", "ag": "3+", "pa": "-", "av": "8+", "cost": 70000, "skills": ["Chaîne et Boulet", "Minus", "Rage de Squig", "Sans Ballon"], "primary": "F, S", "secondary": "A, G", "keywords": ["Gobelin", "Spécial", "Squig"]}
+---
+
+
+=== notes ===
+Données de la communauté (site Blood Bowl Base), reprises du Spike! Journal 23 : à vérifier avec le magazine. Le Spike! n'étant pas publié en français, le joueur garde son nom anglais.

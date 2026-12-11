@@ -626,3 +626,106 @@ Trois publicités pour rire, chacune sur une page entière du livre : Lightninga
 **Notes du wiki (pas le texte officiel)** :
 
 Page sans numéro à la fin du livre (après l'index) : photos de sept figurines de Rois des Tombes avec leur nom et leur poste, et l'encadré « L'avis de Tatzina... » (voir Anecdotes du livre). Équipe : Rois des Tombes.
+
+---
+
+## Spike! Journal 19 – Bretonniens
+
+*Source : , Sommaire d'après Blood Bowl Base (bloodbowlbase.ru/bb2025/spike_journal/issue_19) et les fiches des boutiques*
+
+**Notes du wiki (pas le texte officiel)** :
+
+**Spike! Journal 19** – Bretonniens (2025). Magazine de Games Workshop, en anglais, vendu en boutique.
+
+#### Contenu de jeu :
+
+- Ligue à thème : The Jolly Jouster Cup
+- Coups de Pouce : 0-1 Pâtisseries Bretonniennes (Bretonnian Pastries), 0-1 Damoiselle Bretonnienne (Bretonnian Damsel)
+- Prix de la ligue (Many Glorious Prizes!)
+- Les duchés de Bretonnie
+- Tableaux de Météo et d'Événements de Coup d'Envoi de Bretonnie
+- Terrain : la Cour bretonne (Bretonnian Courtyard) et ballons bretonniens
+- Règles spéciales et Achievements
+- Équipes célèbres : Brionne Barons, Mousillon Gnashers
+
+**Dans le wiki :** Jolly Jouster Cup (avec les Coups de Pouce Pâtisseries Bretonniennes et Damoiselle Bretonnienne, les tableaux des duchés, de Météo et de Coup d'Envoi), terrain et ballons, règles spéciales et achievements. Texte anglais repris du site communautaire Blood Bowl Base, avec une traduction non officielle ; à vérifier avec le magazine.
+
+---
+
+## Spike! Journal 20 – Rois des Tombes
+
+*Source : , Sommaire d'après Blood Bowl Base (bloodbowlbase.ru/bb2025/spike_journal/issue_20) et les fiches des boutiques*
+
+**Notes du wiki (pas le texte officiel)** :
+
+**Spike! Journal 20** – Rois des Tombes (15 novembre 2025). Magazine de Games Workshop, en anglais, vendu en boutique.
+
+#### Contenu de jeu :
+
+- Ligue à thème : Khemri Classic Cup, avec ses prix
+- Coup de Pouce : 0-1 Vase Canope (Canopic Jar)
+- Tableaux de Météo et d'Événements de Coup d'Envoi du désert de Nehekhara
+- Terrain : les Catacombes de la Pyramide (Pyramid Catacombs) et ballons des Rois des Tombes
+- Règles spéciales et Achievements
+- Équipes célèbres : Nehekhara Nightmares, Itza Nokouts
+
+**Dans le wiki :** Khemri Classic Cup (avec le Coup de Pouce Vase Canope et les tableaux de Météo et de Coup d'Envoi), terrain et ballons, règles spéciales et achievements. Texte anglais repris du site communautaire Blood Bowl Base, avec une traduction non officielle ; à vérifier avec le magazine.
+
+---
+
+## Spike! Journal 21 – Hauts Elfes
+
+*Source : , Sommaire d'après Blood Bowl Base (bloodbowlbase.ru/bb2025/spike_journal/issue_21) et les fiches des boutiques*
+
+**Notes du wiki (pas le texte officiel)** :
+
+**Spike! Journal 21** – Hauts Elfes (mars 2026). Magazine de Games Workshop, en anglais, vendu en boutique.
+
+#### Contenu de jeu :
+
+- Ligue à thème : Spectacle of the Flame Eternal, avec ses règles spéciales et ses prix
+- Les dieux elfes : Kurnous, Khaine, Loec, Vaul, Hoeth, Ereth Khial, Lileath, Isha
+- Terrain : Elven Opulence et ballons des Hauts Elfes
+- Règles spéciales et Achievements
+- Équipes célèbres : Caledor Dragons, Kar Karond Cleavers
+
+**Dans le wiki :** Spectacle of the Flame Eternal (avec les dieux elfes), terrain et ballons, règles spéciales et achievements. Texte anglais repris du site communautaire Blood Bowl Base, avec une traduction non officielle ; à vérifier avec le magazine.
+
+---
+
+## Spike! Journal 22 – Blood Bowl Sevens
+
+*Source : , Sommaire d'après Blood Bowl Base (bloodbowlbase.ru/bb2025/spike_journal/issue_22) et les fiches des boutiques*
+
+**Notes du wiki (pas le texte officiel)** :
+
+**Spike! Journal 22** – Blood Bowl Sevens (août 2026). Magazine de Games Workshop, en anglais, vendu en boutique.
+
+#### Contenu de jeu :
+
+- Le terrain du Sevens et les fosses
+- Recruter une équipe de Sevens : budget, nombre de joueurs, postes, relances, personnel (Coachs Assistants, Cheerleaders, Apothicaire, Fans Dévoués)
+- Jouer au Sevens : placement, coup d'envoi et tableau d'événements, blessures (tableaux du Sevens et des Minus), arbitres amateurs, remises en jeu, Vétérans
+- Jeu en Ligue : séquence d'avant-match, Journaliers, Coups de Pouce
+
+**Dans le wiki :** le terrain, recruter une équipe, jouer un match, Jeu en Ligue, Jeu Égal, catégories d'équipe, et les recommandations NAF pour le Sevens. Texte anglais repris du site communautaire Blood Bowl Base, avec une traduction non officielle ; à vérifier avec le magazine.
+
+---
+
+## Spike! Journal 23 – Gobelins de la Nuit
+
+*Source : , Sommaire d'après Blood Bowl Base (bloodbowlbase.ru/bb2025/spike_journal/issue_23) et les fiches des boutiques*
+
+**Notes du wiki (pas le texte officiel)** :
+
+**Spike! Journal 23** – Gobelins de la Nuit (novembre 2026). Magazine de Games Workshop, en anglais, vendu en boutique.
+
+#### Contenu de jeu :
+
+- L'équipe des Gobelins de la Nuit (Night Goblins) : feuille d'équipe, nouveaux Traits Rage de Squig et Maîtrise des Squigs
+- Ligue à thème : The Mad Cap Clash!, avec ses prix et règles spéciales
+- The Concoction
+- Terrain : la Caverne des Gobelins de la Nuit (Night Goblin Cavern) et ballons des Gobelins de la Nuit
+- Équipe célèbre : Eight Peaks Loonatics
+
+**Dans le wiki :** l'équipe Gobelins de la Nuit, Mad Cap Clash, terrain et ballons. Texte anglais repris du site communautaire Blood Bowl Base, avec une traduction non officielle ; à vérifier avec le magazine.

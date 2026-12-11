@@ -2,7 +2,7 @@
 
 *Source : Livre de règles 2025 (à jour de la FAQ de mai 2026), page 181*
 
-- **Palier** : 1
+- **Catégorie** : 4
 - **Coût d'une relance** : 70 000 po
 - **Apothicaire** : oui
 - **Règles spéciales** : Bagarreurs Brutaux, Trois-quarts à Vil Prix
@@ -15,6 +15,10 @@ Sur le papier, une équipe complète d'Ogres colossaux et brutaux a de quoi soui
 **RÈGLES SPÉCIALES :** Bagarreurs Brutaux, Trois-quarts à Vil Prix
 
 0-8 relances d'équipe : 70 000 pièces d'or chacune. Apothicaire : OUI
+
+**Notes du wiki (pas le texte officiel)** :
+
+Catégorie d'équipe (Jeu Égal) : 4, d'après la liste officielle de Games Workshop (Team Tiers, mai 2026).
 
 ## Joueurs
 

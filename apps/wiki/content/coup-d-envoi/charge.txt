@@ -7,3 +7,10 @@ sourceRef: page 48
 fields: {"roll": "10"}
 ---
 Le Coach de l'équipe qui engage choisit jusqu'à D3+3 joueurs Démarqués de son équipe. Les joueurs choisis peuvent alors être activés, un à la fois, exactement comme si c'était le Tour de leur équipe, et faire une [wiki=actions-de-mouvement]Action de Mouvement[/wiki] gratuite. 1 des joueurs choisis peut à la place faire une [wiki=actions-de-blitz]Action de Blitz[/wiki], 1 peut faire une [wiki=actions-de-lancer-de-coequipier]Action de Lancer de Coéquipier[/wiki] gratuite, et 1 peut faire une Action de Botter de Coéquipier gratuite. Si un des joueurs choisis Chute ou est Plaqué à son activation, on ne peut plus activer de joueurs et la Charge prend fin. [faq]Notez qu'il est possible d'utiliser des Relances d'Équipe lors d'un Évènement de Coup d'Envoi Charge !.[/faq]
+
+=== historique ===
+[b]FAQ de mai 2026 (intégrée au livre de règles)[/b]
+Passages ajoutés ou corrigés par cette FAQ, signalés dans le texte (le livre ne donne pas le texte d'avant) :
+[list]
+[*]Commentaire de conception : « Notez qu'il est possible d'utiliser des Relances d'Équipe lors d'un Évènement de Coup d'Envoi Charge !. »
+[/list]

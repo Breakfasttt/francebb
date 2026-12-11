@@ -1,0 +1,14 @@
+---
+type: NAF
+title: NAF – Renvoi (2)
+sortKey: 32
+sourceKind: NAF
+sourceRef: https://www.thenaf.net/naf-recommendations-and-clarifications-for-bb2025/ — 3. General items
+fields: {"nafKind": "Errata", "nafSection": "Règles générales", "bookPages": "34, 73", "nafDate": "9 décembre 2026", "clarifies": ["actions-de-passe"]}
+---
+[b]Throw-ins[/b] — Page(s): 34, 73 — Errata
+
+A ball thrown-in by the crowd Bounces.
+
+=== traduction ===
+Un ballon renvoyé par le public Rebondit.

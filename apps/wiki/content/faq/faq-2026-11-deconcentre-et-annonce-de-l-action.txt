@@ -1,0 +1,20 @@
+---
+type: FAQ
+title: FAQ – Déconcentré et annonce de l'action
+sortKey: 21
+sourceKind: GW_FAQ
+sourceRef: Blood Bowl Designer's Commentary, novembre 2026 — https://assets.warhammer-community.com/eng_09-12_blood_bowl_faq_errata_designers_commentary_nov26-98nwzpmdtj-rdvqbkuvbg.pdf
+fields: {"faqKind": "Question-réponse", "faqStatus": "Déjà dans la FAQ de mai 2026", "bookPages": "39", "faqDate": "novembre 2026 (publiée le 9 décembre 2026)", "clarifies": ["etat-des-joueurs"]}
+---
+[b]Q:[/b] What is the sequence in which the Distracted condition is removed and the Distracted player declares their Action? How does this affect what Skills I can use to declare Special Actions?
+[b]A:[/b] The sequence is as follows:
+• Choose a player to activate.
+• Activate the player.
+• The Distracted condition is removed. (pg. 39)
+• Declare the player’s action.
+As the Distracted condition is removed before the action is declared, Active Skills and Traits can be used, therefore relevant Special Actions can be declared.
+
+=== traduction ===
+Q : Dans quel ordre retire-t-on l'état Déconcentré et le joueur annonce-t-il son action ? Quel effet sur les Compétences permettant d'annoncer des Actions Spéciales ?
+
+R : L'ordre est le suivant : choisir le joueur à activer ; activer le joueur ; retirer l'état Déconcentré (p. 39) ; annoncer l'action du joueur. Comme l'état Déconcentré est retiré avant l'annonce de l'action, les Compétences et Traits Actifs peuvent être utilisés, et les Actions Spéciales correspondantes peuvent donc être annoncées.

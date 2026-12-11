@@ -1,0 +1,15 @@
+---
+type: TRAIT
+title: Rage de Squig
+sourceKind: COMMUNITY
+sourceRef: Spike! Journal 23 (novembre 2026), texte anglais repris par Blood Bowl Base (bloodbowlbase.ru)
+fields: {"usage": "Passif", "mandatory": true}
+---
+[b]SQUIG RAGE* (PASSIVE)[/b]
+Whenever this player is activated, before declaring their action, they must roll a D6. On a 3+, the player may activate as normal. On a 1-2, the player must declare a Block Action targeting an opposition player they are Marking if able (using the Jump Up Skill if applicable) – they may do this even if they have the Ball & Chain Trait and couldn't normally do so. If the player cannot declare a Block Action against an opposition player, but are adjacent to at least one team-mate, then they may choose an adjacent team-mate to be immediately Knocked Down (this will not cause a Turnover unless the chosen team-mate was holding the ball); this player may then continue their activation as normal. If this player cannot declare a Block Action against an opposition player, is not adjacent to a team-mate, or chooses to not Knock Down a team-mate, then this player becomes Distracted.
+
+=== traduction ===
+Chaque fois que ce joueur est activé, avant d'annoncer son action, il doit jeter un D6. Sur 3+, il s'active normalement. Sur 1-2, il doit, si possible, annoncer une Action de Blocage contre un adversaire qu'il Marque (en utilisant Rétablissement si besoin) – il le peut même s'il a le Trait Chaîne et Boulet et ne le pourrait pas normalement. S'il ne peut pas annoncer d'Action de Blocage contre un adversaire mais est adjacent à au moins un coéquipier, il peut choisir un coéquipier adjacent qui est aussitôt Plaqué (pas de Turnover, sauf si ce coéquipier portait le ballon) ; le joueur continue ensuite son activation normalement. S'il ne peut pas bloquer d'adversaire, n'est adjacent à aucun coéquipier, ou choisit de ne pas en Plaquer, il devient Déconcentré.
+
+=== notes ===
+Nom anglais : Squig Rage. Trait des [wiki=gobelins-de-la-nuit]Gobelins de la Nuit[/wiki]. Données de la communauté (site Blood Bowl Base), reprises du Spike! Journal 23 : à vérifier avec le magazine. Les noms français sont des traductions provisoires, le Spike! n'étant pas publié en français.

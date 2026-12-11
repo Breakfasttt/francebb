@@ -1,0 +1,21 @@
+---
+type: LORE
+title: Spike! Journal 23 – Gobelins de la Nuit
+sortKey: 954
+sourceKind: COMMUNITY
+sourceRef: Sommaire d'après Blood Bowl Base (bloodbowlbase.ru/bb2025/spike_journal/issue_23) et les fiches des boutiques
+---
+
+=== notes ===
+[b]Spike! Journal 23[/b] – Gobelins de la Nuit (novembre 2026). Magazine de Games Workshop, en anglais, vendu en boutique.
+
+[b]Contenu de jeu :[/b]
+[list]
+[*]L'équipe des Gobelins de la Nuit (Night Goblins) : feuille d'équipe, nouveaux Traits [wiki=rage-de-squig]Rage de Squig[/wiki] et [wiki=maitrise-des-squigs]Maîtrise des Squigs[/wiki]
+[*]Ligue à thème : The Mad Cap Clash!, avec ses prix et règles spéciales
+[*]The Concoction
+[*]Terrain : la Caverne des Gobelins de la Nuit (Night Goblin Cavern) et ballons des Gobelins de la Nuit
+[*]Équipe célèbre : Eight Peaks Loonatics
+[/list]
+
+[b]Dans le wiki :[/b] l'équipe [wiki=gobelins-de-la-nuit]Gobelins de la Nuit[/wiki], [wiki=mad-cap-clash]Mad Cap Clash[/wiki], [wiki=terrain-caverne-des-gobelins-de-la-nuit-et-ballons]terrain et ballons[/wiki]. Texte anglais repris du site communautaire Blood Bowl Base, avec une traduction non officielle ; à vérifier avec le magazine.

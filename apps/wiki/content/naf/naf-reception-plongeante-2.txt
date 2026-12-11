@@ -1,0 +1,14 @@
+---
+type: NAF
+title: NAF – Réception Plongeante (2)
+sortKey: 57
+sourceKind: NAF
+sourceRef: https://www.thenaf.net/naf-recommendations-and-clarifications-for-bb2025/ — 4. Skills
+fields: {"nafKind": "FAQ", "nafSection": "Compétences", "bookPages": "70, 127", "nafDate": "9 décembre 2026", "clarifies": ["reception-plongeante"]}
+---
+[b]Diving Catch[/b] — Page(s): 70, 127 — FAQ
+
+If multiple players could catch the ball, with or without Diving Catch, the active coach has first choice among their eligible players; if none attempts the catch, the opposing coach chooses among theirs. A failed catch bounces from that player’s square.
+
+=== traduction ===
+Si plusieurs joueurs peuvent réceptionner le ballon, avec ou sans Réception Plongeante, le Coach actif choisit en premier parmi ses joueurs éligibles ; si aucun ne tente la réception, le Coach adverse choisit parmi les siens. Une réception ratée rebondit depuis la case de ce joueur.

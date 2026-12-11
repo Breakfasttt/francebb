@@ -74,6 +74,16 @@ Pendant la Séquence de Début de Phase, après que les deux équipes ont placé
 
 *Certaines équipes pratiquent le Blood Bowl depuis si longtemps qu'une hiérarchie naturelle est apparue dans leurs rangs. Ceux qui ont plus de bouteille ont des conseils à prodiguer, ou ont suffisamment de victimes au compteur pour avoir gagné le respect de leurs coéquipiers. Quoi qu'il en soit, ces équipes adhèrent aux principes sportifs "classiques", et les joueurs les plus aguerris les dirigent sur le terrain en portant leur emblématique, et souvent taché de sang, brassard de capitaine !*
 
-Quand vous sélectionnez une Liste d'Équipe pour une équipe avec cette règle spéciale, vous pouvez désigner n'importe quel joueur sur votre liste de départ (à l'exception d'un **Gros Bras**) pour qu'il soit le Capitaine de votre équipe. Un Capitaine gagne immédiatement la Compétence Pro sans augmenter son coût. De plus, si votre Capitaine est sur le terrain, chaque fois que vous utilisez une Relance d'Équipe vous pouvez jeter un D6 ; sur un jet de 6 naturel, la Relance d'Équipe est gratuite.
+Quand vous établissez une Liste d'Équipe pour une équipe avec cette règle spéciale, vous pouvez désigner n'importe quel joueur de votre liste de départ (à l'exception d'un **Gros Bras**) comme Capitaine de votre équipe. Un Capitaine gagne immédiatement la Compétence Pro sans augmenter son coût. Toutefois, si votre Capitaine est retiré de votre liste, vous pouvez nommer un nouveau Capitaine lors de la Séquence d'Avant-match de votre prochaine Rencontre de Ligue. *[Errata novembre 2026, traduction non officielle]*
 
-Lors du placement au début d'une Phase, vous devez choisir d'aligner votre Capitaine si possible. Un Capitaine peut être renvoyé de votre liste seulement s'il a subi une blessure qui a réduit une de ses caractéristiques. Toutefois, si un Capitaine est retiré de votre feuille d'équipe, vous pouvez nommer un nouveau Capitaine lors de la Séquence d'Avant Match de votre prochaine Rencontre de Ligue. *[Errata]*
+Lors du placement au début d'une Phase, vous devez choisir d'aligner votre Capitaine si possible. Un Capitaine peut être renvoyé de votre liste seulement s'il a subi une blessure qui a réduit une de ses caractéristiques.
+
+**Historique des règles (errata et FAQ)** :
+
+**FAQ de novembre 2026 (Designer's Commentary publié le 9 décembre 2026, en anglais seulement)**
+Errata : fiche de la FAQ, texte anglais d'origine.
+
+| Avant (livre, à jour de la FAQ de mai 2026) | Après (traduction non officielle) |
+|---|---|
+| Quand vous sélectionnez une Liste d'Équipe pour une équipe avec cette règle spéciale, vous pouvez désigner n'importe quel joueur sur votre liste de départ (à l'exception d'un **Gros Bras**) pour qu'il soit le Capitaine de votre équipe. Un Capitaine gagne immédiatement la Compétence Pro sans augmenter son coût. De plus, si votre Capitaine est sur le terrain, chaque fois que vous utilisez une Relance d'Équipe vous pouvez jeter un D6 ; sur un jet de 6 naturel, la Relance d'Équipe est gratuite. | Quand vous établissez une Liste d'Équipe pour une équipe avec cette règle spéciale, vous pouvez désigner n'importe quel joueur de votre liste de départ (à l'exception d'un **Gros Bras**) comme Capitaine de votre équipe. Un Capitaine gagne immédiatement la Compétence Pro sans augmenter son coût. Toutefois, si votre Capitaine est retiré de votre liste, vous pouvez nommer un nouveau Capitaine lors de la Séquence d'Avant-match de votre prochaine Rencontre de Ligue. |
+| Toutefois, si un Capitaine est retiré de votre feuille d'équipe, vous pouvez nommer un nouveau Capitaine lors de la Séquence d'Avant Match de votre prochaine Rencontre de Ligue. | (phrase déplacée dans le paragraphe précédent) |

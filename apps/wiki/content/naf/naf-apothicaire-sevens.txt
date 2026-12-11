@@ -1,0 +1,14 @@
+---
+type: NAF
+title: NAF – Apothicaire (Sevens)
+sortKey: 112
+sourceKind: NAF
+sourceRef: https://www.thenaf.net/naf-recommendations-and-clarifications-for-bb2025/ — 6. BB2025 Sevens
+fields: {"nafKind": "Errata", "nafSection": "Sevens", "bookPages": "SJ22 p9, p12; 68", "nafDate": "26 septembre 2026", "clarifies": ["sevens-jouer-un-match", "armure-et-blessures"]}
+---
+[b]Apothecary[/b] — Page(s): SJ22 p9, p12; 68 — Errata
+
+An Apothecary may be used once per game when a player is Knocked-out (the player is Stunned instead and remains on the pitch; a player not on the pitch when Knocked-out is placed in the Reserves box) or suffers a Casualty (roll a D6: on a 4+ the player recovers and is placed in the Reserves box; on a 1-3 the result stands).
+
+=== traduction ===
+Un Apothicaire peut être utilisé une fois par match quand un joueur est mis K.-O. (le joueur est Sonné à la place et reste sur le terrain ; un joueur qui n'est pas sur le terrain quand il est mis K.-O. est placé dans le Box des Réserves) ou subit une Élimination (jetez un D6 : sur 4+, le joueur se rétablit et est placé dans le Box des Réserves ; sur 1-3, le résultat est maintenu).

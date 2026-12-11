@@ -8,3 +8,10 @@ fields: {"category": "Agilité", "usage": "Active"}
 Quand un joueur ayant cette Compétence effectue une [wiki=actions-de-blocage]Action de Blocage[/wiki] ou une Action Spéciale de Poignard [faq](même lors d'une [wiki=actions-de-blitz]Action de Blitz[/wiki])[/faq], après avoir entièrement résolu l'Action avec succès, il peut immédiatement se déplacer de 1 case gratuitement en ignorant les Zones de Tacle, tant qu'il est toujours Debout. Le joueur doit s'assurer qu'après ce mouvement gratuit, il ne Marque ni n'est Marqué par aucun joueur adverse.
 
 Un joueur ayant cette Compétence ne peut pas aussi avoir la Compétence [wiki=frenesie]Frénésie[/wiki].
+
+=== historique ===
+[b]FAQ de mai 2026 (intégrée au livre de règles)[/b]
+Passages ajoutés ou corrigés par cette FAQ, signalés dans le texte (le livre ne donne pas le texte d'avant) :
+[list]
+[*]Commentaire de conception : « (même lors d'une [wiki=actions-de-blitz]Action de Blitz[/wiki]) »
+[/list]

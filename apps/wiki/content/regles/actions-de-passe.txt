@@ -61,7 +61,7 @@ Si le Test de Capacité de Passe est réussi, ou si le jet est un 6 naturel, alo
 Si le Test de Capacité de Passe est raté, alors la passe est une Passe Imprécise. Le ballon Valdingue (3) depuis la case cible avant d'atterrir. Si le ballon quitte le terrain en Valdinguant, un Renvoi est nécessaire.
 
 [b]MALADRESSE SUR PASSE[/b]
-Si le Test de Capacité de Passe est un 1 après l'application des modificateurs, ou si le jet est un 1 naturel, alors c'est une Maladresse sur Passe. Le ballon tombe et Rebondit depuis la case du passeur, puis un Turnover s'ensuit.
+[errata=novembre 2026]Si le Test de Capacité de Passe est inférieur à 1 après l'application des modificateurs, ou si le jet est un 1 naturel, alors c'est une Maladresse sur Passe.[/errata] Le ballon tombe et Rebondit depuis la case du passeur, puis un Turnover s'ensuit.
 
 [b]INTERCEPTIONS[/b]
 Après avoir déterminé la case sur laquelle le ballon est voué à atterrir, un joueur adverse a une chance d'Intercepter la passe.
@@ -115,3 +115,12 @@ Si le ballon quitte à nouveau le terrain suite à un Renvoi, répétez simpleme
 
 [b]RENVOIS D'ANGLE[/b]
 Si le ballon quitte le terrain par une case d'angle, placez le Gabarit de Direction Aléatoire comme indiqué sur les schémas ci-dessous et jetez un D3 pour déterminer la direction du Renvoi.
+
+=== historique ===
+[b]FAQ de novembre 2026 (Designer's Commentary publié le 9 décembre 2026, en anglais seulement)[/b]
+Errata : [wiki=faq-2026-11-errata-maladresse-sur-passe]fiche de la FAQ, texte anglais d'origine[/wiki].
+
+[table]
+[tr][th]Avant (livre, à jour de la FAQ de mai 2026)[/th][th]Après (traduction non officielle)[/th][/tr]
+[tr][td]Si le Test de Capacité de Passe est un 1 après l'application des modificateurs, ou si le jet est un 1 naturel, alors c'est une Maladresse sur Passe.[/td][td]Si le Test de Capacité de Passe est inférieur à 1 après l'application des modificateurs, ou si le jet est un 1 naturel, alors c'est une Maladresse sur Passe.[/td][/tr]
+[/table]

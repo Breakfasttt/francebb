@@ -6,3 +6,11 @@ sourceRef: page 130
 fields: {"category": "Scélérate", "usage": "Active"}
 ---
 Quand un joueur adverse est Plaqué par ce joueur durant une [wiki=actions-de-blocage]Action de Blocage[/wiki], ce joueur peut effectuer une [wiki=actions-d-agression]Action d'Agression[/wiki] gratuite [faq]supplémentaire[/faq] contre le joueur adverse tant qu'il est toujours Debout et qu'il Marque toujours le joueur adverse. Puis ce joueur est Mis À Terre et son activation prend immédiatement fin. [faq]Toute Compétence ou Trait qui entre en jeu quand un joueur effectue une Action d'Agression s'applique aussi à cette Action d'Agression. Si les conditions sont remplies, chaque joueur avec la Compétence Marteau-pilon peut efffectuer une Action d'Agression gratuite.[/faq]
+
+=== historique ===
+[b]FAQ de mai 2026 (intégrée au livre de règles)[/b]
+Passages ajoutés ou corrigés par cette FAQ, signalés dans le texte (le livre ne donne pas le texte d'avant) :
+[list]
+[*]Commentaire de conception : « supplémentaire »
+[*]Commentaire de conception : « Toute Compétence ou Trait qui entre en jeu quand un joueur effectue une Action d'Agression s'applique aussi à cette Action d'Agression. Si les conditions sont remplies, chaque joueur avec la Compétence Marteau-pilon peut efffectuer une Action d'Agression gratuite. »
+[/list]

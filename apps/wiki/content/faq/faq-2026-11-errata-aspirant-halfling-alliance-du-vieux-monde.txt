@@ -1,0 +1,13 @@
+---
+type: FAQ
+title: FAQ – Aspirant Halfling (Alliance du Vieux Monde)
+sortKey: 12
+sourceKind: GW_FAQ
+sourceRef: Blood Bowl Designer's Commentary, novembre 2026 — https://assets.warhammer-community.com/eng_09-12_blood_bowl_faq_errata_designers_commentary_nov26-98nwzpmdtj-rdvqbkuvbg.pdf
+fields: {"faqKind": "Errata", "faqStatus": "Déjà dans la FAQ de mai 2026", "bookPages": "180", "faqDate": "novembre 2026 (publiée le 9 décembre 2026)", "clarifies": ["alliance-du-vieux-monde"]}
+---
+[b]Page 180 – Old World Alliance Teams – Halfling Hopeful[/b]
+- Change the QTY to 0-3.
+
+=== traduction ===
+Page 180 – Équipes de l'Alliance du Vieux Monde – Aspirant Halfling. La quantité passe à 0-3.

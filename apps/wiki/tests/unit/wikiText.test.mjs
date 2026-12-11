@@ -23,6 +23,8 @@ test("comparaison ligne à ligne", () => {
 test("ajouts de la FAQ : passage surligné et mention", () => {
   assert.equal(expandFaqMarks("A [faq]note[/faq] B"), "A [mark]note[/mark][sup]FAQ[/sup] B");
   assert.equal(expandFaqMarks("[errata]corrigé[/errata]"), "[mark][i]corrigé[/i][/mark][sup]Errata[/sup]");
+  assert.equal(expandFaqMarks("[errata=novembre 2026]nouveau[/errata]"), "[mark][i]nouveau[/i][/mark][sup][goto=historique-regles]Errata novembre 2026, traduction non officielle[/goto][/sup]");
+  assert.equal(hasFaqMarks("[faq=novembre 2026]x[/faq]"), true);
   assert.equal(hasFaqMarks("rien"), false);
   assert.equal(hasFaqMarks("x [errata]y[/errata]"), true);
 });

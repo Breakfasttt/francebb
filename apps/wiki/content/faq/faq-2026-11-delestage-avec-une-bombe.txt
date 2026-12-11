@@ -1,0 +1,15 @@
+---
+type: FAQ
+title: FAQ – Délestage avec une bombe
+sortKey: 42
+sourceKind: GW_FAQ
+sourceRef: Blood Bowl Designer's Commentary, novembre 2026 — https://assets.warhammer-community.com/eng_09-12_blood_bowl_faq_errata_designers_commentary_nov26-98nwzpmdtj-rdvqbkuvbg.pdf
+fields: {"faqKind": "Question-réponse", "faqStatus": "Déjà dans la FAQ de mai 2026", "bookPages": "128", "faqDate": "novembre 2026 (publiée le 9 décembre 2026)", "clarifies": ["delestage", "bombardier"]}
+---
+[b]Q:[/b] Can I use the Dump-off Skill with a bomb? (pg. 128)
+[b]A:[/b] No. A player must be in possession of the ball to use Dump-off and can only Quick Pass the ball.
+
+=== traduction ===
+Q : Puis-je utiliser la Compétence Délestage avec une bombe ? (p. 128)
+
+R : Non. Un joueur doit être en possession du ballon pour utiliser Délestage, et il ne peut faire qu'une Passe Rapide avec le ballon.

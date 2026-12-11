@@ -1,0 +1,24 @@
+---
+type: LORE
+title: Spike! Journal 19 – Bretonniens
+sortKey: 950
+sourceKind: COMMUNITY
+sourceRef: Sommaire d'après Blood Bowl Base (bloodbowlbase.ru/bb2025/spike_journal/issue_19) et les fiches des boutiques
+---
+
+=== notes ===
+[b]Spike! Journal 19[/b] – [wiki=bretonniens]Bretonniens[/wiki] (2025). Magazine de Games Workshop, en anglais, vendu en boutique.
+
+[b]Contenu de jeu :[/b]
+[list]
+[*]Ligue à thème : The Jolly Jouster Cup
+[*][wiki=acheter-des-coups-de-pouce]Coups de Pouce[/wiki] : 0-1 Pâtisseries Bretonniennes (Bretonnian Pastries), 0-1 Damoiselle Bretonnienne (Bretonnian Damsel)
+[*]Prix de la ligue (Many Glorious Prizes!)
+[*]Les duchés de Bretonnie
+[*]Tableaux de Météo et d'Événements de Coup d'Envoi de Bretonnie
+[*]Terrain : la Cour bretonne (Bretonnian Courtyard) et ballons bretonniens
+[*]Règles spéciales et Achievements
+[*]Équipes célèbres : Brionne Barons, Mousillon Gnashers
+[/list]
+
+[b]Dans le wiki :[/b] [wiki=jolly-jouster-cup]Jolly Jouster Cup[/wiki] (avec les Coups de Pouce [wiki=patisseries-bretonniennes]Pâtisseries Bretonniennes[/wiki] et [wiki=damoiselle-bretonnienne]Damoiselle Bretonnienne[/wiki], les tableaux des duchés, de Météo et de Coup d'Envoi), [wiki=terrain-cour-bretonne-et-ballons]terrain et ballons[/wiki], [wiki=regles-speciales-et-achievements-spike-19]règles spéciales et achievements[/wiki]. Texte anglais repris du site communautaire Blood Bowl Base, avec une traduction non officielle ; à vérifier avec le magazine.

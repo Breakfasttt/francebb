@@ -1,0 +1,15 @@
+---
+type: FAQ
+title: FAQ – Poignard et Frappe-et-court pendant un Blitz
+sortKey: 59
+sourceKind: GW_FAQ
+sourceRef: Blood Bowl Designer's Commentary, novembre 2026 — https://assets.warhammer-community.com/eng_09-12_blood_bowl_faq_errata_designers_commentary_nov26-98nwzpmdtj-rdvqbkuvbg.pdf
+fields: {"faqKind": "Question-réponse", "faqStatus": "Déjà dans la FAQ de mai 2026", "bookPages": "", "faqDate": "novembre 2026 (publiée le 9 décembre 2026)", "clarifies": ["poignard", "frappe-et-court"]}
+---
+[b]Q:[/b] If I have a player with the Stab Trait and Hit and Run Skill, can I still move a square if the Stab is made as part of a Blitz Action? The Stab rules state my activation immediately ends.
+[b]A:[/b] Yes, the player can move one free square. The player cannot move any further as they normally would as part of a Blitz Action, but the Hit and Run allows you to move one square before the activation ends.
+
+=== traduction ===
+Q : Si j'ai un joueur avec le Trait Poignard et la Compétence Frappe-et-court, puis-je quand même bouger d'une case si le Poignard est fait pendant une Action de Blitz ? Les règles de Poignard disent que l'activation prend fin aussitôt.
+
+R : Oui, le joueur peut bouger d'une case gratuite. Il ne peut pas aller plus loin comme il le ferait normalement lors d'une Action de Blitz, mais Frappe-et-court permet de bouger d'une case avant la fin de l'activation.

@@ -14,3 +14,6 @@ Il est étrange de constater ce qui unit les individus: il s'agit parfois d'un r
 Une équipe des Bas-fonds peut inclure un seul Gros Bras, choisi parmi les suivants :
 
 0-8 relances d'équipe : 70 000 pièces d'or chacune. Apothicaire : OUI
+
+=== notes ===
+Catégorie d'équipe ([wiki=jeu-egal]Jeu Égal[/wiki]) : 1, d'après la liste officielle de Games Workshop ([url=https://assets.warhammer-community.com/eng_20-05_blood_bowl_teamtiers-rhnqpyom8r-4rpfatdubw.pdf]Team Tiers[/url], mai 2026).

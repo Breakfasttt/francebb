@@ -128,3 +128,11 @@ Quand un Turnover se produit, l'activation du joueur actuel se termine, et le To
 Il n'est pas rare qu'au cours d'un match, un Coach doute de lui-même et se ravise aussitôt au sujet d'une action qu'il a déjà déclarée. Blood Bowl est un jeu conçu pour être joué dans un esprit de bienveillance et, de fait, soyez toujours tolérant envers votre adversaire lors de ces situations, en particulier lorsque cela pourrait vous arriver aussi plus tard!
 
 Néanmoins, une fois que le moindre dé a été jeté pour quelque raison que ce soit, alors vous devez rester sur cette décision; vous ne pouvez pas revenir en arrière et changer d'avis sur ce qui a précédé le jet de dé.
+
+**Historique des règles (errata et FAQ)** :
+
+#### FAQ de mai 2026 (intégrée au livre de règles)
+Passages ajoutés ou corrigés par cette FAQ, signalés dans le texte (le livre ne donne pas le texte d'avant) :
+
+- Errata (règle corrigée) : « Le résultat d'un D6 ne peut jamais être modifié au-dessus de 6, quels que soient les modificateurs. »
+- Errata (règle corrigée) : « Un joueur de l'équipe inactive entre en possession du ballon après une tentative d'Action de Passe ou d'Action de Transmission, ou en réussissant à Intercepter le ballon. »

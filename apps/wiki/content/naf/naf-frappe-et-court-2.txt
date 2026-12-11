@@ -1,0 +1,14 @@
+---
+type: NAF
+title: NAF – Frappe-et-court (2)
+sortKey: 72
+sourceKind: NAF
+sourceRef: https://www.thenaf.net/naf-recommendations-and-clarifications-for-bb2025/ — 4. Skills
+fields: {"nafKind": "FAQ", "nafSection": "Compétences", "bookPages": "39, 128", "nafDate": "9 décembre 2026", "clarifies": ["frappe-et-court"]}
+---
+[b]Hit and Run[/b] — Page(s): 39, 128 — FAQ
+
+Hit and Run may not be used in the opponent’s turn.
+
+=== traduction ===
+Frappe-et-court ne peut pas être utilisée pendant le tour de l'adversaire.

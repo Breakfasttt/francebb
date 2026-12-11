@@ -1,0 +1,15 @@
+---
+type: FAQ
+title: FAQ – Arme sabotée d'un joueur à Chaîne et Boulet
+sortKey: 57
+sourceKind: GW_FAQ
+sourceRef: Blood Bowl Designer's Commentary, novembre 2026 — https://assets.warhammer-community.com/eng_09-12_blood_bowl_faq_errata_designers_commentary_nov26-98nwzpmdtj-rdvqbkuvbg.pdf
+fields: {"faqKind": "Question-réponse", "faqStatus": "Déjà dans la FAQ de mai 2026", "bookPages": "135", "faqDate": "novembre 2026 (publiée le 9 décembre 2026)", "clarifies": ["saboteur", "chaines-et-boulet"]}
+---
+[b]Q:[/b] If a sabotaged weapon goes off for a player with the Ball & Chain Trait, and a 4+ is rolled, do you make an Injury roll for the player or are they just automatically Knocked Out? (pg. 135)
+[b]A:[/b] The latter. Before an Armour Roll can be made, the player is removed from the pitch and automatically Knocked Out.
+
+=== traduction ===
+Q : Si l'arme sabotée d'un joueur avec Chaîne et Boulet se déclenche et qu'on obtient 4+, fait-on un jet de Blessure ou est-il automatiquement K.-O. ? (p. 135)
+
+R : Automatiquement K.-O. Avant tout Jet d'Armure, le joueur est retiré du terrain et automatiquement mis K.-O.

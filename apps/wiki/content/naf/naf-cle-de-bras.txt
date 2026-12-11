@@ -1,0 +1,14 @@
+---
+type: NAF
+title: NAF – Clé de Bras
+sortKey: 40
+sourceKind: NAF
+sourceRef: https://www.thenaf.net/naf-recommendations-and-clarifications-for-bb2025/ — 4. Skills
+fields: {"nafKind": "FAQ", "nafSection": "Compétences", "bookPages": "56, 123, 133", "nafDate": "9 décembre 2026", "clarifies": ["cle-de-bras"]}
+---
+[b]Arm Bar[/b] — Page(s): 56, 123, 133 — FAQ
+
+Arm Bar applies to players with the Pogo skill.
+
+=== traduction ===
+Clé de Bras s'applique aux joueurs ayant Monté sur Ressort.

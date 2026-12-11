@@ -1,0 +1,17 @@
+---
+type: NAF
+title: NAF – Capitaine (2)
+sortKey: 30
+sourceKind: NAF
+sourceRef: https://www.thenaf.net/naf-recommendations-and-clarifications-for-bb2025/ — 3. General items
+fields: {"nafKind": "FAQ", "nafSection": "Règles générales", "bookPages": "133, 155", "nafDate": "9 décembre 2026", "clarifies": ["capitaine"]}
+---
+[b]Team Captain[/b] — Page(s): 133, 155 — FAQ
+
+The Team Captain cannot use Pro to reroll the Team Captain roll.
+
+=== traduction ===
+Le Capitaine ne peut pas utiliser Pro pour relancer le jet de Capitaine.
+
+=== notes ===
+Depuis l'errata de la FAQ de novembre 2026 ([wiki=faq-2026-11-errata-capitaine]Capitaine[/wiki]), le [wiki=capitaine]Capitaine[/wiki] ne donne plus de relance gratuite sur un 6 au D6 : cette recommandation de la NAF, écrite avant, porte sur une règle qui n'existe plus.

@@ -1,0 +1,14 @@
+---
+type: NAF
+title: NAF – Fumblerooski
+sortKey: 66
+sourceKind: NAF
+sourceRef: https://www.thenaf.net/naf-recommendations-and-clarifications-for-bb2025/ — 4. Skills
+fields: {"nafKind": "Errata", "nafSection": "Compétences", "bookPages": "128", "nafDate": "9 décembre 2026", "clarifies": ["fumblerooski"]}
+---
+[b][wiki=fumblerooski]Fumblerooski[/wiki][/b] — Page(s): 128 — Errata
+
+The skill can only be used in the moment the square is vacated.
+
+=== traduction ===
+La compétence ne peut être utilisée qu'au moment où la case est libérée.

@@ -1,0 +1,14 @@
+---
+type: NAF
+title: NAF – Actions spéciales (1)
+sortKey: 22
+sourceKind: NAF
+sourceRef: https://www.thenaf.net/naf-recommendations-and-clarifications-for-bb2025/ — 3. General items
+fields: {"nafKind": "Errata", "nafSection": "Règles générales", "bookPages": "122, FAQ", "nafDate": "9 décembre 2026", "clarifies": ["traits"]}
+---
+[b]Special Actions[/b] — Page(s): 122, FAQ — Errata
+
+Prone players may Declare Special Actions allowed by Traits (e.g. Chainsaw, Throw Team-Mate, Hypnotic Gaze) as by Skills.
+
+=== traduction ===
+Les joueurs À Terre peuvent annoncer les Actions Spéciales permises par des Traits (ex. Tronçonneuse, Lancer de Coéquipier, Regard Hypnotique) comme par des Compétences.

@@ -1,0 +1,22 @@
+---
+type: FAQ
+title: FAQ – Ordre des compétences pendant une Esquive
+sortKey: 23
+sourceKind: GW_FAQ
+sourceRef: Blood Bowl Designer's Commentary, novembre 2026 — https://assets.warhammer-community.com/eng_09-12_blood_bowl_faq_errata_designers_commentary_nov26-98nwzpmdtj-rdvqbkuvbg.pdf
+fields: {"faqKind": "Question-réponse", "faqStatus": "Déjà dans la FAQ de mai 2026", "bookPages": "55", "faqDate": "novembre 2026 (publiée le 9 décembre 2026)", "clarifies": ["actions-de-mouvement", "tentacules", "poursuite", "tacle-plongeant"]}
+---
+[b]Q:[/b] When a player is Dodging out of a Tackle Zone, in what order do opposition Skills such as Tentacles, Shadowing, Diving Tackle etc. occur? (pg. 55)
+[b]A:[/b] The following sequence is followed:
+• Choose the square the player will Dodge into.
+• Resolve any Tentacles Skills.
+• Move player.
+• Make Dodge roll, including re-rolls.
+• An opposition player may use Diving Tackle.
+• If the Dodge is successful, a Shadowing roll can be made.
+Note: If a player uses Diving Tackle, they will occupy the square vacated by the Dodging player, preventing a different player from using the Shadowing Skill.
+
+=== traduction ===
+Q : Quand un joueur Esquive hors d'une Zone de Tacle, dans quel ordre interviennent les Compétences adverses comme Tentacules, Poursuite, Tacle Plongeant ? (p. 55)
+
+R : L'ordre est le suivant : choisir la case où le joueur va Esquiver ; résoudre les Compétences Tentacules ; déplacer le joueur ; faire le jet d'Esquive, relances comprises ; un joueur adverse peut utiliser Tacle Plongeant ; si l'Esquive réussit, un jet de Poursuite peut être fait. Note : si un joueur utilise Tacle Plongeant, il occupe la case libérée par le joueur qui Esquive, ce qui empêche un autre joueur d'utiliser Poursuite.

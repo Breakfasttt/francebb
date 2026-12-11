@@ -1,0 +1,14 @@
+---
+type: NAF
+title: NAF – Lancer de Coéquipier
+sortKey: 33
+sourceKind: NAF
+sourceRef: https://www.thenaf.net/naf-recommendations-and-clarifications-for-bb2025/ — 3. General items
+fields: {"nafKind": "Changement depuis BB2020", "nafSection": "Règles générales", "bookPages": "51, 76", "nafDate": "9 décembre 2026", "clarifies": ["actions-de-lancer-de-coequipier"]}
+---
+[b]Throw Team-mate[/b] — Page(s): 51, 76 — Change
+
+You may perform a Pass and Throw Team-Mate action in the same turn.
+
+=== traduction ===
+On peut faire une Action de Passe et une Action de Lancer de Coéquipier pendant le même tour.

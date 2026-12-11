@@ -5,6 +5,16 @@ sourceKind: GW_BOOK
 sourceRef: page 127
 fields: {"category": "Force", "usage": "Active"}
 ---
-Quand ce joueur effectue une [wiki=actions-de-lancer-de-coequipier]Action de Lancer de Coéquipier[/wiki], si le résultat du lancer est un Lancer Superbe, alors le joueur lancé ne Valdingue pas avant d'atterrir et il atterrit sur la case cible.
+[errata=novembre 2026]Quand ce joueur effectue une [wiki=actions-de-lancer-de-coequipier]Action de Lancer de Coéquipier[/wiki], il peut relancer un seul Valdingue. De plus, si le résultat du lancer est un Lancer Superbe, le joueur lancé Valdingue (2) au lieu de (3).[/errata]
 
-Un joueur sans le Trait [wiki=lancer-de-coequipier]Lancer de Coéquipier[/wiki] ne peut pas avoir cette Compétence.
+[errata=novembre 2026]Un joueur sans le Trait [wiki=lancer-de-coequipier]Lancer de Coéquipier[/wiki] ni le Trait [wiki=botter-de-coequipier]Botter de Coéquipier[/wiki] ne peut pas avoir cette Compétence.[/errata]
+
+=== historique ===
+[b]FAQ de novembre 2026 (Designer's Commentary publié le 9 décembre 2026, en anglais seulement)[/b]
+Errata : [wiki=faq-2026-11-errata-dans-le-mille]fiche de la FAQ, texte anglais d'origine[/wiki].
+
+[table]
+[tr][th]Avant (livre, à jour de la FAQ de mai 2026)[/th][th]Après (traduction non officielle)[/th][/tr]
+[tr][td]Quand ce joueur effectue une [wiki=actions-de-lancer-de-coequipier]Action de Lancer de Coéquipier[/wiki], si le résultat du lancer est un Lancer Superbe, alors le joueur lancé ne Valdingue pas avant d'atterrir et il atterrit sur la case cible.[/td][td]Quand ce joueur effectue une [wiki=actions-de-lancer-de-coequipier]Action de Lancer de Coéquipier[/wiki], il peut relancer un seul Valdingue. De plus, si le résultat du lancer est un Lancer Superbe, le joueur lancé Valdingue (2) au lieu de (3).[/td][/tr]
+[tr][td]Un joueur sans le Trait [wiki=lancer-de-coequipier]Lancer de Coéquipier[/wiki] ne peut pas avoir cette Compétence.[/td][td]Un joueur sans le Trait [wiki=lancer-de-coequipier]Lancer de Coéquipier[/wiki] ni le Trait [wiki=botter-de-coequipier]Botter de Coéquipier[/wiki] ne peut pas avoir cette Compétence.[/td][/tr]
+[/table]

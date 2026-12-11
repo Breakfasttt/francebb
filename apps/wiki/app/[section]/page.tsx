@@ -8,7 +8,8 @@ import Link from "next/link";
 import { notFound } from "next/navigation";
 import { PageHeader, SiteLayout } from "@bbfrance/app-shell";
 import { Button, EmptyState } from "@bbfrance/ui";
-import { entryPath, slugify, typeFromSection, type EntryTypeName } from "@/lib/entryTypes";
+import { Fragment, type ReactNode } from "react";
+import { entryPath, linkSlugCandidates, slugify, typeFromSection, type EntryTypeName } from "@/lib/entryTypes";
 import { getWikiIndex, type IndexEntry } from "@/lib/entries";
 import { getWikiMember } from "@/lib/session";
 import WikiAside from "../components/WikiAside";
@@ -21,7 +22,22 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
   return { title: info?.label ?? "Rubrique inconnue" };
 }
 
-type Column = { label: string; align?: "center" | "right"; value: (entry: IndexEntry, index: IndexEntry[]) => string };
+type Column = { label: string; align?: "center" | "right"; value: (entry: IndexEntry, index: IndexEntry[]) => ReactNode };
+
+/** Liste de noms (ligues, règles spéciales…) : chaque nom qui a sa page devient un lien, avec son aperçu. */
+const linkedList = (key: string) => (entry: IndexEntry, all: IndexEntry[]) => {
+  const values = entry.fields[key];
+  if (!Array.isArray(values)) return "";
+  return values.map(String).map((name, i) => {
+    const target = all.find((item) => linkSlugCandidates(name).includes(item.slug));
+    return (
+      <Fragment key={name}>
+        {i > 0 && ", "}
+        {target ? <Link href={entryPath(target.type, target.slug)} data-wiki-slug={target.slug} className="text-bb-text underline decoration-bb-border underline-offset-4 hover:text-bb-accent-text">{name}</Link> : name}
+      </Fragment>
+    );
+  });
+};
 
 /** Nombre de fiches d'un type qui portent ce mot-clé. */
 const keywordCount = (type: EntryTypeName) => (entry: IndexEntry, all: IndexEntry[]) =>
@@ -40,16 +56,16 @@ const stats: Column[] = [
 
 const COLUMNS: Partial<Record<EntryTypeName, Column[]>> = {
   SKILL: [{ label: "Catégorie", value: text("category") }, { label: "Élite", value: flag("elite") }],
-  TEAM: [{ label: "Palier", align: "center", value: text("tier") }, { label: "Relance", align: "right", value: (e) => (typeof e.fields.rerollCost === "number" ? `${e.fields.rerollCost.toLocaleString("fr-FR")} po` : "") }, { label: "Apothicaire", value: flag("apothecary") }, { label: "Règles spéciales", value: text("specialRules") }],
+  TEAM: [{ label: "Catégorie", align: "center", value: text("tier") }, { label: "Relance", align: "right", value: (e) => (typeof e.fields.rerollCost === "number" ? `${e.fields.rerollCost.toLocaleString("fr-FR")} po` : "") }, { label: "Apothicaire", value: flag("apothecary") }, { label: "Ligues", value: linkedList("leagues") }, { label: "Règles spéciales", value: linkedList("specialRules") }],
   POSITIONAL: [{ label: "Équipe", value: (e, all) => all.find((t) => t.slug === e.parentSlug)?.title ?? "" }, { label: "Nb", value: text("qty") }, ...stats, { label: "Coût", align: "right", value: cost }],
-  STAR_PLAYER: [...stats, { label: "Coût", align: "right", value: cost }, { label: "Joue pour", value: text("playsFor") }],
+  STAR_PLAYER: [...stats, { label: "Coût", align: "right", value: cost }, { label: "Joue pour", value: linkedList("playsFor") }, { label: "Méga-star", value: (e) => (e.fields.megaStar === true ? "Oui" : "") }],
   KEYWORD: [{ label: "Sorte", value: text("keywordKind") }, { label: "Joueurs", align: "right", value: keywordCount("POSITIONAL") }, { label: "Star Players", align: "right", value: keywordCount("STAR_PLAYER") }],
+  NAF: [{ label: "Type", value: text("nafKind") }, { label: "Section", value: text("nafSection") }, { label: "Pages du livre", value: text("bookPages") }],
   INDUCEMENT: [{ label: "Nombre", value: text("max") }, { label: "Coût", align: "right", value: cost }],
   PRAYER: [{ label: "Dé", align: "center", value: text("roll") }],
   WEATHER: [{ label: "Dés", align: "center", value: text("roll") }],
   KICKOFF: [{ label: "Dés", align: "center", value: text("roll") }],
-  FAQ: [{ label: "Date", value: text("faqDate") }],
-  NAF: [{ label: "Date", value: text("nafDate") }],
+  FAQ: [{ label: "Type", value: text("faqKind") }, { label: "Statut", value: text("faqStatus") }, { label: "Pages du livre", value: text("bookPages") }],
 };
 
 const alignClass = (align?: "center" | "right") => (align === "center" ? "text-center" : align === "right" ? "text-right" : "text-left");

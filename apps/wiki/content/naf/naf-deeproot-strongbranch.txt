@@ -1,0 +1,14 @@
+---
+type: NAF
+title: NAF – Deeproot Strongbranch
+sortKey: 104
+sourceKind: NAF
+sourceRef: https://www.thenaf.net/naf-recommendations-and-clarifications-for-bb2025/ — 5. Star Player Abilities (Best of)
+fields: {"nafKind": "Errata", "nafSection": "Star Players", "bookPages": "PDF", "nafDate": "9 décembre 2026", "clarifies": ["deeproot-strongbranch"]}
+---
+[b][wiki=deeproot-strongbranch]Deeproot Strongbranch[/wiki][/b] — Page(s): PDF — Errata
+
+When Bouncing into an occupied square, they still crash land.
+
+=== traduction ===
+Quand ils Rebondissent sur une case occupée, ils font quand même un atterrissage raté.

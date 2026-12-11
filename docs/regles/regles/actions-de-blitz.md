@@ -15,3 +15,10 @@ Si un joueur a utilisé tout son Mouvement avant de faire l'Action de Blocage co
 Les joueurs ne sont jamais obligés d'effectuer l'Action de Blocage contre leur cible requise s'ils ne le veulent pas, mais ils compteront quand même comme ayant utilisé l'unique Action de Blitz de leur équipe pour le Tour.
 
 **Par exemple :** *Le Trois-quart Squelette a annoncé une Action de Blitz contre l'Écuyer Bretonnien et utilise tout son Mouvement de 5 pour finir à côté de sa cible envisagée. De fait, le Trois-quart Squelette doit Foncer pour effectuer l'Action de Blocage faisant partie de l'Action de Blitz. Le Trois-quart Squelette obtient un 4 et réussit, donc on peut résoudre l'Action de Blocage.*
+
+**Historique des règles (errata et FAQ)** :
+
+#### FAQ de mai 2026 (intégrée au livre de règles)
+Passages ajoutés ou corrigés par cette FAQ, signalés dans le texte (le livre ne donne pas le texte d'avant) :
+
+- Commentaire de conception : « Si un joueur remplace l'Action de Blocage d'un Blitz par une Action Spéciale comme une attaque au Poignard ou à la Tronçonneuse, cela coûtera un point de Mouvement au joueur comme pour un Blitz normal. »

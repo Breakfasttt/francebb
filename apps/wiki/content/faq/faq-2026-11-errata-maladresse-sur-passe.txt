@@ -1,0 +1,14 @@
+---
+type: FAQ
+title: FAQ – Maladresse sur Passe
+sortKey: 3
+sourceKind: GW_FAQ
+sourceRef: Blood Bowl Designer's Commentary, novembre 2026 — https://assets.warhammer-community.com/eng_09-12_blood_bowl_faq_errata_designers_commentary_nov26-98nwzpmdtj-rdvqbkuvbg.pdf
+fields: {"faqKind": "Errata", "faqStatus": "Nouveau en novembre 2026", "bookPages": "71", "faqDate": "novembre 2026 (publiée le 9 décembre 2026)", "clarifies": ["actions-de-passe"]}
+---
+[b]Page 71 – Fumbled Pass[/b]
+- Change the paragraph to the following:
+"If the Passing Ability Test is less than 1 after modifiers, or the roll is a natural 1, then it will be a Fumbled Pass. The ball is dropped and will Bounce from the throwing player’s square and a Turnover will be caused."
+
+=== traduction ===
+Page 71 – Maladresse sur Passe. Remplacer le paragraphe par : « Si le Test de Capacité de Passe donne moins de 1 après modificateurs, ou si le jet est un 1 naturel, c'est une Maladresse sur Passe. Le ballon tombe et Rebondit depuis la case du lanceur, et un Turnover s'ensuit. »

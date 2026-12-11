@@ -1,0 +1,14 @@
+---
+type: NAF
+title: NAF – Compétences de Grim Croc d'Acier
+sortKey: 108
+sourceKind: NAF
+sourceRef: https://www.thenaf.net/naf-recommendations-and-clarifications-for-bb2025/ — 5. Star Player Abilities (Best of)
+fields: {"nafKind": "Errata", "nafSection": "Star Players", "bookPages": "194", "nafDate": "9 décembre 2026", "clarifies": ["grim-croc-d-acier"]}
+---
+[b][wiki=grim-croc-d-acier]Grim Ironjaw[/wiki]’s Skills[/b] — Page(s): 194 — Errata
+
+Grim can only use either Multiple Block or Frenzy in one Block.
+
+=== traduction ===
+Grim ne peut utiliser que Blocage Multiple ou Frénésie lors d'un même Blocage.

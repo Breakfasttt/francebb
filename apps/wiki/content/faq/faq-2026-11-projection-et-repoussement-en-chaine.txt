@@ -1,0 +1,15 @@
+---
+type: FAQ
+title: FAQ – Projection et Repoussement en chaîne
+sortKey: 47
+sourceKind: GW_FAQ
+sourceRef: Blood Bowl Designer's Commentary, novembre 2026 — https://assets.warhammer-community.com/eng_09-12_blood_bowl_faq_errata_designers_commentary_nov26-98nwzpmdtj-rdvqbkuvbg.pdf
+fields: {"faqKind": "Question-réponse", "faqStatus": "Déjà dans la FAQ de mai 2026", "bookPages": "128", "faqDate": "novembre 2026 (publiée le 9 décembre 2026)", "clarifies": ["projection", "glissade-controlee"]}
+---
+[b]Q:[/b] If a player with Grab performs a Block that results in a Chain Push, does Grab prevent all players in the Chain Push from using Sidestep? (pg. 128)
+[b]A:[/b] No, only the target of the Block.
+
+=== traduction ===
+Q : Si un joueur avec Projection fait un Blocage qui provoque un Repoussement en chaîne, Projection empêche-t-elle tous les joueurs repoussés d'utiliser Glissade Contrôlée ? (p. 128)
+
+R : Non, seulement la cible du Blocage.

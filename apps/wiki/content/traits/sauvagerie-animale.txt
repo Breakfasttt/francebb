@@ -10,3 +10,11 @@ Chaque fois qu'on active ce joueur, après avoir annoncé son action, il doit je
 Sur un 1-3, ce joueur se déchaîne sur un de ses coéquipiers. Choisissez 1 coéquipier Debout et adjacent à ce joueur; le joueur choisi est immédiatement Plaqué. Ceci ne provoque pas de Turnover sauf si le joueur Plaqué était en possession du ballon. [faq]Après avoir fait un jet d'Armure (pouvant donner lieu à un jet de Blessure) contre le joueur Plaqué, ce joueur peut continuer son activation et effectuer l'action annoncée s'il le peut.[/faq] Si le joueur avec ce Trait a la Compétence [wiki=griffes]Griffes[/wiki] ou [wiki=chataigne]Châtaigne[/wiki], il doit les utiliser lors du Jet d'Armure pour le joueur Plaqué.
 
 Si ce joueur obtient un 1-3 et s'il n'y a pas de coéquipier Debout adjacent, alors il est Déconcentré[faq], ce qui termine son activation[/faq].
+
+=== historique ===
+[b]FAQ de mai 2026 (intégrée au livre de règles)[/b]
+Passages ajoutés ou corrigés par cette FAQ, signalés dans le texte (le livre ne donne pas le texte d'avant) :
+[list]
+[*]Commentaire de conception : « Après avoir fait un jet d'Armure (pouvant donner lieu à un jet de Blessure) contre le joueur Plaqué, ce joueur peut continuer son activation et effectuer l'action annoncée s'il le peut. »
+[*]Commentaire de conception : « , ce qui termine son activation »
+[/list]

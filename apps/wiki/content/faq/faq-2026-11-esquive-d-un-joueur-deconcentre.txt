@@ -1,0 +1,15 @@
+---
+type: FAQ
+title: FAQ – Esquive d'un joueur Déconcentré
+sortKey: 40
+sourceKind: GW_FAQ
+sourceRef: Blood Bowl Designer's Commentary, novembre 2026 — https://assets.warhammer-community.com/eng_09-12_blood_bowl_faq_errata_designers_commentary_nov26-98nwzpmdtj-rdvqbkuvbg.pdf
+fields: {"faqKind": "Question-réponse", "faqStatus": "Déjà dans la FAQ de mai 2026", "bookPages": "127", "faqDate": "novembre 2026 (publiée le 9 décembre 2026)", "clarifies": ["esquive", "etat-des-joueurs"]}
+---
+[b]Q:[/b] If a player is Distracted, can they use Dodge against a Stumble result? (pg. 127)
+[b]A:[/b] No. Dodge is an Active Skill, which does not work when Distracted. The same is true of other, similar Skills such as Block – the player with Block is Knocked Down when a Both Down result is applied.
+
+=== traduction ===
+Q : Un joueur Déconcentré peut-il utiliser Esquive contre un résultat Trébuche ? (p. 127)
+
+R : Non. Esquive est une Compétence Active, qui ne fonctionne pas quand le joueur est Déconcentré. Il en va de même pour d'autres Compétences semblables comme Blocage – le joueur avec Blocage est Plaqué quand on applique Les Deux Plaqués.

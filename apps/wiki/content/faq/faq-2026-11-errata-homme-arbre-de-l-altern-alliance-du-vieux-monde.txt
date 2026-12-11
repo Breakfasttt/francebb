@@ -1,0 +1,13 @@
+---
+type: FAQ
+title: FAQ – Homme-arbre de l'Altern (Alliance du Vieux Monde)
+sortKey: 13
+sourceKind: GW_FAQ
+sourceRef: Blood Bowl Designer's Commentary, novembre 2026 — https://assets.warhammer-community.com/eng_09-12_blood_bowl_faq_errata_designers_commentary_nov26-98nwzpmdtj-rdvqbkuvbg.pdf
+fields: {"faqKind": "Errata", "faqStatus": "Déjà dans la FAQ de mai 2026", "bookPages": "180", "faqDate": "novembre 2026 (publiée le 9 décembre 2026)", "clarifies": ["alliance-du-vieux-monde"]}
+---
+[b]Page 180 – Old World Alliance Teams – Altern[/b]
+- Add Loner (4+) to the Skills and Traits.
+
+=== traduction ===
+Page 180 – Équipes de l'Alliance du Vieux Monde – Homme-arbre de l'Altern. Ajouter Solitaire (4+) à ses Compétences et Traits.

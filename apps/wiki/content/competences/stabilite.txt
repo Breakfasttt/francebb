@@ -6,3 +6,10 @@ sourceRef: page 136
 fields: {"category": "Force", "usage": "Active"}
 ---
 Quand ce joueur est censé être Repoussé lors d'une [wiki=actions-de-blocage]Action de Blocage[/wiki], y compris lors d'une Poussée à la Chaîne, il peut choisir de ne pas être Repoussé et de rester dans sa case. Utiliser cette Compétence n'empêche pas un joueur ayant la Compétence [wiki=frenesie]Frénésie[/wiki] d'effectuer une deuxième Action de Blocage, tant que ce joueur est toujours Debout. [faq]De plus, utiliser cette Compétence immunise contre la Compétence [wiki=fourchette]Fourchette[/wiki] car le joueur n'est pas repoussé.[/faq]
+
+=== historique ===
+[b]FAQ de mai 2026 (intégrée au livre de règles)[/b]
+Passages ajoutés ou corrigés par cette FAQ, signalés dans le texte (le livre ne donne pas le texte d'avant) :
+[list]
+[*]Commentaire de conception : « De plus, utiliser cette Compétence immunise contre la Compétence [wiki=fourchette]Fourchette[/wiki] car le joueur n'est pas repoussé. »
+[/list]

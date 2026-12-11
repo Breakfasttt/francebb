@@ -1,0 +1,14 @@
+---
+type: NAF
+title: NAF – Journaliers
+sortKey: 114
+sourceKind: NAF
+sourceRef: https://www.thenaf.net/naf-recommendations-and-clarifications-for-bb2025/ — 6. BB2025 Sevens
+fields: {"nafKind": "FAQ", "nafSection": "Sevens", "bookPages": "SJ22 p14, p18", "nafDate": "26 septembre 2026", "clarifies": ["sevens-jeu-en-ligue"]}
+---
+[b]Journeymen[/b] — Page(s): SJ22 p14, p18 — FAQ
+
+Journeymen have Loner (5+) in Matched Play as in League Play.
+
+=== traduction ===
+Les Journaliers ont Solitaire (5+) en Jeu Égal comme en Jeu en Ligue.

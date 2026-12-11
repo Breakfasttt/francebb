@@ -1,0 +1,14 @@
+---
+type: NAF
+title: NAF – Dégagement (2)
+sortKey: 90
+sourceKind: NAF
+sourceRef: https://www.thenaf.net/naf-recommendations-and-clarifications-for-bb2025/ — 4. Skills
+fields: {"nafKind": "FAQ", "nafSection": "Compétences", "bookPages": "33, 134", "nafDate": "9 décembre 2026", "clarifies": ["degagement"]}
+---
+[b]Punt[/b] — Page(s): 33, 134 — FAQ
+
+Team rerolls may be used to reroll direction or distance.
+
+=== traduction ===
+Les relances d'équipe peuvent être utilisées pour relancer la direction ou la distance.

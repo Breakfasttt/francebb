@@ -1,0 +1,13 @@
+---
+type: POSITIONAL
+title: Night Goblin Lineman
+sortKey: 1
+parent: gobelins-de-la-nuit
+sourceKind: COMMUNITY
+sourceRef: Spike! Journal 23 (novembre 2026), d'après Blood Bowl Base (bloodbowlbase.ru/bb2025/teams/Night_Goblin)
+fields: {"qty": "0-16", "ma": "6", "st": "2", "ag": "3+", "pa": "4+", "av": "8+", "cost": 45000, "skills": ["Esquive", "Minus", "Poids Plume", "Poursuite", "Provocation"], "primary": "A, S", "secondary": "F, G, P", "keywords": ["Gobelin", "Trois-quarts"]}
+---
+
+
+=== notes ===
+Données de la communauté (site Blood Bowl Base), reprises du Spike! Journal 23 : à vérifier avec le magazine. Le Spike! n'étant pas publié en français, le joueur garde son nom anglais.

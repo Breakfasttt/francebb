@@ -1,0 +1,15 @@
+---
+type: FAQ
+title: FAQ – Sauvagerie Animale : continuer l'activation
+sortKey: 33
+sourceKind: GW_FAQ
+sourceRef: Blood Bowl Designer's Commentary, novembre 2026 — https://assets.warhammer-community.com/eng_09-12_blood_bowl_faq_errata_designers_commentary_nov26-98nwzpmdtj-rdvqbkuvbg.pdf
+fields: {"faqKind": "Question-réponse", "faqStatus": "Déjà dans la FAQ de mai 2026", "bookPages": "", "faqDate": "novembre 2026 (publiée le 9 décembre 2026)", "clarifies": ["sauvagerie-animale"]}
+---
+[b]Q:[/b] If a player with Animal Savagery lashes out due to rolling a 1-3, can that player then continue its activation afterwards?
+[b]A:[/b] Yes. So long as it does not become Distracted (which ends the activation) or cause a Turnover, the player may complete their activation.
+
+=== traduction ===
+Q : Si un joueur avec Sauvagerie Animale se défoule après un résultat de 1-3, peut-il ensuite continuer son activation ?
+
+R : Oui. Tant qu'il ne devient pas Déconcentré (ce qui met fin à l'activation) et ne cause pas de Turnover, le joueur peut finir son activation.

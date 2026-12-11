@@ -1,0 +1,14 @@
+---
+type: NAF
+title: NAF – Coup d'envoi : En-cas suspect
+sortKey: 12
+sourceKind: NAF
+sourceRef: https://www.thenaf.net/naf-recommendations-and-clarifications-for-bb2025/ — 3. General items
+fields: {"nafKind": "FAQ", "nafSection": "Règles générales", "bookPages": "48", "nafDate": "9 décembre 2026", "clarifies": ["en-cas-suspect"]}
+---
+[b]Kick-off: Dodgy Snack[/b] — Page(s): 48 — FAQ
+
+Players with Secret Weapons that are removed from the pitch are considered to not have taken part in the Drive.
+
+=== traduction ===
+Les joueurs avec une Arme Secrète qui sont retirés du terrain sont considérés comme n'ayant pas pris part à la phase.

@@ -1,0 +1,14 @@
+---
+type: NAF
+title: NAF – Déferlement
+sortKey: 120
+sourceKind: NAF
+sourceRef: https://www.thenaf.net/naf-recommendations-and-clarifications-for-bb2025/ — 6. BB2025 Sevens
+fields: {"nafKind": "Errata", "nafSection": "Sevens", "bookPages": "137", "nafDate": "26 septembre 2026", "clarifies": ["deferlement", "sevens-jouer-un-match"]}
+---
+[b]Swarming[/b] — Page(s): 137 — Errata
+
+Swarming may take a team above seven players on the pitch.
+
+=== traduction ===
+Déferlement peut faire passer une équipe au-dessus de sept joueurs sur le terrain.

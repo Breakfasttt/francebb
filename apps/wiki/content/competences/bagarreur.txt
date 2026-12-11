@@ -7,4 +7,19 @@ fields: {"category": "Force", "usage": "Active"}
 ---
 [faq]Une fois par activation,[/faq] quand ce joueur annonce une [wiki=actions-de-blocage]Action de Blocage[/wiki], il peut relancer un résultat Les Deux Plaqués.
 
-[faq]Cette Compétence ne peut pas être utilisée durant une [wiki=actions-de-blitz]Action de Blitz[/wiki].[/faq]
+[faq=novembre 2026]Cette Compétence ne peut pas être utilisée durant une [wiki=actions-de-blitz]Action de Blitz[/wiki] : elle prend effet à l'annonce d'une Action de Blocage, alors que lors d'un Blitz on annonce une Action de Blitz et on effectue une Action de Blocage dans son cadre.[/faq]
+
+=== historique ===
+[b]FAQ de novembre 2026 (Designer's Commentary publié le 9 décembre 2026, en anglais seulement)[/b]
+Réponse de la FAQ modifiée : [wiki=faq-2026-11-bagarreur-pendant-un-blitz]fiche de la FAQ, texte anglais d'origine[/wiki].
+
+[table]
+[tr][th]Avant (livre, à jour de la FAQ de mai 2026)[/th][th]Après (traduction non officielle)[/th][/tr]
+[tr][td]Cette Compétence ne peut pas être utilisée durant une [wiki=actions-de-blitz]Action de Blitz[/wiki].[/td][td]Cette Compétence ne peut pas être utilisée durant une [wiki=actions-de-blitz]Action de Blitz[/wiki] : elle prend effet à l'annonce d'une Action de Blocage, alors que lors d'un Blitz on annonce une Action de Blitz et on effectue une Action de Blocage dans son cadre.[/td][/tr]
+[/table]
+
+[b]FAQ de mai 2026 (intégrée au livre de règles)[/b]
+Passages ajoutés ou corrigés par cette FAQ, signalés dans le texte (le livre ne donne pas le texte d'avant) :
+[list]
+[*]Commentaire de conception : « Une fois par activation, »
+[/list]

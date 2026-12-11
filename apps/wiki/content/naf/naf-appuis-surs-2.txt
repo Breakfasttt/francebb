@@ -1,0 +1,16 @@
+---
+type: NAF
+title: NAF – Appuis Sûrs (2)
+sortKey: 97
+sourceKind: NAF
+sourceRef: https://www.thenaf.net/naf-recommendations-and-clarifications-for-bb2025/ — 4. Skills
+fields: {"nafKind": "Errata", "nafSection": "Compétences", "bookPages": "137, FAQ", "nafDate": "9 décembre 2026", "clarifies": ["appuis-surs"]}
+---
+[b]Steady Footing[/b] — Page(s): 137, FAQ — Errata
+
+[b]May only be used during the player’s activation.[/b]
+
+=== traduction ===
+Ne peut être utilisée que pendant l'activation du joueur.
+
+[i]En gras sur la page de la NAF : changement depuis la version d'août 2026.[/i]

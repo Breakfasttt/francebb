@@ -2,7 +2,7 @@
 
 *Source : Livre de règles 2025 (à jour de la FAQ de mai 2026), page 178*
 
-- **Palier** : 1
+- **Catégorie** : 2
 - **Coût d'une relance** : 60 000 po
 - **Apothicaire** : oui
 - **Ligues** : Classique du Vieux Monde
@@ -14,6 +14,10 @@ Nombreux sont les nobles de l'Empire à éprouver un profond amour pour le Blood
 **RÈGLES SPÉCIALES :** Néant
 
 0-8 relances d'équipe : 60 000 pièces d'or chacune. Apothicaire : OUI
+
+**Notes du wiki (pas le texte officiel)** :
+
+Catégorie d'équipe (Jeu Égal) : 2, d'après la liste officielle de Games Workshop (Team Tiers, mai 2026).
 
 ## Joueurs
 

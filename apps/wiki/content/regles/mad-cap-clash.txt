@@ -1,0 +1,126 @@
+---
+type: RULE
+title: Mad Cap Clash (ligue des Gobelins de la Nuit)
+sortKey: 240
+sourceKind: COMMUNITY
+sourceRef: Spike! Journal 23 (novembre 2026), texte repris par Blood Bowl Base (bloodbowlbase.ru/bb2025/spike_journal/issue_23)
+---
+The Mad Cap Clash is played beneath the Pillars of Karak Eight Peaks, in the shadow of the Great Cauldron. It follows the standard Blood Bowl league rules with the changes below.
+
+[b]Open to All[/b]
+
+Coaches participating may use any team they wish and will have the usual budget of 1,000,000 gold pieces to spend to recruit their team for the season ahead.
+
+[b]Many Glorious Prizes![/b]
+
+[b]Glittering Prizes:[/b] As usual, the teams that finish 1st, 2nd and 3rd receive gold pieces as described in the Blood Bowl Rulebook.
+
+[b]The Trophy:[/b] In addition to their cash prize, the winner will receive the Mad Cap Cap. At the beginning of each Drive, the team that holds the Trophy may choose a player on their team. That player gains the Frenzy Skill and the Pogo Trait until the end of that Drive.
+
+[b]Special Rules[/b]
+
+The Mad Cap Clash follows the standard Blood Bowl league rules apart from the Great Cauldron, whose Concoction affects the players in each match.
+
+[b]The Concoction[/b]
+
+During the Pre-game Sequence, after determining the kicking team, the receiving team's Coach rolls a D3, followed by the kicking team's Coach. The receiving team's result is the first number and the kicking team's result is the second.
+
+Each Concoction applies a special rule to the game. Unless otherwise specified, the rule is in effect for the whole game.
+
+[b]1, 1 - Brown 'n' Lumpy Brew[/b]
+
+At the start of each Drive, the kicking team's Coach rolls a D3. Each Coach randomly selects that many players on their team. The chosen players gain the Pogo Trait until the end of the game. If a chosen player already has the Pogo Trait, or cannot gain the Pogo Trait (e.g., due to having Leap), then nothing happens to that player.
+
+[b]2, 1 - Ground Scrounger Grog[/b]
+
+At the start of each Coach's Turn, they may choose a player on the pitch. That player becomes Distracted.
+
+[b]3, 1 - Purple Wot-knot[/b]
+
+At the start of each Drive, each Coach randomly selects a player from their team to be Infused until the end of the Drive. Whenever an Infused player is activated, roll a D6. On a 5+, the player may immediately be removed from the pitch and placed in any other unoccupied square adjacent to the square they were in. If the roll is a natural 1, the player is immediately Knocked Down. A Turnover is only caused if the Infused player was carrying the ball.
+
+[b]1, 2 - Blood Sprouter[/b]
+
+Until the end of the game, all Lineman players gain the Thrall keyword. At the start of each Drive, the kicking team's Coach rolls a D3 and adds 1 to the result. Starting with the kicking team, each Coach chooses up to that many players on the opposing team. The chosen players gain the Bloodlust (2+) Trait, or Bloodlust (3+) if they also have the Frenzy Skill, and lose any of the following Traits: Bone Head, Really Stupid, Animal Savagery, Take Root, and Unchannelled Fury. Players lose the Bloodlust Trait and regain any lost Traits at the end of the Drive.
+
+[b]2, 2 - Mad Cap Special[/b]
+
+At the start of each Drive, each Coach chooses a player on their team, then each Coach chooses a player on the opposing team. The chosen players gain the Ball & Chain Trait and decrease their Movement by 2, to a minimum of 3. If the player's MA is already lower than 3, it increases to 3 instead. Chosen players lose any Skills or Traits a player with Ball & Chain cannot normally have (e.g., Frenzy). Both effects last until the end of the Drive.
+
+[b]3, 2 - Big'Un Brew[/b]
+
+At the start of each Drive, each Coach chooses a player on their team. That player gains the Mighty Blow special rule. At the end of the Drive, the chosen player is immediately placed in the Knocked-out box of their Dugout.
+
+[b]1, 3 - Super Sproing Special[/b]
+
+All players gain the Sprint Skill until the end of the game. Players apply a -1 modifier to the test whenever they attempt to Rush for the first time each Turn.
+
+[b]2, 3 - The Blood Spewer[/b]
+
+At the start of each Drive, both Coaches choose a Lineman player to gain the Projectile Vomit Trait. Whenever a player uses the Projectile Vomit Special Action, their chosen target gains the Projectile Vomit Trait after resolving the Action. Any player that gains the Projectile Vomit Trait through this special rule loses it at the end of the Drive.
+
+[b]3, 3 - The Tunnel Rat Tonic[/b]
+
+Once per Turn, a player on the Active team may make a Burrow Special Action. Make an Agility Test for that player. If passed, remove the player from the pitch and place them in an unoccupied square within 3 squares. If failed, make an Injury Roll for the player, as their tunnel collapses on them.
+
+=== traduction ===
+Le Mad Cap Clash se joue sous les Pillars of Karak Eight Peaks (Piliers de Karak Huit Pics), à l'ombre du Great Cauldron (Grand Chaudron). Il suit les règles standard des ligues de Blood Bowl, avec les changements ci-dessous.
+
+[b]Ouvert à Tous[/b]
+
+Les coachs participants peuvent utiliser l'équipe de leur choix et disposent du budget habituel de 1 000 000 pièces d'or pour recruter leur équipe pour la saison à venir.
+
+[b]De Nombreux Prix Glorieux ![/b]
+
+[b]Prix Étincelants :[/b] Comme d'habitude, les équipes qui terminent 1re, 2e et 3e reçoivent des pièces d'or comme décrit dans le livre de règles de Blood Bowl.
+
+[b]Le Trophée :[/b] En plus de son prix en argent, le vainqueur reçoit le Mad Cap Cap (Bonnet du Mad Cap). Au début de chaque Phase, l'équipe qui détient le Trophée peut choisir un joueur de son équipe. Ce joueur gagne la Compétence Frénésie et le Trait Monté sur Ressort jusqu'à la fin de cette Phase.
+
+[b]Règles Spéciales[/b]
+
+Le Mad Cap Clash suit les règles standard des ligues de Blood Bowl, à l'exception du Great Cauldron, dont la Mixture affecte les joueurs à chaque match.
+
+[b]La Mixture[/b]
+
+Pendant la Séquence d'Avant-match, après avoir déterminé l'équipe qui engage, le Coach de l'équipe qui réceptionne jette un D3, suivi du Coach de l'équipe qui engage. Le résultat de l'équipe qui réceptionne est le premier nombre et celui de l'équipe qui engage est le second.
+
+Chaque Mixture applique une règle spéciale au match. Sauf indication contraire, la règle s'applique pendant tout le match.
+
+[b]1, 1 - Breuvage Brun et Grumeleux[/b]
+
+Au début de chaque Phase, le Coach de l'équipe qui engage jette un D3. Chaque Coach désigne au hasard autant de joueurs de son équipe. Les joueurs choisis gagnent le Trait Monté sur Ressort jusqu'à la fin du match. Si un joueur choisi a déjà le Trait Monté sur Ressort, ou ne peut pas gagner le Trait Monté sur Ressort (par ex. parce qu'il a Saut), alors il ne se passe rien pour ce joueur.
+
+[b]2, 1 - Gnôle du Fouille-sol[/b]
+
+Au début du Tour de chaque Coach, celui-ci peut choisir un joueur sur le terrain. Ce joueur devient Déconcentré.
+
+[b]3, 1 - Nœud-Machin Violet[/b]
+
+Au début de chaque Phase, chaque Coach désigne au hasard un joueur de son équipe, qui est Imprégné jusqu'à la fin de la Phase. Chaque fois qu'un joueur Imprégné est activé, jetez un D6. Sur 5+, le joueur peut immédiatement être retiré du terrain et placé dans n'importe quelle autre case inoccupée adjacente à la case où il se trouvait. Si le jet est un 1 naturel, le joueur est immédiatement Plaqué. Un Turnover ne se produit que si le joueur Imprégné portait le ballon.
+
+[b]1, 2 - Germe de Sang[/b]
+
+Jusqu'à la fin du match, tous les joueurs Trois-quarts gagnent le mot-clé Sbire. Au début de chaque Phase, le Coach de l'équipe qui engage jette un D3 et ajoute 1 au résultat. En commençant par l'équipe qui engage, chaque Coach choisit jusqu'à autant de joueurs de l'équipe adverse. Les joueurs choisis gagnent le Trait Soif de Sang (2+), ou Soif de Sang (3+) s'ils ont aussi la Compétence Frénésie, et perdent ceux des Traits suivants qu'ils possèdent : Cerveau Lent, Gros Débile, Sauvagerie Animale, Prendre Racine et Fureur Débridée. Les joueurs perdent le Trait Soif de Sang et récupèrent les Traits perdus à la fin de la Phase.
+
+[b]2, 2 - Spéciale Mad Cap[/b]
+
+Au début de chaque Phase, chaque Coach choisit un joueur de son équipe, puis chaque Coach choisit un joueur de l'équipe adverse. Les joueurs choisis gagnent le Trait Chaîne et Boulet et réduisent leur Mouvement de 2, jusqu'à un minimum de 3. Si le M du joueur est déjà inférieur à 3, il passe à 3 à la place. Les joueurs choisis perdent toutes les Compétences ou tous les Traits qu'un joueur ayant Chaîne et Boulet ne peut normalement pas avoir (par ex. Frénésie). Les deux effets durent jusqu'à la fin de la Phase.
+
+[b]3, 2 - Breuvage du Gros[/b]
+
+Au début de chaque Phase, chaque Coach choisit un joueur de son équipe. Ce joueur gagne la règle spéciale Châtaigne. À la fin de la Phase, le joueur choisi est immédiatement placé dans le Box des Joueurs K.-O. de sa Fosse.
+
+[b]1, 3 - Spéciale Super Boing[/b]
+
+Tous les joueurs gagnent la Compétence Sprint jusqu'à la fin du match. Les joueurs appliquent un modificateur de -1 au test la première fois qu'ils tentent de Foncer à chaque Tour.
+
+[b]2, 3 - Le Cracheur de Sang[/b]
+
+Au début de chaque Phase, les deux Coachs choisissent un joueur Trois-quarts qui gagne le Trait Gerbe de Vomi. Chaque fois qu'un joueur utilise l'Action Spéciale de Gerbe de Vomi, la cible qu'il a choisie gagne le Trait Gerbe de Vomi après la résolution de l'Action. Tout joueur qui gagne le Trait Gerbe de Vomi grâce à cette règle spéciale le perd à la fin de la Phase.
+
+[b]3, 3 - Le Tonique du Rat des Tunnels[/b]
+
+Une fois par Tour, un joueur de l'équipe active peut effectuer une Action Spéciale Creuser. Faites un Test d'Agilité pour ce joueur. S'il est réussi, retirez le joueur du terrain et placez-le dans une case inoccupée située à 3 cases ou moins. S'il est raté, faites un Jet de Blessure pour le joueur, car son tunnel s'effondre sur lui.
+
+=== notes ===
+Contenu du [wiki=spike-journal-23]Spike! Journal 23[/wiki] ([wiki=gobelins-de-la-nuit]Gobelins de la Nuit[/wiki]), en anglais seulement ; texte repris du site communautaire Blood Bowl Base, à vérifier avec le magazine.

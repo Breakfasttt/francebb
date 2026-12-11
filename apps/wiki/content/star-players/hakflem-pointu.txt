@@ -3,7 +3,10 @@ type: STAR_PLAYER
 title: Hakflem Skuttlespike
 sourceKind: GW_BOOK
 sourceRef: page 201
-fields: {"ma": "8", "st": "3", "ag": "2+", "pa": "3+", "av": "8+", "cost": 200000, "skills": ["Bras Supplémentaire", "Deux Têtes", "Esquive", "Queue Préhensile", "Solitaire (4+)"], "playsFor": ["Défi des Bas-fonds"], "specialRule": "Traître", "keywords": ["Skaven", "Coureur"]}
+fields: {"ma": "8", "st": "3", "ag": "2+", "pa": "3+", "av": "8+", "cost": 200000, "skills": ["Bras Supplémentaire", "Deux Têtes", "Esquive", "Queue Préhensile", "Solitaire (4+)"], "playsFor": ["Défi des Bas-fonds"], "specialRule": "Traître", "keywords": ["Skaven", "Coureur"], "megaStar": true}
 ---
 [b]RÈGLE SPÉCIALE[/b]
 [b]Traître :[/b] Une fois par match, si Hakflem est adjacent à un coéquipier qui est en possession du ballon quand il est activé, Hakflem a le droit d'entrer en possession du ballon. S'il le fait, le coéquipier est immédiatement Plaqué. Cela n'entraîne pas de Turnover même si le coéquipier est Éliminé.
+
+=== notes ===
+[wiki=les-star-players]Méga-star[/wiki] en Jeu Égal (4 Points de Compétence au lieu de 2, une seule par équipe ; voir [wiki=jeu-egal]Jeu Égal[/wiki]), d'après la liste de Games Workshop ([url=https://assets.warhammer-community.com/eng_20-05_blood_bowl_teamtiers-rhnqpyom8r-4rpfatdubw.pdf]Team Tiers et Méga-stars[/url], mai 2026).

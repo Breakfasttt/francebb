@@ -1,0 +1,13 @@
+---
+type: POSITIONAL
+title: Cave Squig
+sortKey: 5
+parent: gobelins-de-la-nuit
+sourceKind: COMMUNITY
+sourceRef: Spike! Journal 23 (novembre 2026), d'après Blood Bowl Base (bloodbowlbase.ru/bb2025/teams/Night_Goblin)
+fields: {"qty": "0-2", "ma": "6", "st": "4", "ag": "3+", "pa": "-", "av": "9+", "cost": 85000, "skills": ["Frénésie", "Grande Gueule", "Monté sur Ressort", "Rage de Squig", "Rétablissement", "Sans Ballon"], "secondary": "A, F, G, S", "keywords": ["Spécial", "Squig"]}
+---
+
+
+=== notes ===
+Données de la communauté (site Blood Bowl Base), reprises du Spike! Journal 23 : à vérifier avec le magazine. Le Spike! n'étant pas publié en français, le joueur garde son nom anglais.

@@ -1,0 +1,15 @@
+---
+type: FAQ
+title: FAQ – Renvoyer puis engager un joueur
+sortKey: 30
+sourceKind: GW_FAQ
+sourceRef: Blood Bowl Designer's Commentary, novembre 2026 — https://assets.warhammer-community.com/eng_09-12_blood_bowl_faq_errata_designers_commentary_nov26-98nwzpmdtj-rdvqbkuvbg.pdf
+fields: {"faqKind": "Question-réponse", "faqStatus": "Déjà dans la FAQ de mai 2026", "bookPages": "99", "faqDate": "novembre 2026 (publiée le 9 décembre 2026)", "clarifies": ["jeu-en-ligue"]}
+---
+[b]Q:[/b] Following the steps for Hiring and Firing players, if I fire a positional player (such as a Wardancer) do I have to wait until after my next game to hire a new one? (pg. 99).
+[b]A:[/b] Yes. You hire new players before firing old ones, preventing you from hiring an additional player if it would temporarily take you above the maximum QTY of that type of player.
+
+=== traduction ===
+Q : En suivant les étapes d'Engagement et de Renvoi des joueurs, si je renvoie un joueur d'un poste (comme un Danseur de Guerre), dois-je attendre après mon prochain match pour en engager un nouveau ? (p. 99)
+
+R : Oui. On engage les nouveaux joueurs avant de renvoyer les anciens, ce qui empêche d'engager un joueur de plus s'il dépassait temporairement la quantité maximale de ce type de joueur.

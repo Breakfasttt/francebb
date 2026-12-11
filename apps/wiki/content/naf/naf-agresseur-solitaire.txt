@@ -1,0 +1,14 @@
+---
+type: NAF
+title: NAF – Agresseur Solitaire
+sortKey: 80
+sourceKind: NAF
+sourceRef: https://www.thenaf.net/naf-recommendations-and-clarifications-for-bb2025/ — 4. Skills
+fields: {"nafKind": "FAQ", "nafSection": "Compétences", "bookPages": "130, FAQ", "nafDate": "9 décembre 2026", "clarifies": ["agresseur-solitaire"]}
+---
+[b]Lone Fouler[/b] — Page(s): 130, FAQ — FAQ
+
+The player is not Sent-off for a double that is then rerolled.
+
+=== traduction ===
+Le joueur n'est pas Expulsé pour un double qui est ensuite relancé.

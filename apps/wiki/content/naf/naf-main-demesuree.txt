@@ -1,0 +1,14 @@
+---
+type: NAF
+title: NAF – Main Démesurée
+sortKey: 44
+sourceKind: NAF
+sourceRef: https://www.thenaf.net/naf-recommendations-and-clarifications-for-bb2025/ — 4. Skills
+fields: {"nafKind": "FAQ", "nafSection": "Compétences", "bookPages": "124", "nafDate": "9 décembre 2026", "clarifies": ["main-demesuree"]}
+---
+[b]Big Hand[/b] — Page(s): 124 — FAQ
+
+Big Hand works with the Secure the Ball action.
+
+=== traduction ===
+Main Démesurée fonctionne avec l'Action de Sécurisation du Ballon.

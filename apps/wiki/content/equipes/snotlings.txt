@@ -3,7 +3,7 @@ type: TEAM
 title: Snotlings
 sourceKind: GW_BOOK
 sourceRef: page 188
-fields: {"tier": "1", "rerollCost": 70000, "apothecary": true, "specialRules": ["Chantage et Corruption", "Trois-quarts à Vil Prix", "Déferlement"], "leagues": ["Défi des Bas-fonds"]}
+fields: {"tier": "4", "rerollCost": 70000, "apothecary": true, "specialRules": ["Chantage et Corruption", "Trois-quarts à Vil Prix", "Déferlement"], "leagues": ["Défi des Bas-fonds"]}
 ---
 [b]ÉQUIPES CÉLÈBRES : LES "REDOUTABLES" CRUD-CREEK NOSEPICKERS, LES "FUNESTES" DOOMSPIRE DEATH-DEALERS, LES "FABULEUX" PHEIFHOLM FUNGUS FARMERS[/b]
 L'enthousiasme des Snotlings pour le Blood Bowl n'est égalé que par leur totale inutilité en jeu ! Mais vous aurez beau le leur répéter, cela ne servira rien, car les Snotlings entretiennent savamment le mythe de leur propre supériorité sur les autres races. Tout le monde s'accorde également à dire que les équipes de Snotlings sont les plus détestées des officiels du Blood Bowl. Ils mentent, ils trichent, ils volent, ils apportent des armes et machines de mort en pleine partie, et on ne sait jamais très bien combien de ces microbes grouillants se trouvent sur le terrain, ce qui pousse de nombreux arbitres à baisser les bras ! Cela fait largement les affaires des Snotlings, qui en profitent pour faire entrer leurs Lance-champis, R'bondisseurs, Échassiers ainsi que leurs célèbres Chariots à Pompe sur le terrain !
@@ -12,3 +12,6 @@ L'enthousiasme des Snotlings pour le Blood Bowl n'est égalé que par leur total
 [b]RÈGLES SPÉCIALES :[/b] [wiki=chantage-et-corruption]Chantage et Corruption[/wiki], [wiki=trois-quarts-a-vil-prix]Trois-quarts à Vil Prix[/wiki], [wiki=deferlement]Déferlement[/wiki]
 
 0-8 relances d'équipe : 70 000 pièces d'or chacune. Apothicaire : OUI
+
+=== notes ===
+Catégorie d'équipe ([wiki=jeu-egal]Jeu Égal[/wiki]) : 4, d'après la liste officielle de Games Workshop ([url=https://assets.warhammer-community.com/eng_20-05_blood_bowl_teamtiers-rhnqpyom8r-4rpfatdubw.pdf]Team Tiers[/url], mai 2026).

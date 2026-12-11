@@ -1,0 +1,15 @@
+---
+type: FAQ
+title: FAQ – Grim Croc d'Acier : Frénésie et Blocage Multiple
+sortKey: 64
+sourceKind: GW_FAQ
+sourceRef: Blood Bowl Designer's Commentary, novembre 2026 — https://assets.warhammer-community.com/eng_09-12_blood_bowl_faq_errata_designers_commentary_nov26-98nwzpmdtj-rdvqbkuvbg.pdf
+fields: {"faqKind": "Question-réponse", "faqStatus": "Déjà dans la FAQ de mai 2026", "bookPages": "", "faqDate": "novembre 2026 (publiée le 9 décembre 2026)", "clarifies": ["grim-croc-d-acier", "frenesie", "blocage-multiple"]}
+---
+[b]Q:[/b] [wiki=grim-croc-d-acier]Grim Ironjaw[/wiki] has both Frenzy and Multiple Block, which a player normally cannot have. How does this work together?
+[b]A:[/b] If Grim Ironjaw uses Multiple Block, then Frenzy is ignored while resolving the Blocks. As for why he can have them – well he’s a Star Player!
+
+=== traduction ===
+Q : Grim Croc d'Acier a Frénésie et Blocage Multiple, qu'un joueur ne peut normalement pas avoir ensemble. Comment cela fonctionne-t-il ?
+
+R : Si Grim utilise Blocage Multiple, Frénésie est ignorée pendant la résolution des Blocages. Et pourquoi peut-il avoir les deux ? Eh bien, c'est un Star Player !

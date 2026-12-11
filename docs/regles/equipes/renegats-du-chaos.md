@@ -2,7 +2,7 @@
 
 *Source : Livre de règles 2025 (à jour de la FAQ de mai 2026), page 184*
 
-- **Palier** : 1
+- **Catégorie** : 3
 - **Coût d'une relance** : 70 000 po
 - **Apothicaire** : oui
 - **Règles spéciales** : Favoris de (au choix : Khorne, Nurgle, Slaanesh, Tzeentch ou Chaos Universel)
@@ -17,6 +17,10 @@ Parias, désaxés, tricheurs invétérés, divas, boulets... autant de mots empl
 Une équipe de Renégats du Chaos peut inclure jusqu'à trois Gros Bras, choisis parmi les suivants :
 
 0-8 relances d'équipe : 70 000 pièces d'or chacune. Apothicaire : OUI
+
+**Notes du wiki (pas le texte officiel)** :
+
+Catégorie d'équipe (Jeu Égal) : 3, d'après la liste officielle de Games Workshop (Team Tiers, mai 2026).
 
 ## Joueurs
 

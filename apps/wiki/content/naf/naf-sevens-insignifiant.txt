@@ -1,0 +1,14 @@
+---
+type: NAF
+title: NAF – Insignifiant
+sortKey: 113
+sourceKind: NAF
+sourceRef: https://www.thenaf.net/naf-recommendations-and-clarifications-for-bb2025/ — 6. BB2025 Sevens
+fields: {"nafKind": "Décision NAF", "nafSection": "Sevens", "bookPages": "129", "nafDate": "26 septembre 2026", "clarifies": ["insignifiant", "sevens-recruter-une-equipe"]}
+---
+[b]Insignificant[/b] — Page(s): 129 — NAF Ruling
+
+The Insignificant Trait is ignored when drafting a Sevens Team Draft List.
+
+=== traduction ===
+Le Trait Insignifiant est ignoré pour établir la liste de draft d'une équipe de Sevens.

@@ -54,3 +54,10 @@ Les Traits sont indiqués par ce symbole :
 - Timmm-ber !
 - Toujours Affamé*
 - Tronçonneuse*
+
+**Historique des règles (errata et FAQ)** :
+
+#### FAQ de mai 2026 (intégrée au livre de règles)
+Passages ajoutés ou corrigés par cette FAQ, signalés dans le texte (le livre ne donne pas le texte d'avant) :
+
+- Errata (règle corrigée) : « Si un Trait Actif permet à un joueur d'annoncer une Action Spéciale, alors il peut annoncer l'Action Spéciale même s'il est À Terre, tant que l'Action Spéciale lui permet de d'abord faire une Action de Mouvement gratuite pour utiliser l'Action Spéciale. »

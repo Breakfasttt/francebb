@@ -2,7 +2,7 @@
 
 *Source : Livre de règles 2025 (à jour de la FAQ de mai 2026), page 173*
 
-- **Palier** : 1
+- **Catégorie** : 2
 - **Coût d'une relance** : 50 000 po
 - **Apothicaire** : oui
 - **Règles spéciales** : Capitaine
@@ -15,6 +15,10 @@ Les équipes d'Humains sont souvent considérées comme les plus polyvalentes du
 **RÈGLES SPÉCIALES :** Capitaine
 
 0-8 relances d'équipe : 50 000 pièces d'or chacune. Apothicaire : OUI
+
+**Notes du wiki (pas le texte officiel)** :
+
+Catégorie d'équipe (Jeu Égal) : 2, d'après la liste officielle de Games Workshop (Team Tiers, mai 2026).
 
 ## Joueurs
 

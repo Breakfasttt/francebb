@@ -1,0 +1,21 @@
+---
+type: LORE
+title: Spike! Journal 21 – Hauts Elfes
+sortKey: 952
+sourceKind: COMMUNITY
+sourceRef: Sommaire d'après Blood Bowl Base (bloodbowlbase.ru/bb2025/spike_journal/issue_21) et les fiches des boutiques
+---
+
+=== notes ===
+[b]Spike! Journal 21[/b] – [wiki=hauts-elfes]Hauts Elfes[/wiki] (mars 2026). Magazine de Games Workshop, en anglais, vendu en boutique.
+
+[b]Contenu de jeu :[/b]
+[list]
+[*]Ligue à thème : Spectacle of the Flame Eternal, avec ses règles spéciales et ses prix
+[*]Les dieux elfes : Kurnous, Khaine, Loec, Vaul, Hoeth, Ereth Khial, Lileath, Isha
+[*]Terrain : Elven Opulence et ballons des Hauts Elfes
+[*]Règles spéciales et Achievements
+[*]Équipes célèbres : Caledor Dragons, Kar Karond Cleavers
+[/list]
+
+[b]Dans le wiki :[/b] [wiki=spectacle-de-la-flamme-eternelle]Spectacle of the Flame Eternal[/wiki] (avec les dieux elfes), [wiki=terrain-elven-opulence-et-ballons]terrain et ballons[/wiki], [wiki=regles-speciales-et-achievements-spike-21]règles spéciales et achievements[/wiki]. Texte anglais repris du site communautaire Blood Bowl Base, avec une traduction non officielle ; à vérifier avec le magazine.

@@ -1,0 +1,31 @@
+---
+type: INDUCEMENT
+title: Damoiselle Bretonnienne
+sortKey: 250
+sourceKind: COMMUNITY
+sourceRef: Spike! Journal 19 (2025), texte repris par Blood Bowl Base (bloodbowlbase.ru/bb2025/spike_journal/issue_19)
+fields: {"cost": 150000, "max": "0-1", "access": "Jolly Jouster Cup (ligue à thème, Spike! 19)"}
+---
+[b]0-1 Bretonnian Damsel[/b]
+
+[b](150,000 gold pieces) Available to any team[/b]
+
+Once per game, a Bretonnian Damsel can cast either Zap! (see page 149 of the Blood Bowl rulebook) or High Winds:
+
+[b]High Winds[/b]
+
+At the end of any Turn, before the next Turn begins, you may select any square on the pitch. Roll a D6 for any player that is in or adjacent to the selected square. For adjacent players, on a roll of a 2+, the player is Pushed Back away from the chosen square into a square of your choice. For a player in the selected square, on a roll of a 4+, they are immediately Knocked Down. On any other result, nothing happens.
+
+=== traduction ===
+[b]0-1 Damoiselle Bretonnienne[/b]
+
+[b](150 000 pièces d'or) Disponible pour toute équipe[/b]
+
+Une fois par match, une Damoiselle Bretonnienne peut lancer soit Zap ! (voir page 149 du livre de règles de Blood Bowl), soit Vents Violents :
+
+[b]Vents Violents[/b]
+
+À la fin de n'importe quel Tour, avant que le Tour suivant ne commence, vous pouvez choisir n'importe quelle case du terrain. Jetez un D6 pour chaque joueur qui se trouve dans la case choisie ou qui lui est adjacent. Pour les joueurs adjacents, sur un résultat de 2+, le joueur est Repoussé en s'éloignant de la case choisie, dans une case de votre choix. Pour un joueur dans la case choisie, sur un résultat de 4+, il est immédiatement Plaqué. Sur tout autre résultat, il ne se passe rien.
+
+=== notes ===
+Contenu du [wiki=spike-journal-19]Spike! Journal 19[/wiki] ([wiki=bretonniens]Bretonniens[/wiki]), en anglais seulement ; texte repris du site communautaire Blood Bowl Base, à vérifier avec le magazine. [wiki=acheter-des-coups-de-pouce]Coup de Pouce[/wiki] de la ligue à thème [wiki=jolly-jouster-cup]Jolly Jouster Cup[/wiki], si le Commissaire de la ligue le permet.

@@ -1,0 +1,82 @@
+---
+type: RULE
+title: Règles spéciales et Achievements (Spike! 21)
+sortKey: 222
+sourceKind: COMMUNITY
+sourceRef: Spike! Journal 21 (mars 2026), texte repris par Blood Bowl Base (bloodbowlbase.ru/bb2025/spike_journal/issue_21)
+---
+To make your game even more exciting, you can use the following special rules and achievements. There are three achievements per team that you can try to accomplish - can you get all three and still lead your team into the annals of Blood Bowl history? These achievements make for a great tiebreak - if the game ends in a draw, then the team that has completed the most achievements is the winner.
+
+[b]Special Rules[/b]
+
+[b]Clingy Customer:[/b]
+
+Whenever the Karond Kar Cleavers are the kicking team for a Drive, the ball is replaced with an Octopus Ball. Whenever a player in possession of an Octopus Ball is activated, the player's Coach rolls a D6. If a 1 is rolled, until the end of the Turn, the player's Move Allowance is 3 and they gain the Ball & Chain Trait. The player must attempt to move a number of squares equal to its Move Allowance - a Turnover can end the Turn early as normal.
+
+Once a player has been affected by this rule, the ball becomes a normal ball.
+
+[b]Turbulent Seas:[/b]
+
+If a Player is Pushed into the Crowd and would be placed into the Reserve Box, they are placed in the KO'd box instead.
+
+[b]A Helping Tentacle:[/b]
+
+At the start of each team's Turn, the opposing Coach may choose up to one player from the Active team that is occupying a square adjacent to the Sideline and make an Armour Roll for that player. If the player's Armour is broken, they are Knocked Down as normal. If a double 6 is rolled for the Armour Roll, the player is instead grabbed by a tentacle, removed from the pitch and counts as having been Pushed Into the Crowd. This does not cause a Turnover, even if the chosen player was in possession of the ball.
+
+[b]Achievements[/b]
+
+[b]Caledor Dragons[/b]
+
+[b]Lion in Wait:[/b] Have at least one Dark Elf Blitzer, one Dark Elf Assassin and one Dark Elf Witch Elf Prone and Stunned, Knocked-out and/or in the Casualty Box at the same time. At least one of these must have been as a result of a Block performed by a White Lion.
+
+[b]Learn to Share!:[/b] Score a [wiki=touchdown]Touchdown[/wiki] without a Dragon Prince gaining possession of the ball during the Drive.
+
+[b]High Elven Grace:[/b] By the end of the game, make more Completions than the Karond Kar Cleavers.
+
+[b]Kar Karond Cleavers[/b]
+
+[b]For Khaine!:[/b] Have two or more opposing players become Prone and Stunned, and/or be placed in the Knocked-out or Casualty Box in the same Turn as a result of actions performed by Witch Elves and Dark Elf Assassins.
+
+[b]Sea You Soon!:[/b] Over the course of the game, have four or more Caledor Dragons players Pushed into the Crowd.
+
+[b]Dark Elven Superiority:[/b] By the end of the game, make more Completions than the Caledor Dragons.
+
+=== traduction ===
+Pour rendre votre match encore plus palpitant, vous pouvez utiliser les règles spéciales et les exploits suivants. Il y a trois exploits par équipe que vous pouvez tenter d'accomplir : arriverez-vous à les réussir tous les trois tout en menant votre équipe dans les annales de l'histoire du Blood Bowl ? Ces exploits sont un excellent moyen de départage : si le match se termine sur une égalité, l'équipe qui a accompli le plus d'exploits l'emporte.
+
+[b]Règles Spéciales[/b]
+
+[b]Client Collant :[/b]
+
+Chaque fois que les Karond Kar Cleavers sont l'équipe qui engage lors d'une Phase, le ballon est remplacé par un Ballon Pieuvre. Chaque fois qu'un joueur en possession d'un Ballon Pieuvre est activé, le Coach du joueur jette un D6. Si un 1 est obtenu, jusqu'à la fin du Tour, le Mouvement du joueur est de 3 et il gagne le Trait Chaîne et Boulet. Le joueur doit tenter de se déplacer d'un nombre de cases égal à son Mouvement ; un Turnover peut mettre fin au Tour plus tôt, normalement.
+
+Une fois qu'un joueur a été affecté par cette règle, le ballon redevient un ballon normal.
+
+[b]Mers Agitées :[/b]
+
+Si un Joueur est Repoussé dans le Public et devrait être placé dans le Box des Réserves, il est placé dans le Box des Joueurs K.-O. à la place.
+
+[b]Un Coup de Tentacule :[/b]
+
+Au début du Tour de chaque équipe, le Coach adverse peut choisir jusqu'à un joueur de l'équipe active qui occupe une case adjacente à la Ligne de Touche et faire un Jet d'Armure pour ce joueur. Si l'Armure du joueur est pénétrée, il est Plaqué normalement. Si un double 6 est obtenu au Jet d'Armure, le joueur est à la place attrapé par un tentacule, retiré du terrain et considéré comme ayant été Repoussé dans le Public. Cela ne provoque pas de Turnover, même si le joueur choisi était en possession du ballon.
+
+[b]Exploits[/b]
+
+[b]Caledor Dragons[/b]
+
+[b]Le Lion à l'Affût :[/b] Ayez au moins un Blitzeur Elfe Noir, un Assassin Elfe Noir et une Furie Elfe Noire À Terre et Sonnés, K.-O. et/ou dans le Box des Joueurs Éliminés en même temps. Au moins l'un d'entre eux doit l'avoir été à la suite d'un Blocage effectué par un Lion Blanc.
+
+[b]Apprends à Partager ! :[/b] Marquez un Touchdown sans qu'un Prince Dragon soit entré en possession du ballon pendant la Phase.
+
+[b]Grâce des Hauts Elfes :[/b] À la fin du match, ayez réalisé plus de Réussites que les Karond Kar Cleavers.
+
+[b]Kar Karond Cleavers[/b]
+
+[b]Pour Khaine ! :[/b] Faites en sorte que deux joueurs adverses ou plus deviennent À Terre et Sonnés, et/ou soient placés dans le Box des Joueurs K.-O. ou dans le Box des Joueurs Éliminés pendant le même Tour, à la suite d'actions effectuées par des Furies Elfes Noires et des Assassins Elfes Noirs.
+
+[b]À la Mer Bientôt ! :[/b] Au cours du match, faites Repousser dans le Public quatre joueurs des Caledor Dragons ou plus.
+
+[b]Supériorité des Elfes Noirs :[/b] À la fin du match, ayez réalisé plus de Réussites que les Caledor Dragons.
+
+=== notes ===
+Contenu du [wiki=spike-journal-21]Spike! Journal 21[/wiki] ([wiki=hauts-elfes]Hauts Elfes[/wiki]), en anglais seulement ; texte repris du site communautaire Blood Bowl Base, à vérifier avec le magazine.

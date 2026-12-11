@@ -1,0 +1,14 @@
+---
+type: NAF
+title: NAF – Actions spéciales (2)
+sortKey: 23
+sourceKind: NAF
+sourceRef: https://www.thenaf.net/naf-recommendations-and-clarifications-for-bb2025/ — 3. General items
+fields: {"nafKind": "FAQ", "nafSection": "Règles générales", "bookPages": "64, FAQ", "nafDate": "9 décembre 2026", "clarifies": ["traits"]}
+---
+[b]Special Actions[/b] — Page(s): 64, FAQ — FAQ
+
+Special Actions that replace Block in a Blitz Action still cost movement.
+
+=== traduction ===
+Les Actions Spéciales qui remplacent le Blocage d'une Action de Blitz coûtent quand même du mouvement.

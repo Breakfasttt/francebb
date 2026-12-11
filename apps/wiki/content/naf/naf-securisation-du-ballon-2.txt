@@ -1,0 +1,14 @@
+---
+type: NAF
+title: NAF – Sécurisation du Ballon (2)
+sortKey: 21
+sourceKind: NAF
+sourceRef: https://www.thenaf.net/naf-recommendations-and-clarifications-for-bb2025/ — 3. General items
+fields: {"nafKind": "FAQ", "nafSection": "Règles générales", "bookPages": "59, FAQ", "nafDate": "9 décembre 2026", "clarifies": ["actions-de-securisation-du-ballon"]}
+---
+[b]Secure the Ball[/b] — Page(s): 59, FAQ — FAQ
+
+Standing opponents are considered at the time of declaring the Action.
+
+=== traduction ===
+Les adversaires Debout sont pris en compte au moment où l'Action est annoncée.

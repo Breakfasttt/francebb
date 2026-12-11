@@ -2,7 +2,7 @@
 
 *Source : Livre de règles 2025 (à jour de la FAQ de mai 2026), page 177*
 
-- **Palier** : 1
+- **Catégorie** : 1
 - **Coût d'une relance** : 70 000 po
 - **Apothicaire** : oui
 - **Règles spéciales** : Favoris de Hashut
@@ -15,6 +15,10 @@
 **RÈGLES SPÉCIALES :** Favoris de Hashut
 
 0-8 relances d'équipe : 70 000 pièces d'or chacune. Apothicaire : OUI
+
+**Notes du wiki (pas le texte officiel)** :
+
+Catégorie d'équipe (Jeu Égal) : 1, d'après la liste officielle de Games Workshop (Team Tiers, mai 2026).
 
 ## Joueurs
 

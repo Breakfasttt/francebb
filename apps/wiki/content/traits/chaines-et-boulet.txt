@@ -25,3 +25,12 @@ Si ce joueur est Plaqué, Chute ou est Mis À Terre quelle qu'en soit la raison,
 Un joueur ayant ce Trait ne peut avoir aucune des Compétences suivantes : [wiki=tacle-plongeant]Tacle Plongeant[/wiki], [wiki=fourchette]Fourchette[/wiki], [wiki=frenesie]Frénésie[/wiki], [wiki=projection]Projection[/wiki], Frappe-et-court, Saut, [wiki=blocage-multiple]Blocage Multiple[/wiki], [wiki=sur-le-ballon]Sur le Ballon[/wiki], Poursuite, [wiki=appuis-surs]Appuis Sûrs[/wiki].
 
 [i]Par exemple : le Fanatique a le Trait Chaîne et Boulet et annonce une Action Spéciale de Chaîne et Boulet. Il place le Gabarit de Renvoi face à la Zone d'En-but adverse et jette un D6, obtient un 1 et se déplace sur la case indiquée. Puis il souhaite se déplacer à nouveau et pointe le Gabarit de Renvoi en direction de la Ligne de Touche du haut sur le schéma, obtient cette fois un 3 et se déplace comme indiqué. Comme ceci amène le Fanatique sur une case occupée par un joueur adverse, il effectue immédiatement une Action de Blocage contre lui, et obtient ici un [wiki=defenseur]Défenseur[/wiki] Plaqué. Pour le dernier point de Mouvement du Fanatique, il place le Gabarit de Renvoi à nouveau face à la Zone d'En-but adverse et obtient cette fois un 5. Le Fanatique se déplace alors sur la case d'un joueur adverse À Terre, il Repousse donc immédiatement le joueur et fait un Jet d'Armure pour lui. Si le Fanatique veut continuer de se déplacer, il doit tenter de Foncer.[/i]
+
+=== historique ===
+[b]FAQ de mai 2026 (intégrée au livre de règles)[/b]
+Passages ajoutés ou corrigés par cette FAQ, signalés dans le texte (le livre ne donne pas le texte d'avant) :
+[list]
+[*]Errata (règle corrigée) : « Un joueur qui effectue une Action de Chaîne & Boulet ne peut pas voir son déplacement empêché en raison de l'état Croqué. »
+[*]Commentaire de conception : « Néanmoins, la compétence [wiki=stabilite]Stabilité[/wiki] empêchera ce joueur de se déplacer dans la case cible. Dans ce cas, cela comptera tout de même comme une case de Mouvement. »
+[*]Commentaire de conception : « (sauf s'il est Blessé par le Public) »
+[/list]

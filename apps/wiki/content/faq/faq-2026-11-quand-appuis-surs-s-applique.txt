@@ -1,0 +1,22 @@
+---
+type: FAQ
+title: FAQ – Quand Appuis Sûrs s'applique
+sortKey: 61
+sourceKind: GW_FAQ
+sourceRef: Blood Bowl Designer's Commentary, novembre 2026 — https://assets.warhammer-community.com/eng_09-12_blood_bowl_faq_errata_designers_commentary_nov26-98nwzpmdtj-rdvqbkuvbg.pdf
+fields: {"faqKind": "Question-réponse", "faqStatus": "Déjà dans la FAQ de mai 2026", "bookPages": "136", "faqDate": "novembre 2026 (publiée le 9 décembre 2026)", "clarifies": ["appuis-surs"]}
+---
+[b]Q:[/b] When does the Steady Footing Skill take effect and when does it not? If I roll a 6 and the player doesn’t get Knocked Down or Fall Over, does this negate things such as Turnovers?
+(pg. 136)
+[b]A:[/b] The Steady Footing Skills triggers when a player would be Knocked Down or Fall Over. Examples of these include, but are not limited to:
+• Rolling a Player Down or Both Down result on the Block Dice
+• Being the target player of a Block Action where a Stumble or POW result is rolled.
+• Rolling a 1 while Rushing.
+• Failing an Agility Test while Dodging.
+In all cases, the player is explicitly stated to be Knocked Down or to Fall Over. The controlling Coach then rolls a D6 for Steady Footing. If a 6 is rolled, the player has not been Knocked Down or does not Fall Over; no Armour Rolls are made, no Turnovers are caused etc. and the player continues as if they had not been affected. So in a Block, they will still be Standing, for a Dodge, they will have moved into the intended square and be Standing etc.
+Steady Footing is not triggered unless a rule says they are Knocked Down or if they Fall Over. For example, a Chainsaw Attack Special Action makes an Armour Roll directly, while the Wrestle Skill states both players are Placed Prone. In either case, the rules do not say the player is Knocked Down or Falls Over, and so, they do not get to roll Steady Footing against the outcome.
+
+=== traduction ===
+Q : Quand la Compétence Appuis Sûrs prend-elle effet, et quand ne s'applique-t-elle pas ? Si j'obtiens un 6 et que le joueur n'est pas Plaqué ou ne Chute pas, cela annule-t-il par exemple les Turnovers ? (p. 136)
+
+R : Appuis Sûrs se déclenche quand un joueur devrait être Plaqué ou Chuter. Par exemple, sans s'y limiter : obtenir Attaquant Plaqué ou Les Deux Plaqués sur les Dés de Blocage ; être la cible d'une Action de Blocage où l'on obtient Trébuche ou Plaqué ; obtenir un 1 en Fonçant ; rater un Test d'Agilité en Esquivant. Dans tous ces cas, les règles disent explicitement que le joueur est Plaqué ou Chute. Le Coach jette alors un D6 pour Appuis Sûrs. Sur un 6, le joueur n'est pas Plaqué ou ne Chute pas : pas de Jet d'Armure, pas de Turnover, etc., et il continue comme s'il n'avait pas été affecté. Lors d'un Blocage, il reste Debout ; lors d'une Esquive, il arrive dans la case voulue et reste Debout, etc. Appuis Sûrs ne se déclenche que si une règle dit que le joueur est Plaqué ou s'il Chute. Par exemple, une Attaque à la Tronçonneuse fait directement un Jet d'Armure, et la Compétence Lutte dit que les deux joueurs sont Mis À Terre : dans ces cas, les règles ne disent pas que le joueur est Plaqué ou Chute, il ne peut donc pas jeter Appuis Sûrs.

@@ -152,6 +152,19 @@ function renderWikiLinks(html: string, wikiBaseUrl: string | undefined): string 
   });
 }
 
+const ANCHOR_ID = "[a-z0-9](?:[a-z0-9-]{0,58}[a-z0-9])?";
+
+/**
+ * Repères dans une même page : `[anchor=nom]` pose un repère (note de bas de page, paragraphe…), `[goto=nom]texte[/goto]`
+ * y renvoie (ou vers une section de la page qui porte cet identifiant). Le nom n'accepte que minuscules, chiffres et
+ * tirets : aucun attribut piégé ne peut passer.
+ */
+function renderAnchors(html: string): string {
+  return html
+    .replace(new RegExp(`\\[anchor=(${ANCHOR_ID})\\]`, "g"), '<span id="$1" class="bb-anchor"></span>')
+    .replace(new RegExp(`\\[goto=(${ANCHOR_ID})\\]([\\s\\S]*?)\\[/goto\\]`, "g"), '<a href="#$1" class="bb-goto">$2</a>');
+}
+
 /**
  * A simple BBCode parser that escapes HTML to prevent XSS and replaces known tags.
  */
@@ -290,6 +303,7 @@ export function parseBBCode(text: string, postStatusMap?: QuoteStatusMap, curren
 
   // 6. Links
   html = renderWikiLinks(html, options.wikiBaseUrl);
+  html = renderAnchors(html);
   html = html.replace(/\[url=(.*?)\](.*?)\[\/url\]/gi, (match, url, content) => {
     return `<a href="${safeAttributeUrl(url)}" target="_blank" rel="noopener noreferrer" style="color:var(--bb-accent-text); text-decoration:underline;">${content}</a>`;
   });
@@ -464,6 +478,8 @@ export function parseInlineBBCode(text: string): string {
   html = html.replace(/\[url\](.*?)\[\/url\]/gi, "$1");
   html = html.replace(/\[topic=([a-zA-Z0-9_-]+)\](.*?)\[\/topic\]/gi, "📌 $2");
   html = html.replace(WIKI_TAG, "$2");
+  html = html.replace(/\[anchor=[a-z0-9-]+\]/g, "");
+  html = html.replace(/\[goto=[a-z0-9-]+\]([\s\S]*?)\[\/goto\]/g, "$1");
   while (/\[quote(?:=([^|\]]+)\|?([a-zA-Z0-9_-]*)(?:\|([^\]]*))?)?\]((?:(?!\[quote)[\s\S])*?)\[\/quote\]/i.test(html)) {
     html = html.replace(/\[quote(?:=([^|\]]+)\|?([a-zA-Z0-9_-]*)(?:\|([^\]]*))?)?\]((?:(?!\[quote)[\s\S])*?)\[\/quote\]/i, (match, userId, postId, userName, content) => {
       const displayName = userName || userId;

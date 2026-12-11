@@ -448,6 +448,18 @@ Mot-clé de peuple, inscrit sur le profil des joueurs (voir Recruter une Équipe
 
 ---
 
+## Squig
+
+*Source : , Spike! Journal 23 (novembre 2026), d'après Blood Bowl Base (bloodbowlbase.ru/bb2025/teams/Night_Goblin)*
+
+- **keywordKind** : Peuple
+
+**Notes du wiki (pas le texte officiel)** :
+
+Mot-clé de peuple des Squigs de l'équipe des Gobelins de la Nuit (Spike! Journal 23). Les joueurs qui le portent sont listés plus bas, d'après leurs fiches.
+
+---
+
 ## Troll
 
 *Source : Livre de règles 2025 (à jour de la FAQ de mai 2026)*

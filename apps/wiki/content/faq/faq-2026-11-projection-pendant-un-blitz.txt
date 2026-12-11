@@ -1,0 +1,18 @@
+---
+type: FAQ
+title: FAQ – Projection pendant un Blitz
+sortKey: 46
+sourceKind: GW_FAQ
+sourceRef: Blood Bowl Designer's Commentary, novembre 2026 — https://assets.warhammer-community.com/eng_09-12_blood_bowl_faq_errata_designers_commentary_nov26-98nwzpmdtj-rdvqbkuvbg.pdf
+fields: {"faqKind": "Question-réponse", "faqStatus": "Réponse modifiée en novembre 2026", "bookPages": "128", "faqDate": "novembre 2026 (publiée le 9 décembre 2026)", "clarifies": ["projection", "glissade-controlee", "actions-de-blitz"]}
+---
+[b]Q:[/b] Can I use Grab as part of a Blitz? (pg. 128)
+[b]A:[/b] You cannot use Grab to choose which square the target player is Pushed Back into. This is because this ability of Grab applies when you declare a Block – you perform, not declare, a Block as part of a Blitz.
+Grab still prevents opposition players from using the Sidestep Skill during a Blitz, as this ability of Grab applies when you perform a Block. During a Blitz, you still perform a Block.
+
+=== traduction ===
+Q : Puis-je utiliser Projection pendant un Blitz ? (p. 128)
+
+R : On ne peut pas utiliser Projection pour choisir la case où la cible est Repoussée, car cette capacité de Projection s'applique quand on annonce un Blocage – pendant un Blitz, on effectue un Blocage, on ne l'annonce pas.
+
+Projection empêche quand même les adversaires d'utiliser Glissade Contrôlée pendant un Blitz, car cette capacité de Projection s'applique quand on effectue un Blocage. Pendant un Blitz, on effectue bien un Blocage.

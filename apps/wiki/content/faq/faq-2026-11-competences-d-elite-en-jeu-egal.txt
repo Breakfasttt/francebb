@@ -1,0 +1,15 @@
+---
+type: FAQ
+title: FAQ – Compétences d'Élite en Jeu Égal
+sortKey: 31
+sourceKind: GW_FAQ
+sourceRef: Blood Bowl Designer's Commentary, novembre 2026 — https://assets.warhammer-community.com/eng_09-12_blood_bowl_faq_errata_designers_commentary_nov26-98nwzpmdtj-rdvqbkuvbg.pdf
+fields: {"faqKind": "Question-réponse", "faqStatus": "Déjà dans la FAQ de mai 2026", "bookPages": "112", "faqDate": "novembre 2026 (publiée le 9 décembre 2026)", "clarifies": ["jeu-egal"]}
+---
+[b]Q:[/b] In Matched Play, is each individual Elite Skill allowed to be taken a maximum of four times or the total number of Elite Skills allowed to be taken four? (pg. 112)
+[b]A:[/b] The former. So when selecting additional Skills, you can select Block up to four times, Dodge four times, Mighty Blow four times, etc.
+
+=== traduction ===
+Q : En Jeu Égal, chaque Compétence d'Élite peut-elle être prise au plus quatre fois, ou le total des Compétences d'Élite est-il limité à quatre ? (p. 112)
+
+R : La première réponse. En choisissant des Compétences supplémentaires, on peut prendre Blocage jusqu'à quatre fois, Esquive quatre fois, Châtaigne quatre fois, etc.

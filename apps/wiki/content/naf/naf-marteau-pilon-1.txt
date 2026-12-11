@@ -1,0 +1,14 @@
+---
+type: NAF
+title: NAF – Marteau-pilon (1)
+sortKey: 84
+sourceKind: NAF
+sourceRef: https://www.thenaf.net/naf-recommendations-and-clarifications-for-bb2025/ — 4. Skills
+fields: {"nafKind": "FAQ", "nafSection": "Compétences", "bookPages": "69, 133, FAQ", "nafDate": "9 décembre 2026", "clarifies": ["marteau-pilon"]}
+---
+[b]Pile Driver[/b] — Page(s): 69, 133, FAQ — FAQ
+
+Pile Driver does not count towards the limit of fouls per turn.
+
+=== traduction ===
+Marteau-pilon ne compte pas dans la limite d'Agressions par tour.

@@ -3,7 +3,7 @@ type: TEAM
 title: Skavens
 sourceKind: GW_BOOK
 sourceRef: page 186
-fields: {"tier": "1", "rerollCost": 50000, "apothecary": true, "specialRules": [], "leagues": ["Défi des Bas-fonds"]}
+fields: {"tier": "2", "rerollCost": 50000, "apothecary": true, "specialRules": [], "leagues": ["Défi des Bas-fonds"]}
 ---
 [b]ÉQUIPES CÉLÈBRES : SKAVENBLIGHT SCRAMBLERS, WARPFIRE WANDERERS, SNICK-TAIL SCUTTLERS[/b]
 Depuis que le Blood Bowl s'est répandu dans les différentes cités souterraines et réseaux d'égouts du Vieux Monde, il est devenu très populaire chez ceux qui résident dans ces profondeurs putrides. C'est notamment le cas pour les Skavens, qui semblent faits pour jouer au Blood Bowl, avec un style de jeu axé sur la course et les passes. Les Skavens sont rapides, agiles et sournois, et ils n'ont pas leur pareil pour traverser les lignes adverses ballon en main. L'exemple le plus manifeste est celui des Coureurs d'Égouts, des vermines à la vitesse foudroyante capables de tracer les plus vifs des joueurs. Mais en dehors de la vitesse, les Skavens aiment à employer la malepierre pour gagner un avantage sur l'adversaire. Sa consommation n'a parfois pas plus d'effet qu'une crise de paranoïa ou un frétillement de moustaches, mais en plus grandes quantités, elle peut engendrer toutes sortes de mutations bénéfiques ou ridicules pour l'équipe !
@@ -12,3 +12,6 @@ Depuis que le Blood Bowl s'est répandu dans les différentes cités souterraine
 [b]RÈGLES SPÉCIALES :[/b] Néant
 
 0-8 relances d'équipe : 50 000 pièces d'or chacune. Apothicaire : OUI
+
+=== notes ===
+Catégorie d'équipe ([wiki=jeu-egal]Jeu Égal[/wiki]) : 2, d'après la liste officielle de Games Workshop ([url=https://assets.warhammer-community.com/eng_20-05_blood_bowl_teamtiers-rhnqpyom8r-4rpfatdubw.pdf]Team Tiers[/url], mai 2026).

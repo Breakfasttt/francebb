@@ -1,0 +1,14 @@
+---
+type: NAF
+title: NAF – Se relever
+sortKey: 25
+sourceKind: NAF
+sourceRef: https://www.thenaf.net/naf-recommendations-and-clarifications-for-bb2025/ — 3. General items
+fields: {"nafKind": "FAQ", "nafSection": "Règles générales", "bookPages": "48, 54, 58", "nafDate": "9 décembre 2026", "clarifies": ["actions-de-mouvement"]}
+---
+[b]Standing Up[/b] — Page(s): 48, 54, 58 — FAQ
+
+Modifiers (e.g. from Dodgy Snack) are ignored to determine if a player with MA 2 or less needs to roll a 4+ to stand up.
+
+=== traduction ===
+Les modificateurs (ex. de l'En-cas suspect) sont ignorés pour savoir si un joueur de M 2 ou moins doit obtenir 4+ pour se relever.

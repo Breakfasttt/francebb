@@ -3,7 +3,10 @@ type: STAR_PLAYER
 title: Ivan 'l'Animal' Deathshroud
 sourceKind: GW_BOOK
 sourceRef: page 202
-fields: {"ma": "6", "st": "4", "ag": "4+", "pa": "5+", "av": "9+", "cost": 210000, "skills": ["Arracher le Ballon", "Blocage", "Haine (Nain)", "Juggernaut", "Présence Perturbante", "Régénération", "Solitaire (4+)", "Tacle"], "playsFor": ["Spot de Sylvanie"], "specialRule": "Fléau des Nains", "keywords": ["Humain", "Mort-vivant", "Squelette", "Blitzeur"]}
+fields: {"ma": "6", "st": "4", "ag": "4+", "pa": "5+", "av": "9+", "cost": 210000, "skills": ["Arracher le Ballon", "Blocage", "Haine (Nain)", "Juggernaut", "Présence Perturbante", "Régénération", "Solitaire (4+)", "Tacle"], "playsFor": ["Spot de Sylvanie"], "specialRule": "Fléau des Nains", "keywords": ["Humain", "Mort-vivant", "Squelette", "Blitzeur"], "megaStar": true}
 ---
 [b]RÈGLE SPÉCIALE[/b]
 [b]Fléau des [wiki=nains]Nains[/wiki] :[/b] Une fois par match, quand un joueur adverse est Plaqué suite à une [wiki=actions-de-blocage]Action de Blocage[/wiki] effectuée par Ivan, vous pouvez appliquer un modificateur supplémentaire de +1 au Jet d'Armure ou au Jet de Blessure. Si c'est contre un joueu [b]Nain[/b], ce peut être un modificateur de +2 à la place.
+
+=== notes ===
+[wiki=les-star-players]Méga-star[/wiki] en Jeu Égal (4 Points de Compétence au lieu de 2, une seule par équipe ; voir [wiki=jeu-egal]Jeu Égal[/wiki]), d'après la liste de Games Workshop ([url=https://assets.warhammer-community.com/eng_20-05_blood_bowl_teamtiers-rhnqpyom8r-4rpfatdubw.pdf]Team Tiers et Méga-stars[/url], mai 2026).

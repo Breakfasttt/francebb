@@ -6,7 +6,7 @@ sourceKind: GW_BOOK
 sourceRef: page 153
 ---
 [b]DÉFI DES BAS-FONDS[/b]
-Jusqu'à récemment, bon nombre de fans et d'experts ne croyaient même pas à l'existence du Défi des Bas-fonds ! Les matchs de cette ligue sont peut-être les plus exotiques de la discipline, réunissant Skavens, Snotlings, Gobelins et quiconque fréquente les égouts les plus nauséabonds en quête d'un match de Blood Bowl !
+Jusqu'à récemment, bon nombre de fans et d'experts ne croyaient même pas à l'existence du Défi des Bas-fonds ! Les matchs de cette ligue sont peut-être les plus exotiques de la discipline, réunissant [wiki=skavens]Skavens[/wiki], [wiki=snotlings]Snotlings[/wiki], [wiki=gobelins]Gobelins[/wiki] et quiconque fréquente les égouts les plus nauséabonds en quête d'un match de Blood Bowl !
 
 === notes ===
 

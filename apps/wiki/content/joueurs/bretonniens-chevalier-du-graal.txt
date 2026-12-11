@@ -5,6 +5,19 @@ sortKey: 4
 parent: bretonniens
 sourceKind: GW_BOOK
 sourceRef: page 163
-fields: {"qty": "0-2", "ma": "7", "st": "3", "ag": "3+", "pa": "4+", "av": "10+", "cost": 95000, "skills": ["Appuis Sûrs", "Blocage", "Intrépide"], "primary": "F, G", "secondary": "A", "keywords": ["Humain", "Blitzeur"]}
+fields: {"qty": "0-2", "ma": "7", "st": "4", "ag": "3+", "pa": "4+", "av": "10+", "cost": 100000, "skills": ["Appuis Sûrs", "Blocage", "Intrépide"], "primary": "F, G", "secondary": "A", "keywords": ["Humain", "Blitzeur"]}
 ---
 
+
+=== notes ===
+Errata de la FAQ de novembre 2026 appliqué à cette fiche : Force passée de 3 à 4 et coût de 95 000 à 100 000 (la ligne « Change ST from 4 » du PDF est mal écrite : le passage à F 4 est confirmé). Voir [wiki=faq-2026-11-errata-chevalier-du-graal]la fiche de l'errata[/wiki].
+
+=== historique ===
+[b]FAQ de novembre 2026 (Designer's Commentary publié le 9 décembre 2026, en anglais seulement)[/b]
+Errata : [wiki=faq-2026-11-errata-chevalier-du-graal]fiche de la FAQ, texte anglais d'origine[/wiki].
+
+[table]
+[tr][th]Champ[/th][th]Avant (livre)[/th][th]Après (errata)[/th][/tr]
+[tr][td]Coût[/td][td]95 000 po[/td][td]100 000 po[/td][/tr]
+[tr][td]Force[/td][td]3[/td][td]4[/td][/tr]
+[/table]

@@ -1,0 +1,14 @@
+---
+type: NAF
+title: NAF – Scyla Anfingrimm
+sortKey: 111
+sourceKind: NAF
+sourceRef: https://www.thenaf.net/naf-recommendations-and-clarifications-for-bb2025/ — 5. Star Player Abilities (Best of)
+fields: {"nafKind": "FAQ", "nafSection": "Star Players", "bookPages": "PDF", "nafDate": "9 décembre 2026", "clarifies": ["scyla-anfingrimm"]}
+---
+[b]Scylla Anfingrim[/b] — Page(s): PDF — FAQ
+
+When triggered, Scylla gets 4 Blocks in total (twice Frenzy).
+
+=== traduction ===
+Quand cela se déclenche, Scyla fait 4 Blocages au total (deux fois Frénésie).

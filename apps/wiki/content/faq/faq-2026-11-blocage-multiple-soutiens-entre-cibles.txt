@@ -1,0 +1,15 @@
+---
+type: FAQ
+title: FAQ – Blocage Multiple : soutiens entre cibles
+sortKey: 52
+sourceKind: GW_FAQ
+sourceRef: Blood Bowl Designer's Commentary, novembre 2026 — https://assets.warhammer-community.com/eng_09-12_blood_bowl_faq_errata_designers_commentary_nov26-98nwzpmdtj-rdvqbkuvbg.pdf
+fields: {"faqKind": "Question-réponse", "faqStatus": "Déjà dans la FAQ de mai 2026", "bookPages": "132", "faqDate": "novembre 2026 (publiée le 9 décembre 2026)", "clarifies": ["blocage-multiple"]}
+---
+[b]Q:[/b] If a player is using Multiple Block to make Blocks against two opposition players, can those players provide Defensive Assists to one another? (pg. 132)
+[b]A:[/b] Yes, if they would normally provide Defensive Assists. As both Blocks happen simultaneously, determine how many Defensive Assists a target will get as normal, including the other target player, then roll the Block Dice.
+
+=== traduction ===
+Q : Si un joueur utilise Blocage Multiple pour bloquer deux adversaires, ceux-ci peuvent-ils se fournir des Soutiens Défensifs ? (p. 132)
+
+R : Oui, s'ils fourniraient normalement des Soutiens Défensifs. Comme les deux Blocages ont lieu en même temps, déterminez normalement les Soutiens Défensifs de chaque cible, en comptant l'autre cible, puis jetez les Dés de Blocage.

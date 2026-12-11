@@ -1,0 +1,15 @@
+---
+type: FAQ
+title: FAQ – Sauter plusieurs fois par tour
+sortKey: 24
+sourceKind: GW_FAQ
+sourceRef: Blood Bowl Designer's Commentary, novembre 2026 — https://assets.warhammer-community.com/eng_09-12_blood_bowl_faq_errata_designers_commentary_nov26-98nwzpmdtj-rdvqbkuvbg.pdf
+fields: {"faqKind": "Question-réponse", "faqStatus": "Déjà dans la FAQ de mai 2026", "bookPages": "56", "faqDate": "novembre 2026 (publiée le 9 décembre 2026)", "clarifies": ["actions-de-mouvement"]}
+---
+[b]Q:[/b] Can a player Jump multiple times in a turn? (pg. 56)
+[b]A:[/b] Yes.
+
+=== traduction ===
+Q : Un joueur peut-il Sauter plusieurs fois dans un tour ? (p. 56)
+
+R : Oui.

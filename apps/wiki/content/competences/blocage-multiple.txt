@@ -14,3 +14,12 @@ Quand ce joueur annonce une [wiki=actions-de-blocage]Action de Blocage[/wiki], i
 [faq]Cette compétence ne peut pas être utilisée durant une [wiki=actions-de-blitz]Action de Blitz[/wiki].[/faq]
 
 Un joueur ayant cette Compétence ne peut pas aussi avoir la Compétence [wiki=frenesie]Frénésie[/wiki].
+
+=== historique ===
+[b]FAQ de mai 2026 (intégrée au livre de règles)[/b]
+Passages ajoutés ou corrigés par cette FAQ, signalés dans le texte (le livre ne donne pas le texte d'avant) :
+[list]
+[*]Commentaire de conception : « Un joueur ciblé par une Action de Blocage d'un joueur utilisant Blocage Multiple peut toujours apporter des Soutiens Défensifs. »
+[*]Commentaire de conception : « L'Action de Blocage ne peut pas être remplacée par une Action Spéciale de Poignard ou de Tronçonneuse. »
+[*]Commentaire de conception : « Cette compétence ne peut pas être utilisée durant une [wiki=actions-de-blitz]Action de Blitz[/wiki]. »
+[/list]

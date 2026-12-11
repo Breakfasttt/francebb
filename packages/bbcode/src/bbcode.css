@@ -277,3 +277,17 @@
   text-decoration-style: solid;
   text-decoration-color: currentColor;
 }
+
+/* Repères dans une page ([anchor], [goto]) : le repère ne prend pas de place, le renvoi a l'allure d'un lien discret */
+.bb-anchor {
+  scroll-margin-top: 5rem;
+}
+.bb-goto {
+  color: inherit;
+  text-decoration: underline dotted;
+  text-decoration-color: var(--bb-text-muted);
+  text-underline-offset: 3px;
+}
+.bb-goto:hover {
+  color: var(--bb-accent-text);
+}

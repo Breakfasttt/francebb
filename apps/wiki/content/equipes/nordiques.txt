@@ -12,3 +12,6 @@ Au nord de l'Empire s'étend la Norsca ; un paysage de plaines désolées couver
 [b]RÈGLES SPÉCIALES :[/b] Si Clash du Chaos est choisi, l'équipe gagne [wiki=favori-de]Favoris de[/wiki] Khorne
 
 0-8 relances d'équipe : 60 000 pièces d'or chacune. Apothicaire : OUI
+
+=== notes ===
+Catégorie d'équipe ([wiki=jeu-egal]Jeu Égal[/wiki]) : 1, d'après la liste officielle de Games Workshop ([url=https://assets.warhammer-community.com/eng_20-05_blood_bowl_teamtiers-rhnqpyom8r-4rpfatdubw.pdf]Team Tiers[/url], mai 2026).

@@ -1,0 +1,22 @@
+---
+type: FAQ
+title: FAQ – Tirer une Compétence au hasard
+sortKey: 29
+sourceKind: GW_FAQ
+sourceRef: Blood Bowl Designer's Commentary, novembre 2026 — https://assets.warhammer-community.com/eng_09-12_blood_bowl_faq_errata_designers_commentary_nov26-98nwzpmdtj-rdvqbkuvbg.pdf
+fields: {"faqKind": "Question-réponse", "faqStatus": "Déjà dans la FAQ de mai 2026", "bookPages": "97", "faqDate": "novembre 2026 (publiée le 9 décembre 2026)", "clarifies": ["jeu-en-ligue", "competences"]}
+---
+[b]Q:[/b] Can you clarify how a player randomly chooses a Skill?
+(pg. 97)
+[b]A:[/b] The Coach follows the below sequence:
+• Choose a Skill Category
+• Roll a D6 – the result determines which half of the table is being used.
+• Roll a second D6 – this determines the Skill.
+• Repeat the above dice rolls again to determine a second Skill.
+• Choose one of the two Skills for the player.
+If the player cannot choose one or more Skills that have been randomly determined, then re-roll that result until a Skill is generated that the player can choose.
+
+=== traduction ===
+Q : Pouvez-vous préciser comment un joueur choisit une Compétence au hasard ? (p. 97)
+
+R : Le Coach suit cet ordre : choisir une catégorie de Compétences ; jeter un D6 – le résultat dit quelle moitié du tableau est utilisée ; jeter un second D6 – il détermine la Compétence ; refaire ces jets pour déterminer une seconde Compétence ; choisir l'une des deux Compétences pour le joueur. Si le joueur ne peut pas prendre une ou plusieurs des Compétences tirées, relancez ce résultat jusqu'à obtenir une Compétence qu'il peut prendre.

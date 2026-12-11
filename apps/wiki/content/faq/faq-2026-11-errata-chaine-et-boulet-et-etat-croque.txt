@@ -1,0 +1,13 @@
+---
+type: FAQ
+title: FAQ – Chaîne et Boulet et état Croqué
+sortKey: 5
+sourceKind: GW_FAQ
+sourceRef: Blood Bowl Designer's Commentary, novembre 2026 — https://assets.warhammer-community.com/eng_09-12_blood_bowl_faq_errata_designers_commentary_nov26-98nwzpmdtj-rdvqbkuvbg.pdf
+fields: {"faqKind": "Errata", "faqStatus": "Déjà dans la FAQ de mai 2026", "bookPages": "124", "faqDate": "novembre 2026 (publiée le 9 décembre 2026)", "clarifies": ["chaines-et-boulet"]}
+---
+[b]Page 124 – Ball & Chain – Third Paragraph[/b]
+- Add the following sentence to the end of the third paragraph "A player performing a Ball & Chain Action cannot be prevented from moving by the Chomped condition."
+
+=== traduction ===
+Page 124 – Chaîne et Boulet, troisième paragraphe. Ajouter à la fin : « Un joueur qui effectue une Action de Chaîne et Boulet ne peut pas être empêché de bouger par l'état Croqué. »

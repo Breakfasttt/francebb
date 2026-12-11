@@ -1,0 +1,14 @@
+---
+type: NAF
+title: NAF – Fin de l'état Sonné
+sortKey: 36
+sourceKind: NAF
+sourceRef: https://www.thenaf.net/naf-recommendations-and-clarifications-for-bb2025/ — 3. General items
+fields: {"nafKind": "Errata", "nafSection": "Règles générales", "bookPages": "39, 66", "nafDate": "9 décembre 2026", "clarifies": ["etat-des-joueurs"]}
+---
+[b]Unstunning[/b] — Page(s): 39, 66 — Errata
+
+A Stunned player Stunned again will not roll over at end of that turn.
+
+=== traduction ===
+Un joueur Sonné qui est de nouveau Sonné ne se retourne pas à la fin de ce tour.

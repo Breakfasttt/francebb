@@ -2,7 +2,7 @@
 
 *Source : Livre de règles 2025 (à jour de la FAQ de mai 2026), page 182*
 
-- **Palier** : 1
+- **Catégorie** : 2
 - **Coût d'une relance** : 60 000 po
 - **Apothicaire** : oui
 - **Règles spéciales** : Bagarreurs Brutaux, Capitaine
@@ -16,12 +16,16 @@ Les Orques pratiquent le Blood Bowl moderne depuis sa découverte. En fait, ce f
 
 0-8 relances d'équipe : 60 000 pièces d'or chacune. Apothicaire : OUI
 
+**Notes du wiki (pas le texte officiel)** :
+
+Catégorie d'équipe (Jeu Égal) : 2, d'après la liste officielle de Games Workshop (Team Tiers, mai 2026).
+
 ## Joueurs
 
 | Nb | Joueur | M | F | AG | CP | AR | Compétences | Accès principal | Accès secondaire | Coût |
 |---|---|---|---|---|---|---|---|---|---|---|
 | 0-2 | Blitzeur Orque | 6 | 3 | 3+ | 4+ | 10+ | Blocage, Esquive en Force | F, G | A, S | 85 000 po |
-| 0-2 | Bloqueur Kosto | 5 | 4 | 4+ | 6+ | 10+ | Châtaigne, Crâne Épais, Instable, Provocation | F, G | A, S | 95 000 po |
+| 0-2 | Bloqueur Kosto | 5 | 4 | 4+ | 6+ | 10+ | Châtaigne, Crâne Épais, Instable, Provocation | F | A, G, S | 95 000 po |
 | 0-2 | Lanceur Orque | 6 | 3 | 3+ | 3+ | 9+ | Passe, Prise Sûre | G, P | A, F, S | 75 000 po |
 | 0-4 | Trois-quarts Gobelin | 6 | 2 | 3+ | 4+ | 8+ | Esquive, Minus, Poids Plume | A, S | F, G, P | 40 000 po |
 | 0-16 | Trois-quarts Orque | 5 | 3 | 3+ | 4+ | 10+ |  | F, G | A, S | 50 000 po |

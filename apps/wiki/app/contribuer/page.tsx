@@ -21,7 +21,8 @@ export default function ContributePage() {
             <li>Indique la source : la page du livre, la date de la FAQ ou l&apos;adresse de la recommandation NAF.</li>
             <li>Un mot illisible s&apos;écrit [?] : ne le devine pas.</li>
             <li>Ce qui vient de la FAQ de Games Workshop se signale : [faq]…[/faq] pour un commentaire de conception (en rose dans le livre), [errata]…[/errata] pour une règle corrigée (en italique dans le livre). Le passage est surligné et suivi de la mention « FAQ » ou « Errata ».</li>
-            <li>Un texte en anglais garde sa version d&apos;origine ; la traduction va dans « Traduction non officielle ».</li>
+            <li>Un texte en anglais garde sa version d&apos;origine ; la traduction va dans « Traduction non officielle », et c&apos;est elle qui s&apos;affiche en premier.</li>
+            <li>Pour renvoyer à un autre endroit de la page (une note, un paragraphe, une section) : pose un repère avec [anchor=nom] et renvoie-y avec [goto=nom]texte[/goto]. Le nom s&apos;écrit en minuscules, chiffres et tirets. Les sections de la page ont déjà leur repère : [goto=precisions]…[/goto] mène aux précisions FAQ et NAF, [goto=historique-regles]…[/goto] à l&apos;historique.</li>
           </ul>
         </section>
         <section className="flex flex-col gap-2">

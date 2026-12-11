@@ -1,0 +1,14 @@
+---
+type: FAQ
+title: FAQ – Appuis Sûrs
+sortKey: 7
+sourceKind: GW_FAQ
+sourceRef: Blood Bowl Designer's Commentary, novembre 2026 — https://assets.warhammer-community.com/eng_09-12_blood_bowl_faq_errata_designers_commentary_nov26-98nwzpmdtj-rdvqbkuvbg.pdf
+fields: {"faqKind": "Errata", "faqStatus": "Nouveau en novembre 2026", "bookPages": "136", "faqDate": "novembre 2026 (publiée le 9 décembre 2026)", "clarifies": ["appuis-surs"]}
+---
+[b]Page 136 – Skills and Traits – Steady Footing[/b]
+- Change the rule to the following:
+"Whenever this player would be Knocked Down or Fall over during their activation, roll a D6. On a 6, this player does not get Knocked Down or Fall Over. If this happens, they may continue their activation as normal and no Turnover will be caused."
+
+=== traduction ===
+Page 136 – Compétences et Traits – Appuis Sûrs. Remplacer la règle par : « Quand ce joueur devrait être Plaqué ou Chuter pendant son activation, jetez un D6. Sur un 6, il n'est pas Plaqué et ne Chute pas. Il peut alors continuer son activation normalement et aucun Turnover ne s'ensuit. »

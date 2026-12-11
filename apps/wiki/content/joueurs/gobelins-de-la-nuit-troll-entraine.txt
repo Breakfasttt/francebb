@@ -1,0 +1,13 @@
+---
+type: POSITIONAL
+title: Troll Entraîné
+sortKey: 6
+parent: gobelins-de-la-nuit
+sourceKind: COMMUNITY
+sourceRef: Spike! Journal 23 (novembre 2026), d'après Blood Bowl Base (bloodbowlbase.ru/bb2025/teams/Night_Goblin)
+fields: {"qty": "0-1", "ma": "4", "st": "5", "ag": "5+", "pa": "5+", "av": "10+", "cost": 115000, "skills": ["Châtaigne", "Gerbe de Vomi", "Gros Débile", "Lancer de Coéquipier", "Régénération", "Toujours Affamé"], "primary": "F", "secondary": "A, G, P", "keywords": ["Troll", "Gros Bras"]}
+---
+
+
+=== notes ===
+Nom anglais : Trained Troll. Données de la communauté (site Blood Bowl Base), reprises du Spike! Journal 23 : à vérifier avec le magazine. Les noms français sont des traductions provisoires, le Spike! n'étant pas publié en français.

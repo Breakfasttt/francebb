@@ -23,3 +23,6 @@ Chaque Star Player a son propre profil complet, avec ses Caractéristiques, ses 
 Chaque profil de Star Player indique aussi un coût en pièce d'or qu'une équipe doit payer afin de l'embaucher, ainsi qu'une règle spéciale unique que le Star Player peut utiliser pendant le match.
 
 En [wiki=jeu-en-ligue]Jeu en Ligue[/wiki], on peut embaucher les Star Players en tant que [wiki=acheter-des-coups-de-pouce]Coups de Pouce[/wiki] comme décrit en page 142. En [wiki=jeu-egal]Jeu Égal[/wiki] et en [wiki=jeu-hors-concours]Jeu Hors-concours[/wiki], on peut embaucher les Star Players avec les pièces d'or du Budget de Sélection d'Équipe, et en utilisant des Points de Compétence, comme décrit en page 112.
+
+=== notes ===
+Games Workshop publie aussi gratuitement les cartes de ces Star Players en anglais ([url=https://assets.warhammer-community.com/eng_31-10_bb_starplayerslegends_2025-x9a5vmukgj-voazbjmkxq.pdf]Star Players, octobre 2025[/url]) : ce sont les mêmes que dans le livre (vérifié le 11/12/2026), le livre de mai 2026 restant la version de référence. Méga-stars : voir [wiki=jeu-egal]Jeu Égal[/wiki].

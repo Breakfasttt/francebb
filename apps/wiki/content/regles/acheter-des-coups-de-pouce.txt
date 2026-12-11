@@ -26,7 +26,7 @@ Certains Coups de Pouce sont moins chers pour certaines équipes, ou des équipe
 Voici une liste des Coups de Pouce communs et de leurs coûts associés pour vous y référer aisément. Chacun est ensuite expliqué en détail sur les pages suivantes.
 
 [list]
-[*]0-3 [wiki=prieres-a-nuffle]Prières à Nuffle[/wiki] – 10 000 pièces d'or
+[*]0-3 [wiki=prieres-a-nuffle]Prières à Nuffle[/wiki] – [errata=novembre 2026]25 000 pièces d'or[/errata]
 [*]0-5 [wiki=coachs-assistants-a-temps-partiel]Coachs Assistants à Temps Partiel[/wiki] – 20 000 pièces d'or
 [*]0-5 [wiki=cheerleaders-interimaires]Cheerleaders Intérimaires[/wiki] – 5 000 pièces d'or
 [*]0-1 [wiki=mascotte-d-equipe]Mascotte d'Équipe[/wiki] – 25 000 pièces d'or
@@ -45,3 +45,15 @@ Voici une liste des Coups de Pouce communs et de leurs coûts associés pour vou
 [*]0-2 [wiki=star-players]Star Players[/wiki] – prix variable
 [*]0-1 [wiki=sorcier]Sorcier[/wiki] – prix variable
 [/list]
+
+=== notes ===
+Le coût des Prières à Nuffle (10 000 pièces d'or dans le livre) est remplacé par 25 000 pièces d'or, d'après l'errata de la FAQ de novembre 2026 : voir [wiki=faq-2026-11-errata-cout-des-prieres-a-nuffle]la fiche de l'errata[/wiki].
+
+=== historique ===
+[b]FAQ de novembre 2026 (Designer's Commentary publié le 9 décembre 2026, en anglais seulement)[/b]
+Errata : [wiki=faq-2026-11-errata-cout-des-prieres-a-nuffle]fiche de la FAQ, texte anglais d'origine[/wiki].
+
+[table]
+[tr][th]Avant (livre, à jour de la FAQ de mai 2026)[/th][th]Après (traduction non officielle)[/th][/tr]
+[tr][td]10 000 pièces d'or[/td][td]25 000 pièces d'or[/td][/tr]
+[/table]

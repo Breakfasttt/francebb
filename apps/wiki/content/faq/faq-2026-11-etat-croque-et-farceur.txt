@@ -1,0 +1,15 @@
+---
+type: FAQ
+title: FAQ – État Croqué et Farceur
+sortKey: 50
+sourceKind: GW_FAQ
+sourceRef: Blood Bowl Designer's Commentary, novembre 2026 — https://assets.warhammer-community.com/eng_09-12_blood_bowl_faq_errata_designers_commentary_nov26-98nwzpmdtj-rdvqbkuvbg.pdf
+fields: {"faqKind": "Question-réponse", "faqStatus": "Déjà dans la FAQ de mai 2026", "bookPages": "131, 138", "faqDate": "novembre 2026 (publiée le 9 décembre 2026)", "clarifies": ["farceur"]}
+---
+[b]Q:[/b] Can a player with the Chomped condition be removed from the pitch via the Trickster Trait? (pg. 131 & pg. 138)
+[b]A:[/b] Yes. The Trickster player is removed from the pitch and placed elsewhere. This will remove the Chomped condition.
+
+=== traduction ===
+Q : Un joueur sous l'état Croqué peut-il être retiré du terrain grâce au Trait Farceur ? (p. 131 et p. 138)
+
+R : Oui. Le joueur Farceur est retiré du terrain et placé ailleurs, ce qui met fin à l'état Croqué.

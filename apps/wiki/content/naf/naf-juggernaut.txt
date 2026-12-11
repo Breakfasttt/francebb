@@ -1,0 +1,14 @@
+---
+type: NAF
+title: NAF – Juggernaut
+sortKey: 73
+sourceKind: NAF
+sourceRef: https://www.thenaf.net/naf-recommendations-and-clarifications-for-bb2025/ — 4. Skills
+fields: {"nafKind": "Errata", "nafSection": "Compétences", "bookPages": "63, 129", "nafDate": "9 décembre 2026", "clarifies": ["juggernaut"]}
+---
+[b][wiki=juggernaut]Juggernaut[/wiki][/b] — Page(s): 63, 129 — Errata
+
+A Chain Pushed opponent cannot use Stand Firm.
+
+=== traduction ===
+Un adversaire Repoussé en chaîne ne peut pas utiliser Stabilité.

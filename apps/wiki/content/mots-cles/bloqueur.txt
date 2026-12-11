@@ -9,4 +9,4 @@ fields: {"keywordKind": "Poste"}
 [b]BLOQUEUR :[/b] Joueur robuste et défensif, le [b]Bloqueur[/b] sert d'ancre aux lignes et mise sur sa carrure pour écraser l'adversaire sur le terrain.
 
 === notes ===
-Mot-clé de poste : il dit le rôle du joueur sur le terrain (voir [wiki=recruter-une-equipe]Recruter une Équipe de Blood Bowl[/wiki]). Un poste ne peut pas être choisi pour le Trait [wiki=haine-x]Haine (X)[/wiki] gagné après une Élimination. Les joueurs et Star Players qui portent ce mot-clé sont listés plus bas, d'après leurs fiches.
+Mot-clé de poste : il dit le rôle du joueur sur le terrain (voir [wiki=recruter-une-equipe]Recruter une Équipe de Blood Bowl[/wiki]). Un poste ne peut pas être choisi pour le Trait [wiki=haine-x]Haine (X)[/wiki] gagné après une Élimination. Les joueurs et [wiki=star-players]Star Players[/wiki] qui portent ce mot-clé sont listés plus bas, d'après leurs fiches.

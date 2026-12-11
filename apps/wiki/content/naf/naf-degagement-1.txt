@@ -1,0 +1,14 @@
+---
+type: NAF
+title: NAF – Dégagement (1)
+sortKey: 89
+sourceKind: NAF
+sourceRef: https://www.thenaf.net/naf-recommendations-and-clarifications-for-bb2025/ — 4. Skills
+fields: {"nafKind": "FAQ", "nafSection": "Compétences", "bookPages": "71, 134", "nafDate": "9 décembre 2026", "clarifies": ["degagement"]}
+---
+[b]Punt[/b] — Page(s): 71, 134 — FAQ
+
+Not a Pass Action, so no Interception and use of related skills.
+
+=== traduction ===
+Ce n'est pas une Action de Passe : pas d'Interception, ni d'usage des compétences qui s'y rapportent.

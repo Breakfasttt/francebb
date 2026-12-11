@@ -1,0 +1,14 @@
+---
+type: NAF
+title: NAF – Frappe-et-court (1)
+sortKey: 71
+sourceKind: NAF
+sourceRef: https://www.thenaf.net/naf-recommendations-and-clarifications-for-bb2025/ — 4. Skills
+fields: {"nafKind": "FAQ", "nafSection": "Compétences", "bookPages": "128, 136, FAQ", "nafDate": "9 décembre 2026", "clarifies": ["frappe-et-court"]}
+---
+[b]Hit and Run[/b] — Page(s): 128, 136, FAQ — FAQ
+
+Hit and Run may be used with Stab on a Blitz Action. Activation still ends.
+
+=== traduction ===
+Frappe-et-court peut être utilisée avec Poignard lors d'une Action de Blitz. L'activation prend quand même fin.

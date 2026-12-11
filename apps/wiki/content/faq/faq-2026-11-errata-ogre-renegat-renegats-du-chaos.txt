@@ -1,0 +1,14 @@
+---
+type: FAQ
+title: FAQ – Ogre Renégat (Renégats du Chaos)
+sortKey: 19
+sourceKind: GW_FAQ
+sourceRef: Blood Bowl Designer's Commentary, novembre 2026 — https://assets.warhammer-community.com/eng_09-12_blood_bowl_faq_errata_designers_commentary_nov26-98nwzpmdtj-rdvqbkuvbg.pdf
+fields: {"faqKind": "Errata", "faqStatus": "Déjà dans la FAQ de mai 2026", "bookPages": "165", "faqDate": "novembre 2026 (publiée le 9 décembre 2026)", "clarifies": ["renegats-du-chaos-ogre-renegat-gros-bras"]}
+---
+[b]Page 165 – Chaos Renegade Teams – Ogre[/b]
+- Change Loner (4+) to Loner (3+).
+- Add the Mighty Blow Skill.
+
+=== traduction ===
+Page 165 – Équipes de Renégats du Chaos – Ogre. Solitaire (4+) devient Solitaire (3+). Ajouter la Compétence Châtaigne.

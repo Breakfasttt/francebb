@@ -1,0 +1,22 @@
+---
+type: LORE
+title: Spike! Journal 20 – Rois des Tombes
+sortKey: 951
+sourceKind: COMMUNITY
+sourceRef: Sommaire d'après Blood Bowl Base (bloodbowlbase.ru/bb2025/spike_journal/issue_20) et les fiches des boutiques
+---
+
+=== notes ===
+[b]Spike! Journal 20[/b] – [wiki=rois-des-tombes]Rois des Tombes[/wiki] (15 novembre 2025). Magazine de Games Workshop, en anglais, vendu en boutique.
+
+[b]Contenu de jeu :[/b]
+[list]
+[*]Ligue à thème : Khemri Classic Cup, avec ses prix
+[*][wiki=acheter-des-coups-de-pouce]Coup de Pouce[/wiki] : 0-1 Vase Canope (Canopic Jar)
+[*]Tableaux de Météo et d'Événements de Coup d'Envoi du désert de Nehekhara
+[*]Terrain : les Catacombes de la Pyramide (Pyramid Catacombs) et ballons des Rois des Tombes
+[*]Règles spéciales et Achievements
+[*]Équipes célèbres : Nehekhara Nightmares, Itza Nokouts
+[/list]
+
+[b]Dans le wiki :[/b] [wiki=khemri-classic-cup]Khemri Classic Cup[/wiki] (avec le Coup de Pouce [wiki=vase-canope]Vase Canope[/wiki] et les tableaux de Météo et de Coup d'Envoi), [wiki=terrain-catacombes-de-la-pyramide-et-ballons]terrain et ballons[/wiki], [wiki=regles-speciales-et-achievements-spike-20]règles spéciales et achievements[/wiki]. Texte anglais repris du site communautaire Blood Bowl Base, avec une traduction non officielle ; à vérifier avec le magazine.

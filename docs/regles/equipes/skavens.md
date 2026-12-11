@@ -2,7 +2,7 @@
 
 *Source : Livre de règles 2025 (à jour de la FAQ de mai 2026), page 186*
 
-- **Palier** : 1
+- **Catégorie** : 2
 - **Coût d'une relance** : 50 000 po
 - **Apothicaire** : oui
 - **Ligues** : Défi des Bas-fonds
@@ -14,6 +14,10 @@ Depuis que le Blood Bowl s'est répandu dans les différentes cités souterraine
 **RÈGLES SPÉCIALES :** Néant
 
 0-8 relances d'équipe : 50 000 pièces d'or chacune. Apothicaire : OUI
+
+**Notes du wiki (pas le texte officiel)** :
+
+Catégorie d'équipe (Jeu Égal) : 2, d'après la liste officielle de Games Workshop (Team Tiers, mai 2026).
 
 ## Joueurs
 

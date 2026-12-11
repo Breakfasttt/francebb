@@ -8,3 +8,10 @@ fields: {"usage": "Actif", "mandatory": true}
 Chaque fois que ce joueur effectue une [wiki=actions-de-lancer-de-coequipier]Action de Lancer de Coéquipier[/wiki], avant de faire le Test de Capacité de Passe, il doit jeter un D6. Sur 2+, il peut continuer l'Action [wiki=lancer-de-coequipier]Lancer de Coéquipier[/wiki] normalement. Sur un 1, le joueur tente de manger son coéquipier: il doit jeter un autre D6.
 
 Sur 2+, le coéquipier s'échappe et l'Action Lancer de Coéquipier résulte automatiquement en une Maladresse sur Lancer. Sur un 1, le joueur mange son coéquipier : retirez celui-ci immédiatement de votre Liste d'Équipe. On ne peut pas utiliser d'Apothicaire pour le sauver, ni faire de jet de Régénération. Si le coéquipier était en possession du ballon, celui-ci Rebondit depuis la case que ce joueur Toujours Affamé occupe [faq]et un[/faq] Turnover s'ensuit.
+
+=== historique ===
+[b]FAQ de mai 2026 (intégrée au livre de règles)[/b]
+Passages ajoutés ou corrigés par cette FAQ, signalés dans le texte (le livre ne donne pas le texte d'avant) :
+[list]
+[*]Commentaire de conception : « et un »
+[/list]

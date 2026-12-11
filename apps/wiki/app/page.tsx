@@ -122,7 +122,7 @@ export default async function HomePage() {
         />
         <Portal
           type="TEAM"
-          rows={tiers.map((tier) => ({ label: tier === "—" ? "Sans palier" : `Palier ${tier}`, content: <InlineLinks entries={teams.filter((t) => String(t.fields.tier ?? "—") === tier)} /> }))}
+          rows={tiers.map((tier) => ({ label: tier === "—" ? "Sans catégorie (NAF)" : `Catégorie ${tier}`, content: <InlineLinks entries={teams.filter((t) => String(t.fields.tier ?? "—") === tier)} /> }))}
         />
         <Portal type="STAR_PLAYER" rows={[{ label: `${of("STAR_PLAYER").length} Star Players`, content: <InlineLinks entries={of("STAR_PLAYER")} /> }]} />
         <Portal

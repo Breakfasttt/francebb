@@ -1,0 +1,16 @@
+---
+type: FAQ
+title: FAQ – Relances d'équipe pendant Charge !
+sortKey: 22
+sourceKind: GW_FAQ
+sourceRef: Blood Bowl Designer's Commentary, novembre 2026 — https://assets.warhammer-community.com/eng_09-12_blood_bowl_faq_errata_designers_commentary_nov26-98nwzpmdtj-rdvqbkuvbg.pdf
+fields: {"faqKind": "Question-réponse", "faqStatus": "Déjà dans la FAQ de mai 2026", "bookPages": "48", "faqDate": "novembre 2026 (publiée le 9 décembre 2026)", "clarifies": ["charge"]}
+---
+[b]Q:[/b] Can I use Team Re-rolls during the Charge! Kick-off Event?
+(pg. 48)
+[b]A:[/b] Yes.
+
+=== traduction ===
+Q : Puis-je utiliser des Relances d'Équipe pendant l'Événement de Coup d'Envoi Charge ! ? (p. 48)
+
+R : Oui.

@@ -68,3 +68,19 @@ Quand un joueur souhaite Foncer, déplacez le joueur sur la case où il souhaite
 Un joueur peut tenter de Foncer au maximum deux fois pendant son activation. Si, quand un joueur tente de Foncer, cela nécessite plusieurs jets pour atteindre la case cible, par exemple s'il doit Esquiver, alors le jet pour tenter de Foncer vient toujours en premier.
 
 *Ici, l'Écuyer Bretonnien a déjà utilisé son Mouvement de 6, mais il souhaite Foncer afin de pouvoir Marquer le Blitzer des Rois des Tombes. Il Fonce d'une case et obtient un 5, ce qui est une réussite. Puis il décide d'essayer de Foncer à nouveau pour être adjacent au Blitzer des Rois des Tombes ; malheureusement, il obtient un 1 et l'Écuyer Bretonnien Chute sur la case où il tentait de Foncer.*
+
+**Historique des règles (errata et FAQ)** :
+
+#### FAQ de mai 2026 (intégrée au livre de règles)
+Passages ajoutés ou corrigés par cette FAQ, signalés dans le texte (le livre ne donne pas le texte d'avant) :
+
+- Commentaire de conception : « Voici la séquence d'esquive incluant les compétences pouvant affecter cette esquive : [list]
+- Choisissez la case sur laquelle le joueur va Esquiver.
+- Résolvez la ou les compétences Tentacules.
+- Déplacez le joueur.
+- Faites le jet d'Esquive, y compris les relances éventuelles.
+- Un joueur adverse peut utiliser Tacle Plongeant.
+- Si l'Esquive est réussie, on peut faire un jet de Poursuite.
+ »
+[*]Commentaire de conception : « Un joueur peut Bondir de multiples fois lors de son activation. »
+[/list]

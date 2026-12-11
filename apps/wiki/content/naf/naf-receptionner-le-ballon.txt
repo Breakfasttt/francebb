@@ -1,0 +1,14 @@
+---
+type: NAF
+title: NAF – Réceptionner le ballon
+sortKey: 5
+sourceKind: NAF
+sourceRef: https://www.thenaf.net/naf-recommendations-and-clarifications-for-bb2025/ — 3. General items
+fields: {"nafKind": "Changement depuis BB2020", "nafSection": "Règles générales", "bookPages": "49, 72", "nafDate": "9 décembre 2026", "clarifies": ["actions-de-passe"]}
+---
+[b]Catching the Ball[/b] — Page(s): 49, 72 — Change
+
+No -1 modifier applies when catching the kick or an inaccurate pass.
+
+=== traduction ===
+Aucun modificateur de -1 ne s'applique quand on réceptionne le coup d'envoi ou une passe imprécise.

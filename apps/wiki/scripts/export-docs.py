@@ -39,7 +39,7 @@ SECTIONS = [
 ]
 
 LABELS = {
-    "category": "Catégorie", "usage": "Type", "mandatory": "Obligatoire (*)", "elite": "Compétence d'élite", "tier": "Palier",
+    "category": "Catégorie", "usage": "Type", "mandatory": "Obligatoire (*)", "elite": "Compétence d'élite", "tier": "Catégorie",
     "rerollCost": "Coût d'une relance", "apothecary": "Apothicaire", "leagues": "Ligues", "specialRules": "Règles spéciales",
     "cost": "Coût", "skills": "Compétences et traits", "playsFor": "Joue pour", "specialRule": "Règle spéciale",
     "keywords": "Mots-clés", "max": "Nombre maximum", "access": "Accès", "skillCategory": "Catégorie de compétences",
@@ -84,6 +84,8 @@ def list_to_md(match):
 
 def inline(text):
     text = re.sub(r"\[wiki(?:=[a-z0-9-]+)?\](.*?)\[/wiki\]", r"\1", text, flags=re.S)
+    text = re.sub(r"\[faq=([^\]]+)\](.*?)\[/faq\]", r"\2 *[FAQ \1, traduction non officielle]*", text, flags=re.S)
+    text = re.sub(r"\[errata=([^\]]+)\](.*?)\[/errata\]", r"\2 *[Errata \1, traduction non officielle]*", text, flags=re.S)
     text = re.sub(r"\[faq\](.*?)\[/faq\]", r"\1 *[FAQ]*", text, flags=re.S)
     text = re.sub(r"\[errata\](.*?)\[/errata\]", r"\1 *[Errata]*", text, flags=re.S)
     text = re.sub(r"\[b\](.*?)\[/b\]", r"**\1**", text, flags=re.S)
@@ -133,7 +135,7 @@ def entry_md(entry, level="##"):
         out.append(fields_md(entry["fields"]))
     if entry.get("texte"):
         out.append(to_md(entry["texte"]))
-    for key, label in (("traduction", "Traduction non officielle"), ("notes", "Notes du wiki (pas le texte officiel)")):
+    for key, label in (("traduction", "Traduction non officielle"), ("notes", "Notes du wiki (pas le texte officiel)"), ("historique", "Historique des règles (errata et FAQ)")):
         if entry.get(key):
             out.append(f"**{label}** :\n\n{to_md(entry[key])}")
     return "\n\n".join(part for part in out if part)

@@ -1,0 +1,13 @@
+---
+type: POSITIONAL
+title: Squig Hopper
+sortKey: 3
+parent: gobelins-de-la-nuit
+sourceKind: COMMUNITY
+sourceRef: Spike! Journal 23 (novembre 2026), d'après Blood Bowl Base (bloodbowlbase.ru/bb2025/teams/Night_Goblin)
+fields: {"qty": "0-2", "ma": "7", "st": "3", "ag": "3+", "pa": "4+", "av": "8+", "cost": 80000, "skills": ["Esquive", "Grande Gueule", "Monté sur Ressort", "Rage de Squig", "Rétablissement"], "primary": "A, S", "secondary": "F, G, P", "keywords": ["Gobelin", "Spécial", "Squig"]}
+---
+
+
+=== notes ===
+Données de la communauté (site Blood Bowl Base), reprises du Spike! Journal 23 : à vérifier avec le magazine. Le Spike! n'étant pas publié en français, le joueur garde son nom anglais.

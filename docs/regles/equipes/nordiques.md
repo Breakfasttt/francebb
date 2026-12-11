@@ -2,7 +2,7 @@
 
 *Source : Livre de règles 2025 (à jour de la FAQ de mai 2026), page 179*
 
-- **Palier** : 1
+- **Catégorie** : 1
 - **Coût d'une relance** : 60 000 po
 - **Apothicaire** : oui
 - **Règles spéciales** : Favoris de Khorne (si Clash du Chaos)
@@ -15,6 +15,10 @@ Au nord de l'Empire s'étend la Norsca ; un paysage de plaines désolées couver
 **RÈGLES SPÉCIALES :** Si Clash du Chaos est choisi, l'équipe gagne Favoris de Khorne
 
 0-8 relances d'équipe : 60 000 pièces d'or chacune. Apothicaire : OUI
+
+**Notes du wiki (pas le texte officiel)** :
+
+Catégorie d'équipe (Jeu Égal) : 1, d'après la liste officielle de Games Workshop (Team Tiers, mai 2026).
 
 ## Joueurs
 

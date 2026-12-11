@@ -1,0 +1,17 @@
+---
+type: NAF
+title: NAF – Capitaine (Sevens)
+sortKey: 121
+sourceKind: NAF
+sourceRef: https://www.thenaf.net/naf-recommendations-and-clarifications-for-bb2025/ — 6. BB2025 Sevens
+fields: {"nafKind": "FAQ", "nafSection": "Sevens", "bookPages": "SJ22 p13; 133, 155", "nafDate": "26 septembre 2026", "clarifies": ["capitaine", "sevens-recruter-une-equipe"]}
+---
+[b]Team Captain[/b] — Page(s): SJ22 p13; 133, 155 — FAQ
+
+The Team Captain team special rule applies in Sevens as in the Core Rules. The nominated player gains Pro as a starting skill; the League restriction on gaining Pro does not apply. The Team Captain may also be the team’s Veteran. The Team Captain’s D6 applies to every Team Re-roll used as normal. The Veteran ability is not a Team Re-roll: it does not trigger the Team Captain’s D6, does not count as the team’s Team Re-roll for the turn, and may not be combined with Pro or any other re-roll on the same dice.
+
+=== traduction ===
+La règle spéciale d'équipe Capitaine s'applique en Sevens comme dans les règles de base. Le joueur désigné gagne Pro comme compétence de départ ; la restriction de ligue sur Pro ne s'applique pas. Le Capitaine peut aussi être le Vétéran de l'équipe. Le D6 du Capitaine s'applique normalement à chaque Relance d'Équipe utilisée. La capacité Vétéran n'est pas une Relance d'Équipe : elle ne déclenche pas le D6 du Capitaine, ne compte pas comme la Relance d'Équipe du tour, et ne peut pas être combinée avec Pro ni une autre relance sur les mêmes dés.
+
+=== notes ===
+Depuis l'errata de la FAQ de novembre 2026 ([wiki=faq-2026-11-errata-capitaine]Capitaine[/wiki]), le [wiki=capitaine]Capitaine[/wiki] ne donne plus de relance gratuite sur un 6 au D6 : cette recommandation de la NAF, écrite avant, porte sur une règle qui n'existe plus (le passage sur le D6 du Capitaine ; le reste de la recommandation reste valable).

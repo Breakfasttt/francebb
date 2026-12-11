@@ -12,3 +12,6 @@ fields: {"tier": "1", "rerollCost": 70000, "apothecary": true, "specialRules": [
 [b]RÈGLES SPÉCIALES :[/b] [wiki=favori-de]Favoris de[/wiki] Hashut
 
 0-8 relances d'équipe : 70 000 pièces d'or chacune. Apothicaire : OUI
+
+=== notes ===
+Catégorie d'équipe ([wiki=jeu-egal]Jeu Égal[/wiki]) : 1, d'après la liste officielle de Games Workshop ([url=https://assets.warhammer-community.com/eng_20-05_blood_bowl_teamtiers-rhnqpyom8r-4rpfatdubw.pdf]Team Tiers[/url], mai 2026).

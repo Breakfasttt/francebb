@@ -1,0 +1,15 @@
+---
+type: FAQ
+title: FAQ – Appuis Sûrs : relances et plusieurs jets
+sortKey: 62
+sourceKind: GW_FAQ
+sourceRef: Blood Bowl Designer's Commentary, novembre 2026 — https://assets.warhammer-community.com/eng_09-12_blood_bowl_faq_errata_designers_commentary_nov26-98nwzpmdtj-rdvqbkuvbg.pdf
+fields: {"faqKind": "Question-réponse", "faqStatus": "Déjà dans la FAQ de mai 2026", "bookPages": "136", "faqDate": "novembre 2026 (publiée le 9 décembre 2026)", "clarifies": ["appuis-surs"]}
+---
+[b]Q:[/b] Can I use Team Re-rolls on the Steady Footing roll? Can I roll for Steady Footing multiple times in a turn? (pg. 136)
+[b]A:[/b] Yes to both.
+
+=== traduction ===
+Q : Puis-je utiliser des Relances d'Équipe sur le jet d'Appuis Sûrs ? Puis-je jeter Appuis Sûrs plusieurs fois dans un tour ? (p. 136)
+
+R : Oui aux deux.

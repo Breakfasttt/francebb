@@ -1,0 +1,13 @@
+---
+type: FAQ
+title: FAQ – Accès de l'Ogre (Humains, Noblesse Impériale, Alliance du Vieux Monde)
+sortKey: 11
+sourceKind: GW_FAQ
+sourceRef: Blood Bowl Designer's Commentary, novembre 2026 — https://assets.warhammer-community.com/eng_09-12_blood_bowl_faq_errata_designers_commentary_nov26-98nwzpmdtj-rdvqbkuvbg.pdf
+fields: {"faqKind": "Errata", "faqStatus": "Déjà dans la FAQ de mai 2026", "bookPages": "172, 173 & 180", "faqDate": "novembre 2026 (publiée le 9 décembre 2026)", "clarifies": ["humains-ogre-gros-bras", "noblesse-imperiale-ogre-gros-bras", "alliance-du-vieux-monde-ogre-gros-bras"]}
+---
+[b]Pages 172, 173 & 180 – Human Teams, Imperial Nobility[/b]
+- Remove Mutation (M) from their Secondary Skills.
+
+=== traduction ===
+Pages 172, 173 et 180 – Équipes d'Humains, de la Noblesse Impériale et de l'Alliance du Vieux Monde – Ogre. Retirer Mutation (M) de ses Compétences Secondaires.

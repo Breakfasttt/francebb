@@ -1,0 +1,15 @@
+---
+type: FAQ
+title: FAQ – Bagarreur et plusieurs Blocages
+sortKey: 39
+sourceKind: GW_FAQ
+sourceRef: Blood Bowl Designer's Commentary, novembre 2026 — https://assets.warhammer-community.com/eng_09-12_blood_bowl_faq_errata_designers_commentary_nov26-98nwzpmdtj-rdvqbkuvbg.pdf
+fields: {"faqKind": "Question-réponse", "faqStatus": "Déjà dans la FAQ de mai 2026", "bookPages": "126", "faqDate": "novembre 2026 (publiée le 9 décembre 2026)", "clarifies": ["bagarreur", "frenesie"]}
+---
+[b]Q:[/b] If a player with Brawler performs multiple Blocks in a turn (e.g., they have Frenzy), can I use the Brawler re-roll more than once? (pg. 126)
+[b]A:[/b] No. The Brawler re-roll can only be used once per activation. In the case of Frenzy, this could be the first or second Block.
+
+=== traduction ===
+Q : Si un joueur avec Bagarreur fait plusieurs Blocages dans un tour (par exemple avec Frénésie), puis-je utiliser la relance de Bagarreur plus d'une fois ? (p. 126)
+
+R : Non. La relance de Bagarreur ne peut être utilisée qu'une fois par activation. Avec Frénésie, ce peut être le premier ou le second Blocage.

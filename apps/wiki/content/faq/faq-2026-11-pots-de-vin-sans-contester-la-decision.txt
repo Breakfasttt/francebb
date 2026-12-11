@@ -1,0 +1,15 @@
+---
+type: FAQ
+title: FAQ – Pots-de-vin sans Contester la Décision
+sortKey: 63
+sourceKind: GW_FAQ
+sourceRef: Blood Bowl Designer's Commentary, novembre 2026 — https://assets.warhammer-community.com/eng_09-12_blood_bowl_faq_errata_designers_commentary_nov26-98nwzpmdtj-rdvqbkuvbg.pdf
+fields: {"faqKind": "Question-réponse", "faqStatus": "Déjà dans la FAQ de mai 2026", "bookPages": "144", "faqDate": "novembre 2026 (publiée le 9 décembre 2026)", "clarifies": ["pot-de-vin"]}
+---
+[b]Q:[/b] If I can’t Argue the Call, can I still use Bribes? (pg. 144)
+[b]A:[/b] Yes. If you can’t Argue the Call, you skip that step and go directly to using Bribes.
+
+=== traduction ===
+Q : Si je ne peux pas Contester la Décision, puis-je quand même utiliser des Pots-de-vin ? (p. 144)
+
+R : Oui. Si vous ne pouvez pas Contester la Décision, vous sautez cette étape et passez directement aux Pots-de-vin.

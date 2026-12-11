@@ -2,7 +2,7 @@
 
 *Source : Livre de règles 2025 (à jour de la FAQ de mai 2026), page 168*
 
-- **Palier** : 1
+- **Catégorie** : 4
 - **Coût d'une relance** : 60 000 po
 - **Apothicaire** : oui
 - **Règles spéciales** : Chantage et Corruption
@@ -15,6 +15,10 @@ Les Gobelins sont la lie du monde du Blood Bowl. Bruyants, odieux et totalement 
 **RÈGLES SPÉCIALES :** Chantage et Corruption
 
 0-8 relances d'équipe : 60 000 pièces d'or chacune. Apothicaire : OUI
+
+**Notes du wiki (pas le texte officiel)** :
+
+Catégorie d'équipe (Jeu Égal) : 4, d'après la liste officielle de Games Workshop (Team Tiers, mai 2026).
 
 ## Joueurs
 

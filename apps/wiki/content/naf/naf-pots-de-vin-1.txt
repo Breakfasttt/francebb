@@ -1,0 +1,14 @@
+---
+type: NAF
+title: NAF – Pots-de-vin (1)
+sortKey: 3
+sourceKind: NAF
+sourceRef: https://www.thenaf.net/naf-recommendations-and-clarifications-for-bb2025/ — 3. General items
+fields: {"nafKind": "Errata", "nafSection": "Règles générales", "bookPages": "144", "nafDate": "9 décembre 2026", "clarifies": ["pot-de-vin", "actions-d-agression"]}
+---
+[b]Bribes[/b] — Page(s): 144 — Errata
+
+Multiple Bribes may be used for a single Sent-off.
+
+=== traduction ===
+Plusieurs Pots-de-vin peuvent être utilisés pour une même Expulsion.

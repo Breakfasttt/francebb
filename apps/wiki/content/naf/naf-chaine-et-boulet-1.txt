@@ -1,0 +1,14 @@
+---
+type: NAF
+title: NAF – Chaîne et Boulet (1)
+sortKey: 41
+sourceKind: NAF
+sourceRef: https://www.thenaf.net/naf-recommendations-and-clarifications-for-bb2025/ — 4. Skills
+fields: {"nafKind": "Errata", "nafSection": "Compétences", "bookPages": "124, 136, FAQ", "nafDate": "9 décembre 2026", "clarifies": ["chaines-et-boulet"]}
+---
+[b]Ball & Chain[/b] — Page(s): 124, 136, FAQ — Errata
+
+Follow-up only if target is Pushed Back (cancelled by Stand Firm).
+
+=== traduction ===
+Le joueur ne Suit que si la cible est Repoussée (annulé par Stabilité).

@@ -1,0 +1,14 @@
+---
+type: NAF
+title: NAF – Sauter par-dessus des joueurs (1)
+sortKey: 8
+sourceKind: NAF
+sourceRef: https://www.thenaf.net/naf-recommendations-and-clarifications-for-bb2025/ — 3. General items
+fields: {"nafKind": "Changement depuis BB2020", "nafSection": "Règles générales", "bookPages": "56", "nafDate": "9 décembre 2026", "clarifies": ["actions-de-mouvement"]}
+---
+[b]Jumping over Players[/b] — Page(s): 56 — Change
+
+Players fall in the square they Jumped from if they fail a Rush.
+
+=== traduction ===
+Un joueur qui rate un Foncer en sautant tombe dans la case d'où il a Sauté.

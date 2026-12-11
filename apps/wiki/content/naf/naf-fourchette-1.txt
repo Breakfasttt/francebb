@@ -1,0 +1,14 @@
+---
+type: NAF
+title: NAF – Fourchette (1)
+sortKey: 64
+sourceKind: NAF
+sourceRef: https://www.thenaf.net/naf-recommendations-and-clarifications-for-bb2025/ — 4. Skills
+fields: {"nafKind": "Errata", "nafSection": "Compétences", "bookPages": "63, 128, FAQ", "nafDate": "9 décembre 2026", "clarifies": ["fourchette"]}
+---
+[b]Eye Gouge[/b] — Page(s): 63, 128, FAQ — Errata
+
+When Chain Pushing a player B with the Eye Gouge skill into a third player C, Eye Gouge is not applied to player C.
+
+=== traduction ===
+Quand on Repousse en chaîne un joueur B ayant Fourchette sur un troisième joueur C, Fourchette ne s'applique pas au joueur C.

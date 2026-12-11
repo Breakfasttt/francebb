@@ -1,0 +1,14 @@
+---
+type: NAF
+title: NAF – Tentacules
+sortKey: 103
+sourceKind: NAF
+sourceRef: https://www.thenaf.net/naf-recommendations-and-clarifications-for-bb2025/ — 4. Skills
+fields: {"nafKind": "Changement depuis BB2020", "nafSection": "Compétences", "bookPages": "137, FAQ", "nafDate": "9 décembre 2026", "clarifies": ["tentacules"]}
+---
+[b]Tentacles[/b] — Page(s): 137, FAQ — Change
+
+Used when opponent attempts to Dodge, Jump or Leap.
+
+=== traduction ===
+S'utilise quand l'adversaire tente d'Esquiver, de Sauter ou de Bondir.

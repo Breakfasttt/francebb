@@ -64,24 +64,38 @@ function Section({ id, title, editHref, children }: { id: string; title: string;
   );
 }
 
-/** Texte officiel, sa traduction, ou la mention du retrait si le texte de Games Workshop est masqué. */
+/**
+ * Texte officiel, sa traduction, ou la mention du retrait si le texte de Games Workshop est masqué. Un texte officiel
+ * en anglais (FAQ récente, NAF, Spike!) a une traduction : elle s'affiche en premier, l'anglais d'origine reste à
+ * déplier dessous et fait foi.
+ */
 function OfficialText({ revision, gwHidden }: { revision: Revision; gwHidden: boolean }) {
   const hidden = gwHidden && isGw(revision.sourceKind);
   if (hidden) return <p className="text-bb-text-muted">Le texte de Games Workshop n&apos;est plus affiché ici. Reporte-toi à ton livre de règles.</p>;
+  const legend = hasFaqMarks(revision.officialText) && (
+    <p className="text-sm text-bb-text-muted">
+      Passages surlignés : ajouts de la FAQ de Games Workshop. <span className="font-semibold">FAQ</span> : commentaire de conception ; <span className="font-semibold">Errata</span> : règle corrigée. Sans date, ils viennent de la FAQ de mai 2026, intégrée au livre ; datés (novembre 2026), ils traduisent une FAQ publiée en anglais seulement, et l&apos;historique en bas de page montre l&apos;avant et l&apos;après.
+    </p>
+  );
+  if (revision.translation) {
+    return (
+      <div className="flex flex-col gap-2 border-l-[3px] border-bb-accent-text pl-4">
+        <p className="text-xs font-semibold text-bb-text-muted">Traduction non officielle : le texte anglais d&apos;origine, dessous, fait foi.</p>
+        <WikiText text={revision.translation} />
+        <details>
+          <summary className="min-h-11 cursor-pointer content-center text-sm font-semibold text-bb-text">Texte anglais d&apos;origine</summary>
+          <div lang="en" className="flex flex-col gap-2">
+            <WikiText text={revision.officialText} />
+            {legend}
+          </div>
+        </details>
+      </div>
+    );
+  }
   return (
     <div className="flex flex-col gap-2 border-l-[3px] border-bb-accent-text pl-4">
       <WikiText text={revision.officialText} />
-      {hasFaqMarks(revision.officialText) && (
-        <p className="text-sm text-bb-text-muted">
-          Passages surlignés : ajouts de la FAQ de Games Workshop (mai 2026). <span className="font-semibold">FAQ</span> : commentaire de conception ; <span className="font-semibold">Errata</span> : règle corrigée.
-        </p>
-      )}
-      {revision.translation && (
-        <details>
-          <summary className="min-h-11 cursor-pointer content-center text-sm font-semibold text-bb-text">Traduction non officielle</summary>
-          <WikiText text={revision.translation} />
-        </details>
-      )}
+      {legend}
     </div>
   );
 }
@@ -121,10 +135,10 @@ export default async function EntryPage({ params }: Props) {
   if (skillCategory) toc.push({ id: "competences-de-la-categorie", label: "Compétences de la catégorie" });
   const autoLists = reverseGroups(entry.slug, index);
   for (const group of autoLists) toc.push({ id: group.id, label: group.title.replace(/ \(\d+\)$/, "") });
-  if (clarifications.length) toc.push({ id: "precisions", label: "Précisions FAQ et NAF" });
   if (entry.children.length) toc.push({ id: "joueurs", label: type === "TEAM" ? "Joueurs" : "Pages liées" });
   if (revision.body) toc.push({ id: "notes", label: "Notes et exemples" });
   if (revision.tips) toc.push({ id: "conseils", label: "Conseils de jeu" });
+  if (clarifications.length) toc.push({ id: "precisions", label: "Précisions FAQ et NAF" });
   if (mentions.length) toc.push({ id: "voir-aussi", label: "Voir aussi" });
   if (revision.history) toc.push({ id: "historique-regles", label: "Historique des règles" });
 
@@ -175,7 +189,17 @@ export default async function EntryPage({ params }: Props) {
 
             <Section id="texte-officiel" title="Texte officiel" editHref={editAt("champ-officialText")}>
               {revision.officialText ? (
-                <OfficialText revision={revision} gwHidden={gwHidden} />
+                <>
+                  <OfficialText revision={revision} gwHidden={gwHidden} />
+                  {clarifications.length > 0 && (
+                    <p className="text-sm text-bb-text-muted">
+                      Précisé par {clarifications.length > 1 ? `${clarifications.length} entrées` : "une entrée"} de la FAQ ou de la NAF, en fin de page :{" "}
+                      {clarifications.map(({ from }, index) => (
+                        <a key={from.slug} href={`#precision-${from.slug}`} title={from.title} className="mr-1 text-bb-text underline decoration-bb-border underline-offset-4 hover:text-bb-accent-text">[{index + 1}]</a>
+                      ))}
+                    </p>
+                  )}
+                </>
               ) : (
                 <p className="text-bb-text-muted">
                   Le texte officiel n&apos;a pas encore été saisi.{" "}
@@ -183,21 +207,6 @@ export default async function EntryPage({ params }: Props) {
                 </p>
               )}
             </Section>
-
-            {clarifications.length > 0 && (
-              <Section id="precisions" title="Précisions FAQ et NAF">
-                {clarifications.map(({ from }) => (
-                  <div key={from.slug} className="flex flex-col gap-2 rounded-bb-md border border-bb-border bg-bb-surface p-4">
-                    <h3 className="font-bb-heading text-sm text-bb-text-muted">
-                      {from.type === "NAF" ? "Recommandation NAF" : "FAQ Games Workshop"} ·{" "}
-                      <Link href={entryPath(from.type as EntryTypeName, from.slug)} data-wiki-slug={from.slug} className="text-bb-text">{from.title}</Link>
-                    </h3>
-                    <OfficialText revision={from.currentRevision!} gwHidden={gwHidden} />
-                    <SourceLine kind={from.currentRevision!.sourceKind} reference={from.currentRevision!.sourceRef} />
-                  </div>
-                ))}
-              </Section>
-            )}
 
             {skillCategory && (
               <Section id="competences-de-la-categorie" title={`Compétences de la catégorie (${categorySkills.length})`}>
@@ -290,8 +299,8 @@ export default async function EntryPage({ params }: Props) {
                                 })}
                             </td>
                             <td className="px-2 py-2 whitespace-nowrap text-bb-text-muted">
-                              {typeof f.primary === "string" && <AccessLetters value={f.primary} />}
-                              {typeof f.primary === "string" && typeof f.secondary === "string" && " / "}
+                              {typeof f.primary === "string" ? <AccessLetters value={f.primary} /> : typeof f.secondary === "string" && <span title="Aucun accès principal">—</span>}
+                              {typeof f.secondary === "string" && " / "}
                               {typeof f.secondary === "string" && <AccessLetters value={f.secondary} />}
                             </td>
                             <td className="px-2 py-2 text-right whitespace-nowrap">{typeof f.cost === "number" ? `${f.cost.toLocaleString("fr-FR")} po` : ""}</td>
@@ -313,6 +322,21 @@ export default async function EntryPage({ params }: Props) {
             {revision.tips && (
               <Section id="conseils" title="Conseils de jeu" editHref={editAt("champ-tips")}>
                 <WikiText text={revision.tips} />
+              </Section>
+            )}
+
+            {clarifications.length > 0 && (
+              <Section id="precisions" title="Précisions FAQ et NAF">
+                {clarifications.map(({ from }, index) => (
+                  <div key={from.slug} id={`precision-${from.slug}`} className="flex scroll-mt-20 flex-col gap-2 rounded-bb-md border border-bb-border bg-bb-surface p-4">
+                    <h3 className="font-bb-heading text-sm text-bb-text-muted">
+                      <span className="text-bb-text">[{index + 1}]</span> {from.type === "NAF" ? "Recommandation NAF" : "FAQ Games Workshop"} ·{" "}
+                      <Link href={entryPath(from.type as EntryTypeName, from.slug)} data-wiki-slug={from.slug} className="text-bb-text">{from.title}</Link>
+                    </h3>
+                    <OfficialText revision={from.currentRevision!} gwHidden={gwHidden} />
+                    <SourceLine kind={from.currentRevision!.sourceKind} reference={from.currentRevision!.sourceRef} />
+                  </div>
+                ))}
               </Section>
             )}
 

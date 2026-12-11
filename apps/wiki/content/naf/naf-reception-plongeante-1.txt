@@ -1,0 +1,14 @@
+---
+type: NAF
+title: NAF – Réception Plongeante (1)
+sortKey: 56
+sourceKind: NAF
+sourceRef: https://www.thenaf.net/naf-recommendations-and-clarifications-for-bb2025/ — 4. Skills
+fields: {"nafKind": "Changement depuis BB2020", "nafSection": "Compétences", "bookPages": "70, 127", "nafDate": "9 décembre 2026", "clarifies": ["reception-plongeante"]}
+---
+[b]Diving Catch[/b] — Page(s): 70, 127 — Change
+
+The +1 modifier applies if the player is in the target square.
+
+=== traduction ===
+Le modificateur de +1 s'applique si le joueur est dans la case ciblée.

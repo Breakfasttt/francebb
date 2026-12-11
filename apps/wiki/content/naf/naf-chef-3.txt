@@ -1,0 +1,17 @@
+---
+type: NAF
+title: NAF – Chef (3)
+sortKey: 79
+sourceKind: NAF
+sourceRef: https://www.thenaf.net/naf-recommendations-and-clarifications-for-bb2025/ — 4. Skills
+fields: {"nafKind": "FAQ", "nafSection": "Compétences", "bookPages": "130, 155", "nafDate": "9 décembre 2026", "clarifies": ["chef"]}
+---
+[b]Leader[/b] — Page(s): 130, 155 — FAQ
+
+Team Captain can be used with Leader rerolls.
+
+=== traduction ===
+Le Capitaine peut être utilisé avec les relances de Chef.
+
+=== notes ===
+Depuis l'errata de la FAQ de novembre 2026 ([wiki=faq-2026-11-errata-capitaine]Capitaine[/wiki]), le [wiki=capitaine]Capitaine[/wiki] ne donne plus de relance gratuite sur un 6 au D6 : cette recommandation de la NAF, écrite avant, porte sur une règle qui n'existe plus.

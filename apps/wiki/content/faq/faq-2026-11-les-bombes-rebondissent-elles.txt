@@ -1,0 +1,15 @@
+---
+type: FAQ
+title: FAQ – Les bombes rebondissent-elles ?
+sortKey: 37
+sourceKind: GW_FAQ
+sourceRef: Blood Bowl Designer's Commentary, novembre 2026 — https://assets.warhammer-community.com/eng_09-12_blood_bowl_faq_errata_designers_commentary_nov26-98nwzpmdtj-rdvqbkuvbg.pdf
+fields: {"faqKind": "Question-réponse", "faqStatus": "Déjà dans la FAQ de mai 2026", "bookPages": "125", "faqDate": "novembre 2026 (publiée le 9 décembre 2026)", "clarifies": ["bombardier"]}
+---
+[b]Q:[/b] Do Bombs bounce? (pg. 125)
+[b]A:[/b] No. When they land in an unoccupied square, they explode.
+
+=== traduction ===
+Q : Les Bombes rebondissent-elles ? (p. 125)
+
+R : Non. Quand elles atterrissent sur une case inoccupée, elles explosent.
