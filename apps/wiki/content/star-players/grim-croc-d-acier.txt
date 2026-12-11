@@ -1,10 +1,11 @@
 ---
 type: STAR_PLAYER
-title: Grim Croc d’Acier
+title: Grim Ironjaw
 sourceKind: GW_BOOK
-sourceRef: 
-fields: {"ma":"5","st":"3","ag":"4+","pa":"5+","av":"9+","cost":180000,"skills":["Blocage","Intrépide","Frénésie","Haine (Gros Bras)","Blocage Multiple","Crâne Épais","Solitaire (4+)"],"playsFor":["Super-Ligue du Bord du Monde"],"specialRule":"Tueur"}
+sourceRef: page 201
+fields: {"ma": "5", "st": "4", "ag": "3+", "pa": "6+", "av": "9+", "cost": 190000, "skills": ["Blocage", "Blocage Multiple ou Frénésie", "Crâne Épais", "Haine (Gros Bras)", "Intrépide", "Solitaire (4+)"], "playsFor": ["Super-ligue du Bord du Monde"], "specialRule": "Tueur", "keywords": ["Nain", "Spécial"]}
 ---
+[b]COMPÉTENCES & TRAITS :[/b] [wiki=blocage]Blocage[/wiki], [wiki=blocage-multiple]Blocage Multiple[/wiki] [faq]ou[/faq] [wiki=frenesie]Frénésie[/wiki], [wiki=crane-epais]Crâne Épais[/wiki], [wiki=haine-x]Haine[/wiki] ([b]Gros Bras[/b]), [wiki=intrepide]Intrépide[/wiki], [wiki=solitaire-x]Solitaire[/wiki] (4+)
 
-=== notes ===
-Résumé de la règle spéciale (à remplacer par le texte du livre) : Tueur : Donne +1 au jet d'armure ou blessure après avoir plaqué un Gros Bras.
+[b]RÈGLE SPÉCIALE[/b]
+[b]Tueur :[/b] Une fois par match, quand un [b]Gros Bras[/b] adverse est Plaqué en résultat d'un Blocage de Grim, vous pouvez appliquer un modificateur additionnel de +1 au jet d'Armure ou de Blessure. Ce modificateur peut être appliqué après que le jet de dés a été effectué.

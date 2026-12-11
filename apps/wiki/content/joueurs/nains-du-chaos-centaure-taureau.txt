@@ -1,9 +1,10 @@
 ---
 type: POSITIONAL
-title: Centaure Taureau
+title: Centaure-taureau
 sortKey: 5
 parent: nains-du-chaos
 sourceKind: GW_BOOK
-sourceRef: 
-fields: {"qty":"0-2","ma":"6","st":"4","ag":"4+","pa":"6+","av":"10+","cost":130000,"skills":["Sprint","Équilibre","Crâne épais","Instable"],"primary":"GF","secondary":"ASM"}
+sourceRef: page 177
+fields: {"qty": "0-2", "ma": "6", "st": "4", "ag": "4+", "pa": "6+", "av": "10+", "cost": 130000, "skills": ["Crâne Épais", "Équilibre", "Instable", "Sprint"], "primary": "F, G", "secondary": "A, M, S", "keywords": ["Nain", "Blitzeur"]}
 ---
+

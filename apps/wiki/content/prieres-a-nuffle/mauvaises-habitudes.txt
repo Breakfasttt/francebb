@@ -1,0 +1,9 @@
+---
+type: PRAYER
+title: Mauvaises Habitudes
+sortKey: 6
+sourceKind: GW_BOOK
+sourceRef: page 143
+fields: {"roll": "6"}
+---
+Désignez au hasard D3 joueurs adverses qui jouent à ce match. Les joueurs choisis gagnent le Trait [wiki=solitaire-x]Solitaire[/wiki] (2+) pour la durée du match.

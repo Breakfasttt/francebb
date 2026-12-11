@@ -1,9 +1,10 @@
 ---
 type: POSITIONAL
-title: Furie
+title: Furie Elfe Noire
 sortKey: 5
 parent: elfes-noirs
 sourceKind: GW_BOOK
-sourceRef: 
-fields: {"qty":"0-2","ma":"7","st":"3","ag":"2+","pa":"4+","av":"8+","cost":110000,"skills":["Esquive","Frénésie","Rétablissement"],"primary":"GA","secondary":"FS"}
+sourceRef: page 164
+fields: {"qty": "0-2", "ma": "7", "st": "3", "ag": "2+", "pa": "4+", "av": "8+", "cost": 110000, "skills": ["Esquive", "Frénésie", "Rétablissement"], "primary": "A, G", "secondary": "F, S", "keywords": ["Elfe", "Spécial"]}
 ---
+

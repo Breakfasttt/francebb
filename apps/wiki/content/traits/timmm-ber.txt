@@ -2,5 +2,7 @@
 type: TRAIT
 title: Timmm-ber !
 sourceKind: GW_BOOK
-sourceRef: 
+sourceRef: page 137
+fields: {"usage": "Passif"}
 ---
+Si ce joueur a un Mouvement de 2 ou moins et tente de se relever, appliquez un modificateur de +1 au jet pour se relever pour chaque coéquipier Debout Démarqué adjacent à ce joueur. Un jet de 1 naturel échoue quand même normalement.

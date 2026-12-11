@@ -2,6 +2,7 @@
 type: SKILL
 title: Délestage
 sourceKind: GW_BOOK
-sourceRef: 
-fields: {"category":"Passe"}
+sourceRef: page 127
+fields: {"category": "Passe", "usage": "Active"}
 ---
+Chaque fois qu'un joueur adverse tente d'effectuer une [wiki=actions-de-blocage]Action de Blocage[/wiki] contre ce joueur, ou une Action Spéciale qui cible directement ce joueur, [faq]et si ce joueur est en possession du ballon,[/faq] ce joueur peut utiliser cette Compétence. En ce cas, ce joueur peut immédiatement effectuer une Passe Rapide avant qu'on résolve l'Action qui le cible [faq](juste avant que les dés de l'Action de Blocage ou de l'Action Spéciale ne soient lancés)[/faq] . Cette Passe Rapide ne peut pas provoquer de Turnover, mais suit autrement les règles normales pour faire une Passe Rapide. Une fois la Passe Rapide résolue, l'Action qui cible ce joueur continue.

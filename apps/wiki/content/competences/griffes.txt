@@ -2,6 +2,7 @@
 type: SKILL
 title: Griffes
 sourceKind: GW_BOOK
-sourceRef: 
-fields: {"category":"Mutation"}
+sourceRef: page 129
+fields: {"category": "Mutation", "usage": "Passive"}
 ---
+Chaque fois qu'on fait un Jet d'Armure pour un joueur adverse qui a été Plaqué par ce joueur lors d'une [wiki=actions-de-blocage]Action de Blocage[/wiki], même si ce joueur est aussi Plaqué, alors tout jet de 8+ naturel sur le Jet d'Armure pénètre l'armure du joueur adverse quelle que soit sa Caractéristique d'Armure.

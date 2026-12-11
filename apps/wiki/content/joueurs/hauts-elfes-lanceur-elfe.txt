@@ -1,9 +1,10 @@
 ---
 type: POSITIONAL
-title: Lanceur Elfe
+title: Guerrier Phœnix
 sortKey: 2
 parent: hauts-elfes
 sourceKind: GW_BOOK
-sourceRef: 
-fields: {"qty":"0-2","ma":"6","st":"3","ag":"2+","pa":"2+","av":"9+","cost":100000,"skills":["Passe","Passe Assurée","Perce-Nuages"],"primary":"GAP","secondary":"F"}
+sourceRef: page 170
+fields: {"qty": "0-2", "ma": "6", "st": "3", "ag": "2+", "pa": "2+", "av": "9+", "cost": 90000, "skills": ["Passe", "Passe Assurée", "Perce-nuages"], "primary": "A, G, P", "secondary": "F", "keywords": ["Elfe", "Lanceur"]}
 ---
+

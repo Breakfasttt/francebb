@@ -2,5 +2,7 @@
 type: TRAIT
 title: Gros Débile
 sourceKind: GW_BOOK
-sourceRef: 
+sourceRef: page 129
+fields: {"usage": "Passif", "mandatory": true}
 ---
+Chaque fois qu'on active ce joueur, après avoir annoncé son action, il doit jeter un D6. Il peut appliquer un modificateur de +2 au jet s'il est adjacent à un ou plusieurs coéquipiers Debout n'étant pas Déconcentrés, et n'ayant pas le Trait Gros Débile. Sur 4+, le joueur peut effectuer l'action annoncée normalement. Sur un 1-3, ce joueur devient Déconcentré.

@@ -1,0 +1,13 @@
+---
+type: LORE
+title: Super-ligue de Lustrie
+sortKey: 155
+sourceKind: GW_BOOK
+sourceRef: page 153
+---
+[b]SUPER-LIGUE DE LUSTRIE[/b]
+De loin la plus ancienne compétition du monde connu, la Super-ligue de Lustrie accueille certaines des plus anciennes équipes de la discipline. Lors des premiers millénaires, la compétition ne rassemblait que des Hommes-lézards; plus récemment, la Super-ligue de Lustrie s'est mise à accueillir d'autres peuples venus de la jungle.
+
+=== notes ===
+
+Une ligue est un mot-clé des [wiki=fiches-d-equipe]Fiches d'Équipe[/wiki] : elle décide des [wiki=acheter-des-coups-de-pouce]Coups de Pouce[/wiki] et des [wiki=star-players]Star Players[/wiki] qu'une équipe peut prendre (voir [wiki=les-ligues-d-equipes]Les Ligues d'Équipes[/wiki]). Ses équipes et ses Star Players sont listés plus bas, d'après leurs fiches.

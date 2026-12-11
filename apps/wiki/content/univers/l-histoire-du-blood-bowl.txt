@@ -1,0 +1,16 @@
+---
+type: LORE
+title: L'Histoire du Blood Bowl
+sortKey: 4
+sourceKind: GW_BOOK
+sourceRef: pages 4-5
+---
+[b]Vous êtes-vous déjà demandé comment le Blood Bowl était né ? Seriez-vous un de ces fans érudits pour lesquels l'histoire de ce sport ne se limite pas à l'année où [wiki=griff-oberwald]Griff Oberwald[/wiki] portait une coupe mulet ? Ou vous avez peut-être quelques minutes à tuer avant que le match ne commence ?[/b]
+
+[b]Eh bien, vous êtes au bon endroit ![/b]
+
+L'excitation monte dans tout le Vieux Monde, alors qu'à la surprise générale, les Nehekhara Nightmares et les Brionne Barons se sont qualifiés jusqu'en finale du Blood Bowl Classic. À chaque coin de rue, dans chaque taverne Nurgle Burger™ et dans chaque troquet Bugmansson™, les spectateurs se demandent qui sortira vainqueur entre les vénérables joueurs d'outre-tombe et la nouvelle écurie de poulains qui montent ?
+
+Nous sommes là pour le découvrir, et bien plus encore.
+
+Alors plongez avec nous dans l'histoire pour déterrer les origines du Jeu Sacré de Nuffle et comprendre la situation actuelle du Blood Bowl moderne...

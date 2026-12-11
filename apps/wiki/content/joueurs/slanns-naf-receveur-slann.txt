@@ -4,6 +4,7 @@ title: Receveur Slann
 sortKey: 2
 parent: slanns-naf
 sourceKind: GW_BOOK
-sourceRef: 
-fields: {"qty":"0-4","ma":"7","st":"2","ag":"2+","pa":"4+","av":"8+","cost":80000,"skills":["Réception Plongeante","Saut","Très Longues Jambes"],"primary":"GA","secondary":"SF"}
+sourceRef: page 187
+fields: {"qty": "0-2", "ma": "7", "st": "2", "ag": "2+", "pa": "3+", "av": "8+", "cost": 80000, "skills": ["Monté sur Ressort", "Réception Plongeante", "Sur le Ballon", "Très Longues Jambes"], "primary": "A, G", "secondary": "F, P", "keywords": ["Homme-lézard", "Receveur"]}
 ---
+

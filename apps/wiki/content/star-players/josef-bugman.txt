@@ -2,9 +2,8 @@
 type: STAR_PLAYER
 title: Josef Bugman
 sourceKind: GW_BOOK
-sourceRef: 
-fields: {"ma":"5","st":"4","ag":"4+","pa":"6+","av":"10+","cost":150000,"skills":["Blocage","Crâne Épais","Ivrogne","Parade","Solitaire (4+)"],"playsFor":["Classique du Vieux Monde","Super-Ligue du Bord du Monde"],"specialRule":"Robustesse des Nains"}
+sourceRef: page 203
+fields: {"ma": "5", "st": "3", "ag": "3+", "pa": "4+", "av": "9+", "cost": 180000, "skills": ["Blocage", "Crâne Épais", "Ivrogne", "Parade", "Provocation", "Solitaire (3+)", "Tacle"], "playsFor": ["Classique du Vieux Monde", "Super-ligue du Bord du Monde"], "specialRule": "Détermination Naine", "keywords": ["Nain", "Bloqueur"]}
 ---
-
-=== notes ===
-Résumé de la règle spéciale (à remplacer par le texte du livre) : Robustesse des Nains : Peut faire relancer un jet d'armure adverse réussi contre lui.
+[b]RÈGLE SPÉCIALE[/b]
+[b]Détermination Naine :[/b] Une fois par match, quand l'Armure de Josef est passée, vous pouvez faire relancer le Jet d'Armure.

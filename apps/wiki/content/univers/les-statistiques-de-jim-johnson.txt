@@ -1,0 +1,58 @@
+---
+type: LORE
+title: Les Statistiques de Jim Johnson
+sortKey: 20
+sourceKind: GW_BOOK
+sourceRef: pages 20-21
+---
+[b]La finale du Blood Bowl est de loin le match le plus important du calendrier; et certainement le plus lucratif pour ceux qui ont la chance de le remporter. Le "plus grand événement de l'année" s'est tenu 45 années d'affilée et avec tous ces matchs légendaires, nous disposons de tout un tas de statistiques et de records, même si certains sont plus glorieux que d'autres! Alors, quelle est l'équipe qui a remporté le plus de victoires ? L'équipe qui a la meilleure ou la pire défense ? Ou, plus anecdotique, quelle est l'équipe qui a le plus grand nombre d'apparitions en finale sans marquer le moindre touchdown ?[/b]
+
+Et bien sûr, quand on parle de statistiques, il n'existe pas de cerveau plus affûté que celui de l'indéboulonnable JimJohnson. En tant que présentateur sportif à la plus grande longévité, Jim est un vrai maestro des chiffres, il s'en délecte comme du plus sanglant des nectars, et il nous a gratifiés de sa présence pour nous expliquer les dessous des statistiques et records les plus fascinants. Après tout, qui de mieux pour nous parler des finales du Blood Bowl que celui qui les a toutes commentées ?
+
+[b]LE PLUS DE TITRES REMPORTÉS : REIKLAND REAVERS (6)[/b]
+[b][i]JIM :[/i][/b] Aucune autre équipe n'a remporté plus de finales que les légendaires Reikland Reavers, qui ont soulevé le trophée pas moins de six fois! Les Reavers ont vaincu le gratin du Blood Bowl en finale, dont les Athelorn Avengers, les Darkside Cowboys et les Dwarf Giants dans une série de finales mémorables. Les Reikland Reavers sont de loin la plus grande équipe de toute l'histoire du Blood Bowl.
+
+[b]LE PLUS D'APPARITIONS EN FINALE REIKLAND REAVERS (14)[/b]
+[b][i]JIM :[/i][/b] Ayant remporté le plus de finales, il n'est guère surprenant que les Reikland Reavers comptent le plus d'apparitions en finale. Avec 14 finales disputées, cela fait 8 de plus que les Gouged Eye, la seconde équipe du classement. Cependant, les Reavers ont perdu plus de finales qu'ils n'en ont gagnées, avec un taux de victoire de seulement 42,8%. Les Reavers détiennent ainsi également le record de 8 défaites en finale.
+
+[b]LE PLUS D'APPARITIONS EN FINALE SANS AUCUNE VICTOIRE : WARHAMMERERS (3)[/b]
+[b][i]JIM :[/i][/b] Bien que trois équipes se soient qualifiées deux fois en finale pour perdre à chaque fois, il n'y a qu'une seule équipe dans l'histoire du Blood Bowl qui a atteint trois fois la finale sans jamais gagner. Cet honneur douteux revient aux Warhammerers, dont la plus récente apparition en finale remonte à 2501: une amère défaite (2-1) contre les Champions of Death. Croyez-moi, cette rancune n'est pas prête d'être effacée !
+
+[b]DEUX TITRES CONSÉCUTIFS : SKAVENBLIGHT SCRAMBLERS (2477 & 2478)[/b]
+[b][i]JIM :[/i][/b] Dans l'histoire du Blood Bowl, une seule équipe a réussi à remporter deux titres consécutifs, et il s'agit des Skavenblight Scramblers, qui ont remporté le trophée en 2477 et 2478. Les Orcland Raiders ne sont pas passés loin d'accomplir cet exploit en 2484, mais une intoxication générale due à des boissons coupées à la malepierre leur a coûté la victoire. Les Scramblers ont été accusés, mais rien n'a jamais pu être prouvé!
+
+[b]CHAMPIONS EN TITRE AYANT PERDU LA FINALE SUIVANTE : ORCLAND RAIDERS, GOUGED EYE, REIKLAND REAVERS (2)[/b]
+[b][i]JIM :[/i][/b] Les Orcland Raiders et les Gouged Eye ont tous deux laissé passer leur chance d'obtenir deux titres consécutifs. Mais c'est aux Reikland Reavers que revient la palme, eux qui ont échoué par deux fois à défendre leur titre ; une première fois contre les Arctic Cragspiders en 2472 et une deuxième fois contre les Darkside Cowboys en 2488.
+
+[b]LE PLUS DE TOUCHDOWNS (EN UN MATCH) : SKAVENBLIGHT SCRAMBLERS (6)[/b]
+[b][i]JIM :[/i][/b] Les Skavenblight Scramblers détiennent le record du nombre de touchdowns marqués en un seul match. Quelle est l'équipe dont la défense est une telle passoire ? Les Evil Gits, qui ont perdu 6-2 contre les Scramblers en 2492. Les Gits ont marqué les premiers, avant de concéder six touchdowns consécutifs. Ils n'ont réussi à marquer leur second touchdown que parce que les [wiki=skavens]Skavens[/wiki] étaient trop occupés à se bidonner pour tacler le porteur du ballon !
+
+[b]LE PLUS DE TOUCHDOWNS (CUMULÉS) : REIKLAND REAVERS (25)[/b]
+[b][i]JIM :[/i][/b] Vous ne serez pas surpris d'apprendre, puisqu'ils ont disputé le plus de finales, que les Reikland Reavers détiennent le record de touchdowns cumulés en finale du Blood Bowl, avec un total de 25 ; pour une moyenne de 1,79 touchdowns par match. Ce record risque de durer, car la deuxième équipe, les Skavenblight Scramblers, est loin derrière, avec un total de 17 touchdowns.
+
+[b]MEILLEURE MOYENNE DE TOUCHDOWNS (+ DE 2 MATCHS) : ATHELORN AVENGERS (3.5)[/b]
+[b][i]JIM :[/i][/b] Si les Creeveland Crescents jouissent de la meilleure moyenne avec un score de 5 pour leur seule finale jouée, c'est principalement dû au fait qu'ils se trouvaient face aux Greenfield Grasshuggers. Quand on prend les équipes qui ont joué plusieurs finales, ce sont les Athelorn Avengers qui ont la moyenne la plus haute. Quand ces [wiki=elfes-sylvains]Elfes Sylvains[/wiki] déboulent sur le terrain, c'est une orgie de touchdowns !
+
+[b]LE PLUS DE TOUCHDOWNS CONCÉDÉS (CUMULÉS) : REIKLAND REAVERS (31)[/b]
+[b][i]JIM :[/i][/b] Une fois encore, ce n'est pas une grande surprise puisqu'ils ont joué le plus de finales, mais les Reikland Reavers détiennent le record du plus grand nombre de touchdowns concédés cumulés, plus du double de n'importe quelle autre équipe! Cela leur fait une moyenne de 2,21 touchdowns concédés par match, ce qui veut dire que si vous tombez contre les Reavers en finale, vous pouvez au moins espérer marquer quelques touchdowns !
+
+[b]PLUS HAUTE MOYENNE DE TOUCHDOWNS CONCÉDÉS (+ DE 2 MATCHS) : DA DEFF SKWAD (3.5)[/b]
+[b][i]JIM :[/i][/b] S'il y a bien trois équipes qui ont concédé en moyenne plus de touchdowns en finale, les Shiretown Stuffers (5), les Greenfield Grasshuggers (5) et les Evil Gits (6) n'ont tous joué qu'une seule finale. L'équipe ayant fait preuve de la pire défense sur plusieurs finales du Blood Bowl n'est autre que Da Deff Skwad, qui a concédé une belle moyenne de 3,5 touchdowns par match. Pas étonnant qu'ils n'aient jamais mis la main sur le trophée !
+
+[b]PLUS GROS ÉCART DE SCORE : CREEVELAND CRESCENTS 5 - 0 GREENFIELD GRASSHUGGERS[/b]
+[b][i]JIM :[/i][/b] On se demande encore comment les Greenfield Grasshuggers ont réussi à se qualifier pour la XVI° finale du Blood Bowl, mais ils l'ont fait! La moitié du Moot a acheté ses tickets pour l'occasion (et l'autre a trouvé un moyen de se faufiler dans le stade!). Et si leur équipe s'est fait massacrer 5-0 par les Creeveland Crescents, les fans des Grasshuggers ont passé une incroyable journée, et un buffet de mi-temps digne de tous les records est venu célébrer cette qualification en finale !
+
+[b]VICTOIRE AVEC LE MOINS DE TOUCHDOWNS : OLDHEIM OGRES (1)[/b]
+[b][i]JIM:[/i][/b] Les Oldheim [wiki=ogres]Ogres[/wiki] détiennent le record du plus petit nombre de touchdowns marqués par une équipe gagnante, en ne marquant qu'un seul touchdown lors de la finale de 2475. Le match se résuma principalement à un massacre des joueurs des Reavers par les Ogres, pendant qu'un de ces derniers faisait sa sieste sur le ballon. Par chance, l'Ogre en question se réveilla juste à temps pour botter le ballon, accompagné d'un Gnoblar qui n'avait rien demandé, dans la zone d'en-but adverse !
+
+[b]DÉFAITE AVEC LE PLUS DE TOUCHDOWNS : ATHELORN AVENGERS (4)[/b]
+[b][i]JIM:[/i][/b] Marquer quatre touchdowns est un exploit en soi ; alors imaginez ce que ça fait d'en marquer quatre en finale et de perdre le match! C'est exactement ce qui est arrivé aux Athelorn Avengers en 2499, quand ils ont perdu 5-4 contre les Reikland Reavers, dans ce qui restera comme la finale avec le plus de touchdowns de toute l'histoire du Blood Bowl. Ils ont certes perdu, mais les Elfes Sylvains affirment que ce fut la plus belle des défaites jamais vues !
+
+[b]LE PLUS DE FINALES SANS MARQUER UN TOUCHDOWN : DA DEFF SKWAD (2)[/b]
+[b][i]JIM:[/i][/b] L'équipe Da Deff Skwad détient cet humiliant record pour être la seule équipe à n'avoir jamais marqué le moindre touchdown en deux finales. Bien que leur parcours qualificatif ait été impressionnant à chaque fois, ils se sont toujours effondrés en finale, perdant respectivement 4-0 et 3-0. Ces statistiques font de Da Deff Skwad un sujet de rigolade récurrent chez les fans, et ils semblent déterminés à laver cet affront... s'ils reviennent un jour en finale.
+
+[b]NOMBRE D'ÉQUIPES AVEC UN TAUX DE VICTOIRE DE 100% EN FINALE : 12[/b]
+[b][i]JIM:[/i][/b] 12 équipes ont remporté toutes les finales auxquelles elles ont participé: les Worlds Edge Wanderers, les Galadrieth Gladiators, les Arctic Cragspiders, les Oldheim Ogres, les Creeveland Crescents, les Bluchan Berserkers, les Naggaroth Nightmares, les Grudge-Bearers, les B6genhafen Barons, les Caledor Dragons, les Drakfang Thirsters et les Nehekhara Nightmares ont en effet tous remporté leur seule finale disputée. Mais aucune équipe n'a jamais eu 100% de victoires sur plusieurs finales...
+
+=== notes ===
+Coquilles du livre recopiées telles quelles : « JimJohnson », « B6genhafen Barons » (Bögenhafen), « XVI° ».

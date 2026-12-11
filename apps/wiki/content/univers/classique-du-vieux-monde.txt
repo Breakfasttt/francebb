@@ -1,0 +1,13 @@
+---
+type: LORE
+title: Classique du Vieux Monde
+sortKey: 156
+sourceKind: GW_BOOK
+sourceRef: page 153
+---
+[b]CLASSIQUE DU VIEUX MONDE[/b]
+À l'effondrement de la NAF, le Blood Bowl s'est retrouvé en difficulté dans le Vieux Monde. Ce ne fut qu'à l'instauration de la Classique du Vieux Monde que les équipes du continent retrouvèrent une nouvelle ligue structurée dans laquelle jouer. Grâce aux dons de mécènes impériaux et la couverture constante de Cabalvision, la Classique du Vieux Monde est devenue la ligue la plus influente du monde connu.
+
+=== notes ===
+
+Une ligue est un mot-clé des [wiki=fiches-d-equipe]Fiches d'Équipe[/wiki] : elle décide des [wiki=acheter-des-coups-de-pouce]Coups de Pouce[/wiki] et des [wiki=star-players]Star Players[/wiki] qu'une équipe peut prendre (voir [wiki=les-ligues-d-equipes]Les Ligues d'Équipes[/wiki]). Ses équipes et ses Star Players sont listés plus bas, d'après leurs fiches.

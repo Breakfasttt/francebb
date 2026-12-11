@@ -89,3 +89,7 @@ Le responsable du projet a déjà fait plusieurs choix :
 - 085 à 100 : écrans.
 - 101 et 102 : fin du chantier.
 - 103 à 108 : bugs repérés pendant l'inventaire, rattachés à l'épic E01.
+
+## Mise à jour du 11/12/2026 : thème commun à tous les services
+
+Le choix du thème est partagé entre le site, le wiki des règles et BBScheme (le hub garde son thème fixe). Le fournisseur de thème, le sélecteur et le cookie `bbfrance_theme` sont sortis du site dans `@bbfrance/ui`. Le cookie, posé sur le domaine parent (`THEME_COOKIE_DOMAIN`), est la référence du thème affiché pour un visiteur comme pour un membre (option A choisie par le responsable) : le dernier choix gagne partout. Le site recopie le thème dans le profil du membre, pour qu'un nouvel appareil démarre sur le bon thème.

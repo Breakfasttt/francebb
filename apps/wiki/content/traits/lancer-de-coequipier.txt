@@ -2,5 +2,7 @@
 type: TRAIT
 title: Lancer de Coéquipier
 sourceKind: GW_BOOK
-sourceRef: 
+sourceRef: page 130
+fields: {"usage": "Actif"}
 ---
+Ce joueur peut annoncer l'Action Lancer de Coéquipier comme décrit en page 76.

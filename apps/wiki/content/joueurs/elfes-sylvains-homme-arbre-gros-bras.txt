@@ -1,9 +1,10 @@
 ---
 type: POSITIONAL
-title: Homme-arbre (Gros Bras)
+title: Homme-arbre de la Loren
 sortKey: 5
 parent: elfes-sylvains
 sourceKind: GW_BOOK
-sourceRef: 
-fields: {"qty":"0-1","ma":"2","st":"6","ag":"5+","pa":"5+","av":"11+","cost":120000,"skills":["Solitaire (4+)","Châtaigne","Stabilité","Bras Musclé","Prendre Racine","Crâne Épais","Lancer de Coéquipier"],"primary":"F","secondary":"AGP"}
+sourceRef: page 165
+fields: {"qty": "0-1", "ma": "2", "st": "6", "ag": "5+", "pa": "5+", "av": "11+", "cost": 120000, "skills": ["Bras Musclé", "Châtaigne", "Crâne Épais", "Lancer de Coéquipier", "Prendre Racine", "Solitaire (4+)", "Stabilité"], "primary": "F", "secondary": "A, G, P", "keywords": ["Homme-arbre", "Gros Bras"]}
 ---
+

@@ -2,6 +2,11 @@
 type: SKILL
 title: Frénésie
 sourceKind: GW_BOOK
-sourceRef: 
-fields: {"category":"Générale"}
+sourceRef: page 128
+fields: {"category": "Générale", "usage": "Passive", "mandatory": true}
 ---
+Chaque fois que ce joueur effectue une [wiki=actions-de-blocage]Action de Blocage[/wiki], si la cible est Repoussée, alors ce joueur doit Poursuivre s'il le peut. De plus, si après que la cible a été Repoussée, elle est toujours Debout, alors ce joueur doit effectuer une deuxième Action de Blocage qui cible le même joueur adverse et doit à nouveau Poursuivre si la cible est Repoussée.
+
+Si ce joueur effectue une [wiki=actions-de-blitz]Action de Blitz[/wiki], effectuer une deuxième Action de Blocage lui coûtera aussi une case de mouvement. Si ce joueur n'a plus de mouvement, alors il doit Foncer. S'il ne peut pas Foncer, alors il ne peut pas effectuer la deuxième Action de Blocage.
+
+Un joueur ayant cette Compétence ne peut pas avoir les Compétences [wiki=projection]Projection[/wiki], Frappe-et-court ni [wiki=blocage-multiple]Blocage Multiple[/wiki].

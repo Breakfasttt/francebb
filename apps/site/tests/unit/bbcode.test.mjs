@@ -76,3 +76,24 @@ test("citations (carte 169) : « Par @… » seulement si l'auteur du message ci
   // Sans état des messages cités (aperçu, messagerie), la balise reste affichée telle qu'elle est écrite
   assert.match(parseBBCode("[quote=user_2|post_1|Paul]x[/quote]"), /@Paul/);
 });
+
+test("[mark] surligne sans laisser passer de HTML", () => {
+  const html = parseBBCode('[mark]texte <img src=x onerror=alert(1)>[/mark]');
+  assert.match(html, /<mark class="bb-mark">texte &lt;img/);
+  assert.doesNotMatch(html, /<img/);
+});
+
+test("[wiki] : lien vers la page du wiki, avec son repère d'aperçu (carte 229)", () => {
+  const relative = parseBBCode("Voir [wiki=esquive]Esquive[/wiki].", undefined, undefined, { wikiBaseUrl: "" });
+  assert.match(relative, /<a href="\/fiche\/esquive" data-wiki-slug="esquive" class="bb-wiki-link">Esquive<\/a>/);
+  const external = parseBBCode("[wiki]blocage[/wiki]", undefined, undefined, { wikiBaseUrl: "https://regles.example/" });
+  assert.match(external, /href="https:\/\/regles\.example\/fiche\/blocage"/);
+  assert.match(external, /target="_blank"/);
+});
+
+test("[wiki] : sans adresse du wiki ou avec une adresse piégée, le texte reste sans lien", () => {
+  assert.equal(parseBBCode("[wiki=esquive]Esquive[/wiki]").includes("<a"), false);
+  assert.equal(parseBBCode("[wiki]javascript:alert(1)[/wiki]", undefined, undefined, { wikiBaseUrl: "" }).includes("<a"), false);
+  assert.equal(parseBBCode("[wiki=esquive]x[/wiki]", undefined, undefined, { wikiBaseUrl: "javascript:alert(1)//" }).includes("<a"), false);
+  assert.equal(parseBBCode('[wiki=esquive]" onmouseover="alert(1)[/wiki]', undefined, undefined, { wikiBaseUrl: "" }).includes(' onmouseover="'), false);
+});

@@ -1,9 +1,10 @@
 ---
 type: POSITIONAL
-title: Trois-quart Humain
+title: Trois-quarts Humain
 sortKey: 1
 parent: alliance-du-vieux-monde
 sourceKind: GW_BOOK
-sourceRef: 
-fields: {"qty":"0-16","ma":"6","st":"3","ag":"3+","pa":"4+","av":"9+","cost":50000,"skills":["Loner (3+)"],"primary":"G","secondary":"FA"}
+sourceRef: page 160
+fields: {"qty": "0-16", "ma": "6", "st": "3", "ag": "3+", "pa": "4+", "av": "9+", "cost": 50000, "skills": [], "primary": "G", "secondary": "A, F", "keywords": ["Humain", "Trois-quarts"]}
 ---
+

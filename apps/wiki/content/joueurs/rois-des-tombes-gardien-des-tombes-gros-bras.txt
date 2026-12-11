@@ -1,9 +1,10 @@
 ---
 type: POSITIONAL
-title: Gardien des Tombes (Gros Bras)
+title: Gardien des Tombes
 sortKey: 4
 parent: rois-des-tombes
 sourceKind: GW_BOOK
-sourceRef: 
-fields: {"qty":"0-4","ma":"4","st":"5","ag":"5+","pa":"6+","av":"10+","cost":115000,"skills":["Bagarreur","Décomposition","Régénération"],"primary":"F","secondary":"GA"}
+sourceRef: page 185
+fields: {"qty": "0-4", "ma": "4", "st": "5", "ag": "5+", "pa": "6+", "av": "10+", "cost": 115000, "skills": ["Bagarreur", "Décomposition", "Régénération"], "primary": "F", "secondary": "A, G", "keywords": ["Humain", "Gros Bras", "Bloqueur", "Mort-vivant"]}
 ---
+

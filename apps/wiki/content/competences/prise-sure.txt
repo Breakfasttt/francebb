@@ -2,6 +2,7 @@
 type: SKILL
 title: Prise Sûre
 sourceKind: GW_BOOK
-sourceRef: 
-fields: {"category":"Générale"}
+sourceRef: page 133
+fields: {"category": "Générale", "usage": "Active"}
 ---
+Ce joueur peut relancer le D6 quand il tente de ramasser le ballon, mais pas quand il fait une [wiki=actions-de-securisation-du-ballon]Action de Sécurisation du Ballon[/wiki]. De plus, on ne peut pas utiliser la Compétence [wiki=arracher-le-ballon]Arracher le Ballon[/wiki] contre ce joueur.

@@ -2,6 +2,9 @@
 type: SKILL
 title: Juggernaut
 sourceKind: GW_BOOK
-sourceRef: 
-fields: {"category":"Force"}
+sourceRef: page 130
+fields: {"category": "Force", "usage": "Active"}
 ---
+Quand ce joueur annonce une [wiki=actions-de-blitz]Action de Blitz[/wiki], il peut traiter tout résultat Les Deux Plaqués comme Repoussé lors de toutes les [wiki=actions-de-blocage]Actions de Blocage[/wiki] qu'il effectue pendant l'Action de Blitz.
+
+De plus, quand ce joueur effectue une Action de Blocage dans le cadre d'une Action de Blitz, les joueurs adverses ne peuvent pas utiliser les Compétences [wiki=parade]Parade[/wiki], [wiki=stabilite]Stabilité[/wiki] ni Lutte.

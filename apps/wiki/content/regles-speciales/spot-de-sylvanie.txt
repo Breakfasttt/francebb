@@ -1,9 +1,0 @@
----
-type: SPECIAL_RULE
-title: Spot de Sylvanie
-sourceKind: GW_BOOK
-sourceRef: 
----
-
-=== notes ===
-Résumé (à remplacer par le texte du livre) : Règle régionale (Morts-Vivants, Nécromantiques, Rois des Tombes, Vampires). Définit l'accès aux Coups de Pouce et Star Players.

@@ -2,6 +2,7 @@
 type: SKILL
 title: Transmission dans la course
 sourceKind: GW_BOOK
-sourceRef: 
-fields: {"category":"Passe"}
+sourceRef: page 138
+fields: {"category": "Passe", "usage": "Active"}
 ---
+Si ce joueur effectue une [wiki=actions-de-passe]Action de Passe[/wiki] qui est une Passe Rapide, ou effectue une [wiki=actions-de-transmission]Action de Transmission[/wiki], alors, tant qu'il n'y a pas eu de Turnover, son activation ne prend pas fin une fois la Passe ou la Transmission résolue. À la place, il peut continuer son [wiki=actions-de-mouvement]Action de Mouvement[/wiki] en utilisant son mouvement restant.

@@ -1,10 +1,9 @@
 ---
 type: STAR_PLAYER
-title: Ivan l'Animal Deathshroud
+title: Ivan 'l'Animal' Deathshroud
 sourceKind: GW_BOOK
-sourceRef: 
-fields: {"ma":"6","st":"4","ag":"4+","pa":"5+","av":"9+","cost":170000,"skills":["Arracher le Ballon","Blocage","Haine (Nain)","Solitaire (4+)","Tacle"],"playsFor":["Spot de Sylvanie"],"specialRule":"Fléau des Nains"}
+sourceRef: page 202
+fields: {"ma": "6", "st": "4", "ag": "4+", "pa": "5+", "av": "9+", "cost": 210000, "skills": ["Arracher le Ballon", "Blocage", "Haine (Nain)", "Juggernaut", "Présence Perturbante", "Régénération", "Solitaire (4+)", "Tacle"], "playsFor": ["Spot de Sylvanie"], "specialRule": "Fléau des Nains", "keywords": ["Humain", "Mort-vivant", "Squelette", "Blitzeur"]}
 ---
-
-=== notes ===
-Résumé de la règle spéciale (à remplacer par le texte du livre) : Fléau des Nains : Donne +1 au jet d'armure/blessure (ou +2 contre les Nains).
+[b]RÈGLE SPÉCIALE[/b]
+[b]Fléau des [wiki=nains]Nains[/wiki] :[/b] Une fois par match, quand un joueur adverse est Plaqué suite à une [wiki=actions-de-blocage]Action de Blocage[/wiki] effectuée par Ivan, vous pouvez appliquer un modificateur supplémentaire de +1 au Jet d'Armure ou au Jet de Blessure. Si c'est contre un joueu [b]Nain[/b], ce peut être un modificateur de +2 à la place.

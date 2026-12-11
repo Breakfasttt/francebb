@@ -2,9 +2,8 @@
 type: STAR_PLAYER
 title: Zug la Bête
 sourceKind: GW_BOOK
-sourceRef: 
-fields: {"ma":"5","st":"5","ag":"4+","pa":"6+","av":"10+","cost":220000,"skills":["Blocage","Châtaigne (+1)","Instable","Solitaire (4+)"],"playsFor":["Classique du Vieux Monde","Super-Ligue du Bord du Monde"],"specialRule":"Coup Destructeur"}
+sourceRef: page 211
+fields: {"ma": "5", "st": "5", "ag": "4+", "pa": "6+", "av": "10+", "cost": 220000, "skills": ["Blocage", "Châtaigne", "Instable", "Solitaire (4+)"], "playsFor": ["Classique du Vieux Monde", "Super-ligue du Bord du Monde"], "specialRule": "Coup Destructeur", "keywords": ["Humain", "Bloqueur"]}
 ---
-
-=== notes ===
-Résumé de la règle spéciale (à remplacer par le texte du livre) : Coup Destructeur : Donne +1 au jet d'armure sur un plaquage réussi.
+[b]RÈGLE SPÉCIALE[/b]
+[b]Coup Destructeur :[/b] Une fois par match, quand un joueur adverse est Plaqué suite à une [wiki=actions-de-blocage]Action de Blocage[/wiki] effectuée par Zug, vous pouvez appliquer un modificateur supplémentaire de +1 au Jet d'Armure. Ce modificateur peut être appliqué après avoir fait le jet.

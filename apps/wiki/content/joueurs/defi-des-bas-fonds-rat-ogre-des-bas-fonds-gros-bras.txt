@@ -1,9 +1,10 @@
 ---
 type: POSITIONAL
-title: Rat Ogre des Bas-Fonds (Gros Bras)
+title: Rat-ogre
 sortKey: 8
 parent: defi-des-bas-fonds
 sourceKind: GW_BOOK
-sourceRef: 
-fields: {"qty":"0-1","ma":"6","st":"5","ag":"4+","pa":"6+","av":"9+","cost":150000,"skills":["Sauvagerie Animale","Frénésie","Solitaire (4+)","Châtaigne","Queue Préhensile"],"primary":"MF","secondary":"GA"}
+sourceRef: page 162
+fields: {"qty": "0-1", "ma": "6", "st": "5", "ag": "4+", "pa": "6+", "av": "9+", "cost": 150000, "skills": ["Châtaigne", "Frénésie", "Queue Préhensile", "Sauvagerie Animale", "Solitaire (4+)"], "primary": "F, M", "secondary": "A, G", "keywords": ["Skaven", "Gros Bras"]}
 ---
+

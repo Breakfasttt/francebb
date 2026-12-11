@@ -1,9 +1,10 @@
 ---
 type: POSITIONAL
-title: Blitzer Skaven des Bas-Fonds
+title: Blitzeur Skaven
 sortKey: 6
 parent: defi-des-bas-fonds
 sourceKind: GW_BOOK
-sourceRef: 
-fields: {"qty":"0-1","ma":"8","st":"3","ag":"3+","pa":"4+","av":"9+","cost":90000,"skills":["Animosité (Gobelins et Snotlings)","Blocage","Arracher le Ballon"],"primary":"GMF","secondary":"AS"}
+sourceRef: page 162
+fields: {"qty": "0-1", "ma": "8", "st": "3", "ag": "3+", "pa": "4+", "av": "9+", "cost": 90000, "skills": ["Animosité (Gobelins)", "Arracher le Ballon", "Blocage"], "primary": "F, G, M", "secondary": "A, S", "keywords": ["Skaven", "Blitzeur"]}
 ---
+

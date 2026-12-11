@@ -1,13 +1,23 @@
 ---
 name: blood-bowl-rules
-description: Où trouver les règles du jeu Blood Bowl et les sources de la communauté française. À lire avant d'écrire une logique de jeu (rosters, calculs de points, probabilités) ou un texte sur les règles.
+description: Où trouver les règles du jeu Blood Bowl (livre 2025 en Markdown dans docs/regles/) et les sources de la communauté française. À lire avant d'écrire une logique de jeu (rosters, calculs de points, probabilités) ou un texte sur les règles.
 ---
 
 # Règles du jeu Blood Bowl
 
 ## Source locale, à consulter en premier
 
-Le livre de règles (LRB, saison 3) est dans le dépôt : `docs/regles/lrb_s3.txt`. Le chercher avec Grep ou le lire avec Read pour toute question technique : compétences, rosters (listes d'équipes et de joueurs), déroulement d'un tour.
+Le livre de règles officiel **2025** (à jour de la FAQ de mai 2026) est dans le dépôt, en Markdown : `docs/regles/` (sommaire dans `docs/regles/README.md`). Le texte est recopié mot pour mot dans le wiki des règles (`apps/wiki/content/`), puis exporté par `apps/wiki/scripts/export-docs.py`.
+
+| Besoin | Fichier |
+|---|---|
+| Déroulement d'un match, actions, blocage, passe, blessures, ligue, jeu égal | `docs/regles/regles/<chapitre>.md` |
+| Une compétence ou un trait | `docs/regles/competences.md`, `docs/regles/traits.md` (catégories : `regles/competences-<catégorie>.md`) |
+| Une équipe et ses joueurs (caractéristiques, coût, accès) | `docs/regles/equipes/<équipe>.md` |
+| Star Players, Coups de Pouce, règles spéciales, prières, météo, coup d'envoi, blessures | `docs/regles/<rubrique>.md` |
+| Histoire, ligues, anecdotes | `docs/regles/univers.md` |
+
+Chercher avec Grep (les termes de jeu ont une majuscule : « Esquive », « Turnover »). `*[FAQ]*` et `*[Errata]*` marquent les ajouts de la FAQ ; les « Notes du wiki » ne sont pas du texte officiel. Ces fichiers ne se modifient pas à la main : corriger le wiki, puis relancer le script.
 
 ## Sources en ligne
 
@@ -18,6 +28,6 @@ Le livre de règles (LRB, saison 3) est dans le dépôt : `docs/regles/lrb_s3.tx
 
 ## Consignes
 
-1. Toujours chercher d'abord dans `lrb_s3.txt`, puis sur le web (NAF ou Mordorbihan) si besoin.
+1. Toujours chercher d'abord dans `docs/regles/`, puis sur le web (NAF ou Mordorbihan) si besoin.
 2. Employer les termes officiels du jeu (Turnover, Esquive, Blocage…).
 3. Vérifier les calculs de dés et de probabilités avec ces sources.

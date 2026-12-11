@@ -1,10 +1,9 @@
 ---
 type: STAR_PLAYER
-title: Boomer Morvonez
+title: Bomber Dribblesnot
 sourceKind: GW_BOOK
-sourceRef: 
-fields: {"ma":"6","st":"2","ag":"3+","pa":"3+","av":"8+","cost":80000,"skills":["Arme Secrète","Bombardier","Esquive","Minus","Poids Plume","Précision","Solitaire (4+)"],"playsFor":["Bagarre des Terres Arides","Défi des Bas-Fonds"],"specialRule":"Ka boum !"}
+sourceRef: page 196
+fields: {"ma": "6", "st": "2", "ag": "3+", "pa": "3+", "av": "8+", "cost": 80000, "skills": ["Arme Secrète", "Bombardier", "Esquive", "Minus", "Poids Plume", "Précision", "Solitaire (4+)"], "playsFor": ["Bagarre des Terres Arides", "Défi des Bas-fonds"], "specialRule": "Kaboum !", "keywords": ["Gobelin", "Spécial"]}
 ---
-
-=== notes ===
-Résumé de la règle spéciale (à remplacer par le texte du livre) : Ka boum ! : Peut faire exploser une bombe réceptionnée par l'adversaire immédiatement.
+[b]RÈGLE SPÉCIALE[/b]
+[b]Kaboum ! :[/b] Une fois par match, si un joueur adverse Réceptionne une Bombe lancée par Bomber, vous avez le droit de décider qu'elle explose plutôt que laisser le joueur adverse tenter immédiatement de la renvoyer.

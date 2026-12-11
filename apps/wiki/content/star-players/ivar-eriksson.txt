@@ -2,9 +2,8 @@
 type: STAR_PLAYER
 title: Ivar Eriksson
 sourceKind: GW_BOOK
-sourceRef: 
-fields: {"ma":"6","st":"4","ag":"3+","pa":"4+","av":"9+","cost":170000,"skills":["Blocage","Garde","Solitaire (4+)","Tacle"],"playsFor":["Classique du Vieux Monde"],"specialRule":"Maraudage"}
+sourceRef: page 202
+fields: {"ma": "6", "st": "4", "ag": "3+", "pa": "4+", "av": "9+", "cost": 215000, "skills": ["Blocage", "Garde", "Solitaire (4+)", "Tacle"], "playsFor": ["Classique du Vieux Monde"], "specialRule": "Maraudage", "keywords": ["Humain", "Blitzeur"]}
 ---
-
-=== notes ===
-Résumé de la règle spéciale (à remplacer par le texte du livre) : Maraudage : Permet à un allié proche de se déplacer d'une case pour marquer un adversaire.
+[b]RÈGLE SPÉCIALE[/b]
+[b]Maraudage :[/b] Une fois par Phase, quand Ivar commence son activation, il peut choisir un coéquipier Démarqué à 5 cases ou moins. Le joueur choisi peut immédiatement se déplacer d'une case, mais à l'issue de ce déplacement il doit Marquer un joueur adverse.

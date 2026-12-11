@@ -11,6 +11,7 @@ import { useRouter } from "next/navigation";
 import { BBCodeEditor, type BBCodeEditorServices } from "@bbfrance/bbcode/react";
 import { IMAGE_UPLOAD_MAX_BYTES, sendImageFile } from "@bbfrance/image-upload";
 import { uploadWikiImage } from "@/app/imageUploadActions";
+import ImageFieldInput from "./ImageFieldInput";
 import { Button, Field, Input, Select, Textarea, toast } from "@bbfrance/ui";
 import { ENTRY_FIELDS, formatFieldValue, type EntryFieldValues } from "@/lib/entryFields";
 import { ENTRY_TYPES, type EntryTypeName } from "@/lib/entryTypes";
@@ -102,7 +103,9 @@ export default function RevisionForm({ type: initialType, defaults, submitLabel,
             }
             return (
               <Field key={spec.key} label={spec.label} htmlFor={id} hint={spec.hint}>
-                {spec.kind === "list" ? (
+                {spec.kind === "image" ? (
+                  <ImageFieldInput id={id} name={`field.${spec.key}`} defaultValue={typeof value === "string" ? value : ""} />
+                ) : spec.kind === "list" ? (
                   <Textarea id={id} name={`field.${spec.key}`} rows={3} defaultValue={Array.isArray(value) ? value.join("\n") : ""} />
                 ) : (
                   <Input id={id} name={`field.${spec.key}`} inputMode={spec.kind === "number" ? "numeric" : undefined} defaultValue={value === undefined ? "" : spec.kind === "number" ? String(value) : formatFieldValue(spec, value)} />
@@ -115,7 +118,7 @@ export default function RevisionForm({ type: initialType, defaults, submitLabel,
 
       <fieldset id="champ-officialText" className="flex scroll-mt-20 flex-col gap-4">
         <legend className="mb-2 font-bb-heading text-bb-text">Texte officiel</legend>
-        <p className="text-sm text-bb-text-muted">Recopie le texte mot pour mot, sans le reformuler. Un mot illisible s&apos;écrit [?].</p>
+        <p className="text-sm text-bb-text-muted">Recopie le texte mot pour mot, sans le reformuler. Un mot illisible s&apos;écrit [?]. Ce qui vient de la FAQ s&apos;entoure de [faq]…[/faq] (commentaire de conception, en rose dans le livre) ou [errata]…[/errata] (règle corrigée, en italique).</p>
         <BBCodeEditor name="officialText" defaultValue={defaults.officialText} rows={10} ariaLabel="Texte officiel" services={EDITOR_SERVICES} />
         <div className="grid gap-4 sm:grid-cols-2">
           <Field label="Source" htmlFor="rev-source">

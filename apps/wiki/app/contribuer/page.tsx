@@ -20,6 +20,7 @@ export default function ContributePage() {
             <li>Recopie le texte du livre, de la FAQ ou de la NAF exactement, sans le reformuler : en Blood Bowl, chaque mot compte.</li>
             <li>Indique la source : la page du livre, la date de la FAQ ou l&apos;adresse de la recommandation NAF.</li>
             <li>Un mot illisible s&apos;écrit [?] : ne le devine pas.</li>
+            <li>Ce qui vient de la FAQ de Games Workshop se signale : [faq]…[/faq] pour un commentaire de conception (en rose dans le livre), [errata]…[/errata] pour une règle corrigée (en italique dans le livre). Le passage est surligné et suivi de la mention « FAQ » ou « Errata ».</li>
             <li>Un texte en anglais garde sa version d&apos;origine ; la traduction va dans « Traduction non officielle ».</li>
           </ul>
         </section>

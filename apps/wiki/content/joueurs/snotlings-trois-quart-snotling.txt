@@ -1,9 +1,10 @@
 ---
 type: POSITIONAL
-title: Trois-quart Snotling
+title: Trois-quarts Snotling
 sortKey: 1
 parent: snotlings
 sourceKind: GW_BOOK
-sourceRef: 
-fields: {"qty":"0-16","ma":"5","st":"1","ag":"3+","pa":"4+","av":"6+","cost":15000,"skills":["Esquive","Poids Plume","Minus","Glissade Contrôlée","Microbe","Insignifiant"],"primary":"AS","secondary":"G"}
+sourceRef: page 188
+fields: {"qty": "0-16", "ma": "5", "st": "1", "ag": "3+", "pa": "4+", "av": "6+", "cost": 15000, "skills": ["Esquive", "Glissade Contrôlée", "Insignifiant", "Microbe", "Minus", "Poids Plume"], "primary": "A, S", "secondary": "G", "keywords": ["Snotling", "Trois-quarts"]}
 ---
+

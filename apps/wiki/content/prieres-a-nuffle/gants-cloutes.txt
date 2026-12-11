@@ -1,0 +1,9 @@
+---
+type: PRAYER
+title: Gants Cloutés
+sortKey: 5
+sourceKind: GW_BOOK
+sourceRef: page 143
+fields: {"roll": "5"}
+---
+Choisissez 1 joueur de votre équipe qui joue à ce match. Le joueur désigné gagne la Compétence [wiki=chataigne]Châtaigne[/wiki] pour la durée du match.

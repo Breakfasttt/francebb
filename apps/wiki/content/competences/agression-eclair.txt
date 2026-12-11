@@ -2,6 +2,7 @@
 type: SKILL
 title: Agression Éclair
 sourceKind: GW_BOOK
-sourceRef: 
-fields: {"category":"Scélérate"}
+sourceRef: page 123
+fields: {"category": "Scélérate", "usage": "Active"}
 ---
+L'activation de ce joueur ne prend pas fin après qu'il a effectué une [wiki=actions-d-agression]Action d'Agression[/wiki], et il peut continuer son [wiki=actions-de-mouvement]Action de Mouvement[/wiki] avec son mouvement restant.

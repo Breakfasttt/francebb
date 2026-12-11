@@ -1,9 +1,10 @@
 ---
 type: POSITIONAL
-title: Rat des Clans (Trois-quart)
+title: Rat des Clans Skaven
 sortKey: 1
 parent: skavens
 sourceKind: GW_BOOK
-sourceRef: 
-fields: {"qty":"0-16","ma":"7","st":"3","ag":"3+","pa":"4+","av":"8+","cost":50000,"skills":[],"primary":"G","secondary":"ASMF"}
+sourceRef: page 186
+fields: {"qty": "0-16", "ma": "7", "st": "3", "ag": "3+", "pa": "4+", "av": "8+", "cost": 50000, "skills": [], "primary": "G, S", "secondary": "A, F, M", "keywords": ["Skaven", "Trois-quarts"]}
 ---
+

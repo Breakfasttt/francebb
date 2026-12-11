@@ -2,5 +2,9 @@
 type: TRAIT
 title: Monté sur Ressort
 sourceKind: GW_BOOK
-sourceRef: 
+sourceRef: page 131
+fields: {"usage": "Actif"}
 ---
+Pendant son mouvement, un joueur ayant ce Trait peut tenter de s'Élancer par-dessus une unique case adjacente, peu importe ce qu'il se trouve sur la case. S'Élancer fonctionne de la même façon que Bondir, comme décrit en page 56, à l'exception du fait qu'un joueur qui s'Élance peut ignorer tous les modificateurs négatifs qu'il recevrait en Bondissant.
+
+Un joueur ayant ce Trait ne peut pas aussi avoir la Compétence [wiki=saut]Saut[/wiki].

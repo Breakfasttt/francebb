@@ -1,9 +1,10 @@
 ---
 type: POSITIONAL
-title: Blitzer Elfe
+title: Lion Blanc
 sortKey: 4
 parent: hauts-elfes
 sourceKind: GW_BOOK
-sourceRef: 
-fields: {"qty":"0-2","ma":"7","st":"3","ag":"2+","pa":"4+","av":"9+","cost":100000,"skills":["Blocage"],"primary":"GA","secondary":"FP"}
+sourceRef: page 170
+fields: {"qty": "0-2", "ma": "7", "st": "3", "ag": "2+", "pa": "3+", "av": "9+", "cost": 110000, "skills": ["Griffes", "Lutte"], "primary": "A, G", "secondary": "F, P", "keywords": ["Elfe", "Blitzeur"]}
 ---
+

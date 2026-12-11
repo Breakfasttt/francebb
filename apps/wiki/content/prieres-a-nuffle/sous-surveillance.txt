@@ -1,0 +1,9 @@
+---
+type: PRAYER
+title: Sous Surveillance
+sortKey: 15
+sourceKind: GW_BOOK
+sourceRef: page 143
+fields: {"roll": "15"}
+---
+Tout joueur adverse qui effectue une [wiki=actions-d-agression]Action d'Agression[/wiki] est automatiquement Expulsé s'il pénètre l'armure, qu'un double naturel ait été obtenu ou non.

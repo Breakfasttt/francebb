@@ -1,0 +1,9 @@
+---
+type: KICKOFF
+title: Surprise
+sortKey: 9
+sourceKind: GW_BOOK
+sourceRef: page 48
+fields: {"roll": "9"}
+---
+Le Coach de l'équipe qui réceptionne choisit jusqu'à D3+3 joueurs Démarqués de son équipe. Les joueurs choisis peuvent immédiatement se déplacer de 1 case dans n'importe quelle direction, même si cela les fait passer dans la moitié de terrain adverse.

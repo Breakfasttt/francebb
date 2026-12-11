@@ -4,6 +4,7 @@ title: Receveur Humain
 sortKey: 3
 parent: alliance-du-vieux-monde
 sourceKind: GW_BOOK
-sourceRef: 
-fields: {"qty":"0-1","ma":"8","st":"3","ag":"3+","pa":"4+","av":"8+","cost":75000,"skills":["Esquive","Réception"],"primary":"GA","secondary":"PF"}
+sourceRef: page 160
+fields: {"qty": "0-1", "ma": "8", "st": "3", "ag": "3+", "pa": "4+", "av": "8+", "cost": 75000, "skills": ["Esquive", "Réception"], "primary": "A, G", "secondary": "P, F", "keywords": ["Humain", "Receveur"]}
 ---
+

@@ -1,0 +1,11 @@
+---
+type: STAR_PLAYER
+title: Dribl
+sourceKind: GW_BOOK
+sourceRef: page 197
+fields: {"ma": "8", "st": "2", "ag": "3+", "pa": "4+", "av": "8+", "cost": 230000, "skills": ["Agression Éclair", "Esquive", "Glissade Contrôlée", "Joueur Déloyal", "Minus", "Solitaire (4+)", "Sournois"], "playsFor": ["Super-ligue de Lustrie"], "keywords": ["Skink", "Spécial"], "specialRule": "Duo Sournois"}
+---
+[b]PO pour les deux :[/b] 230 000
+
+[b]RÈGLE SPÉCIALE[/b]
+[b]Duo [wiki=sournois]Sournois[/wiki] :[/b] Dribl et [wiki=drull]Drull[/wiki] doivent être embauchés en tant que paire. De plus, chaque fois que Dribl ou Drull effectue soit une [wiki=actions-d-agression]Action d'Agression[/wiki] soit une Action Spéciale de Poignard contre un joueur adverse Marqué à la fois par Dribl et Drull, il peut appliquer un modificateur de +1 au jet.

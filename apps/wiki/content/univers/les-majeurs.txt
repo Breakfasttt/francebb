@@ -1,0 +1,33 @@
+---
+type: LORE
+title: Les Majeurs
+sortKey: 11
+sourceKind: GW_BOOK
+sourceRef: page 11
+---
+[b]CHAOS CUP[/b]
+De quoi le Blood Bowl a-t-il toujours plus besoin ?
+
+[b][i]DE SANG ![/i][/b]
+
+Que veulent les fans ?
+
+[b][i]DE LA VIOLENCE DÉBRIDÉE ![/i][/b]
+
+Venez profiter du cadre de violence ultime offert par les Dieux du Chaos. Découvrez des cieux déchirés par des phénomènes surnaturels, vibrez dans la cacophonie d'une foule d'hommes-bêtes et goûtez à des en-cas exotiques. Pour expérience de totale décadence, venez assister à la Chaos Cup, l'événement phare du printemps !
+
+[b]BLOOD BOWL CLASSIC[/b]
+[b][i]LA PLUS GRANDE DES COMPÉTITIONS EST DE RETOUR ![/i][/b]
+
+40 équipes! Un stade mythique ! De l'action comme s'il en pleuvait !
+
+Dans l'enceinte du mythique Stade Mémoriel de l'Empereur Luitpold I, venez vivre l'expérience du Blood Bowl Classic, le plus grand événement sportif de l'année. Les meilleures équipes du monde s'y affrontent, mais une seule parviendra à soulever la légendaire coupe du Blood Bowl !
+
+[b][i]N'EN RATEZ PAS UNE MIETTE GRÂCE À CABALVISION ![/i][/b]
+
+[b]LE TROPHÉE OPEN DE [i]SPIKE! MAGAZINE[/i][/b]
+Des sables dorés de Magritta jusqu'aux rues de la ville qui aura payé le plus cher pour devenir hôte de la compétition, découvrez le Trophée Open de [i]Spike! Magazine[/i].
+
+Venez assister au premier Majeur de l'année Blood Bowl, qui propose des matchs mythiques et d'incroyables prix à gagner. Et ne manquez pas la cérémonie annuelle du Moignon d'Or de [i]Spike! Magazine[/i], qui récompense les meilleurs joueurs et équipes de la saison passée !
+
+Le Trophée Open de [i]Spike! Magazine[/i] : de l'évasion, du beau jeu et du grand spectacle !

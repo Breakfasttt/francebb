@@ -2,6 +2,9 @@
 type: SKILL
 title: Agresseur Solitaire
 sourceKind: GW_BOOK
-sourceRef: 
-fields: {"category":"Scélérate"}
+sourceRef: page 123
+fields: {"category": "Scélérate", "usage": "Active"}
 ---
+Quand ce joueur effectue une [wiki=actions-d-agression]Action d'Agression[/wiki], s'il n'y a aucun joueur fournissant un Soutien Offensif ni Défensif, alors ce joueur peut relancer un Jet d'Armure raté.
+
+[faq]Notez que seul le résultat final est pris en compte, un double sur le premier jet sera ignoré.[/faq]

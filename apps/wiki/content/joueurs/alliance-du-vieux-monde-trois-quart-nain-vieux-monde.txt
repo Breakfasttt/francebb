@@ -1,9 +1,10 @@
 ---
 type: POSITIONAL
-title: Trois-quart Nain (Vieux Monde)
+title: Trois-quarts Nain
 sortKey: 4
 parent: alliance-du-vieux-monde
 sourceKind: GW_BOOK
-sourceRef: 
-fields: {"qty":"0-3","ma":"4","st":"3","ag":"4+","pa":"5+","av":"10+","cost":70000,"skills":["Défenseur","Blocage","Crâne Épais","Solitaire (3+)"],"primary":"SG","secondary":"F"}
+sourceRef: page 160
+fields: {"qty": "0-3", "ma": "4", "st": "3", "ag": "4+", "pa": "5+", "av": "10+", "cost": 70000, "skills": ["Blocage", "Crâne Épais", "Défenseur"], "primary": "G, S", "secondary": "F", "keywords": ["Nain", "Trois-quarts"]}
 ---
+

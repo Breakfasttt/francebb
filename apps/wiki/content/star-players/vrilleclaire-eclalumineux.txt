@@ -1,10 +1,9 @@
 ---
 type: STAR_PLAYER
-title: Vrilléclaire Eclalumineux
+title: Swiftvine Glimmershard
 sourceKind: GW_BOOK
-sourceRef: 
-fields: {"ma":"6","st":"3","ag":"3+","pa":"4+","av":"9+","cost":120000,"skills":["Glissade Contrôlée","Minus","Parade","Présence Perturbante","Solitaire (4+)"],"playsFor":["Ligue Sylvestre"],"specialRule":"Explosion de Fureur"}
+sourceRef: page 209
+fields: {"ma": "7", "st": "2", "ag": "3+", "pa": "5+", "av": "7+", "cost": 110000, "skills": ["Glissade Contrôlée", "Minus", "Parade", "Poignard", "Présence Perturbante", "Solitaire (4+)"], "playsFor": ["Ligue Sylvestre"], "specialRule": "Explosion de Fureur", "keywords": ["Fiel-follet", "Spécial"]}
 ---
-
-=== notes ===
-Résumé de la règle spéciale (à remplacer par le texte du livre) : Explosion de Fureur : Peut utiliser Poignard avant de s'éloigner de 3 cases.
+[b]RÈGLE SPÉCIALE[/b]
+[b]Explosion de Fureur :[/b] Une fois par mi-temps, tant qu'elle est Debout au début de son activation, Swiftvine peut se placer adjacente à un joueur adverse Debout à 3 cases ou moins d'elle et faire immédiatement une Action Spéciale de Poignard contre lui. Elle peut ensuite se placer sur une case inoccupée à 3 cases ou moins de sa nouvelle position. Puis son activation prend immédiatement fin. Ceci compte comme l'action de Blitz de l'équipe pour le Tour.

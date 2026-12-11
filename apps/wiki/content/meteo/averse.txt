@@ -1,0 +1,9 @@
+---
+type: WEATHER
+title: Averse
+sortKey: 11
+sourceKind: GW_BOOK
+sourceRef: page 46
+fields: {"roll": "11"}
+---
+Les cieux ont éclaté et, à cause de la pluie torrentielle soudaine, les joueurs sont trempés et le ballon est très glissant ! Chaque fois qu'un joueur tente de ramasser ou de Réceptionner le ballon, ou d'Intercepter une [wiki=actions-de-passe]Action de Passe[/wiki], il subit un modificateur de -1 au jet de dé.

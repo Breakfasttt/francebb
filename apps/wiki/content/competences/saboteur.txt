@@ -2,6 +2,9 @@
 type: SKILL
 title: Saboteur
 sourceKind: GW_BOOK
-sourceRef: 
-fields: {"category":"Scélérate"}
+sourceRef: page 135
+fields: {"category": "Scélérate", "usage": "Active"}
 ---
+Quand ce joueur est Plaqué suite à l'Action de Blocage d'un joueur adverse, avant de faire le Jet d'Armure, il peut jeter un D6. Sur un 1-3, rien ne se passe et on fait le Jet d'Armure normalement. Sur 4+, l'arme sabotée de ce joueur explose et le joueur adverse est aussi Plaqué, mais ceci ne provoque pas de Turnover, sauf si le joueur adverse était en possession du ballon. Si l'arme sabotée de ce joueur explose, alors il est automatiquement K.-O. et on ne fait pas de Jet d'Armure pour lui.
+
+Un joueur sans le Trait [wiki=arme-secrete]Arme Secrète[/wiki] ne peut pas avoir cette Compétence.

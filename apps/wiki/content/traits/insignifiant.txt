@@ -2,5 +2,7 @@
 type: TRAIT
 title: Insignifiant
 sourceKind: GW_BOOK
-sourceRef: 
+sourceRef: page 130
+fields: {"usage": "Passif", "mandatory": true}
 ---
+Quand vous créez une Liste d'Équipe, vous ne pouvez pas inclure plus de joueurs ayant ce Trait que de joueurs n'ayant pas ce Trait.

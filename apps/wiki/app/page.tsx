@@ -25,7 +25,7 @@ function InlineLinks({ entries, limit }: { entries: IndexEntry[]; limit?: number
       {shown.map((entry, index) => (
         <span key={entry.slug}>
           {index > 0 && <span aria-hidden="true" className="px-1 text-bb-text-muted">·</span>}
-          <Link href={entryPath(entry.type, entry.slug)} className="text-bb-text hover:text-bb-accent-text">{entry.title}</Link>
+          <Link href={entryPath(entry.type, entry.slug)} data-wiki-slug={entry.slug} className="text-bb-text hover:text-bb-accent-text">{entry.title}</Link>
         </span>
       ))}
     </>
@@ -151,6 +151,14 @@ export default async function HomePage() {
             { label: "Recommandations NAF", content: <InlineLinks entries={of("NAF")} limit={20} /> },
           ]}
         />
+        <Portal
+          type="KEYWORD"
+          rows={[
+            { label: "Postes", content: <InlineLinks entries={of("KEYWORD").filter((e) => e.fields.keywordKind === "Poste")} /> },
+            { label: "Peuples", content: <InlineLinks entries={of("KEYWORD").filter((e) => e.fields.keywordKind !== "Poste")} /> },
+          ]}
+        />
+        <Portal type="LORE" rows={[{ label: "Histoire et anecdotes", content: <InlineLinks entries={of("LORE")} /> }]} />
       </div>
 
       <section aria-labelledby="vie-du-wiki" className="flex flex-col gap-2 border-t border-bb-border pt-4">
@@ -161,7 +169,7 @@ export default async function HomePage() {
         <ul className="divide-y divide-bb-border text-sm">
           {recent.map((change) => (
             <li key={change.id} className="flex flex-wrap items-baseline gap-x-3 py-2">
-              <Link href={entryPath(change.entry.type as EntryTypeName, change.entry.slug)} className="font-semibold text-bb-text hover:text-bb-accent-text">{change.title}</Link>
+              <Link href={entryPath(change.entry.type as EntryTypeName, change.entry.slug)} data-wiki-slug={change.entry.slug} className="font-semibold text-bb-text hover:text-bb-accent-text">{change.title}</Link>
               <span className="text-bb-text-muted">
                 {change.author?.name ?? "saisie du livre"} · {change.reviewedAt?.toLocaleDateString("fr-FR")}
                 {change.summary && change.author && ` · ${change.summary}`}

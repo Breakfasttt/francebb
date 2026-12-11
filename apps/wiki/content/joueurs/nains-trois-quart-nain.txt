@@ -1,9 +1,10 @@
 ---
 type: POSITIONAL
-title: Trois-quart Nain
+title: Trois-quarts Nain
 sortKey: 1
 parent: nains
 sourceKind: GW_BOOK
-sourceRef: 
-fields: {"qty":"0-16","ma":"4","st":"3","ag":"4+","pa":"5+","av":"10+","cost":70000,"skills":["Blocage","Défenseur","Crâne épais"],"primary":"GS","secondary":"F"}
+sourceRef: page 176
+fields: {"qty": "0-16", "ma": "4", "st": "3", "ag": "4+", "pa": "5+", "av": "10+", "cost": 70000, "skills": ["Blocage", "Crâne Épais", "Défenseur"], "primary": "G, S", "secondary": "F", "keywords": ["Nain", "Trois-quarts"]}
 ---
+

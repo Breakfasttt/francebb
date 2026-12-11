@@ -1,10 +1,9 @@
 ---
 type: STAR_PLAYER
-title: H’thark l’Implacable
+title: H'thark l'Implacable
 sourceKind: GW_BOOK
-sourceRef: 
-fields: {"ma":"6","st":"6","ag":"4+","pa":"6+","av":"10+","cost":300000,"skills":["Blocage","Crâne Épais","Défenseur","Équilibre","Solitaire (4+)","Sprint"],"playsFor":["Bagarre des Terres Arides","Favoris de Hashut"],"specialRule":"Elan Implacable"}
+sourceRef: page 202
+fields: {"ma": "6", "st": "6", "ag": "4+", "pa": "6+", "av": "10+", "cost": 300000, "skills": ["Blocage", "Crâne Épais", "Défenseur", "Équilibre", "Esquive en Force", "Instable", "Juggernaut", "Solitaire (4+)", "Sprint"], "playsFor": ["Bagarre des Terres Arides", "Favoris de Hashut"], "specialRule": "Élan Implacable", "keywords": ["Nain", "Blitzeur"]}
 ---
-
-=== notes ===
-Résumé de la règle spéciale (à remplacer par le texte du livre) : Elan Implacable : Peut relancer un unique dé de blocage en action de Blitz.
+[b]RÈGLE SPÉCIALE[/b]
+[b]Élan Implacable :[/b] Chaque fois que H'Thark effectue une [wiki=actions-de-blocage]Action de Blocage[/wiki] dans le cadre d'une [wiki=actions-de-blitz]Action de Blitz[/wiki], il peut relancer un unique Dé de Blocage.

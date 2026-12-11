@@ -1,9 +1,10 @@
 ---
 type: POSITIONAL
-title: Tueur de Troll Nain
+title: Tueur de Trolls
 sortKey: 9
 parent: alliance-du-vieux-monde
 sourceKind: GW_BOOK
-sourceRef: 
-fields: {"qty":"0-1","ma":"5","st":"3","ag":"4+","pa":"5+","av":"9+","cost":95000,"skills":["Crâne Épais","Blocage","Intrépide","Frénésie","Haine (Troll)"],"primary":"GF","secondary":"A"}
+sourceRef: page 160
+fields: {"qty": "0-1", "ma": "5", "st": "3", "ag": "4+", "pa": "5+", "av": "9+", "cost": 95000, "skills": ["Blocage", "Crâne Épais", "Frénésie", "Haine (Troll)", "Intrépide"], "primary": "F, G", "secondary": "A", "keywords": ["Nain", "Spécial"]}
 ---
+

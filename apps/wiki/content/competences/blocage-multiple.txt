@@ -2,6 +2,15 @@
 type: SKILL
 title: Blocage Multiple
 sourceKind: GW_BOOK
-sourceRef: 
-fields: {"category":"Force"}
+sourceRef: page 124
+fields: {"category": "Force", "usage": "Active"}
 ---
+Quand ce joueur annonce une [wiki=actions-de-blocage]Action de Blocage[/wiki], il peut effectuer deux Actions de Blocage, chacune ciblant un joueur adverse différent qu'il Marque. En ce cas, ce joueur réduit de 2 sa Caractéristique de Force pour la durée des Actions de Blocage. Ces Actions de Blocage se déroulent simultanément, mais mieux vaut séquencer les jets pour plus de clarté. Ceci signifie que les deux Actions de Blocage sont résolues entièrement, même si l'une provoque un Turnover. Ce joueur ne peut pas Poursuivre après ni l'une ni l'autre de ces Actions de Blocage.
+
+[faq]Un joueur ciblé par une Action de Blocage d'un joueur utilisant Blocage Multiple peut toujours apporter des Soutiens Défensifs.[/faq]
+
+[faq]L'Action de Blocage ne peut pas être remplacée par une Action Spéciale de Poignard ou de Tronçonneuse.[/faq]
+
+[faq]Cette compétence ne peut pas être utilisée durant une [wiki=actions-de-blitz]Action de Blitz[/wiki].[/faq]
+
+Un joueur ayant cette Compétence ne peut pas aussi avoir la Compétence [wiki=frenesie]Frénésie[/wiki].

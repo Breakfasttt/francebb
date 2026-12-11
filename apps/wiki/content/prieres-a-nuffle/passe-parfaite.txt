@@ -1,0 +1,9 @@
+---
+type: PRAYER
+title: Passe Parfaite
+sortKey: 10
+sourceKind: GW_BOOK
+sourceRef: page 143
+fields: {"roll": "10"}
+---
+Tout joueur de votre équipe qui accomplit une Réussite gagne 2PSP au lieu de 1PSP.

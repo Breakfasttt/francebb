@@ -1,0 +1,12 @@
+---
+type: CASUALTY
+title: Amoché
+sortKey: 5
+sourceKind: GW_BOOK
+sourceRef: page 67
+fields: {"roll": "9-10"}
+---
+Le joueur doit rater son prochain match.
+
+[b]RATE LE PROCHAIN MATCH[/b]
+En [wiki=jeu-en-ligue]Jeu en Ligue[/wiki], quand un joueur rate son prochain match, il n'est pas éligible pour la prochaine partie jouée avec son équipe. Notez-le sur votre fiche d'équipe.

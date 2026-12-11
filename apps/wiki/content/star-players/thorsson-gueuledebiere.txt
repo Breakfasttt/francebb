@@ -1,10 +1,9 @@
 ---
 type: STAR_PLAYER
-title: Thorsson Gueuledebière
+title: Thorsson Stoutmead
 sourceKind: GW_BOOK
-sourceRef: 
-fields: {"ma":"5","st":"4","ag":"4+","pa":"-","av":"9+","cost":130000,"skills":["Blocage","Crâne Épais","Ivrogne","Solitaire (4+)"],"playsFor":["Classique du Vieux Monde"],"specialRule":"Coup de Fût"}
+sourceRef: page 209
+fields: {"ma": "6", "st": "3", "ag": "4+", "pa": "3+", "av": "8+", "cost": 170000, "skills": ["Blocage", "Crâne Épais", "Ivrogne", "Solitaire (4+)"], "playsFor": ["Classique du Vieux Monde", "Super-ligue du Bord du Monde"], "specialRule": "Coup de Fût de Bière", "keywords": ["Humain", "Trois-quarts"]}
 ---
-
-=== notes ===
-Résumé de la règle spéciale (à remplacer par le texte du livre) : Coup de Fût : Peut plaquer un adversaire proche sur 3+ (met fin à l'activation).
+[b]RÈGLE SPÉCIALE[/b]
+[b]Coup de Fût de Bière :[/b] Une fois par Phase, au début de son activation, Thorsson peut choisir un joueur adverse à 3 cases ou moins et jeter un D6. Sur 3+, le joueur choisi est immédiatement Plaqué. Sur 2, rien ne se passe. Sur 1, Thorsson Chute. Après avoir utilisé cette règle spéciale, l'activation de Thorsson prend fin.

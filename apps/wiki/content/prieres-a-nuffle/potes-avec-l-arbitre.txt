@@ -1,0 +1,9 @@
+---
+type: PRAYER
+title: Potes avec l'Arbitre
+sortKey: 2
+sourceKind: GW_BOOK
+sourceRef: page 143
+fields: {"roll": "2"}
+---
+Chaque fois que vous Contestez la Décision, traitez tout jet de 5 ou 6 comme "Ah oui, présenté comme ça..."

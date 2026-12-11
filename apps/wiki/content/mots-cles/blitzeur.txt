@@ -1,0 +1,12 @@
+---
+type: KEYWORD
+title: Blitzeur
+sortKey: 5
+sourceKind: GW_BOOK
+sourceRef: pages 85-91
+fields: {"keywordKind": "Poste"}
+---
+[b]BLITZEUR :[/b] Souvent utilisé en attaque, un [b]Blitzeur[/b] est chargé de percer la ligne pour que ses coéquipiers la traversent sans heurts.
+
+=== notes ===
+Mot-clé de poste : il dit le rôle du joueur sur le terrain (voir [wiki=recruter-une-equipe]Recruter une Équipe de Blood Bowl[/wiki]). Un poste ne peut pas être choisi pour le Trait [wiki=haine-x]Haine (X)[/wiki] gagné après une Élimination. Les joueurs et Star Players qui portent ce mot-clé sont listés plus bas, d'après leurs fiches.

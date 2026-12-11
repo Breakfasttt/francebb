@@ -1,9 +1,10 @@
 ---
 type: POSITIONAL
-title: Rejeton Sanglant (Gros Bras)
+title: Rejeton Sanglant
 sortKey: 4
 parent: khorne
 sourceKind: GW_BOOK
-sourceRef: 
-fields: {"qty":"0-1","ma":"5","st":"5","ag":"4+","pa":"6+","av":"9+","cost":160000,"skills":["Griffes","Frénésie","Solitaire (4+)","Châtaigne","Fureur Débridée"],"primary":"FM","secondary":"AG"}
+sourceRef: page 174
+fields: {"qty": "0-1", "ma": "5", "st": "5", "ag": "4+", "pa": "6+", "av": "9+", "cost": 160000, "skills": ["Châtaigne", "Frénésie", "Fureur Débridée", "Griffes", "Solitaire (4+)"], "primary": "F, M", "secondary": "A, G", "keywords": ["Rejeton", "Gros Bras"]}
 ---
+

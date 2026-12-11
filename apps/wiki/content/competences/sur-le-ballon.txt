@@ -2,6 +2,9 @@
 type: SKILL
 title: Sur le Ballon
 sourceKind: GW_BOOK
-sourceRef: 
-fields: {"category":"Passe"}
+sourceRef: page 137
+fields: {"category": "Passe", "usage": "Active"}
 ---
+Quand un joueur adverse effectue une [wiki=actions-de-passe]Action de Passe[/wiki], après avoir annoncé la case cible mais avant de faire le Test de Capacité de Passe, ce joueur peut se déplacer de jusqu'à 3 cases, selon toutes les règles normales pour une [wiki=actions-de-mouvement]Action de Mouvement[/wiki], à l'exception du fait qu'il ne peut pas Foncer. Si ce joueur Chute pendant ce mouvement, alors son mouvement prend immédiatement fin et l'Action de Passe reprend. Si plusieurs joueurs ont cette Compétence, alors ils peuvent tous l'utiliser pendant la même Action de Passe, mais ils doivent le faire un à la fois et si l'un d'eux Chute avant que les autres aient eu l'occasion de se déplacer, ils ne peuvent plus se déplacer.
+
+De plus, pendant la Séquence de Début de Phase, après que le Coup d'Envoi a Dévié mais avant de faire le jet d'Événement de Coup d'Envoi, un seul joueur Démarqué de l'équipe qui réceptionne et ayant cette Compétence peut se déplacer de jusqu'à 3 cases, selon toutes les règles normales pour une Action de Mouvement, à l'exception du fait qu'il ne peut pas Foncer. Un joueur ne peut pas utiliser cette Compétence si un Renvoi s'ensuit, et il ne peut pas se déplacer dans la moitié de terrain adverse. Si ce joueur Chute pendant ce mouvement, alors son mouvement prend immédiatement fin et on fait le jet de l'Événement du Coup d'Envoi.

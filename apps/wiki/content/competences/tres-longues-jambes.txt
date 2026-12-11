@@ -2,6 +2,9 @@
 type: SKILL
 title: Très Longues Jambes
 sourceKind: GW_BOOK
-sourceRef: 
-fields: {"category":"Mutation"}
+sourceRef: page 138
+fields: {"category": "Mutation", "usage": "Actif"}
 ---
+Ce joueur peut appliquer un modificateur de +1 au Test d'Agilité chaque fois qu'il tente de Sauter ou Bondir, et il peut appliquer un modificateur de +2 au Test d'Agilité chaque fois qu'il tente d'Intercepter le ballon.
+
+De plus, ce joueur ignore la Compétence [wiki=perce-nuages]Perce-nuages[/wiki].

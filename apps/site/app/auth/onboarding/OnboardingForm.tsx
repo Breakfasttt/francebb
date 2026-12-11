@@ -18,7 +18,7 @@ import { getReferenceDataAction } from "@/app/profile/actions";
 import UserAvatar, { Rank } from "@/common/components/UserAvatar/UserAvatar";
 import MultiLigueSearch from "@/common/components/MultiLigueSearch/MultiLigueSearch";
 import BBCodeEditor from "@/common/components/BBCodeEditor/BBCodeEditor";
-import ThemePicker from "@/common/components/AppShell/ThemePicker";
+import { ThemePicker } from "@bbfrance/ui";
 import { AvatarGeneratorSheet, randomDicebearUrl } from "@bbfrance/ui";
 import { uploadImageFile } from "@/common/utils/imageUpload";
 import { Dices, Loader2, Sparkles, Upload, ArrowRight } from "lucide-react";
@@ -184,7 +184,7 @@ export default function OnboardingForm({ user, callbackUrl }: { user: any; callb
           <CardHeader><CardTitle>Thème du site</CardTitle></CardHeader>
           <CardBody className="flex flex-col gap-3">
             <p className="m-0 text-sm text-bb-text-muted">Tu pourras le changer à tout moment depuis le menu de ton compte.</p>
-            <ThemePicker isLoggedIn />
+            <ThemePicker label="Thème du site" />
           </CardBody>
         </Card>
 

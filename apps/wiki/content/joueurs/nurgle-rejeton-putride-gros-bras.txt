@@ -1,9 +1,10 @@
 ---
 type: POSITIONAL
-title: Rejeton Putride (Gros Bras)
+title: Rejeton Putride
 sortKey: 4
 parent: nurgle
 sourceKind: GW_BOOK
-sourceRef: 
-fields: {"qty":"0-1","ma":"4","st":"5","ag":"5+","pa":"6+","av":"10+","cost":140000,"skills":["Solitaire (4+)","Répulsion","Présence Perturbante","Châtaigne","Contagieux","Gros Débile","Régénération","Tentacules"],"primary":"F","secondary":"GSM"}
+sourceRef: page 180
+fields: {"qty": "0-1", "ma": "4", "st": "5", "ag": "5+", "pa": "6+", "av": "10+", "cost": 140000, "skills": ["Châtaigne", "Contagieux", "Gros Débile", "Petit Remontant", "Présence Perturbante", "Régénération", "Répulsion", "Solitaire (4+)", "Tentacules"], "primary": "F", "secondary": "G, M, S", "keywords": ["Rejeton", "Gros Bras"]}
 ---
+

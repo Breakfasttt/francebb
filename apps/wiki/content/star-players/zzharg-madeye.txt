@@ -2,9 +2,8 @@
 type: STAR_PLAYER
 title: Zzharg Madeye
 sourceKind: GW_BOOK
-sourceRef: 
-fields: {"ma":"4","st":"4","ag":"4+","pa":"3+","av":"10+","cost":130000,"skills":["Arme Secrète","Canonnier","Crâne Épais","Nerfs d’Acier","Passe Désespérée","Solitaire (4+)"],"playsFor":["Favoris de Hashut"],"specialRule":"Poudre Noire"}
+sourceRef: page 211
+fields: {"ma": "4", "st": "4", "ag": "4+", "pa": "3+", "av": "10+", "cost": 130000, "skills": ["Arme Secrète", "Canonnier", "Crâne Épais", "Nerfs d'Acier", "Passe Désespérée", "Solitaire (4+)"], "playsFor": ["Favoris de Hashut"], "specialRule": "\"La Poudre Résout tous les Problèmes\"", "keywords": ["Nain", "Spécial"]}
 ---
-
-=== notes ===
-Résumé de la règle spéciale (à remplacer par le texte du livre) : Poudre Noire : Peut toucher un adversaire proche sur 3+ (jet d'armure direct).
+[b]RÈGLE SPÉCIALE[/b]
+[b]"La Poudre Résout tous les Problèmes" :[/b] Une fois par mi-temps, au début de son activation, Zzharg peut choisir un joueur adverse Debout à 3 cases ou moins et jeter un D6. Sur 3+, le joueur choisi est touché. Sur 2, le Coach adverse choisit un joueur (de n'importe quelle équipe, mais pas Zzharg) à 3 cases ou moins de celui initialement choisi pour qu'il soit touché. Sur 1, Zzharg est touché. Faites un Jet d'Armure pour le joueur touché. Puis l'activation de Zzhard prend immédiatement fin.

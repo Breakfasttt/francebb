@@ -2,6 +2,7 @@
 type: SKILL
 title: Défenseur
 sourceKind: GW_BOOK
-sourceRef: 
-fields: {"category":"Agilité"}
+sourceRef: page 127
+fields: {"category": "Agilité", "usage": "Active"}
 ---
+Pendant les Tours adverses, les joueurs adverses que ce joueur Marque ne peuvent pas utiliser les Compétences [wiki=garde]Garde[/wiki] ni [wiki=coup-de-crampons]Coup de Crampons[/wiki].

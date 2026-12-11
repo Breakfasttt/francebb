@@ -1,9 +1,10 @@
 ---
 type: POSITIONAL
-title: Trois-quart Homme-Bête
+title: Trois-quarts Homme-bête
 sortKey: 1
 parent: elus-du-chaos
 sourceKind: GW_BOOK
-sourceRef: 
-fields: {"qty":"0-16","ma":"6","st":"3","ag":"3+","pa":"3+","av":"9+","cost":55000,"skills":["Cornes","Crâne Épais"],"primary":"GM","secondary":"ASFP"}
+sourceRef: page 166
+fields: {"qty": "0-16", "ma": "6", "st": "3", "ag": "3+", "pa": "3+", "av": "9+", "cost": 55000, "skills": ["Cornes", "Crâne Épais"], "primary": "G, M", "secondary": "A, F, P, S", "keywords": ["Homme-bête", "Trois-quarts"]}
 ---
+

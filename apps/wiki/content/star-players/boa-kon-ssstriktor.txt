@@ -1,10 +1,9 @@
 ---
 type: STAR_PLAYER
-title: Boa Kon’ssstriktor
+title: Boa Kon'ssstriktr
 sourceKind: GW_BOOK
-sourceRef: 
-fields: {"ma":"6","st":"3","ag":"3+","pa":"4+","av":"9+","cost":180000,"skills":["Esquive","Glissade Contrôlée","Libération Hypnotique","Solitaire (4+)"],"playsFor":["Super-Ligue de Lustrie"],"specialRule":"Regarde-moi Dans les Yeux"}
+sourceRef: page 196
+fields: {"ma": "6", "st": "3", "ag": "3+", "pa": "4+", "av": "9+", "cost": 180000, "skills": ["Esquive", "Glissade Contrôlée", "Libération Contrôlée", "Parade", "Queue Préhensile", "Regard Hypnotique", "Solitaire (4+)"], "playsFor": ["Super-ligue de Lustrie"], "specialRule": "Regarde-moi Dans les Yeux", "keywords": ["Homme-serpent", "Coureur"]}
 ---
-
-=== notes ===
-Résumé de la règle spéciale (à remplacer par le texte du livre) : Regarde-moi Dans les Yeux : Peut voler le ballon à un adversaire marqué au début de son activation sur 2+.
+[b]RÈGLE SPÉCIALE[/b]
+[b]Regarde-moi Dans les Yeux :[/b] Une fois par match, si Boa commence son activation en Marquan un joueur adverse en possession du ballon, il peut jeter un D6. Sur 1, rien ne se passe, sur 2+, le joueur adverse perd le ballon, Boa prend immédiatement possession du ballon, et l'activation de Boa prend immédiatement fin.

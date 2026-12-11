@@ -1,0 +1,9 @@
+---
+type: PRAYER
+title: Frénésie d'Agression
+sortKey: 13
+sourceKind: GW_BOOK
+sourceRef: page 143
+fields: {"roll": "13"}
+---
+Tout joueur de votre équipe qui inflige une Élimination grâce à une [wiki=actions-d-agression]Action d'Agression[/wiki] gagne 2 PSP.

@@ -1,0 +1,13 @@
+---
+type: LORE
+title: Défi des Bas-fonds
+sortKey: 158
+sourceKind: GW_BOOK
+sourceRef: page 153
+---
+[b]DÉFI DES BAS-FONDS[/b]
+Jusqu'à récemment, bon nombre de fans et d'experts ne croyaient même pas à l'existence du Défi des Bas-fonds ! Les matchs de cette ligue sont peut-être les plus exotiques de la discipline, réunissant Skavens, Snotlings, Gobelins et quiconque fréquente les égouts les plus nauséabonds en quête d'un match de Blood Bowl !
+
+=== notes ===
+
+Une ligue est un mot-clé des [wiki=fiches-d-equipe]Fiches d'Équipe[/wiki] : elle décide des [wiki=acheter-des-coups-de-pouce]Coups de Pouce[/wiki] et des [wiki=star-players]Star Players[/wiki] qu'une équipe peut prendre (voir [wiki=les-ligues-d-equipes]Les Ligues d'Équipes[/wiki]). Ses équipes et ses Star Players sont listés plus bas, d'après leurs fiches.

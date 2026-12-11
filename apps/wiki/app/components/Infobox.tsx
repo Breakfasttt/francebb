@@ -22,11 +22,18 @@ export default function Infobox({ title, type, fields, links, parent, source }: 
         <p className="font-bb-heading text-bb-text">{title}</p>
         <p className="text-xs text-bb-text-muted">{typeInfo(type).singular}</p>
       </div>
+      {typeof fields.image === "string" && (
+        <figure className="border-b border-bb-border bg-bb-surface-2 p-3">
+          {/* eslint-disable-next-line @next/next/no-img-element -- image ImgBB, le wiki n'héberge rien */}
+          <img src={fields.image} alt={typeof fields.imageCaption === "string" ? fields.imageCaption : `Image : ${title}`} loading="lazy" className="mx-auto max-h-72 w-auto rounded-bb-sm object-contain" />
+          {typeof fields.imageCaption === "string" && <figcaption className="mt-2 text-center text-xs text-bb-text-muted">{fields.imageCaption}</figcaption>}
+        </figure>
+      )}
       <div className="flex flex-col gap-3 p-3">
         {parent && (
           <p>
             <span className="font-bb-heading text-xs text-bb-text-muted">Équipe</span>{" "}
-            <Link href={parent.href} className="text-bb-text underline decoration-bb-border underline-offset-4 hover:text-bb-accent-text">{parent.title}</Link>
+            <Link href={parent.href} data-wiki-slug={parent.href.split("/").pop()} className="text-bb-text underline decoration-bb-border underline-offset-4 hover:text-bb-accent-text">{parent.title}</Link>
           </p>
         )}
         <EntryFields type={type} fields={fields} links={links} compact />

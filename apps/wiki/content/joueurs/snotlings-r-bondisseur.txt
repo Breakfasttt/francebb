@@ -1,9 +1,10 @@
 ---
 type: POSITIONAL
-title: R’bondisseur
+title: R'bondisseur
 sortKey: 2
 parent: snotlings
 sourceKind: GW_BOOK
-sourceRef: 
-fields: {"qty":"0-2","ma":"6","st":"1","ag":"3+","pa":"4+","av":"6+","cost":20000,"skills":["Esquive","Monté sur Ressort","Minus","Poids Plume","Glissade Contrôlée"],"primary":"AS","secondary":"G"}
+sourceRef: page 188
+fields: {"qty": "0-2", "ma": "6", "st": "1", "ag": "3+", "pa": "4+", "av": "6+", "cost": 20000, "skills": ["Esquive", "Glissade Contrôlée", "Minus", "Monté sur Ressort", "Poids Plume"], "primary": "A, S", "secondary": "G", "keywords": ["Snotling", "Spécial"]}
 ---
+

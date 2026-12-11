@@ -4,6 +4,7 @@ title: Coureur Vampire
 sortKey: 2
 parent: vampires
 sourceKind: GW_BOOK
-sourceRef: 
-fields: {"qty":"0-2","ma":"8","st":"3","ag":"2+","pa":"3+","av":"8+","cost":100000,"skills":["Regard Hypnotique","Régénération","Soif de Sang (2+)"],"primary":"AG","secondary":"FP"}
+sourceRef: page 190
+fields: {"qty": "0-2", "ma": "8", "st": "3", "ag": "2+", "pa": "3+", "av": "8+", "cost": 100000, "skills": ["Regard Hypnotique", "Régénération", "Soif de Sang (2+)"], "primary": "A, G", "secondary": "F, P", "keywords": ["Vampire", "Coureur", "Mort-vivant"]}
 ---
+

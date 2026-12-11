@@ -1,0 +1,19 @@
+---
+type: LORE
+title: Kit de nouvelle saison
+sortKey: 902
+sourceKind: GW_BOOK
+sourceRef: page 215
+---
+[list]
+[*][b]RA'COPHAGUS L'INAMOVIBLE[/b] – GARDIEN DES TOMBES
+[*][b]TENTAUM L'ÉTRANGE[/b] – BLITZEUR DES ROIS DES TOMBES
+[*][b]IMHOTEP DE LA MER DE FIEL[/b] – TROIS-QUARTS SQUELETTE
+[*][b]KHNUMHOTEP, VEILLEUR DES ROIS[/b] – GARDIEN DES TOMBES
+[*][b]SEEKHEM DES VENTS VIFS[/b] – LANCEUR DES ROIS DES TOMBES
+[*][b]NIMROD LE STUDIEUX[/b] – TROIS-QUARTS SQUELETTE
+[*][b]YAKBIM L'ÉTERNEL NÉANT[/b] – TROIS-QUARTS SQUELETTE
+[/list]
+
+=== notes ===
+Page sans numéro à la fin du livre (après l'index) : photos de sept figurines de Rois des Tombes avec leur nom et leur poste, et l'encadré « L'avis de Tatzina... » (voir [wiki=anecdotes-du-livre]Anecdotes du livre[/wiki]). Équipe : [wiki=rois-des-tombes]Rois des Tombes[/wiki].

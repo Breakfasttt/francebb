@@ -2,6 +2,9 @@
 type: SKILL
 title: Innovateur Violent
 sourceKind: GW_BOOK
-sourceRef: 
-fields: {"category":"Scélérate"}
+sourceRef: page 130
+fields: {"category": "Scélérate", "usage": "Active"}
 ---
+Si un joueur adverse subit une Élimination suite à une Action Spéciale que ce joueur a effectuée, ce joueur gagne les Points de Star Player correspondants pour avoir infligé une Élimination.
+
+Un joueur peut avoir cette Compétence seulement s'il a un Trait qui lui permet d'effectuer une Action Spéciale.

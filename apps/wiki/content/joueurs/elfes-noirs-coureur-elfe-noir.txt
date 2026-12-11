@@ -4,6 +4,7 @@ title: Coureur Elfe Noir
 sortKey: 2
 parent: elfes-noirs
 sourceKind: GW_BOOK
-sourceRef: 
-fields: {"qty":"0-2","ma":"7","st":"3","ag":"2+","pa":"3+","av":"8+","cost":80000,"skills":["Délestage","Dégagement"],"primary":"GAP","secondary":"SF"}
+sourceRef: page 164
+fields: {"qty": "0-2", "ma": "7", "st": "3", "ag": "2+", "pa": "3+", "av": "8+", "cost": 80000, "skills": ["Dégagement", "Délestage"], "primary": "A, G, P", "secondary": "S, F", "keywords": ["Elfe", "Coureur"]}
 ---
+

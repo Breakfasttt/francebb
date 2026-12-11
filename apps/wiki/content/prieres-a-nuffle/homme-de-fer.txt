@@ -1,0 +1,9 @@
+---
+type: PRAYER
+title: Homme de Fer
+sortKey: 4
+sourceKind: GW_BOOK
+sourceRef: page 143
+fields: {"roll": "4"}
+---
+Choisissez 1 joueur de votre équipe qui joue à ce match. Le joueur choisi améliore de 1 sa Caractéristique d'Armure (jusqu'à un maximum de 11+) pour la durée du match.

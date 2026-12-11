@@ -23,6 +23,8 @@ export interface BBCodeContentProps {
   className?: string;
   /** Lecture d'un schéma BBScheme ; sans elle, les schémas sont affichés comme indisponibles. */
   loadBoard?: BoardLoader;
+  /** Adresse du wiki des règles pour la balise [wiki] (voir `BBCodeOptions`) ; absente : texte sans lien. */
+  wikiBaseUrl?: string;
 }
 
 const unavailableBoard: BoardLoader = async () => ({ success: false });
@@ -55,7 +57,7 @@ function defineReactElement(tag: string, render: (element: HTMLElement) => React
   });
 }
 
-const BBCodeContent: React.FC<BBCodeContentProps> = ({ content, quoteStatusMap, currentUserId, style, className, loadBoard }) => {
+const BBCodeContent: React.FC<BBCodeContentProps> = ({ content, quoteStatusMap, currentUserId, style, className, loadBoard, wikiBaseUrl }) => {
   useEffect(() => {
     if (loadBoard) currentBoardLoader = loadBoard;
   }, [loadBoard]);
@@ -77,7 +79,7 @@ const BBCodeContent: React.FC<BBCodeContentProps> = ({ content, quoteStatusMap, 
 
   if (!content) return null;
 
-  const html = parseBBCode(content, quoteStatusMap, currentUserId);
+  const html = parseBBCode(content, quoteStatusMap, currentUserId, { wikiBaseUrl });
 
   return (
     <div

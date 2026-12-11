@@ -1,9 +1,10 @@
 ---
 type: POSITIONAL
-title: Trois-quart Sbire
+title: Trois-quarts Sbire
 sortKey: 1
 parent: vampires
 sourceKind: GW_BOOK
-sourceRef: 
-fields: {"qty":"0-16","ma":"6","st":"3","ag":"3+","pa":"4+","av":"8+","cost":40000,"skills":[],"primary":"G","secondary":"AF"}
+sourceRef: page 190
+fields: {"qty": "0-16", "ma": "6", "st": "3", "ag": "3+", "pa": "4+", "av": "8+", "cost": 40000, "skills": [], "primary": "G", "secondary": "A, F", "keywords": ["Humain", "Trois-quarts", "Sbire"]}
 ---
+

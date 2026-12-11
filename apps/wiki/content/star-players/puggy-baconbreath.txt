@@ -1,0 +1,9 @@
+---
+type: STAR_PLAYER
+title: Puggy Baconbreath
+sourceKind: GW_BOOK
+sourceRef: page 205
+fields: {"ma": "5", "st": "3", "ag": "3+", "pa": "3+", "av": "8+", "cost": 130000, "skills": ["Blocage", "Esquive", "Solitaire (3+)", "Nerfs d'Acier", "Poids Plume", "Minus"], "playsFor": ["Coupe Dé à Coudre Halfling", "Classique du Vieux Monde"], "keywords": ["Halfling", "Blitzeur"], "specialRule": "Patte de Lapin"}
+---
+[b]RÈGLE SPÉCIALE[/b]
+[b]Patte de Lapin :[/b] Une fois par match, Puggy peut relancer un dé qui a été jeté soit pour un jet d'un seul dé, pour un jet de plusieurs dés ou pour un jet faisant partie d'un groupe de dés, néamnoins, il ne peut pas s'agir d'un dé jeté pour un jet d'Armure, de Blessure ou d'Élimination.

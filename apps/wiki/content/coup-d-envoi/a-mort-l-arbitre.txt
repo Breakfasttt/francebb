@@ -1,0 +1,9 @@
+---
+type: KICKOFF
+title: À Mort l'Arbitre
+sortKey: 2
+sourceKind: GW_BOOK
+sourceRef: page 48
+fields: {"roll": "2"}
+---
+Chaque équipe reçoit immédiatement 1 [wiki=acheter-des-coups-de-pouce]Coup de Pouce[/wiki] de [wiki=pot-de-vin]Pot-de-vin[/wiki] gratuit. Ce Pot-de-vin doit être utilisé avant la fin du match, ou bien il est perdu.

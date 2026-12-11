@@ -2,6 +2,9 @@
 type: SKILL
 title: Dans le Mille
 sourceKind: GW_BOOK
-sourceRef: 
-fields: {"category":"Force"}
+sourceRef: page 127
+fields: {"category": "Force", "usage": "Active"}
 ---
+Quand ce joueur effectue une [wiki=actions-de-lancer-de-coequipier]Action de Lancer de Coéquipier[/wiki], si le résultat du lancer est un Lancer Superbe, alors le joueur lancé ne Valdingue pas avant d'atterrir et il atterrit sur la case cible.
+
+Un joueur sans le Trait [wiki=lancer-de-coequipier]Lancer de Coéquipier[/wiki] ne peut pas avoir cette Compétence.

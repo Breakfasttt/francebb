@@ -4,6 +4,7 @@ title: Bloqueur Nain du Chaos
 sortKey: 3
 parent: nains-du-chaos
 sourceKind: GW_BOOK
-sourceRef: 
-fields: {"qty":"0-4","ma":"4","st":"3","ag":"4+","pa":"6+","av":"10+","cost":70000,"skills":["Blocage","Peau de Fer","Crâne épais"],"primary":"GF","secondary":"ASM"}
+sourceRef: page 177
+fields: {"qty": "0-4", "ma": "4", "st": "3", "ag": "4+", "pa": "6+", "av": "10+", "cost": 70000, "skills": ["Blocage", "Crâne Épais", "Peau de Fer"], "primary": "F, G", "secondary": "A, M, S", "keywords": ["Nain", "Bloqueur"]}
 ---
+

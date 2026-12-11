@@ -1,0 +1,11 @@
+---
+type: STAR_PLAYER
+title: Grak
+sourceKind: GW_BOOK
+sourceRef: page 200
+fields: {"ma": "5", "st": "5", "ag": "4+", "pa": "4+", "av": "10+", "cost": 250000, "skills": ["Botter de Coéquipier", "Cerveau Lent", "Châtaigne", "Crâne Épais", "Solitaire (4+)"], "playsFor": ["Toute équipe"], "specialRule": "Je Te Porte", "keywords": ["Ogre", "Gros Bras"]}
+---
+[b]PO pour les deux :[/b] 250 000
+
+[b]RÈGLE SPÉCIALE[/b]
+[b]Je Te Porte :[/b] Grak & [wiki=crumbleberry]Crumbleberry[/wiki] doivent être embauchés en tant que paire. De plus, une fois par mi-temps, si Grak commence son activation adjacent à Crumbleberry, il peut le ramasser ; retirez Crumbleberry du terrain temporairement. À la fin de l'activation de Grak, placez Crumbleberry sur une case inoccupée adjacente à Grak.

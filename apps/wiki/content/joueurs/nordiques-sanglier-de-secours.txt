@@ -4,6 +4,7 @@ title: Sanglier de Secours
 sortKey: 2
 parent: nordiques
 sourceKind: GW_BOOK
-sourceRef: 
-fields: {"qty":"0-2","ma":"5","st":"1","ag":"3+","pa":"-","av":"6+","cost":20000,"skills":["Esquive","Sans Ballon","Minus","Microbe","Petit Remontant"],"primary":"-","secondary":"A"}
+sourceRef: page 179
+fields: {"qty": "0-2", "ma": "5", "st": "1", "ag": "3+", "pa": "-", "av": "6+", "cost": 20000, "skills": ["Esquive", "Microbe", "Minus", "Petit Remontant", "Sans Ballon"], "primary": "-", "secondary": "A", "keywords": ["Animal", "Spécial"]}
 ---
+

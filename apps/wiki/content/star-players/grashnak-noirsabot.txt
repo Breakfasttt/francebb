@@ -1,10 +1,9 @@
 ---
 type: STAR_PLAYER
-title: Grashnak Noirsabot
+title: Grashnak Blackhoof
 sourceKind: GW_BOOK
-sourceRef: 
-fields: {"ma":"7","st":"4","ag":"2+","pa":"3+","av":"9+","cost":300000,"skills":["Châtaigne (+1)","Cornes","Crâne Épais","Frénésie","Fureur Débridée","Solitaire (4+)"],"playsFor":["Clash du Chaos"],"specialRule":"Encorné par le Taureau"}
+sourceRef: page 200
+fields: {"ma": "6", "st": "6", "ag": "4+", "pa": "6+", "av": "9+", "cost": 240000, "skills": ["Châtaigne", "Cornes", "Crâne Épais", "Frénésie", "Fureur Débridée", "Solitaire (4+)"], "playsFor": ["Clash du Chaos"], "specialRule": "Encorné par le Taureau", "keywords": ["Minotaure", "Gros Bras"]}
 ---
-
-=== notes ===
-Résumé de la règle spéciale (à remplacer par le texte du livre) : Encorné par le Taureau : Lance 1 dé de blocage supplémentaire en Blitz (max 3).
+[b]RÈGLE SPÉCIALE[/b]
+[b]Encorné par le Taureau :[/b] Une fois par match, quand Grashnak effectue une [wiki=actions-de-blocage]Action de Blocage[/wiki] dans le cadre d'une [wiki=actions-de-blitz]Action de Blitz[/wiki], il peut lancer 1 Dé de Blocage supplémentaire contre le joueur adverse quelle que soit sa Force, jusqu'à un maximum de 3 Dés de Blocage. Si Grashnak effectue une seconde Action de Blocage en raison de la Compétence [wiki=frenesie]Frénésie[/wiki], la seconde Action de Blocage bénéficie aussi de cette règle.

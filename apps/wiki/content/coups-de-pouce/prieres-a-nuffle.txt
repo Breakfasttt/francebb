@@ -1,0 +1,31 @@
+---
+type: INDUCEMENT
+title: Prières à Nuffle
+sortKey: 1
+sourceKind: GW_BOOK
+sourceRef: page 142
+fields: {"max": "0-3", "cost": 10000, "access": "Toute équipe"}
+---
+[i]Il n'est pas rare que les équipes, les coachs et les fans en appellent à une intervention divine lors d'un match de Blood Bowl, en particulier si leur équipe affronte un adversaire manifestement supérieur! Bien que cela ait rarement un impact significatif, il semble qu'avec une petite obole supplémentaire, Nuffle soit plus enclin à exaucer les prières qui lui sont adressées ![/i]
+
+Pour chaque Prière à Nuffle qu'une équipe achète, jetez un D16 (en relançant tout résultat qu'une équipe a déjà obtenu) et consultez le Tableau des Prières à Nuffle ci-contre pour voir l'effet que Nuffle a accordé à l'équipe. Les Prières à Nuffle durent jusqu'à la fin du match. Si une Prière à Nuffle demande de choisir des joueurs, alors on ne peut jamais choisir de [wiki=star-players]Star Players[/wiki] quelle qu'en soit la raison.
+
+[table]
+[tr][th]D16[/th][th]Résultat[/th][/tr]
+[tr][td]1[/td][td][wiki=trappe-traitresse]Trappe Traîtresse[/wiki][/td][/tr]
+[tr][td]2[/td][td][wiki=potes-avec-l-arbitre]Potes avec l'Arbitre[/wiki][/td][/tr]
+[tr][td]3[/td][td][wiki=stylet]Stylet[/wiki][/td][/tr]
+[tr][td]4[/td][td][wiki=homme-de-fer]Homme de Fer[/wiki][/td][/tr]
+[tr][td]5[/td][td][wiki=gants-cloutes]Gants Cloutés[/wiki][/td][/tr]
+[tr][td]6[/td][td][wiki=mauvaises-habitudes]Mauvaises Habitudes[/wiki][/td][/tr]
+[tr][td]7[/td][td][wiki=crampons-graisseux]Crampons Graisseux[/wiki][/td][/tr]
+[tr][td]8[/td][td][wiki=benediction-de-nuffle]Bénédiction de Nuffle[/wiki][/td][/tr]
+[tr][td]9[/td][td][wiki=des-taupes-sous-le-terrain]Des Taupes sous le Terrain[/wiki][/td][/tr]
+[tr][td]10[/td][td][wiki=passe-parfaite]Passe Parfaite[/wiki][/td][/tr]
+[tr][td]11[/td][td][wiki=reception-etourdissante]Réception Étourdissante[/wiki][/td][/tr]
+[tr][td]12[/td][td][wiki=interaction-avec-les-fans]Interaction avec les Fans[/wiki][/td][/tr]
+[tr][td]13[/td][td][wiki=frenesie-d-agression]Frénésie d'Agression[/wiki][/td][/tr]
+[tr][td]14[/td][td][wiki=lancer-de-pierre]Lancer de Pierre[/wiki][/td][/tr]
+[tr][td]15[/td][td][wiki=sous-surveillance]Sous Surveillance[/wiki][/td][/tr]
+[tr][td]16[/td][td][wiki=entrainement-intensif]Entraînement Intensif[/wiki][/td][/tr]
+[/table]

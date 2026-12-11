@@ -2,5 +2,9 @@
 type: TRAIT
 title: Solitaire (X+)
 sourceKind: GW_BOOK
-sourceRef: 
+sourceRef: page 136
+fields: {"usage": "Passif", "mandatory": true}
 ---
+Chaque fois que ce joueur souhaite utilise une Relance d'Équipe, il doit jeter un D6. Si le jet est égal ou supérieur au nombre entre parenthèses, alors il peut utiliser la Relance d'Équipe normalement.
+
+Si le jet est inférieur au nombre entre parenthèses, alors il ne peut pas relancer le dé et la Relance d'Équipe est perdue comme si on l'avait utilisée.

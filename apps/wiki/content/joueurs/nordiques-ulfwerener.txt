@@ -4,6 +4,7 @@ title: Ulfwerener
 sortKey: 5
 parent: nordiques
 sourceKind: GW_BOOK
-sourceRef: 
-fields: {"qty":"0-2","ma":"6","st":"4","ag":"4+","pa":"6+","av":"9+","cost":105000,"skills":["Frénésie"],"primary":"GF","secondary":"A"}
+sourceRef: page 179
+fields: {"qty": "0-2", "ma": "6", "st": "4", "ag": "4+", "pa": "6+", "av": "9+", "cost": 105000, "skills": ["Frénésie", "Instable"], "primary": "F, G", "secondary": "A", "keywords": ["Humain", "Bloqueur"]}
 ---
+

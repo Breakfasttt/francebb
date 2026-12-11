@@ -2,6 +2,7 @@
 type: SKILL
 title: Deux Têtes
 sourceKind: GW_BOOK
-sourceRef: 
-fields: {"category":"Mutation"}
+sourceRef: page 127
+fields: {"category": "Mutation", "usage": "Active"}
 ---
+Ce joueur peut appliquer un modificateur de +1 au Test d'Agilité chaque fois qu'il tente d'Esquiver.

@@ -1,0 +1,9 @@
+---
+type: STAR_PLAYER
+title: Skitter Stab-Stab
+sourceKind: GW_BOOK
+sourceRef: page 208
+fields: {"ma": "9", "st": "2", "ag": "2+", "pa": "4+", "av": "8+", "cost": 170000, "skills": ["Esquive", "Solitaire (4+)", "Poignard", "Poursuite", "Queue Préhensile"], "playsFor": ["Défi des Bas-fonds"], "keywords": ["Skaven", "Coureur"], "specialRule": "Maître Assassin"}
+---
+[b]RÈGLE SPÉCIALE[/b]
+[b]Maître Assassin :[/b] Une fois par match, quand Skitter effectue une Action Spéciale de Poignard, il peut choisir de relancer le Jet d'Armure.

@@ -2,5 +2,7 @@
 type: TRAIT
 title: Poids Plume
 sourceKind: GW_BOOK
-sourceRef: 
+sourceRef: page 132
+fields: {"usage": "Passif", "mandatory": true}
 ---
+Ce joueur peut être lancé par un coéquipier ayant le Trait [wiki=lancer-de-coequipier]Lancer de Coéquipier[/wiki], même si ce joueur est À Terre.

@@ -2,6 +2,7 @@
 type: SKILL
 title: Garde
 sourceKind: GW_BOOK
-sourceRef: 
-fields: {"category":"Force"}
+sourceRef: page 129
+fields: {"category": "Force", "usage": "Active", "elite": true}
 ---
+Ce joueur peut fournir un Soutien Offensif et Défensif quand un joueur effectue une [wiki=actions-de-blocage]Action de Blocage[/wiki], quel que soit le nombre de joueurs adverses qui Marquent le joueur ayant cette Compétence.

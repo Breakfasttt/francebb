@@ -4,6 +4,7 @@ title: Maraudeur Sanglant
 sortKey: 1
 parent: khorne
 sourceKind: GW_BOOK
-sourceRef: 
-fields: {"qty":"0-16","ma":"6","st":"3","ag":"3+","pa":"4+","av":"8+","cost":50000,"skills":["Frénésie"],"primary":"GM","secondary":"ASF"}
+sourceRef: page 174
+fields: {"qty": "0-16", "ma": "6", "st": "3", "ag": "3+", "pa": "4+", "av": "8+", "cost": 50000, "skills": ["Frénésie"], "primary": "G, M", "secondary": "A, F, S", "keywords": ["Humain", "Trois-quarts"]}
 ---
+

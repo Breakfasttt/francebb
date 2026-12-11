@@ -2,6 +2,7 @@
 type: SKILL
 title: Bras Supplémentaire
 sourceKind: GW_BOOK
-sourceRef: 
-fields: {"category":"Mutation"}
+sourceRef: page 125
+fields: {"category": "Mutation", "usage": "Active"}
 ---
+Ce joueur applique un modificateur de +1 au Test d'Agilité chaque fois qu'il tente de Réceptionner, Ramasser ou Intercepter le ballon.

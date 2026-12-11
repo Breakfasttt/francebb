@@ -1,9 +1,10 @@
 ---
 type: POSITIONAL
-title: Blitzer Orque
+title: Blitzeur Orque
 sortKey: 4
 parent: orques
 sourceKind: GW_BOOK
-sourceRef: 
-fields: {"qty":"0-2","ma":"6","st":"3","ag":"3+","pa":"4+","av":"10+","cost":85000,"skills":["Blocage","Esquive en Force"],"primary":"GF","secondary":"AS"}
+sourceRef: page 182
+fields: {"qty": "0-2", "ma": "6", "st": "3", "ag": "3+", "pa": "4+", "av": "10+", "cost": 85000, "skills": ["Blocage", "Esquive en Force"], "primary": "F, G", "secondary": "A, S", "keywords": ["Orque", "Blitzeur"]}
 ---
+

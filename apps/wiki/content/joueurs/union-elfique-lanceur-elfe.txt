@@ -4,6 +4,7 @@ title: Lanceur Elfe
 sortKey: 2
 parent: union-elfique
 sourceKind: GW_BOOK
-sourceRef: 
-fields: {"qty":"0-2","ma":"6","st":"3","ag":"2+","pa":"2+","av":"8+","cost":75000,"skills":["Passe","Passe Désespérée"],"primary":"GAP","secondary":"F"}
+sourceRef: page 189
+fields: {"qty": "0-2", "ma": "6", "st": "3", "ag": "2+", "pa": "2+", "av": "8+", "cost": 75000, "skills": ["Passe", "Passe Désespérée"], "primary": "A, G, P", "secondary": "F", "keywords": ["Elfe", "Lanceur"]}
 ---
+

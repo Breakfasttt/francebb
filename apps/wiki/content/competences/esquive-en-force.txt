@@ -2,6 +2,7 @@
 type: SKILL
 title: Esquive en Force
 sourceKind: GW_BOOK
-sourceRef: 
-fields: {"category":"Force"}
+sourceRef: page 128
+fields: {"category": "Force", "usage": "Active"}
 ---
+Une fois par Tour, quand ce joueur tente d'Esquiver, il peut appliquer un modificateur de +1 au Test d'Agilité s'il a une Caractéristique de Force de 3 ou moins, un modificateur de +2 au Test d'Agilité s'il a une Caractéristique de Force de 4, ou un modificateur de +3 au Test d'Agilité s'il a une Caractéristique de Force de 5 ou plus.

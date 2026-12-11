@@ -2,6 +2,9 @@
 type: SKILL
 title: Queue Préhensile
 sourceKind: GW_BOOK
-sourceRef: 
-fields: {"category":"Mutation"}
+sourceRef: page 134
+fields: {"category": "Mutation", "usage": "Active"}
 ---
+Quand un joueur adverse tente d'Esquiver, de Bondir ou de Sauter depuis une case dans la Zone de Tacle de ce joueur, il applique un modificateur de -1 supplémentaire au Test d'Agilité.
+
+Si un joueur tente de quitter la Zone de Tacle de plusieurs joueurs ayant cette Compétence en même temps, un seul de ces joueurs peut utiliser cette Compétence.

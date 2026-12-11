@@ -2,9 +2,8 @@
 type: STAR_PLAYER
 title: Glotl Stop
 sourceKind: GW_BOOK
-sourceRef: 
-fields: {"ma":"6","st":"6","ag":"5+","pa":"6+","av":"10+","cost":260000,"skills":["Châtaigne (+1)","Crâne Épais","Frénésie","Queue Préhensile","Stabilité","Solitaire (4+)"],"playsFor":["Super-Ligue de Lustrie"],"specialRule":"Sauvagerie Primordiale"}
+sourceRef: page 199
+fields: {"ma": "6", "st": "6", "ag": "5+", "pa": "6+", "av": "10+", "cost": 260000, "skills": ["Châtaigne", "Crâne Épais", "Frénésie", "Queue Préhensile", "Sauvagerie Animale", "Solitaire (4+)", "Stabilité"], "playsFor": ["Super-ligue de Lustrie"], "specialRule": "Sauvagerie Primordiale", "keywords": ["Homme-lézard", "Gros Bras"]}
 ---
-
-=== notes ===
-Résumé de la règle spéciale (à remplacer par le texte du livre) : Sauvagerie Primordiale : Peut cibler un adversaire sur un échec de Sauvagerie Animale.
+[b]RÈGLE SPÉCIALE[/b]
+[b]Sauvagerie Primordiale :[/b] Une fois par match, quand Glotl rate un jet de Sauvagerie Animale, il peut s'en prendre à un joueur adverse plutôt qu'à un coéquipier.

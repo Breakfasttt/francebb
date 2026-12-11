@@ -1,10 +1,9 @@
 ---
 type: STAR_PLAYER
-title: Eldril Fendlabise
+title: Eldril Sidewinder
 sourceKind: GW_BOOK
-sourceRef: 
-fields: {"ma":"8","st":"3","ag":"2+","pa":"3+","av":"8+","cost":220000,"skills":["Esquive","Nerfs d’Acier","Réception","Regard Hypnotique","Sur le Ballon","Solitaire (4+)"],"playsFor":["Ligue des Royaumes Elfiques"],"specialRule":"Danse Hypnotisante"}
+sourceRef: page 198
+fields: {"ma": "8", "st": "3", "ag": "2+", "pa": "3+", "av": "8+", "cost": 220000, "skills": ["Esquive", "Nerfs d'Acier", "Réception", "Regard Hypnotique", "Solitaire (4+)", "Sur le Ballon"], "playsFor": ["Ligue des Royaumes Elfiques"], "specialRule": "Danse Hypnotisante", "keywords": ["Elfe", "Receveur"]}
 ---
-
-=== notes ===
-Résumé de la règle spéciale (à remplacer par le texte du livre) : Danse Hypnotisante : Peut relancer le dé lors d'un Regard Hypnotique (1x par mi-temps).
+[b]RÈGLE SPÉCIALE[/b]
+[b]Danse Hypnotisante :[/b] Une fois par mi-temps, Eldril peut relancer le dé quand il effectue une Action Spéciale de Regard Hypnotique.

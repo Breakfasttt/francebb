@@ -1,9 +1,10 @@
 ---
 type: POSITIONAL
-title: Squelette Lanceur
+title: Lanceur des Rois des Tombes
 sortKey: 2
 parent: rois-des-tombes
 sourceKind: GW_BOOK
-sourceRef: 
-fields: {"qty":"0-2","ma":"6","st":"3","ag":"4+","pa":"3+","av":"9+","cost":65000,"skills":["Passe","Régénération","Prise Sûre","Crâne Épais"],"primary":"GP","secondary":"ASF"}
+sourceRef: page 185
+fields: {"qty": "0-2", "ma": "6", "st": "3", "ag": "4+", "pa": "3+", "av": "9+", "cost": 65000, "skills": ["Crâne Épais", "Passe", "Prise Sûre", "Régénération"], "primary": "G, P", "secondary": "A, S, F", "keywords": ["Humain", "Squelette", "Lanceur", "Mort-vivant"]}
 ---
+

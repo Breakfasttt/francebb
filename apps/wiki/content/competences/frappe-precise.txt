@@ -2,6 +2,7 @@
 type: SKILL
 title: Frappe Précise
 sourceKind: GW_BOOK
-sourceRef: 
-fields: {"category":"Générale"}
+sourceRef: page 128
+fields: {"category": "Générale", "usage": "Active"}
 ---
+Si ce joueur est désigné comme le joueur qui engage, alors quand le coup d'envoi Dévie, le Coach de ce joueur peut décider qu'il ne Dévie que de D3 cases plutôt que de D6 cases.

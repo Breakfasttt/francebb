@@ -1,0 +1,11 @@
+---
+type: INDUCEMENT
+title: Mage Météo
+sortKey: 5
+sourceKind: GW_BOOK
+sourceRef: page 144
+fields: {"max": "0-1", "cost": 25000, "access": "Toute équipe"}
+---
+[i]La météo est au mieux imprévisible, et certains propriétaires de stade paient rubis sur l'ongle un mage capable de contrôler le climat. Ainsi, ils s'assurent que les fans sont au chaud, au sec et contents, mais aussi que la météo est favorable à leur équipe sur le terrain ![/i]
+
+Une fois par match, au début de n'importe lequel de vos Tours, vous pouvez immédiatement faire un jet sur le Tableau de Météo, en appliquant un modificateur de jusqu'à +2 ou -2 au jet. Les conditions météo qui en résultent sont immédiatement appliquées et durent jusqu'à la prochaine fois qu'on obtient un résultat Météo Capricieuse sur le Tableau d'Événement de Coup d'Envoi.

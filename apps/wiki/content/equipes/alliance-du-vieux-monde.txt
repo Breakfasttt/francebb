@@ -2,6 +2,15 @@
 type: TEAM
 title: Alliance du Vieux Monde
 sourceKind: GW_BOOK
-sourceRef: 
-fields: {"tier":"1","rerollCost":50000,"apothecary":true,"specialRules":["Classique du Vieux Monde"]}
+sourceRef: page 160
+fields: {"tier": "1", "rerollCost": 70000, "apothecary": true, "specialRules": [], "leagues": ["Classique du Vieux Monde"]}
 ---
+[b]ÉQUIPES CÉLÈBRES : MIDDENHEIM MAULERS, AVERLAND ALL-STARS, BLUCHEIM BERSERKERS[/b]
+Il y a de nombreuses cités dans le Vieux Monde, dont la plupart sont des métropoles grouillantes aux cultures diverses et variées. Même si ces cités abritent principalement des [wiki=humains]Humains[/wiki], on y retrouve régulièrement des [wiki=nains]Nains[/wiki] et des [wiki=halflings]Halflings[/wiki] venus faire du commerce ou faire bénéficier les citadins de leur artisanat. Bien entendu, ces races peuvent également se mélanger sur les terrains de Blood Bowl, et elles forment parfois leurs propres équipes. Ces équipes de l'Alliance du Vieux Monde allient le meilleur de chaque race: la fiabilité des Humains, la robustesse des Nains et la... la chose, quelle qu'elle soit, dans laquelle les Halflings se pensent habiles. Quoi qu'il en soit, les équipes de l'Alliance du Vieux Monde nous prouvent que les Humains, Nains et Halflings peuvent accomplir de grandes choses quand ils acceptent de mettre leurs différences de côté et de jouer ensemble pour la beauté du sport... et pour un gros paquet d'or !
+
+[b]LIGUES :[/b] [wiki=classique-du-vieux-monde]Classique du Vieux Monde[/wiki]
+[b]RÈGLES SPÉCIALES :[/b] Néant
+
+Une équipe de l'Alliance du Vieux Monde peut inclure un seul Gros Bras, choisi parmi les suivants :
+
+0-8 relances d'équipe : 70 000 pièces d'or chacune. Apothicaire : OUI

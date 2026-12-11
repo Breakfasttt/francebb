@@ -1,0 +1,12 @@
+---
+type: KEYWORD
+title: Spécial
+sortKey: 8
+sourceKind: GW_BOOK
+sourceRef: pages 85-91
+fields: {"keywordKind": "Poste"}
+---
+[b]SPÉCIAL :[/b] Tous les joueurs n'entrent pas dans l'une des catégories ci-dessus, et ces individus uniques sont appelés des joueurs [b]Spéciaux[/b]. Qu'ils aiment utiliser des armes secrètes ou aient un don particulier dans un autre domaine de la discipline, ils entrent dans cette catégorie.
+
+=== notes ===
+Mot-clé de poste : il dit le rôle du joueur sur le terrain (voir [wiki=recruter-une-equipe]Recruter une Équipe de Blood Bowl[/wiki]). Un poste ne peut pas être choisi pour le Trait [wiki=haine-x]Haine (X)[/wiki] gagné après une Élimination. Les joueurs et Star Players qui portent ce mot-clé sont listés plus bas, d'après leurs fiches.

@@ -1,0 +1,17 @@
+---
+type: CASUALTY
+title: Tableau de Blessure de Minus
+sortKey: 2
+sourceKind: GW_BOOK
+sourceRef: page 66
+fields: {"roll": "2D6"}
+---
+S'il faut faire un Jet de Blessure pour un joueur avec le Trait [wiki=minus]Minus[/wiki], alors utilisez le [wiki=tableau-de-blessure]Tableau de Blessure[/wiki] de Minus ci-dessous au lieu du tableau standard. Après tout, quand on est petit et fragile, on a plus de chance de se faire mal !
+
+[table]
+[tr][th]2D6[/th][th]Résultat[/th][/tr]
+[tr][td]2-6[/td][td][b]SONNÉ :[/b] Le joueur est immédiatement Sonné.[/td][/tr]
+[tr][td]7-8[/td][td][b]K.-O. :[/b] Le joueur est immédiatement K.-O. Retirez-le du terrain et placez-le dans le Box des Joueurs K.-O. de sa Fosse.[/td][/tr]
+[tr][td]9[/td][td][b]COMMOTION :[/b] Le joueur subit une Élimination. Retirez-le du terrain et placez-le dans le Box des Joueurs Éliminés de sa Fosse. En [wiki=jeu-en-ligue]Jeu en Ligue[/wiki], on ne fait pas de Jet d'Élimination pour lui : à la place, il subit automatiquement le résultat [wiki=commotion]Commotion[/wiki] sur le [wiki=tableau-d-elimination]Tableau d'Élimination[/wiki].[/td][/tr]
+[tr][td]10-12[/td][td][b]ÉLIMINÉ :[/b] Le joueur subit une Élimination. Retirez-le du terrain et placez-le dans le Box des Joueurs Éliminés de sa Fosse. Le Coach de l'équipe adverse fait ensuite un Jet d'Élimination contre lui.[/td][/tr]
+[/table]

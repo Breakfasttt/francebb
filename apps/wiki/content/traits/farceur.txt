@@ -2,5 +2,11 @@
 type: TRAIT
 title: Farceur
 sourceKind: GW_BOOK
-sourceRef: 
+sourceRef: page 128
+fields: {"usage": "Actif"}
 ---
+Chaque fois qu'un joueur adverse tente d'effectuer une [wiki=actions-de-blocage]Action de Blocage[/wiki] contre ce joueur, ou une Action Spéciale qui cible ce joueur directement (à l'exception d'une Action de Blocage causée par l'Action Spéciale de Chaîne et Boulet), ce joueur peut utiliser ce Trait.
+
+Avant de déterminer combien de dés on jette, ce joueur peut être retiré du terrain et placé sur n'importe quelle autre case inoccupée adjacente au joueur qui effectue l'action. L'action se déroule ensuite normalement. Si le joueur qui utilise ce Trait est en possession du ballon et se place dans la Zone d'En-but adverse, l'Action est quand même résolue intégralement avant de résoudre un [wiki=touchdown]Touchdown[/wiki].
+
+Si ce joueur utilise ce Trait pour se placer sur le ballon, il peut tenter de le ramasser avant qu'on fasse le moindre autre jet de dé.

@@ -1,10 +1,35 @@
 ---
 type: INDUCEMENT
 title: Sorcier
+sortKey: 18
 sourceKind: GW_BOOK
-sourceRef: 
-fields: {"cost":150000}
+sourceRef: pages 148-149
+fields: {"max": "0-1", "access": "Toute équipe (prix variable)"}
 ---
+[i]Les Collèges de Magie sont de grands fans du Blood Bowl, et beaucoup de Sorciers s'intéressent de très près au sport. Certains d'entre eux en viennent à s'impliquer directement et se servent de leurs talents magiques pour aider une équipe particulière qui leur aurait graissé la patte.[/i]
 
-=== notes ===
-Résumé (à remplacer par le texte du livre) : Lancer un sort pendant le match.
+Le coût des Sorciers varie. Nous vous fournissons ici les règles et le coût d'un Sorcier-sportif, mais d'autres Sorciers nommés peuvent apparaître dans d'autres publications dédiées à Blood Bowl. Les autres Sorciers ont leur propre entrée, qui liste leur coût, les équipes qui peuvent les embaucher et leurs règles spéciales. Il est possible pour les deux équipes d'embaucher le même Sorcier nommé.
+
+[b]SORCIER : SORCIER-SPORTIF[/b]
+[b]150 000 pièces d'or[/b]
+[b]Accessible à toute équipe[/b]
+[i]Les Sorciers-sportifs sont là pour épater la galerie dans un déluge de sortilèges et autres tours spectaculaires. Les boules de feu montent du terrain et, parfois, un joueur est mystérieusement changé en grenouille avant de reprendre sa forme quand il s'y attend le moins. Du moins, s'il reprend sa forme un jour ![/i]
+
+Une fois par match, un Sorcier-sportif peut lancer un des deux sorts suivants :
+
+[b]BOULE DE FEU[/b]
+À la fin de n'importe quel Tour, avant que le Tour suivant commence, vous pouvez choisir n'importe quelle case sur le terrain. Jetez un D6 pour chaque joueur sur ou adjacent à la case choisie. Sur 1-3, il évite la boule de feu rien ne se passe. Sur 4+, le joueur est touché par la boule de feu.
+
+Tout joueur Debout touché par la boule de feu est immédiatement Plaqué et on applique un modificateur de +1 au Jet d'Armure. On fait immédiatement un Jet d'Armure pour tout joueur À Terre ou Sonné touché par une boule de feu, en appliquant un modificateur de +1 au Jet d'Armure. On doit toujours appliquer ces modificateurs.
+
+[b]ZAP ![/b]
+À la fin de n'importe quel Tour, avant que le Tour suivant commence, vous pouvez choisir n'importe quel joueur sur le terrain et jeter un D6. Si le jet sur le D6 est inférieur à la Force du joueur choisi, ou si le jet est un 1 naturel, alors rien ne se passe. Si le jet sur le D6 est supérieur ou égal à la Force du joueur choisi, ou si le jet est un 6 naturel, alors le joueur est changé en Grenouille. S'il était en possession du ballon, alors celui-ci Rebondit depuis sa case.
+
+Une Grenouille a le profil suivant :
+
+[table]
+[tr][th][/th][th]M[/th][th]F[/th][th]AG[/th][th]CP[/th][th]AR[/th][th]Compétences & Traits[/th][/tr]
+[tr][td][b]Grenouille[/b] (Grenouille, Spécial)[/td][td]5[/td][td]1[/td][td]2+[/td][td]-[/td][td]5+[/td][td][wiki=esquive]Esquive[/wiki], Microbe, Minus, [wiki=sans-ballon]Sans Ballon[/wiki], Saut, [wiki=tres-longues-jambes]Très Longues Jambes[/wiki][/td][/tr]
+[/table]
+
+Si une Grenouille subit une Élimination, ne faites pas de Jet d'Élimination pour elle. À la place, elle subit automatiquement le résultat [wiki=commotion]Commotion[/wiki]. On ne peut pas utiliser d'Apothicaire sur une Grenouille. À la fin de la Phase en cours, le joueur changé en Grenouille revient à la normale, sans effet secondaire, et est placé dans le Box des Réserves prêt pour la Phase suivante.

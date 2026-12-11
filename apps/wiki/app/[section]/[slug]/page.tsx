@@ -16,6 +16,7 @@ import { entryPath, typeFromSection, typeInfo, type EntryTypeName } from "@/lib/
 import { getEntryPage, getWikiIndex, isGwContentHidden, linksForNames } from "@/lib/entries";
 import type { EntryFieldValues } from "@/lib/entryFields";
 import { getWikiMember } from "@/lib/session";
+import AccessLetters from "../../components/AccessLetters";
 import Breadcrumb from "../../components/Breadcrumb";
 import Infobox from "../../components/Infobox";
 import Navbox, { navboxGroups } from "../../components/Navbox";
@@ -23,6 +24,8 @@ import SourceLine from "../../components/SourceLine";
 import TableOfContents, { type TocItem } from "../../components/TableOfContents";
 import WikiAside from "../../components/WikiAside";
 import WikiText from "../../components/WikiText";
+import { hasFaqMarks } from "@/lib/wikiText";
+import { reverseGroups } from "@/lib/reverseLinks";
 
 type Props = { params: Promise<{ section: string; slug: string }> };
 
@@ -68,6 +71,11 @@ function OfficialText({ revision, gwHidden }: { revision: Revision; gwHidden: bo
   return (
     <div className="flex flex-col gap-2 border-l-[3px] border-bb-accent-text pl-4">
       <WikiText text={revision.officialText} />
+      {hasFaqMarks(revision.officialText) && (
+        <p className="text-sm text-bb-text-muted">
+          Passages surlignés : ajouts de la FAQ de Games Workshop (mai 2026). <span className="font-semibold">FAQ</span> : commentaire de conception ; <span className="font-semibold">Errata</span> : règle corrigée.
+        </p>
+      )}
       {revision.translation && (
         <details>
           <summary className="min-h-11 cursor-pointer content-center text-sm font-semibold text-bb-text">Traduction non officielle</summary>
@@ -85,7 +93,11 @@ export default async function EntryPage({ params }: Props) {
   if (!entry || !entry.currentRevision) notFound();
   const revision = entry.currentRevision;
   const fieldValues = (revision.fields ?? {}) as EntryFieldValues;
-  const listedNames = Object.values(fieldValues).filter(Array.isArray).flat().map(String);
+  const childSkills = entry.children.flatMap((child) => {
+    const skills = ((child.currentRevision?.fields ?? {}) as Record<string, unknown>).skills;
+    return Array.isArray(skills) ? skills.map(String) : [];
+  });
+  const listedNames = [...Object.values(fieldValues).filter(Array.isArray).flat().map(String), ...childSkills];
   const [member, gwHidden, links, index] = await Promise.all([getWikiMember(), isGwContentHidden(), linksForNames(listedNames), getWikiIndex()]);
   const type = entry.type as EntryTypeName;
   const info = typeInfo(type);
@@ -97,7 +109,18 @@ export default async function EntryPage({ params }: Props) {
   const parent = entry.parent ? { title: entry.parent.title, href: entryPath(entry.parent.type as EntryTypeName, entry.parent.slug) } : null;
   const navbox = navboxGroups(type, entry.slug, entry.parent?.slug ?? null, index);
 
+  // Page d'une catégorie de compétences : la liste de ses compétences, tirée de la catégorie de chaque fiche
+  const skillCategory = type === "RULE" && typeof fieldValues.skillCategory === "string" ? fieldValues.skillCategory : null;
+  const categorySkills = skillCategory
+    ? index
+        .filter((item) => item.type === "SKILL" && String(item.fields.category ?? "").toLowerCase() === skillCategory.toLowerCase())
+        .sort((a, b) => a.title.localeCompare(b.title, "fr"))
+    : [];
+
   const toc: TocItem[] = [{ id: "texte-officiel", label: "Texte officiel" }];
+  if (skillCategory) toc.push({ id: "competences-de-la-categorie", label: "Compétences de la catégorie" });
+  const autoLists = reverseGroups(entry.slug, index);
+  for (const group of autoLists) toc.push({ id: group.id, label: group.title.replace(/ \(\d+\)$/, "") });
   if (clarifications.length) toc.push({ id: "precisions", label: "Précisions FAQ et NAF" });
   if (entry.children.length) toc.push({ id: "joueurs", label: type === "TEAM" ? "Joueurs" : "Pages liées" });
   if (revision.body) toc.push({ id: "notes", label: "Notes et exemples" });
@@ -167,7 +190,7 @@ export default async function EntryPage({ params }: Props) {
                   <div key={from.slug} className="flex flex-col gap-2 rounded-bb-md border border-bb-border bg-bb-surface p-4">
                     <h3 className="font-bb-heading text-sm text-bb-text-muted">
                       {from.type === "NAF" ? "Recommandation NAF" : "FAQ Games Workshop"} ·{" "}
-                      <Link href={entryPath(from.type as EntryTypeName, from.slug)} className="text-bb-text">{from.title}</Link>
+                      <Link href={entryPath(from.type as EntryTypeName, from.slug)} data-wiki-slug={from.slug} className="text-bb-text">{from.title}</Link>
                     </h3>
                     <OfficialText revision={from.currentRevision!} gwHidden={gwHidden} />
                     <SourceLine kind={from.currentRevision!.sourceKind} reference={from.currentRevision!.sourceRef} />
@@ -175,6 +198,56 @@ export default async function EntryPage({ params }: Props) {
                 ))}
               </Section>
             )}
+
+            {skillCategory && (
+              <Section id="competences-de-la-categorie" title={`Compétences de la catégorie (${categorySkills.length})`}>
+                {categorySkills.length === 0 ? (
+                  <p className="text-bb-text-muted">Aucune compétence n&apos;a encore cette catégorie dans sa fiche.</p>
+                ) : (
+                  <ul className="grid gap-x-6 gap-y-1 sm:grid-cols-2 xl:grid-cols-3">
+                    {categorySkills.map((skill) => (
+                      <li key={skill.slug} className="py-1.5 leading-6">
+                        <Link href={entryPath("SKILL", skill.slug)} data-wiki-slug={skill.slug} className="text-bb-text underline decoration-bb-border underline-offset-4 hover:text-bb-accent-text">{skill.title}</Link>
+                        {skill.fields.elite === true && <span className="ml-2 text-xs text-bb-text-muted">élite</span>}
+                        {skill.fields.mandatory === true && <span className="ml-2 text-xs text-bb-text-muted" title="Le joueur doit toujours l'utiliser s'il le peut">obligatoire</span>}
+                      </li>
+                    ))}
+                  </ul>
+                )}
+              </Section>
+            )}
+
+            {autoLists.map((group) => {
+              const byTeam = group.items.some((item) => item.detail);
+              const teams = byTeam ? [...new Set(group.items.map((item) => item.detail ?? ""))] : [];
+              const itemLink = (item: (typeof group.items)[number]) => (
+                <Link href={entryPath(item.type, item.slug)} data-wiki-slug={item.slug} className="text-bb-text underline decoration-bb-border underline-offset-4 hover:text-bb-accent-text">{item.title}</Link>
+              );
+              return (
+                <Section key={group.id} id={group.id} title={group.title}>
+                  {byTeam ? (
+                    <dl className="grid gap-x-4 gap-y-2 sm:grid-cols-[minmax(0,12rem)_1fr]">
+                      {teams.map((team) => (
+                        <div key={team} className="contents">
+                          <dt className="font-bb-heading text-xs text-bb-text-muted sm:pt-1">{team || "Sans équipe"}</dt>
+                          <dd className="max-sm:mb-1 leading-7">
+                            {group.items.filter((item) => (item.detail ?? "") === team).map((item, i) => (
+                              <span key={item.slug}>{i > 0 && ", "}{itemLink(item)}</span>
+                            ))}
+                          </dd>
+                        </div>
+                      ))}
+                    </dl>
+                  ) : (
+                    <ul className="grid gap-x-6 gap-y-1 sm:grid-cols-2 xl:grid-cols-3">
+                      {group.items.map((item) => (
+                        <li key={item.slug} className="py-1.5 leading-6">{itemLink(item)}</li>
+                      ))}
+                    </ul>
+                  )}
+                </Section>
+              );
+            })}
 
             {entry.children.length > 0 && (
               <Section id="joueurs" title={type === "TEAM" ? "Joueurs" : "Pages liées"}>
@@ -199,13 +272,28 @@ export default async function EntryPage({ params }: Props) {
                           <tr key={child.slug} className="border-t border-bb-border">
                             <td className="px-2 py-2 whitespace-nowrap text-bb-text-muted">{String(f.qty ?? "")}</td>
                             <td className="px-2 py-2 font-semibold">
-                              <Link href={entryPath(child.type as EntryTypeName, child.slug)} className="text-bb-text hover:text-bb-accent-text">{child.title}</Link>
+                              <Link href={entryPath(child.type as EntryTypeName, child.slug)} data-wiki-slug={child.slug} className="text-bb-text hover:text-bb-accent-text">{child.title}</Link>
                             </td>
                             {STAT_KEYS.map((key) => (
                               <td key={key} className="px-2 py-2 text-center">{String(f[key] ?? "")}</td>
                             ))}
-                            <td className="px-2 py-2">{Array.isArray(f.skills) ? f.skills.join(", ") : ""}</td>
-                            <td className="px-2 py-2 whitespace-nowrap text-bb-text-muted">{[f.primary, f.secondary].filter(Boolean).join(" / ")}</td>
+                            <td className="px-2 py-2">
+                              {Array.isArray(f.skills) &&
+                                f.skills.map(String).map((skill, index) => {
+                                  const href = links.get(skill);
+                                  return (
+                                    <span key={skill}>
+                                      {index > 0 && ", "}
+                                      {href ? <Link href={href} data-wiki-slug={href.split("/").pop()} data-wiki-preview="tap" className="text-bb-text underline decoration-bb-border underline-offset-4 hover:text-bb-accent-text">{skill}</Link> : skill}
+                                    </span>
+                                  );
+                                })}
+                            </td>
+                            <td className="px-2 py-2 whitespace-nowrap text-bb-text-muted">
+                              {typeof f.primary === "string" && <AccessLetters value={f.primary} />}
+                              {typeof f.primary === "string" && typeof f.secondary === "string" && " / "}
+                              {typeof f.secondary === "string" && <AccessLetters value={f.secondary} />}
+                            </td>
                             <td className="px-2 py-2 text-right whitespace-nowrap">{typeof f.cost === "number" ? `${f.cost.toLocaleString("fr-FR")} po` : ""}</td>
                           </tr>
                         );
@@ -233,7 +321,7 @@ export default async function EntryPage({ params }: Props) {
                 <ul className="flex flex-wrap gap-x-4 gap-y-1">
                   {mentions.map(({ from }) => (
                     <li key={from.slug}>
-                      <Link href={entryPath(from.type as EntryTypeName, from.slug)} className="inline-flex min-h-9 items-center text-bb-text underline decoration-bb-border underline-offset-4 hover:text-bb-accent-text">{from.title}</Link>
+                      <Link href={entryPath(from.type as EntryTypeName, from.slug)} data-wiki-slug={from.slug} className="inline-flex min-h-9 items-center text-bb-text underline decoration-bb-border underline-offset-4 hover:text-bb-accent-text">{from.title}</Link>
                     </li>
                   ))}
                 </ul>

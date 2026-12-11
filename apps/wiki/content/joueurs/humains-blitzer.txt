@@ -1,9 +1,10 @@
 ---
 type: POSITIONAL
-title: Blitzer
+title: Blitzeur Humain
 sortKey: 5
 parent: humains
 sourceKind: GW_BOOK
-sourceRef: 
-fields: {"qty":"0-2","ma":"7","st":"3","ag":"3+","pa":"4+","av":"9+","cost":85000,"skills":["Blocage","Tacle"],"primary":"GF","secondary":"AS"}
+sourceRef: page 173
+fields: {"qty": "0-2", "ma": "7", "st": "3", "ag": "3+", "pa": "4+", "av": "9+", "cost": 85000, "skills": ["Blocage", "Tacle"], "primary": "F, G", "secondary": "A, S", "keywords": ["Humain", "Blitzeur"]}
 ---
+

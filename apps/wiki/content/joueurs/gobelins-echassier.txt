@@ -1,9 +1,10 @@
 ---
 type: POSITIONAL
-title: Échassier
+title: Échassier à Ressort
 sortKey: 7
 parent: gobelins
 sourceKind: GW_BOOK
-sourceRef: 
-fields: {"qty":"0-1","ma":"7","st":"2","ag":"3+","pa":"4+","av":"8+","cost":75000,"skills":["Esquive","Monté sur Ressort","Minus"],"primary":"A","secondary":"GFS"}
+sourceRef: page 168
+fields: {"qty": "0-1", "ma": "7", "st": "2", "ag": "3+", "pa": "4+", "av": "8+", "cost": 75000, "skills": ["Esquive", "Minus", "Monté sur Ressort"], "primary": "A", "secondary": "F, G, S", "keywords": ["Gobelin", "Spécial"]}
 ---
+

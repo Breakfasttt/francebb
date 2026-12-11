@@ -1,9 +1,10 @@
 ---
 type: POSITIONAL
-title: Kroxigor (Gros Bras)
+title: Kroxigor
 sortKey: 4
 parent: hommes-lezards
 sourceKind: GW_BOOK
-sourceRef: 
-fields: {"qty":"0-1","ma":"6","st":"5","ag":"5+","pa":"6+","av":"10+","cost":140000,"skills":["Cerveau Lent","Solitaire (4+)","Châtaigne","Crâne Épais","Queue Préhensile"],"primary":"F","secondary":"AG"}
+sourceRef: page 171
+fields: {"qty": "0-1", "ma": "6", "st": "5", "ag": "5+", "pa": "6+", "av": "10+", "cost": 140000, "skills": ["Cerveau Lent", "Châtaigne", "Crâne Épais", "Queue Préhensile", "Solitaire (4+)"], "primary": "F", "secondary": "A, G", "keywords": ["Homme-lézard", "Gros Bras"]}
 ---
+

@@ -1,0 +1,13 @@
+---
+type: LORE
+title: Ligue des Royaumes Elfiques
+sortKey: 153
+sourceKind: GW_BOOK
+sourceRef: page 152
+---
+[b]LIGUE DES ROYAUMES ELFIQUES[/b]
+La Ligue des Royaumes Elfiques est le pinacle du Blood Bowl techniquement correct et bien exécuté, et ses équipes s'enorgueillissent de leur bon droit. Les amoureux d'un jeu de passe élégant, d'époustouflantes courses sinueuses et de maillots somptueusement taillés n'ont pas à chercher plus loin que la Ligue des Royaumes Elfiques !
+
+=== notes ===
+
+Une ligue est un mot-clé des [wiki=fiches-d-equipe]Fiches d'Équipe[/wiki] : elle décide des [wiki=acheter-des-coups-de-pouce]Coups de Pouce[/wiki] et des [wiki=star-players]Star Players[/wiki] qu'une équipe peut prendre (voir [wiki=les-ligues-d-equipes]Les Ligues d'Équipes[/wiki]). Ses équipes et ses Star Players sont listés plus bas, d'après leurs fiches.

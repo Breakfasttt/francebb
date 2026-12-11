@@ -1,9 +1,10 @@
 ---
 type: POSITIONAL
-title: Trois-quart Elfe Noir
+title: Trois-quarts Elfe Noir
 sortKey: 1
 parent: elfes-noirs
 sourceKind: GW_BOOK
-sourceRef: 
-fields: {"qty":"0-16","ma":"6","st":"3","ag":"2+","pa":"3+","av":"9+","cost":65000,"skills":[],"primary":"GA","secondary":"SF"}
+sourceRef: page 164
+fields: {"qty": "0-16", "ma": "6", "st": "3", "ag": "2+", "pa": "3+", "av": "9+", "cost": 65000, "skills": [], "primary": "A, G", "secondary": "S, F", "keywords": ["Elfe", "Trois-quarts"]}
 ---
+

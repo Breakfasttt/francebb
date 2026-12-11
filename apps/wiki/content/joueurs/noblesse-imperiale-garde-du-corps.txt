@@ -4,6 +4,7 @@ title: Garde du Corps
 sortKey: 3
 parent: noblesse-imperiale
 sourceKind: GW_BOOK
-sourceRef: 
-fields: {"qty":"0-4","ma":"5","st":"3","ag":"3+","pa":"4+","av":"9+","cost":85000,"skills":["Stabilité","Lutte"],"primary":"GF","secondary":"A"}
+sourceRef: page 178
+fields: {"qty": "0-4", "ma": "5", "st": "3", "ag": "3+", "pa": "4+", "av": "9+", "cost": 85000, "skills": ["Lutte", "Stabilité"], "primary": "F, G", "secondary": "A", "keywords": ["Humain", "Bloqueur"]}
 ---
+

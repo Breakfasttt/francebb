@@ -1,9 +1,10 @@
 ---
 type: SPECIAL_RULE
-title: Trois-quarts à vil prix
+title: Trois-quarts à Vil Prix
+sortKey: 4
 sourceKind: GW_BOOK
-sourceRef: 
+sourceRef: page 155
 ---
+[i]Certaines équipes ont si peu d'égard pour leurs trois-quarts (parfois à raison !) qu'elles ne se préoccupent pas toujours de les rémunérer. À la place, elles prennent les joueurs les plus inutiles pour gonfler leurs rangs simplement pour avoir les effectifs obligatoires. Cela convient à la plupart de ces joueurs, car ils sont d'ordinaire prêts à jouer pour des cacahuètes, et se satisfont simplement d'être là ![/i]
 
-=== notes ===
-Résumé (à remplacer par le texte du livre) : Le Coût d'Embauche des Trois-quarts compte pour 0.
+En [wiki=jeu-en-ligue]Jeu en Ligue[/wiki], quand une équipe ayant cette règle spéciale calcule sa Valeur d'Équipe Actuelle, traitez les Coûts d'Embauche des joueurs [b]Trois-quarts[/b] de l'équipe comme étant de 0 pièce d'or. Toute augmentation de valeur de ces joueurs est incluse normalement.

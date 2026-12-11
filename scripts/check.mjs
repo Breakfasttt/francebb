@@ -12,7 +12,7 @@ import path from "node:path";
 import { fileURLToPath } from "node:url";
 
 const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), "..");
-const TYPED = ["apps/site", "apps/hub", "apps/bbscheme", "packages/ui", "packages/bbscheme-player", "packages/bbcode", "packages/hub-client", "packages/app-shell", "packages/search", "packages/image-upload", "apps/wiki"];
+const TYPED = ["apps/site", "apps/hub", "apps/bbscheme", "packages/ui", "packages/bbscheme-player", "packages/bbcode", "packages/hub-client", "packages/app-shell", "packages/search", "packages/image-upload", "packages/wiki-preview", "apps/wiki"];
 
 /** Lance une commande dans un dossier ; renvoie son code de sortie, sa sortie et sa durée. */
 function run(label, command, cwd) {

@@ -4,6 +4,7 @@ title: Elfe Noir Renégat
 sortKey: 5
 parent: renegats-du-chaos
 sourceKind: GW_BOOK
-sourceRef: 
-fields: {"qty":"0-1","ma":"6","st":"3","ag":"2+","pa":"3+","av":"9+","cost":65000,"skills":["Animosité (tous coéquipiers)"],"primary":"SGAM","secondary":"F"}
+sourceRef: page 184
+fields: {"qty": "0-1", "ma": "6", "st": "3", "ag": "2+", "pa": "3+", "av": "9+", "cost": 65000, "skills": ["Animosité (tous)"], "primary": "A, G, M, S", "secondary": "F", "keywords": ["Elfe", "Trois-quarts"]}
 ---
+

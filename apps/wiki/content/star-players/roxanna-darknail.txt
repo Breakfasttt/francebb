@@ -1,0 +1,11 @@
+---
+type: STAR_PLAYER
+title: Roxanna Darknail
+sourceKind: GW_BOOK
+sourceRef: page 207
+fields: {"ma": "8", "st": "3", "ag": "1+", "pa": "3+", "av": "8+", "cost": 270000, "skills": ["Esquive", "Frénésie", "Juggernaut", "Rétablissement", "Saut", "Solitaire"], "playsFor": ["Ligue des Royaumes Elfiques"], "keywords": ["Elfe", "Spécial"], "specialRule": "Ongles Acérés"}
+---
+[b]RÈGLE SPÉCIALE[/b]
+[b]Ongles Acérés :[/b] Une fois par mi-temps, quand Roxanna annonce une [wiki=actions-de-blitz]Action de Blitz[/wiki], elle gagne la Compétence [wiki=griffes]Griffes[/wiki] jusqu'à la fin de son activation.
+=== notes ===
+La carte du livre écrit « Saut [wiki=solitaire-x]Solitaire[/wiki] », sans virgule ni valeur entre parenthèses : il s'agit sans doute de Saut et de Solitaire, dont la valeur (X+) n'est pas lisible sur la carte. À vérifier dans une FAQ.

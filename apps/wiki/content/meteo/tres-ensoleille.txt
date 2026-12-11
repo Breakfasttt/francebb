@@ -1,0 +1,9 @@
+---
+type: WEATHER
+title: Très Ensoleillé
+sortKey: 3
+sourceKind: GW_BOOK
+sourceRef: page 46
+fields: {"roll": "3"}
+---
+Très belle journée, mais le soleil aveuglant gêne les passes ! Chaque fois qu'un joueur fait un Test de Capacité de Passe, appliquez un modificateur de -1 au jet.

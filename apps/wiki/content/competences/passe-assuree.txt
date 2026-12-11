@@ -2,6 +2,7 @@
 type: SKILL
 title: Passe Assurée
 sourceKind: GW_BOOK
-sourceRef: 
-fields: {"category":"Passe"}
+sourceRef: page 132
+fields: {"category": "Passe", "usage": "Active"}
 ---
+Si ce joueur obtient un 1 naturel quand il fait un Test de Capacité de Passe, alors cela ne résulte pas en une Maladresse sur Passe. À la place, le joueur reste en possession du ballon et son activation prend immédiatement fin. Aucun Turnover ne s'ensuit.

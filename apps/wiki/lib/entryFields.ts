@@ -6,7 +6,7 @@
  */
 import type { EntryTypeName } from "./entryTypes";
 
-export type FieldKind = "text" | "number" | "list" | "flag";
+export type FieldKind = "text" | "number" | "list" | "flag" | "image";
 
 export interface FieldSpec {
   key: string;
@@ -26,13 +26,20 @@ const STATS: FieldSpec[] = [
   { key: "av", label: "AR", kind: "text", hint: "Armure, ex. 9+" },
 ];
 
-export const ENTRY_FIELDS: Record<EntryTypeName, FieldSpec[]> = {
-  RULE: [],
+const TYPE_FIELDS: Record<EntryTypeName, FieldSpec[]> = {
+  RULE: [
+    { key: "skillCategory", label: "Catégorie de compétences", kind: "text", hint: "Seulement pour la page d'une catégorie : Générale, Agilité, Force, Passe, Mutation ou Scélérate. La page liste alors ses compétences." },
+  ],
   SKILL: [
     { key: "category", label: "Catégorie", kind: "text", hint: "Générale, Agilité, Force, Passe, Mutation, Scélérate…" },
+    { key: "usage", label: "Type", kind: "text", hint: "Active ou Passive, comme dans le livre" },
+    { key: "mandatory", label: "Obligatoire (*)", kind: "flag", onlyWhenTrue: true, hint: "Le joueur doit toujours l'utiliser s'il le peut" },
     { key: "elite", label: "Compétence d'élite", kind: "flag", onlyWhenTrue: true },
   ],
-  TRAIT: [],
+  TRAIT: [
+    { key: "usage", label: "Type", kind: "text", hint: "Actif ou Passif, comme dans le livre" },
+    { key: "mandatory", label: "Obligatoire (*)", kind: "flag", onlyWhenTrue: true, hint: "Le joueur doit toujours l'utiliser s'il le peut" },
+  ],
   TEAM: [
     { key: "tier", label: "Palier", kind: "text" },
     { key: "rerollCost", label: "Coût d'une relance", kind: "number", hint: "En pièces d'or, ex. 60000" },
@@ -55,11 +62,14 @@ export const ENTRY_FIELDS: Record<EntryTypeName, FieldSpec[]> = {
     { key: "skills", label: "Compétences et traits", kind: "list", hint: "Une par ligne" },
     { key: "playsFor", label: "Joue pour", kind: "list", hint: "Une équipe ou une règle spéciale par ligne" },
     { key: "specialRule", label: "Règle spéciale", kind: "text" },
+    { key: "pairCost", label: "Coût de la paire", kind: "number", hint: "Seulement pour les Star Players recrutés à deux" },
+    { key: "keywords", label: "Mots-clés", kind: "list", hint: "Un par ligne" },
   ],
   PRAYER: [{ key: "roll", label: "Résultat du dé", kind: "text", hint: "ex. 1 ou 1-2" }],
   INDUCEMENT: [
     { key: "cost", label: "Coût", kind: "number" },
     { key: "max", label: "Nombre maximum", kind: "text", hint: "ex. 0-2" },
+    { key: "access", label: "Accessible à", kind: "text", hint: "ex. Toute équipe" },
   ],
   SPECIAL_RULE: [],
   WEATHER: [{ key: "roll", label: "Résultat des dés", kind: "text", hint: "ex. 2 ou 3-4" }],
@@ -73,7 +83,28 @@ export const ENTRY_FIELDS: Record<EntryTypeName, FieldSpec[]> = {
     { key: "nafDate", label: "Date de la recommandation", kind: "text" },
     { key: "clarifies", label: "Règles précisées", kind: "list", hint: "Adresse d'une page par ligne, ex. esquive" },
   ],
+  LORE: [],
+  KEYWORD: [{ key: "keywordKind", label: "Sorte", kind: "text", hint: "Poste (Blitzeur, Gros Bras…) ou Peuple (Humain, Elfe…)" }],
 };
+
+/**
+ * Image de la fiche, commune à toutes les pages : affichée en tête de la fiche de résumé et dans l'aperçu au survol
+ * d'un lien. Le wiki n'héberge aucune image : seule une adresse ImgBB (envoyée depuis le formulaire) est acceptée.
+ */
+export const PICTURE_FIELDS: FieldSpec[] = [
+  { key: "image", label: "Image", kind: "image", hint: "Envoie une image : elle est hébergée par ImgBB, pas par le wiki" },
+  { key: "imageCaption", label: "Légende de l'image", kind: "text", hint: "Courte, ex. « Griff Oberwald en 2499 »" },
+];
+export const PICTURE_KEYS = new Set(PICTURE_FIELDS.map((spec) => spec.key));
+
+export const ENTRY_FIELDS = Object.fromEntries(
+  (Object.entries(TYPE_FIELDS) as [EntryTypeName, FieldSpec[]][]).map(([type, specs]) => [type, [...specs, ...PICTURE_FIELDS]])
+) as Record<EntryTypeName, FieldSpec[]>;
+
+/** Adresse d'image acceptée : une image ImgBB en https, sans caractère qui casserait un attribut. */
+export function isImgbbImageUrl(value: string): boolean {
+  return /^https:\/\/i\.ibb\.co\/[A-Za-z0-9._~\/-]{1,200}$/.test(value);
+}
 
 export type FieldValue = string | number | boolean | string[];
 export type EntryFieldValues = Record<string, FieldValue>;
@@ -113,6 +144,13 @@ export function cleanFields(type: EntryTypeName, raw: unknown): { ok: true; fiel
       case "flag":
         fields[spec.key] = value === true || value === "on" || value === "true";
         break;
+      case "image": {
+        const url = String(value).trim();
+        if (!url) break;
+        if (!isImgbbImageUrl(url)) return { ok: false, error: `« ${spec.label} » : envoie l'image avec le bouton, le wiki n'accepte que les images hébergées par ImgBB.` };
+        fields[spec.key] = url;
+        break;
+      }
     }
   }
   return { ok: true, fields };

@@ -2,6 +2,7 @@
 type: SKILL
 title: Blocage
 sourceKind: GW_BOOK
-sourceRef: 
-fields: {"category":"Générale"}
+sourceRef: page 123
+fields: {"category": "Générale", "usage": "Active", "elite": true}
 ---
+Un joueur ayant cette Compétence peut choisir de ne pas être Plaqué quand on applique un résultat Les Deux Plaqués lors d'une [wiki=actions-de-blocage]Action de Blocage[/wiki] à laquelle il prend part.

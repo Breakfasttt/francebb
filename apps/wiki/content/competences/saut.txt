@@ -2,6 +2,9 @@
 type: SKILL
 title: Saut
 sourceKind: GW_BOOK
-sourceRef: 
-fields: {"category":"Agilité"}
+sourceRef: page 135
+fields: {"category": "Agilité", "usage": "Active"}
 ---
+Pendant son [wiki=actions-de-mouvement]Action de Mouvement[/wiki], un joueur ayant cette Compétence peut tenter de Sauter par-dessus une seule case adjacente, peu importe ce qui se trouve sur la case. Sauter fonctionne exactement comme Bondir, comme décrit en page 56, à l'exception du fait que le joueur qui Saute peut réduire de 1 les modificateurs négatifs reçus en Sautant, jusqu'à un minimum de -1.
+
+Un joueur ayant cette Compétence ne peut pas aussi avoir le Trait [wiki=monte-sur-ressort]Monté sur Ressort[/wiki].

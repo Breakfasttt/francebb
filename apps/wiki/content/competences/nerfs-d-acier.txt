@@ -2,6 +2,7 @@
 type: SKILL
 title: Nerfs d'Acier
 sourceKind: GW_BOOK
-sourceRef: 
-fields: {"category":"Passe"}
+sourceRef: page 131
+fields: {"category": "Passe", "usage": "Active"}
 ---
+Ce joueur peut ignorer certains ou tous les modificateurs pour être Marqué quand il fait un Test d'Agilité pour Réceptionner le ballon, ou quand il fait un Test de Capacité de Passe pour Passer le ballon.

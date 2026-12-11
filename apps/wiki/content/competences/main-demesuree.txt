@@ -2,6 +2,7 @@
 type: SKILL
 title: Main Démesurée
 sourceKind: GW_BOOK
-sourceRef: 
-fields: {"category":"Mutation"}
+sourceRef: page 130
+fields: {"category": "Mutation", "usage": "Active"}
 ---
+Ce joueur ignore tous les modificateurs négatifs quand il tente de ramasser le ballon.

@@ -2,6 +2,9 @@
 type: SKILL
 title: Bras Musclé
 sourceKind: GW_BOOK
-sourceRef: 
-fields: {"category":"Force"}
+sourceRef: page 125
+fields: {"category": "Force", "usage": "Active"}
 ---
+Quand ce joueur effectue une [wiki=actions-de-lancer-de-coequipier]Action de Lancer de Coéquipier[/wiki], il peut appliquer un modificateur de +1 au Test de Capacité de Passe.
+
+Un joueur sans le Trait [wiki=lancer-de-coequipier]Lancer de Coéquipier[/wiki] ne peut pas avoir cette Compétence.

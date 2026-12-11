@@ -2,5 +2,11 @@
 type: TRAIT
 title: Prendre Racine
 sourceKind: GW_BOOK
-sourceRef: 
+sourceRef: page 133
+fields: {"usage": "Passif", "mandatory": true}
 ---
+Chaque fois qu'on active ce joueur, après avoir annoncé son action, s'il est Debout il doit jeter un D6. Sur 2+, le joueur peut effectuer l'action annoncée normalement.
+
+Sur un 1, le joueur devient Enraciné. Tant qu'il est Enraciné, un joueur ne peut pas effectuer d'Action de Mouvement, ne peut pas Poursuivre après avoir effectué une [wiki=actions-de-blocage]Action de Blocage[/wiki], ne peut pas être Repoussé et ne peut en aucun cas quitter sa case actuelle, sauf s'il est mis K.-O. ou subit une Élimination.
+
+Un joueur Enraciné cesse immédiatement d'être Enraciné à la fin d'une Phase, ou s'il est Plaqué ou Mis À Terre.

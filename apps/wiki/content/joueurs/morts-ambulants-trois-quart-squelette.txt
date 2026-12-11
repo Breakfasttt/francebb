@@ -1,9 +1,10 @@
 ---
 type: POSITIONAL
-title: Trois-quart Squelette
+title: Trois-quarts Squelette
 sortKey: 1
 parent: morts-ambulants
 sourceKind: GW_BOOK
-sourceRef: 
-fields: {"qty":"0-16","ma":"5","st":"3","ag":"4+","pa":"6+","av":"8+","cost":40000,"skills":["Régénération","Crâne Épais"],"primary":"G","secondary":"ASF"}
+sourceRef: page 175
+fields: {"qty": "0-16", "ma": "5", "st": "3", "ag": "4+", "pa": "6+", "av": "8+", "cost": 40000, "skills": ["Crâne Épais", "Régénération"], "primary": "G", "secondary": "A, F, S", "keywords": ["Humain", "Mort-vivant", "Squelette", "Trois-quarts"]}
 ---
+

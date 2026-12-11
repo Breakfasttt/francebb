@@ -2,5 +2,7 @@
 type: TRAIT
 title: Instable
 sourceKind: GW_BOOK
-sourceRef: 
+sourceRef: page 130
+fields: {"usage": "Passif", "mandatory": true}
 ---
+Ce joueur ne peut pas déclarer d'Action de Sécurisation du Ballon.

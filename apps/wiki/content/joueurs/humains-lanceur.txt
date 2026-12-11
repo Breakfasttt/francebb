@@ -1,9 +1,10 @@
 ---
 type: POSITIONAL
-title: Lanceur
+title: Lanceur Humain
 sortKey: 4
 parent: humains
 sourceKind: GW_BOOK
-sourceRef: 
-fields: {"qty":"0-2","ma":"6","st":"3","ag":"3+","pa":"3+","av":"9+","cost":75000,"skills":["Passe","Prise Sûre"],"primary":"GP","secondary":"ASF"}
+sourceRef: page 173
+fields: {"qty": "0-2", "ma": "6", "st": "3", "ag": "3+", "pa": "3+", "av": "9+", "cost": 75000, "skills": ["Passe", "Prise Sûre"], "primary": "G, P", "secondary": "A, F, S", "keywords": ["Humain", "Lanceur"]}
 ---
+

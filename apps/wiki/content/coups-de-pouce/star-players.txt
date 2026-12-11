@@ -1,10 +1,19 @@
 ---
 type: INDUCEMENT
 title: Star Players
+sortKey: 17
 sourceKind: GW_BOOK
-sourceRef: 
-fields: {"cost":0}
+sourceRef: page 148
+fields: {"max": "0-2", "access": "Diverses équipes (prix variable)"}
 ---
+[i]Les Star Players sont les meilleurs joueurs à jamais avoir foulé la terre sacrée de Nuffle. Ce sont des légendes du sport, qui ont tout donné à la discipline et ont toujours eu un impact significatif sur les matchs auxquels ils ont participé. Nombre de ces Star Players sont des célébrités à part entière qui exigent de colossales sommes pour jouer aux côtés d'autres équipes.[/i]
 
-=== notes ===
-Résumé (à remplacer par le texte du livre) : Embaucher une légende pour le match.
+Une équipe peut embaucher jusqu'à un maximum de deux Star Players pour un match. Ceci ne peut pas amener le nombre de joueurs d'une équipe au-delà de 16 ; toutefois les joueurs qui ratent le prochain match ne comptent pas lorsqu'on calcule le nombre de joueurs disponibles dans une équipe.
+
+Les Star Players qu'on doit recruter par paire comptent pour un seul choix de Star Player, mais ils occupent deux champs distincts sur la [wiki=fiches-d-equipe]Fiche d'Équipe[/wiki] d'une équipe.
+
+Il est possible que les deux équipes aient embauché le même Star Player, auquel cas, les deux équipes peuvent aligner le Star Player: l'un d'eux est simplement un sosie très talentueux!
+
+Les Star Players ne peuvent pas gagner de Points de Star Players, être élu JDM, ni gagner d'Améliorations de Joueur, et les Jets d'Élimination qu'on fait contre eux n'ont pas de conséquence après la fin du match: les Star Players sont assez fortunés pour se payer les meilleurs traitements médicaux et sorts de résurrection !
+
+La liste des Star Players disponibles se trouve en pages 193-196. Le profil de chaque Star Player indique quelles équipes peut les embaucher et combien de pièces d'or leur embauche coûte. Vous trouverez d'autres Star Players dans le PDF de Star Players sur warhammer-community.com

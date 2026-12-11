@@ -25,7 +25,7 @@ import type { NavCounts } from "./navCounts";
 import { useNavCounts } from "./useNavCounts";
 import { signOutUser } from "@/common/utils/signOutUser";
 import MorePanel from "./MorePanel";
-import ThemePicker from "./ThemePicker";
+import { ThemePicker } from "@bbfrance/ui";
 import { DESKTOP_NAV, DESKTOP_NAV_WIDE_ONLY, MORE_ICON, PRIMARY_NAV, activeBottomTab, isActive, isComposePath, moreNavFor } from "./navItems";
 import "./AppShell.css";
 
@@ -295,7 +295,7 @@ export default function AppShell({ user, hubLogout, isAdmin, isMod, counts }: Ap
       <Sheet open={themeOpen} onOpenChange={setThemeOpen}>
         <SheetContent side="center" title="Thème du site" description="Le thème change l'apparence de tout le site.">
           <div className="pb-2">
-            <ThemePicker isLoggedIn={!!user} />
+            <ThemePicker label="Thème du site" />
           </div>
         </SheetContent>
       </Sheet>

@@ -4,6 +4,7 @@ title: Bomba
 sortKey: 3
 parent: gobelins
 sourceKind: GW_BOOK
-sourceRef: 
-fields: {"qty":"0-1","ma":"6","st":"2","ag":"3+","pa":"4+","av":"8+","cost":45000,"skills":["Bombardier","Esquive","Arme Secrète","Minus"],"primary":"SP","secondary":"AGF"}
+sourceRef: page 168
+fields: {"qty": "0-1", "ma": "6", "st": "2", "ag": "3+", "pa": "4+", "av": "8+", "cost": 45000, "skills": ["Arme Secrète", "Bombardier", "Esquive", "Minus"], "primary": "P, S", "secondary": "A, F, G", "keywords": ["Gobelin", "Spécial"]}
 ---
+

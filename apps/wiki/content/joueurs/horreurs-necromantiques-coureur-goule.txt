@@ -4,6 +4,7 @@ title: Coureur Goule
 sortKey: 2
 parent: horreurs-necromantiques
 sourceKind: GW_BOOK
-sourceRef: 
-fields: {"qty":"0-2","ma":"7","st":"3","ag":"3+","pa":"3+","av":"8+","cost":75000,"skills":["Esquive","Régénération"],"primary":"AG","secondary":"SPF"}
+sourceRef: page 172
+fields: {"qty": "0-2", "ma": "7", "st": "3", "ag": "3+", "pa": "3+", "av": "8+", "cost": 75000, "skills": ["Esquive", "Régénération"], "primary": "A, G", "secondary": "F, P, S", "keywords": ["Goule", "Coureur", "Mort-vivant"]}
 ---
+

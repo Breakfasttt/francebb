@@ -35,6 +35,8 @@ Une nouvelle bibliothèque (dépendance npm) n'est jamais ajoutée sans l'accord
 | Liste vide, chargement | `EmptyState`, `Skeleton` |
 | Savoir si on est sur ordinateur (seuil de 1025 pixels) | `useMediaQuery(DESKTOP_QUERY)` |
 
+Thème (tous les services) : `ThemeProvider`, `useTheme`, `ThemePicker` de `@bbfrance/ui` ; cookie et lecture serveur dans `@bbfrance/ui/theme` (`resolveTheme`, `THEME_COOKIE`). Sur le site, passer par `common/components/ThemeProvider/ThemeProvider.tsx`, qui ajoute la copie dans le profil.
+
 ## Paquet BBScheme (`packages/bbscheme-player`, `@bbfrance/bbscheme-player`)
 | Besoin | Utiliser |
 |---|---|
@@ -61,7 +63,8 @@ Une nouvelle bibliothèque (dépendance npm) n'est jamais ajoutée sans l'accord
 | Bannir ou débannir un membre (raisons rapides, durée, précisions) | `BanUserDialog`, partagé par `/spy/[id]`, `/membres` et les signalements ; durées et date de fin : `lib/banDuration.ts` (carte 222) |
 | Rechercher et choisir un membre ou une ligue | `UserSearch`, `UserMapper`, `LigueSearch` (prop `inputId` pour le relier à un libellé), `MultiLigueSearch` (choix de plusieurs ligues) |
 | Saisie d'étiquettes (tags) avec suggestions | `TagSelector` (props `id` et `aria-label` pour le relier à un libellé) ; pour afficher un statut, `Badge` de `@bbfrance/ui` |
-| Écrire et afficher un message BBCode | Dans le site : `BBCodeEditor` (édition) et `BBCodeContent` (rendu) de `common/components/`, qui branchent les services du site sur le paquet `@bbfrance/bbcode` (styles dans `packages/bbcode/src/bbcode.css`). Une autre application importe `@bbfrance/bbcode/react` et donne ses propres services |
+| Écrire et afficher un message BBCode | Dans le site : `BBCodeEditor` (édition) et `BBCodeContent` (rendu) de `common/components/`, qui branchent les services du site sur le paquet `@bbfrance/bbcode` (styles dans `packages/bbcode/src/bbcode.css`). Une autre application importe `@bbfrance/bbcode/react` et donne ses propres services. Lien vers une page du wiki des règles : balise `[wiki=page]texte[/wiki]` (outil de l'éditeur), rendue avec `wikiBaseUrl` |
+| Aperçu d'une page du wiki au survol d'un lien | `WikiLinkPreviews` de `@bbfrance/wiki-preview`, déjà posé dans la mise en page du site et du wiki : tout lien qui porte `data-wiki-slug` (ou mène à `<wiki>/fiche/<page>`) a son aperçu, rien d'autre à faire |
 | Smileys | `SmileyGrid` |
 | Bouton retour d'une page ouverte depuis plusieurs endroits (panneau « Plus », menu du compte) | `BackButton` avec `preferHistory` (ou `ForumListHeader` avec `backPreferHistory`) : revient à la page précédente si elle fait partie du site, suit `href` sinon. Les pages visitées sont notées par `InAppHistoryTracker`, monté dans `app/layout.tsx` |
 | Coquille d'une page | `SiteLayout` (`packages/app-shell/src/SiteLayout.tsx`) : en-tête, panneau gauche, contenu, contexte à droite ; `PanelTitle` (intitulé de groupe en voix Heading), `PanelLink` (ligne de navigation avec trait d'accent et compteur) et `panelItemClass` (même allure pour un bouton d'onglet tenu par l'état) pour remplir les panneaux |

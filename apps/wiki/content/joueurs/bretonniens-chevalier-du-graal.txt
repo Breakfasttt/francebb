@@ -4,6 +4,7 @@ title: Chevalier du Graal
 sortKey: 4
 parent: bretonniens
 sourceKind: GW_BOOK
-sourceRef: 
-fields: {"qty":"0-2","ma":"7","st":"3","ag":"3+","pa":"4+","av":"10+","cost":95000,"skills":["Blocage","Intrépide","Appuis Sûrs"],"primary":"GF","secondary":"A"}
+sourceRef: page 163
+fields: {"qty": "0-2", "ma": "7", "st": "3", "ag": "3+", "pa": "4+", "av": "10+", "cost": 95000, "skills": ["Appuis Sûrs", "Blocage", "Intrépide"], "primary": "F, G", "secondary": "A", "keywords": ["Humain", "Blitzeur"]}
 ---
+

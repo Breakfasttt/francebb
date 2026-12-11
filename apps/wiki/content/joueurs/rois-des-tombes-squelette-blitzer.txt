@@ -1,9 +1,10 @@
 ---
 type: POSITIONAL
-title: Squelette Blitzer
+title: Blitzeur des Rois des Tombes
 sortKey: 3
 parent: rois-des-tombes
 sourceKind: GW_BOOK
-sourceRef: 
-fields: {"qty":"0-2","ma":"6","st":"3","ag":"4+","pa":"5+","av":"9+","cost":85000,"skills":["Blocage","Régénération","Crâne Épais"],"primary":"GF","secondary":"AS"}
+sourceRef: page 185
+fields: {"qty": "0-2", "ma": "6", "st": "3", "ag": "4+", "pa": "5+", "av": "9+", "cost": 85000, "skills": ["Blocage", "Crâne Épais", "Régénération"], "primary": "F, G", "secondary": "A, S", "keywords": ["Humain", "Squelette", "Blitzeur", "Mort-vivant"]}
 ---
+

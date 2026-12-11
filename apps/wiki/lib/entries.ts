@@ -3,7 +3,7 @@
  * la citent. Une page masquée ou sans version validée n'est jamais montrée au public.
  */
 import { prisma } from "@/lib/prisma";
-import { entryPath, slugify, type EntryTypeName } from "@/lib/entryTypes";
+import { entryPath, linkSlugCandidates, type EntryTypeName } from "@/lib/entryTypes";
 import { BBCODE_TAG_PATTERN, HEADLINE_OPTIONS } from "@bbfrance/search";
 
 /** Réglage : tout le texte de Games Workshop est-il masqué (demande de retrait) ? */
@@ -87,12 +87,23 @@ export async function searchEntries(q: string, limit = 30) {
     LIMIT ${limit}`;
 }
 
-/** Adresses des pages publiées parmi des noms (compétences d'un joueur, règles spéciales d'une équipe…). */
+/**
+ * Adresse de la page de chaque nom cité dans un champ (compétences d'un joueur, ligues et règles spéciales d'une
+ * équipe…), clé = le nom tel qu'il est écrit. Un nom sans page n'est pas dans le résultat.
+ */
 export async function linksForNames(names: string[]): Promise<Map<string, string>> {
-  const slugs = [...new Set(names.map((name) => slugify(name.replace(/\s*\(.*\)$/, ""))))];
+  const unique = [...new Set(names)];
+  const candidates = new Map(unique.map((name) => [name, linkSlugCandidates(name)]));
+  const slugs = [...new Set([...candidates.values()].flat())];
   if (slugs.length === 0) return new Map();
   const entries = await prisma.entry.findMany({ where: { slug: { in: slugs }, ...PUBLISHED }, select: { slug: true, type: true } });
-  return new Map(entries.map((entry) => [entry.slug, entryPath(entry.type as EntryTypeName, entry.slug)]));
+  const paths = new Map(entries.map((entry) => [entry.slug, entryPath(entry.type as EntryTypeName, entry.slug)]));
+  const links = new Map<string, string>();
+  for (const [name, list] of candidates) {
+    const found = list.find((slug) => paths.has(slug));
+    if (found) links.set(name, paths.get(found)!);
+  }
+  return links;
 }
 
 export type IndexEntry = { slug: string; title: string; type: EntryTypeName; sortKey: number | null; parentSlug: string | null; fields: Record<string, unknown> };
@@ -143,4 +154,14 @@ export async function getRandomEntry() {
   const count = await prisma.entry.count({ where: PUBLISHED });
   if (count === 0) return null;
   return prisma.entry.findFirst({ where: PUBLISHED, skip: Math.floor(Math.random() * count), select: { slug: true, type: true } });
+}
+
+/** Page publiée pour sa petite carte (aperçu au survol d'un lien), ou null. */
+export async function getPreviewEntry(slug: string) {
+  const entry = await prisma.entry.findFirst({
+    where: { slug, ...PUBLISHED },
+    select: { slug: true, title: true, type: true, currentRevision: { select: { fields: true } } },
+  });
+  if (!entry) return null;
+  return { slug: entry.slug, title: entry.title, type: entry.type as EntryTypeName, fields: (entry.currentRevision?.fields ?? {}) as Record<string, string | number | boolean | string[]> };
 }

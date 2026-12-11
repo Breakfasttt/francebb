@@ -2,6 +2,7 @@
 type: SKILL
 title: Fumblerooski
 sourceKind: GW_BOOK
-sourceRef: 
-fields: {"category":"Scélérate"}
+sourceRef: page 128
+fields: {"category": "Scélérate", "usage": "Active"}
 ---
+Quand ce joueur effectue une [wiki=actions-de-mouvement]Action de Mouvement[/wiki] alors qu'il est en possession du ballon, il peut choisir de placer le ballon au sol sur n'importe quelle case qu'il quitte lors de son Action de Mouvement. Ceci ne provoque pas de Turnover.

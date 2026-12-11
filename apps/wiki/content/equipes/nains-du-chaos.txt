@@ -2,6 +2,13 @@
 type: TEAM
 title: Nains du Chaos
 sourceKind: GW_BOOK
-sourceRef: 
-fields: {"tier":"1","rerollCost":50000,"apothecary":false,"specialRules":["Favoris de Hashut"]}
+sourceRef: page 177
+fields: {"tier": "1", "rerollCost": 70000, "apothecary": true, "specialRules": ["Favoris de Hashut"], "leagues": ["Bagarre des Terres Arides", "Clash du Chaos"]}
 ---
+[b]ÉQUIPES CÉLÈBRES : ZHARR-NAGGRUND ZIGGURATS, UZKULAK UNDERTAKERS, ASH RIDGE INFERNOS[/b]
+À l'instar de leurs cousins des Montagnes du Bord du Monde, les Nains du Chaos sont des individus robustes et stoïques qui comptent sur leurs tripes pour remporter des victoires. Mais la comparaison s'arrête là, car les Nains du Chaos n'ont absolument aucun scrupule à briser les règles si le besoin s'en fait sentir, et font un usage excessif des armes secrètes, appareils incendiaires et toutes sortes de machineries létales. C'est pour cette raison que la NAF avait banni les équipes de Nains du Chaos de la compétition internationale, mais quand le corps gouvernant du Blood Bowl s'est effondré, celles-ci ont fait leur grand retour dans les tournois! Ces équipes n'emploient pas seulement des Nains du Chaos : l'ossature de l'équipe est formée de Hobgobelins, qui écopent du sale boulot, des Centaures-taureaux mutants endossent le rôle de blitzers, tandis que de terribles Minotaures déchaînent leur violence pour la gloire de Hashut.
+
+[b]LIGUES :[/b] [wiki=bagarre-des-terres-arides]Bagarre des Terres Arides[/wiki] ou [wiki=clash-du-chaos]Clash du Chaos[/wiki]
+[b]RÈGLES SPÉCIALES :[/b] [wiki=favori-de]Favoris de[/wiki] Hashut
+
+0-8 relances d'équipe : 70 000 pièces d'or chacune. Apothicaire : OUI

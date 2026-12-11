@@ -4,6 +4,7 @@ title: Gobelin Renégat
 sortKey: 2
 parent: renegats-du-chaos
 sourceKind: GW_BOOK
-sourceRef: 
-fields: {"qty":"0-1","ma":"6","st":"2","ag":"3+","pa":"4+","av":"8+","cost":40000,"skills":["Animosité (tous coéquipiers)","Esquive","Minus","Poids Plume"],"primary":"ASM","secondary":"GP"}
+sourceRef: page 184
+fields: {"qty": "0-1", "ma": "6", "st": "2", "ag": "3+", "pa": "4+", "av": "8+", "cost": 40000, "skills": ["Animosité (tous)", "Esquive", "Poids Plume", "Minus"], "primary": "A, M, S", "secondary": "G, P", "keywords": ["Gobelin", "Trois-quarts"]}
 ---
+

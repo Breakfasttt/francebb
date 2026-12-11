@@ -1,0 +1,9 @@
+---
+type: KICKOFF
+title: Temps Mort
+sortKey: 3
+sourceKind: GW_BOOK
+sourceRef: page 48
+fields: {"roll": "3"}
+---
+Si le Marqueur de Tour de l'équipe qui engage est sur le 6, 7 ou 8 de la mi-temps, reculez de 1 case le Marqueur de Tour des deux équipes. Sinon, avancez de 1 case le Marqueur de Tour des deux équipes.

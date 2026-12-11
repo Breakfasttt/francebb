@@ -2,6 +2,7 @@
 type: SKILL
 title: Coup de Crampons
 sourceKind: GW_BOOK
-sourceRef: 
-fields: {"category":"Scélérate"}
+sourceRef: page 127
+fields: {"category": "Scélérate", "usage": "Active"}
 ---
+Ce joueur peut fournir un Soutien Offensif quand un coéquipier effectue une [wiki=actions-d-agression]Action d'Agression[/wiki], quel que soit le nombre de joueurs adverses qui Marquent ce joueur.

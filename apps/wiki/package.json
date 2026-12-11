@@ -20,6 +20,7 @@
     "@bbfrance/image-upload": "workspace:*",
     "@bbfrance/search": "workspace:*",
     "@bbfrance/ui": "workspace:*",
+    "@bbfrance/wiki-preview": "workspace:*",
     "@prisma/adapter-pg": "7.5.0",
     "@prisma/client": "7.5.0",
     "@prisma/client-runtime-utils": "7.5.0",

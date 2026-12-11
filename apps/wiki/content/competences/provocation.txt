@@ -2,6 +2,9 @@
 type: SKILL
 title: Provocation
 sourceKind: GW_BOOK
-sourceRef: 
-fields: {"category":"Générale"}
+sourceRef: page 133
+fields: {"category": "Générale", "usage": "Active"}
 ---
+Quand un joueur ayant cette Compétence est Repoussé suite à une [wiki=actions-de-blocage]Action de Blocage[/wiki] effectuée contre lui, le Coach de ce joueur peut choisir de forcer le joueur adverse à Poursuivre.
+
+On ne peut pas utiliser cette Compétence contre un joueur adverse Enraciné en raison du Trait [wiki=prendre-racine]Prendre Racine[/wiki].

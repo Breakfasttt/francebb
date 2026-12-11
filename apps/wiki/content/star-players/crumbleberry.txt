@@ -1,0 +1,11 @@
+---
+type: STAR_PLAYER
+title: Crumbleberry
+sourceKind: GW_BOOK
+sourceRef: page 197
+fields: {"ma": "5", "st": "2", "ag": "3+", "pa": "5+", "av": "7+", "cost": 250000, "skills": ["Esquive", "Minus", "Poids Plume", "Prise Sûre", "Solitaire (4+)", "Vol Fatal"], "playsFor": ["Toute équipe"], "keywords": ["Halfling", "Trois-quarts"], "specialRule": "Je Te Porte"}
+---
+[b]PO pour les deux :[/b] 250 000
+
+[b]RÈGLE SPÉCIALE[/b]
+[b]Je Te Porte :[/b] [wiki=grak]Grak[/wiki] & Crumbleberry doivent être embauchés en tant que paire. De plus, tant qu'il porte Crumbleberry, Grak gagne les Compétences [wiki=esquive-en-force]Esquive en Force[/wiki] et [wiki=esquive]Esquive[/wiki].

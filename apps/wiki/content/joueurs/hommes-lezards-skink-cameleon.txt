@@ -4,6 +4,7 @@ title: Skink Caméléon
 sortKey: 2
 parent: hommes-lezards
 sourceKind: GW_BOOK
-sourceRef: 
-fields: {"qty":"0-2","ma":"7","st":"2","ag":"3+","pa":"3+","av":"8+","cost":70000,"skills":["Esquive","Sur le Ballon","Poursuite","Minus"],"primary":"AP","secondary":"GSF"}
+sourceRef: page 171
+fields: {"qty": "0-2", "ma": "7", "st": "2", "ag": "3+", "pa": "3+", "av": "8+", "cost": 70000, "skills": ["Esquive", "Minus", "Poursuite", "Sur le Ballon"], "primary": "A, P", "secondary": "F, G, S", "keywords": ["Homme-lézard", "Lanceur"]}
 ---
+

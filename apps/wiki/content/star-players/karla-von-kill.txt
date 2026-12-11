@@ -1,10 +1,9 @@
 ---
 type: STAR_PLAYER
-title: Karla Von Kill
+title: Karla von Kill
 sourceKind: GW_BOOK
-sourceRef: 
-fields: {"ma":"8","st":"3","ag":"2+","pa":"3+","av":"8+","cost":200000,"skills":["Blocage","Esquive","Intrépide","Rétablissement","Solitaire (4+)"],"playsFor":["Classique du Vieux Monde","Super-Ligue de Lustrie"],"specialRule":"Indomptable"}
+sourceRef: page 203
+fields: {"ma": "6", "st": "4", "ag": "3+", "pa": "3+", "av": "9+", "cost": 210000, "skills": ["Blocage", "Esquive", "Intrépide", "Rétablissement", "Solitaire (4+)"], "playsFor": ["Super-ligue de Lustrie", "Classique du Vieux Monde"], "specialRule": "Indomptable", "keywords": ["Humain", "Blitzeur"]}
 ---
-
-=== notes ===
-Résumé de la règle spéciale (à remplacer par le texte du livre) : Indomptable : Double sa force contre la cible lors d'un test d'Intrépide réussi.
+[b]RÈGLE SPÉCIALE[/b]
+[b]Indomptable :[/b] Une fois par match, quand Karla réussit son jet pour la Compétence [wiki=intrepide]Intrépide[/wiki], elle peut augmenter sa Caractéristique de Force afin qu'elle soit le double de celle de la cible de l'Action de Blocage.

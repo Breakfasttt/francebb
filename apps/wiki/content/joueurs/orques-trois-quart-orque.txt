@@ -1,9 +1,10 @@
 ---
 type: POSITIONAL
-title: Trois-quart Orque
+title: Trois-quarts Orque
 sortKey: 1
 parent: orques
 sourceKind: GW_BOOK
-sourceRef: 
-fields: {"qty":"0-16","ma":"5","st":"3","ag":"3+","pa":"4+","av":"10+","cost":50000,"skills":[],"primary":"GF","secondary":"AS"}
+sourceRef: page 182
+fields: {"qty": "0-16", "ma": "5", "st": "3", "ag": "3+", "pa": "4+", "av": "10+", "cost": 50000, "skills": [], "primary": "F, G", "secondary": "A, S", "keywords": ["Orque", "Trois-quarts"]}
 ---
+

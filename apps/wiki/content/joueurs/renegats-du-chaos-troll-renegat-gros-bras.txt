@@ -1,9 +1,10 @@
 ---
 type: POSITIONAL
-title: Troll Renégat (Gros Bras)
+title: Troll
 sortKey: 7
 parent: renegats-du-chaos
 sourceKind: GW_BOOK
-sourceRef: 
-fields: {"qty":"0-1","ma":"4","st":"5","ag":"5+","pa":"5+","av":"10+","cost":115000,"skills":["Toujours Affamé","Solitaire (4+)","Gerbe de Vomi","Châtaigne","Gros Débile","Régénération","Lancer de Coéquipier"],"primary":"F","secondary":"GAMP"}
+sourceRef: page 184
+fields: {"qty": "0-1", "ma": "4", "st": "5", "ag": "5+", "pa": "5+", "av": "10+", "cost": 115000, "skills": ["Châtaigne", "Gerbe de Vomi", "Gros Débile", "Lancer de Coéquipier", "Régénération", "Solitaire (4+)", "Toujours Affamé"], "primary": "F", "secondary": "A, G, M, P", "keywords": ["Troll", "Gros Bras"]}
 ---
+

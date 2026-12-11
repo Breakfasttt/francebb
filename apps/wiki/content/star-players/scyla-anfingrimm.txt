@@ -1,0 +1,9 @@
+---
+type: STAR_PLAYER
+title: Scyla Anfingrimm
+sourceKind: GW_BOOK
+sourceRef: page 207
+fields: {"ma": "5", "st": "5", "ag": "4+", "pa": "6+", "av": "10+", "cost": 200000, "skills": ["Châtaigne", "Crâne Épais", "Frénésie", "Fureur Débridée", "Griffes", "Queue Préhensile", "Solitaire (4+)"], "playsFor": ["Favoris de Khorne"], "keywords": ["Rejeton", "Gros Bras"], "specialRule": "Fureur du Dieu du Sang"}
+---
+[b]RÈGLE SPÉCIALE[/b]
+[b]Fureur du Dieu du Sang :[/b] Une fois par match, si Scyla obtient un 1 pour son jet de Fureur Débridée après avoir annoncé une [wiki=actions-de-blocage]Action de Blocage[/wiki], alors, au lieu d'appliquer les effets habituels de Fureur Débridée, Scyla peut effectuer deux Actions de Blocage à la place. La première Action de Blocage doit être entièrement résolue, y compris l'utilisation de la Compétence [wiki=frenesie]Frénésie[/wiki], avant d'effectuer la seconde.

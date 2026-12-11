@@ -1,9 +1,10 @@
 ---
 type: POSITIONAL
-title: Blitzer Skaven
+title: Blitzeur Skaven
 sortKey: 4
 parent: skavens
 sourceKind: GW_BOOK
-sourceRef: 
-fields: {"qty":"0-2","ma":"8","st":"3","ag":"3+","pa":"4+","av":"9+","cost":90000,"skills":["Blocage","Arracher le Ballon"],"primary":"GF","secondary":"AMS"}
+sourceRef: page 186
+fields: {"qty": "0-2", "ma": "8", "st": "3", "ag": "3+", "pa": "4+", "av": "9+", "cost": 90000, "skills": ["Arracher le Ballon", "Blocage"], "primary": "F, G", "secondary": "A, M, S", "keywords": ["Skaven", "Blitzeur"]}
 ---
+

@@ -1,9 +1,10 @@
 ---
 type: POSITIONAL
-title: Botteur Ogre (Gros Bras)
+title: Botte-nabots Ogre
 sortKey: 3
 parent: ogres
 sourceKind: GW_BOOK
-sourceRef: 
-fields: {"qty":"0-1","ma":"5","st":"5","ag":"4+","pa":"4+","av":"10+","cost":145000,"skills":["Cerveau Lent","Châtaigne","Crâne Épais","Botter de Coéquipier"],"primary":"PF","secondary":"ASG"}
+sourceRef: page 181
+fields: {"qty": "0-1", "ma": "5", "st": "5", "ag": "4+", "pa": "4+", "av": "10+", "cost": 145000, "skills": ["Botter de Coéquipier", "Cerveau Lent", "Châtaigne", "Crâne Épais"], "primary": "F, P", "secondary": "A, G, S", "keywords": ["Ogre", "Lanceur", "Gros Bras"]}
 ---
+

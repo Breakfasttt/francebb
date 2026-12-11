@@ -1,0 +1,26 @@
+---
+type: RULE
+title: Compétences de Mutation
+sortKey: 123
+sourceKind: GW_BOOK
+sourceRef: page 121
+fields: {"skillCategory": "Mutation"}
+---
+[table]
+[tr][th]1er D6[/th][th]2e D6[/th][th]Mutation[/th][/tr]
+[tr][td]1-3[/td][td]1[/td][td][wiki=main-demesuree]Main Démesurée[/wiki][/td][/tr]
+[tr][td][/td][td]2[/td][td][wiki=griffes]Griffes[/wiki][/td][/tr]
+[tr][td][/td][td]3[/td][td][wiki=presence-perturbante]Présence Perturbante*[/wiki][/td][/tr]
+[tr][td][/td][td]4[/td][td][wiki=bras-supplementaire]Bras Supplémentaires[/wiki][/td][/tr]
+[tr][td][/td][td]5[/td][td][wiki=repulsion]Répulsion*[/wiki][/td][/tr]
+[tr][td][/td][td]6[/td][td][wiki=cornes]Cornes[/wiki][/td][/tr]
+[tr][td]4-6[/td][td]1[/td][td][wiki=peau-de-fer]Peau de Fer[/wiki][/td][/tr]
+[tr][td][/td][td]2[/td][td][wiki=grande-gueule]Grande Gueule[/wiki][/td][/tr]
+[tr][td][/td][td]3[/td][td][wiki=queue-prehensile]Queue Préhensile[/wiki][/td][/tr]
+[tr][td][/td][td]4[/td][td][wiki=tentacules]Tentacules[/wiki][/td][/tr]
+[tr][td][/td][td]5[/td][td][wiki=deux-tetes]Deux Têtes[/wiki][/td][/tr]
+[tr][td][/td][td]6[/td][td][wiki=tres-longues-jambes]Très Longues Jambes[/wiki][/td][/tr]
+[/table]
+
+=== notes ===
+Sur les feuilles d'équipe, la lettre [b]M[/b] dans l'accès Principal ou Secondaire d'un joueur désigne cette catégorie. Le tableau ci-dessus est la colonne « Mutation » du [wiki=competences]tableau des Compétences[/wiki] (page 121) : il sert à tirer une Compétence au hasard (premier D6, puis deuxième D6). La liste sous le tableau est construite à partir de la catégorie indiquée dans chaque fiche de Compétence.

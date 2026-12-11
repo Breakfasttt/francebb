@@ -1,9 +1,0 @@
----
-type: SPECIAL_RULE
-title: Super-Ligue des Montagnes du Bord du Monde
-sourceKind: GW_BOOK
-sourceRef: 
----
-
-=== notes ===
-Résumé (à remplacer par le texte du livre) : Règle régionale (Nains, Nains du Chaos). Définit l'accès aux Coups de Pouce et Star Players.

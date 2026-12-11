@@ -1,0 +1,9 @@
+---
+type: CASUALTY
+title: Commotion
+sortKey: 4
+sourceKind: GW_BOOK
+sourceRef: page 67
+fields: {"roll": "1-8"}
+---
+Le joueur ne subit aucun effet à long terme.

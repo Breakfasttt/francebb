@@ -4,6 +4,7 @@ title: Golem de Chair
 sortKey: 4
 parent: horreurs-necromantiques
 sourceKind: GW_BOOK
-sourceRef: 
-fields: {"qty":"0-2","ma":"4","st":"4","ag":"4+","pa":"6+","av":"10+","cost":110000,"skills":["Régénération","Stabilité","Crâne Épais"],"primary":"GF","secondary":"AS"}
+sourceRef: page 172
+fields: {"qty": "0-2", "ma": "4", "st": "4", "ag": "4+", "pa": "6+", "av": "10+", "cost": 110000, "skills": ["Crâne Épais", "Instable", "Régénération", "Stabilité"], "primary": "F, G", "secondary": "A, S", "keywords": ["Amalgame", "Bloqueur", "Mort-vivant"]}
 ---
+

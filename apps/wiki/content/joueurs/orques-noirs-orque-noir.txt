@@ -4,6 +4,7 @@ title: Orque Noir
 sortKey: 2
 parent: orques-noirs
 sourceKind: GW_BOOK
-sourceRef: 
-fields: {"qty":"0-6","ma":"4","st":"4","ag":"4+","pa":"5+","av":"10+","cost":90000,"skills":["Bagarreur","Projection"],"primary":"GF","secondary":"AS"}
+sourceRef: page 183
+fields: {"qty": "0-6", "ma": "4", "st": "4", "ag": "4+", "pa": "5+", "av": "10+", "cost": 90000, "skills": ["Bagarreur", "Projection"], "primary": "F, G", "secondary": "A, S", "keywords": ["Orque", "Bloqueur"]}
 ---
+

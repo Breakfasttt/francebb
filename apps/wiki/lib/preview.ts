@@ -1,0 +1,49 @@
+/**
+ * Petite carte d'une page (carte 229), servie par /api/apercu/<adresse> pour l'aperçu au survol d'un lien, sur le
+ * wiki comme sur le site : titre, sorte de page, image, caractéristiques d'un joueur et quelques champs.
+ * Ce fichier n'importe que d'autres fichiers testables (tests/unit/preview.test.mjs).
+ */
+import type { WikiPreview, WikiPreviewFact } from "@bbfrance/wiki-preview";
+import { ENTRY_FIELDS, PICTURE_KEYS, formatFieldValue, isImgbbImageUrl, type EntryFieldValues } from "./entryFields";
+import { entryPath, typeInfo, type EntryTypeName } from "./entryTypes";
+
+const STAT_KEYS = ["ma", "st", "ag", "pa", "av"];
+const MAX_FACTS = 6;
+const MAX_ITEMS = 8;
+
+export function buildPreview(entry: { slug: string; title: string; type: EntryTypeName; fields: EntryFieldValues }): WikiPreview {
+  const specs = ENTRY_FIELDS[entry.type];
+  const values = entry.fields;
+  const stats: WikiPreviewFact[] = specs
+    .filter((spec) => STAT_KEYS.includes(spec.key) && values[spec.key] !== undefined)
+    .map((spec) => ({ label: spec.label, value: formatFieldValue(spec, values[spec.key]) }));
+  const facts: WikiPreviewFact[] = [];
+  for (const spec of specs) {
+    if (facts.length >= MAX_FACTS) break;
+    if (STAT_KEYS.includes(spec.key) || PICTURE_KEYS.has(spec.key) || spec.key === "clarifies") continue;
+    const value = values[spec.key];
+    if (value === undefined || (spec.kind === "flag" && value !== true)) continue;
+    const text = Array.isArray(value)
+      ? value.slice(0, MAX_ITEMS).join(", ") + (value.length > MAX_ITEMS ? ` et ${value.length - MAX_ITEMS} autre${value.length - MAX_ITEMS > 1 ? "s" : ""}` : "")
+      : formatFieldValue(spec, value);
+    if (text) facts.push({ label: spec.label, value: text });
+  }
+  const image = typeof values.image === "string" && isImgbbImageUrl(values.image) ? values.image : undefined;
+  return {
+    slug: entry.slug,
+    title: entry.title,
+    kind: typeInfo(entry.type).singular,
+    path: entryPath(entry.type, entry.slug),
+    image,
+    imageCaption: image && typeof values.imageCaption === "string" ? values.imageCaption : undefined,
+    stats,
+    facts,
+  };
+}
+
+/** Origines autorisées à lire les aperçus depuis un navigateur (variable WIKI_PREVIEW_ORIGINS, séparées par des virgules). */
+export function allowedPreviewOrigin(origin: string | null, setting: string | undefined): string | null {
+  if (!origin || !setting) return null;
+  const allowed = setting.split(",").map((value) => value.trim().replace(/\/+$/, "")).filter(Boolean);
+  return allowed.includes(origin) ? origin : null;
+}

@@ -1,0 +1,9 @@
+---
+type: PRAYER
+title: Des Taupes sous le Terrain
+sortKey: 9
+sourceKind: GW_BOOK
+sourceRef: page 143
+fields: {"roll": "9"}
+---
+Les joueurs adverses appliquent un modificateur de -1 au jet quand ils tentent de Foncer.

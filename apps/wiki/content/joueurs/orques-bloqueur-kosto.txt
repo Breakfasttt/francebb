@@ -4,6 +4,7 @@ title: Bloqueur Kosto
 sortKey: 5
 parent: orques
 sourceKind: GW_BOOK
-sourceRef: 
-fields: {"qty":"0-2","ma":"5","st":"4","ag":"4+","pa":"6+","av":"10+","cost":95000,"skills":["Châtaigne","Provocation","Crâne Épais","Instable"],"primary":"GF","secondary":"AS"}
+sourceRef: page 182
+fields: {"qty": "0-2", "ma": "5", "st": "4", "ag": "4+", "pa": "6+", "av": "10+", "cost": 95000, "skills": ["Châtaigne", "Crâne Épais", "Instable", "Provocation"], "primary": "F, G", "secondary": "A, S", "keywords": ["Orque", "Bloqueur"]}
 ---
+

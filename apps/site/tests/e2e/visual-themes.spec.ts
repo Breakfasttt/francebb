@@ -11,12 +11,12 @@ const REPORT_BUTTON = "button:has(svg.lucide-triangle-alert)";
 const THEMES = E2E_CAPTURE_THEMES;
 
 async function useTheme(page: Page, theme: string) {
-  // Pour un visiteur, ThemeProvider relit le thème depuis localStorage au montage
-  await page.addInitScript((value) => {
-    localStorage.setItem("theme", value);
+  // Le thème vient du cookie commun `bbfrance_theme`, lu par le serveur (option A du 11/12/2026)
+  await page.context().addCookies([{ name: "bbfrance_theme", value: theme, url: test.info().project.use.baseURL ?? "http://localhost:3000" }]);
+  await page.addInitScript(() => {
     // Le bandeau cookies apparaît après 1,5 s et faussait les captures selon le timing
     localStorage.setItem("bbfrance_cookie_consent", "accepted");
-  }, theme);
+  });
   await page.setViewportSize({ width: 1280, height: 900 });
 }
 

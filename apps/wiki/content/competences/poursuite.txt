@@ -2,6 +2,11 @@
 type: SKILL
 title: Poursuite
 sourceKind: GW_BOOK
-sourceRef: 
-fields: {"category":"Scélérate"}
+sourceRef: page 133
+fields: {"category": "Scélérate", "usage": "Active"}
 ---
+Chaque fois qu'un joueur adverse tente d'Esquiver hors d'une case dans la Zone de Tacle de ce joueur, ce joueur peut utiliser cette Compétence.
+
+Quand ce joueur utilise cette Compétence, jetez un D6. Sur un 1-3, rien ne se passe. Sur 4+, ce joueur est immédiatement placé sur la case que le joueur adverse a libérée. Ce joueur peut utiliser cette Compétence autant de fois par Tour que la valeur de son Mouvement.
+
+Si un joueur essaie de quitter la Zone de Tacle de plusieurs joueurs ayant cette Compétence en même temps, un seul de ces joueurs peut utiliser cette Compétence.

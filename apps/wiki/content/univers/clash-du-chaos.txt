@@ -1,0 +1,13 @@
+---
+type: LORE
+title: Clash du Chaos
+sortKey: 152
+sourceKind: GW_BOOK
+sourceRef: page 152
+---
+[b]CLASH DU CHAOS[/b]
+Les équipes dédiées à un (ou plusieurs !) Dieux du Chaos jouent pour le Clash du Chaos. Il s'agit d'une ligue à juste titre chaotique, et on raconte que les Dieux du Chaos s'y investissent parfois, pour des résultats spectaculaires et le plus grand plaisir des fans !
+
+=== notes ===
+
+Une ligue est un mot-clé des [wiki=fiches-d-equipe]Fiches d'Équipe[/wiki] : elle décide des [wiki=acheter-des-coups-de-pouce]Coups de Pouce[/wiki] et des [wiki=star-players]Star Players[/wiki] qu'une équipe peut prendre (voir [wiki=les-ligues-d-equipes]Les Ligues d'Équipes[/wiki]). Ses équipes et ses Star Players sont listés plus bas, d'après leurs fiches.

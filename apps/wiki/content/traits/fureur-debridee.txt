@@ -2,5 +2,9 @@
 type: TRAIT
 title: Fureur Débridée
 sourceKind: GW_BOOK
-sourceRef: 
+sourceRef: page 128
+fields: {"usage": "Passif", "mandatory": true}
 ---
+Chaque fois qu'on active ce joueur, après avoir annoncé son action, il doit jeter un D6. Il peut appliquer un modificateur de +2 au jet s'il a annoncé une [wiki=actions-de-blocage]Action de Blocage[/wiki] ou une [wiki=actions-de-blitz]Action de Blitz[/wiki]. Sur 4+, le joueur peut effectuer l'action annoncée normalement.
+
+Sur un 1-3, ce joueur plonge dans une rage incohérente, mais rien ne se produit vraiment. Son activation prend immédiatement fin.

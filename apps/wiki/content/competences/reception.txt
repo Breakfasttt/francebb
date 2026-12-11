@@ -2,6 +2,7 @@
 type: SKILL
 title: Réception
 sourceKind: GW_BOOK
-sourceRef: 
-fields: {"category":"Agilité"}
+sourceRef: page 134
+fields: {"category": "Agilité", "usage": "Active"}
 ---
+Ce joueur peut relancer tout Test d'Agilité raté quand il tente de Réceptionner le ballon.

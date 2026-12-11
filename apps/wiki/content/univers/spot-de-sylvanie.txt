@@ -1,0 +1,13 @@
+---
+type: LORE
+title: Spot de Sylvanie
+sortKey: 157
+sourceKind: GW_BOOK
+sourceRef: page 153
+---
+[b]SPOT DE SYLVANIE[/b]
+Le Spot de Sylvanie est la ligue pour laquelle jouent la grande majorité des équipes de morts-vivants. Jadis, c'était uniquement dû au fait qu'il s'agissait de la seule ligue commode pour les équipes assoiffées de chair ou allergiques au soleil, mais ces dernières années, l'amélioration de la technologie magique pare-soleil a permis au Spot de Sylvanie de sortir de l'ombre pour se placer sous les projecteurs de Cabalvision !
+
+=== notes ===
+
+Une ligue est un mot-clé des [wiki=fiches-d-equipe]Fiches d'Équipe[/wiki] : elle décide des [wiki=acheter-des-coups-de-pouce]Coups de Pouce[/wiki] et des [wiki=star-players]Star Players[/wiki] qu'une équipe peut prendre (voir [wiki=les-ligues-d-equipes]Les Ligues d'Équipes[/wiki]). Ses équipes et ses Star Players sont listés plus bas, d'après leurs fiches.

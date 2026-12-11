@@ -1,9 +1,10 @@
 ---
 type: POSITIONAL
-title: Guerrière Jaguar (Bloqueuse)
+title: Guerrière Jaguar
 sortKey: 4
 parent: amazones
 sourceKind: GW_BOOK
-sourceRef: 
-fields: {"qty":"0-2","ma":"6","st":"4","ag":"3+","pa":"4+","av":"9+","cost":110000,"skills":["Esquive","Défenseur"],"primary":"GF","secondary":"A"}
+sourceRef: page 161
+fields: {"qty": "0-2", "ma": "6", "st": "4", "ag": "3+", "pa": "4+", "av": "9+", "cost": 110000, "skills": ["Défenseur", "Esquive"], "primary": "F, G", "secondary": "A", "keywords": ["Humain", "Bloqueur"]}
 ---
+

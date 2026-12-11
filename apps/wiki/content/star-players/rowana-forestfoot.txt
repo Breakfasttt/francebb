@@ -1,0 +1,9 @@
+---
+type: STAR_PLAYER
+title: Rowana Forestfoot
+sourceKind: GW_BOOK
+sourceRef: page 206
+fields: {"ma": "6", "st": "3", "ag": "3+", "pa": "4+", "av": "8+", "cost": 160000, "skills": ["Cornes", "Délestage", "Esquive", "Garde", "Rétablissement", "Saut", "Solitaire (4+)"], "playsFor": ["Ligue Sylvestre"], "keywords": ["Gnome", "Bloqueur"], "specialRule": "Saut Bondissant"}
+---
+[b]RÈGLE SPÉCIALE[/b]
+[b]Saut Bondissant :[/b] Une fois par match, après avoir déclaré qu'elle effectuera un Saut mais avant d'avoir jeté les dés, Rowana peut choisir d'utiliser cette règle spéciale. Si elle l'utilise, Rowana ne subit pas de modificateurs négatifs pour le jet d'Agilité et peut choisir de relancer le résultat.

@@ -1,9 +1,10 @@
 ---
 type: POSITIONAL
-title: Trois-quart Snotling des Bas-Fonds
-sortKey: 1
+title: Trois-quart Snotling
+sortKey: 2
 parent: defi-des-bas-fonds
 sourceKind: GW_BOOK
-sourceRef: 
-fields: {"qty":"0-6","ma":"5","st":"1","ag":"3+","pa":"4+","av":"6+","cost":15000,"skills":["Esquive","Insignifiant","Poids Plume","Minus","Glissade Contrôlée","Microbe"],"primary":"ASM","secondary":"G"}
+sourceRef: page 162
+fields: {"qty": "0-6", "ma": "5", "st": "1", "ag": "3+", "pa": "4+", "av": "6+", "cost": 15000, "skills": ["Esquive", "Glissade Contrôlée", "Insignifiant", "Microbe", "Minus", "Poids Plume"], "primary": "A, M, S", "secondary": "G", "keywords": ["Snotling", "Trois-quarts"]}
 ---
+

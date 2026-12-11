@@ -2,6 +2,7 @@
 type: SKILL
 title: Châtaigne
 sourceKind: GW_BOOK
-sourceRef: 
-fields: {"category":"Force"}
+sourceRef: page 126
+fields: {"category": "Force", "usage": "Active", "elite": true}
 ---
+Chaque fois que ce joueur Plaque un joueur adverse lors d'une [wiki=actions-de-blocage]Action de Blocage[/wiki], même si ce joueur est aussi Plaqué, il peut appliquer un modificateur de +1 soit au Jet d'Armure, soit au Jet de Blessure. On peut appliquer ce modificateur après avoir fait le jet.

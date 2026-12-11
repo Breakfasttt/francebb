@@ -4,6 +4,7 @@ title: Forgeflamme
 sortKey: 4
 parent: nains-du-chaos
 sourceKind: GW_BOOK
-sourceRef: 
-fields: {"qty":"0-2","ma":"5","st":"3","ag":"4+","pa":"6+","av":"10+","cost":80000,"skills":["Bagarreur","Souffle Ardent","Présence Perturbante","Crâne épais"],"primary":"GF","secondary":"AM"}
+sourceRef: page 177
+fields: {"qty": "0-2", "ma": "5", "st": "3", "ag": "4+", "pa": "6+", "av": "10+", "cost": 80000, "skills": ["Bagarreur", "Crâne Épais", "Souffle Ardent", "Présence Perturbante"], "primary": "F, G", "secondary": "A, M, S", "keywords": ["Nain", "Spécial"]}
 ---
+

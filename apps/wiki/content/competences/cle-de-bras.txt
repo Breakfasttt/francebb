@@ -2,6 +2,11 @@
 type: SKILL
 title: Clé de Bras
 sourceKind: GW_BOOK
-sourceRef: 
-fields: {"category":"Force"}
+sourceRef: page 126
+fields: {"category": "Force", "usage": "Active"}
 ---
+Si un joueur adverse Chute en tentant d'Esquiver, Sauter ou Bondir depuis une case dans la Zone de Tacle de ce joueur, ce joueur peut utiliser cette Compétence. En ce cas, il peut appliquer un modificateur de +1 soit au Jet d'Armure, soit au Jet de Blessure. On peut appliquer ce modificateur après avoir fait le jet.
+
+Si le joueur adverse subit une Élimination suite à une [wiki=esquive]Esquive[/wiki], un Saut ou un Bond raté depuis une case dans la Zone de Tacle de ce joueur, alors celui-ci compte comme ayant causé cette Élimination et reçoit les Points de Star Player correspondant.
+
+Si un joueur tente de quitter la Zone de Tacle de plusieurs joueurs ayant cette Compétence en même temps, un seul de ces joueurs peut utiliser cette Compétence.

@@ -22,7 +22,7 @@ const PACKAGES_CONFIG = path.join(SITE_DIR, "eslint.packages.config.mjs");
 
 const TARGETS = [
   { name: "site", cwd: SITE_DIR, options: {} },
-  ...["ui", "bbscheme-player", "bbcode", "hub-client", "app-shell", "search", "image-upload"].map((paquet) => ({
+  ...["ui", "bbscheme-player", "bbcode", "hub-client", "app-shell", "search", "image-upload", "wiki-preview"].map((paquet) => ({
     name: `packages/${paquet}`,
     cwd: path.resolve(SITE_DIR, "../../packages", paquet),
     options: { overrideConfigFile: PACKAGES_CONFIG },

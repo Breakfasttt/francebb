@@ -4,6 +4,7 @@ title: Renard Sylvestre
 sortKey: 2
 parent: gnomes
 sourceKind: GW_BOOK
-sourceRef: 
-fields: {"qty":"0-2","ma":"7","st":"2","ag":"2+","pa":"-","av":"6+","cost":50000,"skills":["Esquive","Mon Ballon !","Glissade Contrôlée","Minus"],"primary":"-","secondary":"A"}
+sourceRef: page 167
+fields: {"qty": "0-2", "ma": "7", "st": "2", "ag": "2+", "pa": "-", "av": "6+", "cost": 50000, "skills": ["Esquive", "Glissade Contrôlée", "Minus", "Mon Ballon"], "primary": "-", "secondary": "A", "keywords": ["Animal", "Coureur"]}
 ---
+

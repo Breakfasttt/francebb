@@ -4,7 +4,7 @@ Le wiki des règles de Blood Bowl de FranceBB : **une page par élément de règ
 
 Les membres se connectent avec leur compte FranceBB (le hub, voir [apps/hub](../hub/README.md)). Ils **proposent** des modifications ; un **relecteur** les valide ou les refuse. Chaque page garde son historique. Rien n'est jamais supprimé : une page se masque.
 
-Techniquement : Next.js, sa propre base Postgres, la connexion par le hub (OIDC, voir le [glossaire](../../docs/GLOSSAIRE.md)), et des paquets partagés avec le site : `@bbfrance/ui`, `@bbfrance/app-shell` (mise en page), `@bbfrance/bbcode` (éditeur et affichage), `@bbfrance/hub-client` (connexion), `@bbfrance/search` (recherche). Fiche détaillée : [docs/features/wiki/](../../docs/features/wiki/README.md). Décision : [ADR-0010](../../docs/adr/0010-wiki-des-regles.md).
+Techniquement : Next.js, sa propre base Postgres, la connexion par le hub (OIDC, voir le [glossaire](../../docs/GLOSSAIRE.md)), et des paquets partagés avec le site : `@bbfrance/ui`, `@bbfrance/app-shell` (mise en page), `@bbfrance/bbcode` (éditeur et affichage), `@bbfrance/hub-client` (connexion), `@bbfrance/search` (recherche), `@bbfrance/wiki-preview` (aperçu d'une page au survol d'un lien, servi par `/api/apercu/<page>`, aussi utilisé par le site). Fiche détaillée : [docs/features/wiki/](../../docs/features/wiki/README.md). Décision : [ADR-0010](../../docs/adr/0010-wiki-des-regles.md).
 
 ---
 

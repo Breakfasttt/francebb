@@ -4,6 +4,7 @@ title: Coureur Nain
 sortKey: 2
 parent: nains
 sourceKind: GW_BOOK
-sourceRef: 
-fields: {"qty":"0-2","ma":"6","st":"3","ag":"3+","pa":"4+","av":"9+","cost":80000,"skills":["Prise Sûre","Crâne épais","Sprint"],"primary":"GP","secondary":"F"}
+sourceRef: page 176
+fields: {"qty": "0-2", "ma": "6", "st": "3", "ag": "3+", "pa": "4+", "av": "9+", "cost": 80000, "skills": ["Crâne Épais", "Prise Sûre", "Sprint"], "primary": "G, P", "secondary": "A, F", "keywords": ["Nain", "Coureur"]}
 ---
+

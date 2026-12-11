@@ -1,0 +1,58 @@
+---
+type: RULE
+title: Compétences
+sortKey: 118
+sourceKind: GW_BOOK
+sourceRef: pages 119-121
+---
+Nombre de joueurs ont divers Traits et Compétences qui affectent leur manière de se comporter sur le terrain. Certains confèrent des aptitudes que le joueur peut utiliser, tandis que d'autres imposent des conditions qu'il doit remplir au cours d'un match.
+
+Dans cette section, nous couvrirons les Compétences et les Traits accessibles aux joueurs à Blood Bowl, que ce soit sur leur profil de départ ou lorsqu'ils en gagnent dans le cadre de leurs améliorations de joueur au fil d'une ligue.
+
+[b]D'une manière générale, les Compétences sont des aptitudes qu'un joueur peut apprendre avec de la pratique, des efforts et, parfois, un peu de talent. Elles sont le résultat des heures de dévouement que le joueur passe sur le terrain ou en écoutant les conseils de son coach. Eu égard à la nature du Blood Bowl, tout ceci arrive moins souvent qu'il le devrait ![/b]
+
+Tous les joueurs ont accès à une ou plusieurs catégories de Compétence, comme stipulé dans leur profil. Certaines sont classées en Principales, c'est-à-dire les Compétences qui viennent plus naturellement au joueur en question, et d'autres en Secondaires, qui nécessitent un investissement de PSP supérieur de la part du joueur. Tous les joueurs n'ont pas accès à toutes les catégories de Compétence.
+
+La façon dont les joueurs gagnent de nouvelles Compétences en jeu en Ligue est expliquée en page 97.
+
+[i][b]Par exemple :[/b] Un Blitzer des [wiki=rois-des-tombes]Rois des Tombes[/wiki] a G et F listés sous Principales, et A et S sous Secondaires. Ceci signifie qu'il a accès aux [wiki=competences-generales]Compétences Générales[/wiki] et de Force en Principales, et aux [wiki=competences-d-agilite]Compétences d'Agilité[/wiki] et Scélérates en Secondaires.[/i]
+
+La catégorie d'une Compétence, qu'il s'agisse d'Agilité, de Scélérate, de Générale, de Mutation, de Passe ou de Force, est indiquée par un des symboles suivants :
+
+De plus, une Compétence d'Élite sera indiquée par ce symbole :
+
+[b]EMPLOI DES COMPÉTENCES[/b]
+Il est important de savoir quand un joueur peut utiliser ses Compétences au cours d'un match. Chaque Compétence sera soit Active, soit Passive.
+
+Une Compétence Active peut être utilisée n'importe quand, tant que le joueur est Debout et non Déconcentré. Si un joueur peut utiliser une Compétence Active alors qu'il est À Terre, Sonné ou Déconcentré, la description de la Compétence le spécifiera. Si une Compétence Active autorise un joueur à annoncer une Action Spéciale, alors il peut quand même annoncer l'Action Spéciale en étant À Terre, du moment que l'Action Spéciale lui permet de d'abord faire une [wiki=actions-de-mouvement]Action de Mouvement[/wiki] Gratuite pour utiliser l'Action Spéciale.
+
+Une Compétence Passive fait toujours effet, quel que soit le statut du joueur, ou s'il est Déconcentré.
+
+Un joueur n'est pas obligé d'utiliser une Compétence s'il ne le souhaite pas. Toutefois, si une Compétence est marquée d'un astérisque (*) alors, le joueur doit toujours utiliser la Compétence si elle est applicable.
+
+Si une Compétence modifie un jet de dé, alors on peut appliquer ce modificateur après avoir jeté les dés. On peut combiner tout bonus et modificateur appliqués à partir de Compétences et de Traits.
+
+Sauf mention contraire de la Compétence, plusieurs joueurs peuvent utiliser la même Compétence lors d'un même Tour, et un joueur peut utiliser la même Compétence plusieurs fois pendant le Tour de son équipe.
+
+[b]TABLEAU DE COMPÉTENCES[/b]
+Voici ci-dessous la liste complète des différentes Compétences et les catégories auxquelles elles appartiennent. Quand vous déterminez au hasard une Compétence pour un joueur, choisissez d'abord une des catégories de Compétence éligibles pour ce joueur, puis jetez deux D6, l'un après l'autre. Le premier dé désigne une des moitiés du tableau dans lequel vous faites le jet, et le deuxième jet désigne la Compétence déterminée.
+
+[table]
+[tr][th]1er D6[/th][th]2e D6[/th][th][wiki=competences-d-agilite]Agilité[/wiki][/th][th][wiki=competences-de-force]Force[/wiki][/th][th][wiki=competences-generales]Générales[/wiki][/th][th][wiki=competences-de-mutation]Mutation[/wiki][/th][th][wiki=competences-de-passe]Passe[/wiki][/th][th][wiki=competences-scelerates]Scélérates[/wiki][/th][/tr]
+[tr][td]1-3[/td][td]1[/td][td][wiki=reception]Réception[/wiki][/td][td][wiki=cle-de-bras]Clé de Bras[/wiki][/td][td][wiki=blocage]Blocage[/wiki] (élite)[/td][td][wiki=main-demesuree]Main Démesurée[/wiki][/td][td][wiki=precision]Précision[/wiki][/td][td][wiki=joueur-deloyal]Joueur Déloyal[/wiki][/td][/tr]
+[tr][td][/td][td]2[/td][td][wiki=reception-plongeante]Réception Plongeante[/wiki][/td][td][wiki=bagarreur]Bagarreur[/wiki][/td][td][wiki=intrepide]Intrépide[/wiki][/td][td][wiki=griffes]Griffes[/wiki][/td][td][wiki=canonnier]Canonnier[/wiki][/td][td][wiki=fourchette]Fourchette[/wiki][/td][/tr]
+[tr][td][/td][td]3[/td][td][wiki=tacle-plongeant]Tacle Plongeant[/wiki][/td][td][wiki=esquive-en-force]Esquive en Force[/wiki][/td][td][wiki=parade]Parade[/wiki][/td][td][wiki=presence-perturbante]Présence Perturbante*[/wiki][/td][td][wiki=perce-nuages]Perce-nuages[/wiki][/td][td][wiki=fumblerooski]Fumblerooski[/wiki][/td][/tr]
+[tr][td][/td][td]4[/td][td][wiki=esquive]Esquive[/wiki] (élite)[/td][td][wiki=dans-le-mille]Dans le Mille[/wiki][/td][td][wiki=frenesie]Frénésie*[/wiki][/td][td][wiki=bras-supplementaire]Bras Supplémentaires[/wiki][/td][td][wiki=delestage]Délestage[/wiki][/td][td][wiki=vol-fatal]Vol Fatal[/wiki][/td][/tr]
+[tr][td][/td][td]5[/td][td][wiki=defenseur]Défenseur[/wiki][/td][td][wiki=projection]Projection[/wiki][/td][td][wiki=frappe-precise]Frappe Précise[/wiki][/td][td][wiki=repulsion]Répulsion*[/wiki][/td][td][wiki=transmission-dans-la-course]Transmission dans la Course[/wiki][/td][td][wiki=agresseur-solitaire]Agresseur Solitaire[/wiki][/td][/tr]
+[tr][td][/td][td]6[/td][td][wiki=frappe-et-court]Frappe-et-court[/wiki][/td][td][wiki=garde]Garde[/wiki] (élite)[/td][td][wiki=pro]Pro[/wiki][/td][td][wiki=cornes]Cornes[/wiki][/td][td][wiki=passe-desesperee]Passe Désespérée[/wiki][/td][td][wiki=marteau-pilon]Marteau-pilon[/wiki][/td][/tr]
+[tr][td]4-6[/td][td]1[/td][td][wiki=retablissement]Rétablissement[/wiki][/td][td][wiki=juggernaut]Juggernaut[/wiki][/td][td][wiki=appuis-surs]Appuis Sûrs[/wiki][/td][td][wiki=peau-de-fer]Peau de Fer[/wiki][/td][td][wiki=chef]Chef[/wiki][/td][td][wiki=coup-de-crampons]Coup de Crampons[/wiki][/td][/tr]
+[tr][td][/td][td]2[/td][td][wiki=saut]Saut[/wiki][/td][td][wiki=chataigne]Châtaigne[/wiki] (élite)[/td][td][wiki=arracher-le-ballon]Arracher le Ballon[/wiki][/td][td][wiki=grande-gueule]Grande Gueule[/wiki][/td][td][wiki=nerfs-d-acier]Nerfs d'Acier[/wiki][/td][td][wiki=agression-eclair]Agression Éclair[/wiki][/td][/tr]
+[tr][td][/td][td]3[/td][td][wiki=liberation-controlee]Libération Contrôlée[/wiki][/td][td][wiki=blocage-multiple]Blocage Multiple[/wiki][/td][td][wiki=prise-sure]Prise Sûre[/wiki][/td][td][wiki=queue-prehensile]Queue Préhensile[/wiki][/td][td][wiki=sur-le-ballon]Sur le Ballon[/wiki][/td][td][wiki=saboteur]Saboteur[/wiki][/td][/tr]
+[tr][td][/td][td]4[/td][td][wiki=glissade-controlee]Glissade Contrôlée[/wiki][/td][td][wiki=stabilite]Stabilité[/wiki][/td][td][wiki=tacle]Tacle[/wiki][/td][td][wiki=tentacules]Tentacules[/wiki][/td][td][wiki=passe]Passe[/wiki][/td][td][wiki=poursuite]Poursuite[/wiki][/td][/tr]
+[tr][td][/td][td]5[/td][td][wiki=sprint]Sprint[/wiki][/td][td][wiki=bras-muscle]Bras Musclé[/wiki][/td][td][wiki=provocation]Provocation[/wiki][/td][td][wiki=deux-tetes]Deux Têtes[/wiki][/td][td][wiki=degagement]Dégagement[/wiki][/td][td][wiki=sournois]Sournois[/wiki][/td][/tr]
+[tr][td][/td][td]6[/td][td][wiki=equilibre]Équilibre[/wiki][/td][td][wiki=crane-epais]Crâne Épais[/wiki][/td][td][wiki=lutte]Lutte[/wiki][/td][td][wiki=tres-longues-jambes]Très Longues Jambes[/wiki][/td][td][wiki=passe-assuree]Passe Assurée[/wiki][/td][td][wiki=innovateur-violent]Innovateur Violent[/wiki][/td][/tr]
+[/table]
+
+[i][b]Par exemple :[/b] Dan prend une Compétence Principale aléatoire pour un de ses Aspirants [wiki=halflings]Halflings[/wiki], et choisit la Catégorie Agilité. Son premier jet est un 4 et son deuxième un 2. Pour son deuxième tirage, il obtient un 5 puis un 3. Sur le Tableau de Compétence, nous voyons que l'Aspirant Halfling a ainsi le choix entre la Compétence Saut et la Compétence Défenseur en guise de Compétence aléatoire.[/i]
+=== notes ===
+Le livre indique la catégorie de chaque Compétence par un symbole, et les Compétences d'Élite par un losange. Ce wiki n'a pas ces images : la catégorie est écrite dans la fiche de chaque Compétence, et le losange est noté « (élite) » dans le tableau ci-dessus.

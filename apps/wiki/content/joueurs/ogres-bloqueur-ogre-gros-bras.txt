@@ -1,9 +1,10 @@
 ---
 type: POSITIONAL
-title: Bloqueur Ogre (Gros Bras)
+title: Bloqueur Ogre
 sortKey: 2
 parent: ogres
 sourceKind: GW_BOOK
-sourceRef: 
-fields: {"qty":"0-5","ma":"5","st":"5","ag":"4+","pa":"5+","av":"10+","cost":140000,"skills":["Cerveau Lent","Châtaigne","Crâne Épais","Lancer de Coéquipier"],"primary":"F","secondary":"ASGP"}
+sourceRef: page 181
+fields: {"qty": "0-5", "ma": "5", "st": "5", "ag": "4+", "pa": "5+", "av": "10+", "cost": 140000, "skills": ["Cerveau Lent", "Châtaigne", "Crâne Épais", "Lancer de Coéquipier"], "primary": "F", "secondary": "A, G, P, S", "keywords": ["Ogre", "Bloqueur", "Gros Bras"]}
 ---
+

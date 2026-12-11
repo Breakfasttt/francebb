@@ -4,6 +4,7 @@ title: Pestigor
 sortKey: 2
 parent: nurgle
 sourceKind: GW_BOOK
-sourceRef: 
-fields: {"qty":"0-2","ma":"6","st":"3","ag":"3+","pa":"4+","av":"9+","cost":75000,"skills":["Appuis Sûrs","Cornes","Contagieux","Régénération","Crâne Épais"],"primary":"GMF","secondary":"APS"}
+sourceRef: page 180
+fields: {"qty": "0-2", "ma": "6", "st": "3", "ag": "3+", "pa": "4+", "av": "9+", "cost": 70000, "skills": ["Appuis Sûrs", "Contagieux", "Cornes", "Crâne Épais", "Régénération"], "primary": "F, G, M", "secondary": "A, P, S", "keywords": ["Homme-bête", "Coureur"]}
 ---
+

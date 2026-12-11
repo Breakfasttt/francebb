@@ -2,9 +2,10 @@
 type: STAR_PLAYER
 title: Kreek Rustgouger
 sourceKind: GW_BOOK
-sourceRef: 
-fields: {"ma":"5","st":"3","ag":"3+","pa":"4+","av":"9+","cost":180000,"skills":["Arme Secrète","Chaîne & Boulet","Châtaigne (+1)","Queue Préhensile","Sans Ballon","Solitaire (4+)"],"playsFor":["Défi des Bas-Fonds"],"specialRule":"Je Reviendrai !"}
+sourceRef: page 204
+fields: {"ma": "4", "st": "7", "ag": "4+", "pa": "-", "av": "10+", "cost": 180000, "skills": ["Arme Secrète", "Chaîne et Boulet", "Châtaigne", "Queue Préhensile", "Sans Ballon", "Solitaire (4+)"], "playsFor": ["Défi des Bas-fonds"], "specialRule": "Je Reviendrai !", "keywords": ["Skaven", "Gros Bras", "Spécial"]}
 ---
-
+[b]RÈGLE SPÉCIALE[/b]
+[b]Je Reviendrai ! :[/b] La première fois pendant le match que Kreek est censé être Expulsé en raison du Trait [wiki=arme-secrete]Arme Secrète[/wiki], il n'est pas Expulsé et peut continuer à prendre part au match. Le Coach de Kreek ne peut pas Contester la Décision quand Kreek utilise cette règle spéciale.
 === notes ===
-Résumé de la règle spéciale (à remplacer par le texte du livre) : Je Reviendrai ! : Peut éviter une expulsion sur 4+.
+La carte du livre indique une Armure de « 10 », sans le « + » ; la fiche note 10+, comme tous les autres profils.

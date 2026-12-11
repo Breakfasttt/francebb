@@ -1,9 +1,10 @@
 ---
 type: POSITIONAL
-title: Momie (Gros Bras)
+title: Momie
 sortKey: 5
 parent: morts-ambulants
 sourceKind: GW_BOOK
-sourceRef: 
-fields: {"qty":"0-2","ma":"3","st":"5","ag":"5+","pa":"6+","av":"10+","cost":125000,"skills":["Régénération","Châtaigne"],"primary":"F","secondary":"AG"}
+sourceRef: page 175
+fields: {"qty": "0-2", "ma": "3", "st": "5", "ag": "5+", "pa": "6+", "av": "10+", "cost": 125000, "skills": ["Châtaigne", "Régénération"], "primary": "F", "secondary": "A, G", "keywords": ["Humain", "Mort-vivant", "Bloqueur", "Gros Bras"]}
 ---
+

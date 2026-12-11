@@ -1,0 +1,20 @@
+---
+type: CASUALTY
+title: Tableau d'Élimination
+sortKey: 3
+sourceKind: GW_BOOK
+sourceRef: page 67
+fields: {"roll": "D16"}
+---
+Chaque fois qu'un joueur subit une Élimination, le Coach adverse fait un Jet d'Élimination contre lui en jetant un D16 et en consultant le Tableau d'Élimination ci-dessous. Dans tous les cas, le joueur rate le reste du match en cours, mais il peut aussi subir des effets à long terme.
+
+En Match Hors-concours et de [wiki=jeu-egal]Jeu Égal[/wiki], cela n'a que peu d'effet sur le match, et vous pouvez même sauter cette étape entièrement pour accélérer les choses. Toutefois, si votre adversaire a un Apothicaire ou une Règle Spéciale associée à un résultat spécifique du Tableau d'Élimination (en général le résultat Mort) alors faites le jet, au cas où.
+
+[table]
+[tr][th]D16[/th][th]Résultat[/th][/tr]
+[tr][td]1-8[/td][td][wiki=commotion]COMMOTION[/wiki] : Le joueur ne subit aucun effet à long terme.[/td][/tr]
+[tr][td]9-10[/td][td][wiki=amoche]AMOCHÉ[/wiki] : Le joueur doit rater son prochain match.[/td][/tr]
+[tr][td]11-12[/td][td][wiki=blessure-serieuse]BLESSURE SÉRIEUSE[/wiki] : Le joueur subit une Blessure Persistante et doit rater son prochain match.[/td][/tr]
+[tr][td]13-14[/td][td][wiki=sequelle]SÉQUELLE[/wiki] : Le joueur subit une réduction de Caractéristique et doit rater son prochain match.[/td][/tr]
+[tr][td]15-16[/td][td][wiki=mort]MORT[/wiki] : Le joueur est mort ![/td][/tr]
+[/table]

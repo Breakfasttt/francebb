@@ -1,0 +1,9 @@
+---
+type: PRAYER
+title: Entraînement Intensif
+sortKey: 16
+sourceKind: GW_BOOK
+sourceRef: page 143
+fields: {"roll": "16"}
+---
+Désignez au hasard 1 joueur de votre équipe qui joue à ce match. Le joueur désigné gagne une unique Compétence Principale de votre choix pour la durée du match.

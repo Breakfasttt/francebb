@@ -1,9 +1,10 @@
 ---
 type: POSITIONAL
-title: Revenant (Blitzer)
+title: Blitzeur Revenant
 sortKey: 4
 parent: morts-ambulants
 sourceKind: GW_BOOK
-sourceRef: 
-fields: {"qty":"0-2","ma":"6","st":"3","ag":"3+","pa":"5+","av":"9+","cost":95000,"skills":["Blocage","Régénération"],"primary":"GF","secondary":"AS"}
+sourceRef: page 175
+fields: {"qty": "0-2", "ma": "6", "st": "3", "ag": "3+", "pa": "5+", "av": "9+", "cost": 95000, "skills": ["Blocage", "Crâne Épais", "Régénération", "Tacle"], "primary": "F, G", "secondary": "A, S", "keywords": ["Humain", "Squelette", "Blitzeur", "Mort-vivant"]}
 ---
+

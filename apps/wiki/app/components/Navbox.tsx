@@ -51,7 +51,7 @@ export default function Navbox({ title, groups, current }: { title: string; grou
                     {entry.slug === current ? (
                       <strong className="text-bb-text">{entry.title}</strong>
                     ) : (
-                      <Link href={entryPath(entry.type, entry.slug)} className="text-bb-text hover:text-bb-accent-text">{entry.title}</Link>
+                      <Link href={entryPath(entry.type, entry.slug)} data-wiki-slug={entry.slug} className="text-bb-text hover:text-bb-accent-text">{entry.title}</Link>
                     )}
                   </span>
                 ))}

@@ -2,6 +2,7 @@
 type: SKILL
 title: Présence Perturbante
 sourceKind: GW_BOOK
-sourceRef: 
-fields: {"category":"Mutation"}
+sourceRef: page 133
+fields: {"category": "Mutation", "usage": "Passive", "mandatory": true}
 ---
+Tout joueur adverse qui effectue une [wiki=actions-de-passe]Action de Passe[/wiki], une [wiki=actions-de-lancer-de-coequipier]Action de Lancer de Coéquipier[/wiki] ou une Action Spéciale de Lancer de Bombe, ou tente d'Intercepter ou de Réceptionner le ballon, applique un modificateur de -1 au Test de Capacité de Passe ou d'Agilité pour chaque joueur de votre équipe ayant cette Compétence et étant à 3 cases ou moins de lui.

@@ -1,10 +1,9 @@
 ---
 type: STAR_PLAYER
-title: Jordell Flêchevive
+title: Jordell Freshbreeze
 sourceKind: GW_BOOK
-sourceRef: 
-fields: {"ma":"8","st":"3","ag":"1+","pa":"3+","av":"8+","cost":280000,"skills":["Appuis Sûrs","Blocage","Esquive","Glissade Contrôlée","Solitaire (4+)"],"playsFor":["Ligue Sylvestre"],"specialRule":"Vif comme la Bise"}
+sourceRef: page 203
+fields: {"ma": "8", "st": "3", "ag": "1+", "pa": "3+", "av": "8+", "cost": 280000, "skills": ["Appuis Sûrs", "Blocage", "Esquive", "Glissade Contrôlée", "Réception Plongeante", "Saut", "Solitaire (4+)"], "playsFor": ["Ligue des Royaumes Elfiques", "Ligue Sylvestre"], "specialRule": "Vif comme la Bise", "keywords": ["Elfe", "Blitzeur"]}
 ---
-
-=== notes ===
-Résumé de la règle spéciale (à remplacer par le texte du livre) : Vif comme la Bise : Réussit un test d'esquive, saut ou foncer sur 2+ (1x par match).
+[b]RÈGLE SPÉCIALE[/b]
+[b]Vif comme la Bise :[/b] Une fois par match, Jordell a le droit de réussir un seul Test d'Esquive, de Saut ou pour Foncer sur 2+, quels que soient les modificateurs.

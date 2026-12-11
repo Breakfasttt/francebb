@@ -1,9 +1,10 @@
 ---
 type: POSITIONAL
-title: Minotaure Renégat (Gros Bras)
+title: Minotaure
 sortKey: 9
 parent: renegats-du-chaos
 sourceKind: GW_BOOK
-sourceRef: 
-fields: {"qty":"0-1","ma":"5","st":"5","ag":"4+","pa":"6+","av":"9+","cost":150000,"skills":["Solitaire(4+)","Frénésie","Cornes","Châtaigne","Crâne Épais","Fureur Débridée"],"primary":"F","secondary":"GAM"}
+sourceRef: page 184
+fields: {"qty": "0-1", "ma": "5", "st": "5", "ag": "4+", "pa": "6+", "av": "9+", "cost": 150000, "skills": ["Châtaigne", "Cornes", "Crâne Épais", "Frénésie", "Fureur Débridée", "Solitaire (4+)"], "primary": "F", "secondary": "A, G, M", "keywords": ["Minotaure", "Gros Bras"]}
 ---
+

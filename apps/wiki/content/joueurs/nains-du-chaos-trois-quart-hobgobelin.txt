@@ -1,9 +1,10 @@
 ---
 type: POSITIONAL
-title: Trois-quart Hobgobelin
+title: Trois-quarts Hobgobelin
 sortKey: 1
 parent: nains-du-chaos
 sourceKind: GW_BOOK
-sourceRef: 
-fields: {"qty":"0-16","ma":"6","st":"3","ag":"3+","pa":"4+","av":"8+","cost":40000,"skills":[],"primary":"S","secondary":"GFA"}
+sourceRef: page 177
+fields: {"qty": "0-16", "ma": "6", "st": "3", "ag": "3+", "pa": "4+", "av": "8+", "cost": 40000, "skills": [], "primary": "S", "secondary": "A, F, G", "keywords": ["Gobelin", "Trois-quarts"]}
 ---
+

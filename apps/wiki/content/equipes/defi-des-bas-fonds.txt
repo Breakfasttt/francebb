@@ -1,7 +1,16 @@
 ---
 type: TEAM
-title: Défi des Bas-Fonds
+title: Bas-fonds
 sourceKind: GW_BOOK
-sourceRef: 
-fields: {"tier":"1","rerollCost":50000,"apothecary":true,"specialRules":["Chantage & Corruption"]}
+sourceRef: page 162
+fields: {"tier": "1", "rerollCost": 70000, "apothecary": true, "specialRules": ["Chantage et Corruption"], "leagues": ["Défi des Bas-fonds"]}
 ---
+[b]ÉQUIPES CÉLÈBRES : UNDERWORLD CREEPERS, CRAGMERE CRITTERS, FUNGAL COWBOYS[/b]
+Il est étrange de constater ce qui unit les individus: il s'agit parfois d'un respect mutuel, parfois d'un intérêt commun ou l'adoration d'une seule et même équipe; et parfois, il s'agit simplement du fait que ces individus vivent dans les mêmes égouts puants! C'est en tout cas ce qu'il se passe avec les équipes des Bas-fonds, composées à la fois de [wiki=skavens]Skavens[/wiki], de [wiki=gobelins]Gobelins[/wiki] et de [wiki=snotlings]Snotlings[/wiki], accompagnés d'un gros bras pour faire bonne mesure! Ces équipes sont avant tout victimes de leur indigence; aucune des races qui les composent n'est assez populeuse pour former ses propres équipes, et elles ont ainsi besoin les unes des autres sur le terrain. Mais il faut dire que, malgré le dédain ostentatoire des Skavens pour leurs congénères Gobelins (qui semblent quant à eux bien moins affectés vis-à-vis de cette relation), toutes les parties bénéficient de cet arrangement, surtout quand il est question de faire infuser les divers champignons hallucinogènes des peaux-vertes dans les élixirs de malepierre des hommes-rats !
+
+[b]LIGUES :[/b] [wiki=la-ligue-defi-des-bas-fonds]Défi des Bas-fonds[/wiki]
+[b]RÈGLES SPÉCIALES :[/b] [wiki=chantage-et-corruption]Chantage et Corruption[/wiki]
+
+Une équipe des Bas-fonds peut inclure un seul Gros Bras, choisi parmi les suivants :
+
+0-8 relances d'équipe : 70 000 pièces d'or chacune. Apothicaire : OUI

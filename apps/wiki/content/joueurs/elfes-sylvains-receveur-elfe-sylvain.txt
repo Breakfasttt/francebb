@@ -4,6 +4,7 @@ title: Receveur Elfe Sylvain
 sortKey: 3
 parent: elfes-sylvains
 sourceKind: GW_BOOK
-sourceRef: 
-fields: {"qty":"0-4","ma":"8","st":"2","ag":"2+","pa":"4+","av":"8+","cost":90000,"skills":["Réception","Esquive","Sprint"],"primary":"GA","secondary":"FP"}
+sourceRef: page 165
+fields: {"qty": "0-2", "ma": "8", "st": "2", "ag": "2+", "pa": "3+", "av": "8+", "cost": 90000, "skills": ["Esquive", "Réception", "Sprint"], "primary": "A, G", "secondary": "F, P", "keywords": ["Elfe", "Receveur"]}
 ---
+

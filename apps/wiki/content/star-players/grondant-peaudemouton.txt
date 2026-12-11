@@ -1,10 +1,9 @@
 ---
 type: STAR_PLAYER
-title: Grondant Peaudemouton
+title: Rumbelow Sheepskin
 sourceKind: GW_BOOK
-sourceRef: 
-fields: {"ma":"7","st":"3","ag":"2+","pa":"3+","av":"8+","cost":160000,"skills":["Blocage","Cornes","Juggernaut","Crâne Épais","Solitaire (4+)","Tacle"],"playsFor":["Coupe du Dé à Coudre"],"specialRule":"Bélier"}
+sourceRef: page 207
+fields: {"ma": "6", "st": "3", "ag": "3+", "pa": "5+", "av": "8+", "cost": 170000, "skills": ["Blocage", "Cornes", "Crâne Épais", "Juggernaut", "Solitaire (4+)", "Tacle"], "playsFor": ["Coupe Dé à Coudre Halfling"], "specialRule": "Bélier", "keywords": ["Halfling", "Blitzeur"]}
 ---
-
-=== notes ===
-Résumé de la règle spéciale (à remplacer par le texte du livre) : Bélier : Donne +1 au jet d'armure ou blessure après avoir plaqué un adversaire.
+[b]RÈGLE SPÉCIALE[/b]
+[b]Bélier :[/b] Une fois par match, quand un joueur adverse est Plaqué en résultat d'un [wiki=blocage]Blocage[/wiki] de Rumbelow, vous pouvez appliquer un modificateur additionnel de +1 au Jet d'Armure ou au Jet de Blessure. Ce modificateur peut être appliqué après le jet de dés.

@@ -1,9 +1,10 @@
 ---
 type: POSITIONAL
-title: Blitzer Nain
+title: Blitzeur Nain
 sortKey: 3
 parent: nains
 sourceKind: GW_BOOK
-sourceRef: 
-fields: {"qty":"0-2","ma":"5","st":"3","ag":"4+","pa":"4+","av":"10+","cost":100000,"skills":["Blocage","Tacle","Tacle Plongeant","Crâne épais"],"primary":"GF","secondary":"P"}
+sourceRef: page 176
+fields: {"qty": "0-2", "ma": "5", "st": "3", "ag": "4+", "pa": "4+", "av": "10+", "cost": 100000, "skills": ["Blocage", "Crâne Épais", "Tacle", "Tacle Plongeant"], "primary": "F, G", "secondary": "P", "keywords": ["Nain", "Blitzeur"]}
 ---
+

@@ -4,6 +4,7 @@ title: Fanatique
 sortKey: 6
 parent: gobelins
 sourceKind: GW_BOOK
-sourceRef: 
-fields: {"qty":"0-1","ma":"3","st":"7","ag":"3+","pa":"-","av":"8+","cost":70000,"skills":["Chaîne & Boulet","Sans le Ballon","Arme Secrète","Minus"],"primary":"SF","secondary":"AG"}
+sourceRef: page 168
+fields: {"qty": "0-1", "ma": "3", "st": "7", "ag": "3+", "pa": "-", "av": "8+", "cost": 70000, "skills": ["Arme Secrète", "Chaîne et Boulet", "Minus", "Sans Ballon"], "primary": "F, S", "secondary": "A, G", "keywords": ["Gobelin", "Spécial"]}
 ---
+

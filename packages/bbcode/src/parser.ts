@@ -125,10 +125,37 @@ function escapeHtmlText(value: string): string {
   return value.replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;").replace(/"/g, "&quot;").replace(/'/g, "&#039;");
 }
 
+/** Réglages du rendu propres à l'application qui affiche le texte. */
+export interface BBCodeOptions {
+  /**
+   * Adresse du wiki des règles pour la balise [wiki=page]…[/wiki] (carte 229) : "" = le wiki lui-même (liens
+   * relatifs), une adresse https = un autre service. Absente : la balise affiche son texte sans lien.
+   */
+  wikiBaseUrl?: string;
+}
+
+const WIKI_TAG = /\[wiki(?:=([a-z0-9-]{1,80}))?\]([\s\S]*?)\[\/wiki\]/gi;
+const WIKI_SLUG = /^[a-z0-9](?:[a-z0-9-]{0,78}[a-z0-9])?$/;
+
+/**
+ * Lien vers une page du wiki des règles. Il porte `data-wiki-slug` : l'aperçu au survol (@bbfrance/wiki-preview) le
+ * reconnaît ainsi. Une adresse de page invalide laisse le texte seul.
+ */
+function renderWikiLinks(html: string, wikiBaseUrl: string | undefined): string {
+  const base = wikiBaseUrl === undefined ? undefined : wikiBaseUrl.replace(/\/+$/, "");
+  const external = base !== undefined && base !== "" && /^https?:\/\/[a-z0-9.:-]+$/i.test(base);
+  return html.replace(WIKI_TAG, (match, slug: string | undefined, label: string) => {
+    const target = (slug ?? label).trim().toLowerCase();
+    if (base === undefined || !WIKI_SLUG.test(target) || (base !== "" && !external)) return label;
+    const attrs = external ? ' target="_blank" rel="noopener noreferrer"' : "";
+    return `<a href="${base}/fiche/${target}" data-wiki-slug="${target}" class="bb-wiki-link"${attrs}>${label}</a>`;
+  });
+}
+
 /**
  * A simple BBCode parser that escapes HTML to prevent XSS and replaces known tags.
  */
-export function parseBBCode(text: string, postStatusMap?: QuoteStatusMap, currentUserId?: string): string {
+export function parseBBCode(text: string, postStatusMap?: QuoteStatusMap, currentUserId?: string, options: BBCodeOptions = {}): string {
   if (!text) return "";
 
   // 1. Escape basic HTML tags to prevent XSS
@@ -183,6 +210,10 @@ export function parseBBCode(text: string, postStatusMap?: QuoteStatusMap, curren
   }
 
   // Sub/Sup
+  // Passage surligné (sans attribut) : par exemple, le wiki des règles marque ainsi les ajouts de la FAQ
+  while (/\[mark\]((?:(?!\[mark\])[\s\S])*?)\[\/mark\]/i.test(html)) {
+    html = html.replace(/\[mark\]((?:(?!\[mark\])[\s\S])*?)\[\/mark\]/i, '<mark class="bb-mark">$1</mark>');
+  }
   while (/\[sup\]((?:(?!\[sup\])[\s\S])*?)\[\/sup\]/i.test(html)) {
     html = html.replace(/\[sup\]((?:(?!\[sup\])[\s\S])*?)\[\/sup\]/i, "<sup>$1</sup>");
   }
@@ -258,6 +289,7 @@ export function parseBBCode(text: string, postStatusMap?: QuoteStatusMap, curren
   }
 
   // 6. Links
+  html = renderWikiLinks(html, options.wikiBaseUrl);
   html = html.replace(/\[url=(.*?)\](.*?)\[\/url\]/gi, (match, url, content) => {
     return `<a href="${safeAttributeUrl(url)}" target="_blank" rel="noopener noreferrer" style="color:var(--bb-accent-text); text-decoration:underline;">${content}</a>`;
   });
@@ -431,6 +463,7 @@ export function parseInlineBBCode(text: string): string {
   html = html.replace(/\[url=(.*?)\](.*?)\[\/url\]/gi, "$2");
   html = html.replace(/\[url\](.*?)\[\/url\]/gi, "$1");
   html = html.replace(/\[topic=([a-zA-Z0-9_-]+)\](.*?)\[\/topic\]/gi, "📌 $2");
+  html = html.replace(WIKI_TAG, "$2");
   while (/\[quote(?:=([^|\]]+)\|?([a-zA-Z0-9_-]*)(?:\|([^\]]*))?)?\]((?:(?!\[quote)[\s\S])*?)\[\/quote\]/i.test(html)) {
     html = html.replace(/\[quote(?:=([^|\]]+)\|?([a-zA-Z0-9_-]*)(?:\|([^\]]*))?)?\]((?:(?!\[quote)[\s\S])*?)\[\/quote\]/i, (match, userId, postId, userName, content) => {
       const displayName = userName || userId;

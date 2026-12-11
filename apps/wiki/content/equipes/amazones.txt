@@ -2,6 +2,13 @@
 type: TEAM
 title: Amazones
 sourceKind: GW_BOOK
-sourceRef: 
-fields: {"tier":"1","rerollCost":50000,"apothecary":true,"specialRules":["Super-ligue de Lustrie"]}
+sourceRef: page 161
+fields: {"tier": "1", "rerollCost": 60000, "apothecary": true, "specialRules": [], "leagues": ["Super-ligue de Lustrie"]}
 ---
+[b]ÉQUIPES CÉLÈBRES : KARA TEMPLE HARPIES, PATRAXI PYTHONS, SKYWATCH SENTINELS[/b]
+Les équipes d'Amazones viennent du plus profond des jungles de Lustrie, et ces guerrières à l'exceptionnelle condition physique semblent taillées sur mesure pour jouer au Blood Bowl. Leur agilité naturelle leur permet de se frayer un chemin à travers les défenses adverses avant même que celles-ci n'aient découvert leur faille. Sur le terrain, les Amazones s'inspirent des diverses créatures de la jungle pour optimiser leur style de jeu. Certaines s'élancent aussi vivement qu'un piranha et exploitent leur vitesse pour frapper les joueurs adverses avant de s'écarter sans le moindre effort. D'autres adoptent la patience et la précision du python afin d'effectuer des passes parfaites au moment le plus opportun. D'autres encore, investies de la puissance du jaguar, enfoncent les rangs adverses pour leur faire manger la pelouse. Bien que leurs méthodes d'entraînement demeurent un secret bien gardé, les résultats sont là, et les équipes d'Amazones se retrouvent fréquemment au sommet des classements à travers tout le Vieux Monde.
+
+[b]LIGUES :[/b] [wiki=super-ligue-de-lustrie]Super-ligue de Lustrie[/wiki]
+[b]RÈGLES SPÉCIALES :[/b] Néant
+
+0-8 relances d'équipe : 60 000 pièces d'or chacune. Apothicaire : OUI

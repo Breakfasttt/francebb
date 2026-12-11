@@ -2,9 +2,8 @@
 type: STAR_PLAYER
 title: Grombrindal
 sourceKind: GW_BOOK
-sourceRef: 
-fields: {"ma":"6","st":"4","ag":"3+","pa":"3+","av":"9+","cost":210000,"skills":["Blocage","Châtaigne (+1)","Crâne Épais","Équilibre","Esquive en Force","Intrépide","Solitaire (4+)","Stabilité"],"playsFor":["Classique du Vieux Monde","Super-Ligue du Bord du Monde"],"specialRule":"Sagesse du Nain Blanc"}
+sourceRef: page 201
+fields: {"ma": "5", "st": "3", "ag": "3+", "pa": "4+", "av": "10+", "cost": 170000, "skills": ["Blocage", "Châtaigne", "Crâne Épais", "Équilibre", "Esquive en Force", "Intrépide", "Solitaire (4+)", "Stabilité"], "playsFor": ["Coupe Dé à Coudre Halfling", "Classique du Vieux Monde", "Super-ligue du Bord du Monde"], "specialRule": "Sagesse du Nain Blanc", "keywords": ["Nain", "Bloqueur"]}
 ---
-
-=== notes ===
-Résumé de la règle spéciale (à remplacer par le texte du livre) : Sagesse du Nain Blanc : Donne une compétence (Châtaigne, Équilibre, etc.) à un allié proche.
+[b]RÈGLE SPÉCIALE[/b]
+[b]Sagesse du Nain Blanc :[/b] Une fois par match, quand Grombrindal est activé, il peut choisir un coéquipier à 2 cases ou moins. Ce coéquipier gagne une des Compétences suivantes jusqu'à la fin du tour : [wiki=chataigne]Châtaigne[/wiki], [wiki=equilibre]Équilibre[/wiki], [wiki=esquive-en-force]Esquive en Force[/wiki], [wiki=intrepide]Intrépide[/wiki].

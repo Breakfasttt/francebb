@@ -1,0 +1,92 @@
+---
+type: LORE
+title: Anecdotes du livre
+sortKey: 900
+sourceKind: GW_BOOK
+sourceRef: pages 8 à 215
+---
+[b]LE SAVIEZ-VOUS...[/b]
+Les rediffusions de matchs de la Ligue de Lustrie sur Cabalvision viendraient de [wiki=slanns-naf]Slanns[/wiki] endormis qui revivent leurs souvenirs sous une forme plus divertissante !
+
+[b]LE SAVIEZ-VOUS...[/b]
+La plus célèbre équipe de l'histoire du Blood Bowl fut celle des Deadrock Dodgers. Ces [wiki=gobelins]Gobelins[/wiki] rusés et sournois sont parvenus à violer toutes les règles du Blood Bowl (jusqu'à la dernière des 14 000 pages !)... sauf une. Cracher sur les spectateurs, contaminer le réseau local d'eau courante... ils ont tout fait! La seule règle qu'ils n'ont jamais réussi à enfreindre ? L'interdiction d'utiliser sa barbe pour chatouiller l'arbitre !
+
+[b]LE SAVIEZ-VOUS...[/b]
+Le débat fait rage entre les fans des Elfes sylvains et des [wiki=elfes-noirs]Elfes Noirs[/wiki] pour savoir qui de [wiki=jordell-flechevive]Jordell Freshbreeze[/wiki] ou de [wiki=jeremiah-kool]Jeremiah Kool[/wiki] est le meilleur joueur. Les bastons qui en résultent sont souvent plus mémorables que les matchs eux-mêmes !
+
+[b]LE SAVIEZ-VOUS...[/b]
+Les gagnants de la Full Beard Cup étaient jadis conviés à une fête démentielle avec de la bière Bugman XXXXXX à volonté, et ce jusqu'à la victoire des Norsca Rampagers en 2498, qui faillirent détruire la taverne quand celle-ci tomba à court de boisson !
+
+[b]LE SAVIEZ-VOUS...[/b]
+[wiki=grashnak-noirsabot]Grashnak Blackhoof[/wiki] avait autrefois sa ligne d'accessoires de natation, appelée "Hoofwear". Elle était très populaire chez les Hommes-bêtes pour la grande qualité de ses protège-cornes et ses bonnets de bain d'une taille prodigieuse.
+
+[b]LE SAVIEZ-VOUS...[/b]
+Les Elfheim Eagles sont la seule équipe d'Elfes à avoir exprimé une rancune. Ils s'y sont résolus contre Mazdak l'Odorant, qui testait sa tristement célèbre Rune Maîtresse de Flatulence lors d'un match contre les Eagles : plusieurs Elfes s'en sont sentis malades et au moins l'un d'eux a succombé à la puanteur !
+
+[b]LES ANECDOTES DE HACKSPIT QUILLCHEWER...[/b]
+Saviez-vous que les Nurgle's Rotters ont un stade pour jouer à domicile? Si vous n'en aviez jamais entendu parler, c'est normal. Ils n'ont encore jamais réussi à convaincre une autre équipe de venir y jouer...
+
+[b]LE SAVIEZ-VOUS...[/b]
+Depuis l'incident des Screaming Shrubberies en 2490, le Stadium de l'Empereur Luitpold I d'Altdorf déploie un régiment de jardiniers armés de tronçonneuses sur le terrain en présence d'équipes de Nurgle !
+
+[b]LE SAVIEZ-VOUS...[/b]
+Contrairement à la croyance populaire et aux rumeurs persistantes, la surface de jeu révolutionnaire en astrogranite n'est absolument pas faite des os de finalistes de Blood Bowl Vaincus. Enfin, c'est tout du moins ce qu'on nous a juré !
+
+[b]LE SAVIEZ-VOUS...[/b]
+Suite à l'effondrement de la NAF, une poignée d'actionnaires et de prêtres acharnés ont formé un comité en exil, sous prétexte que des "gratte-papier ont arraché le sport des mains de ses honnêtes bienfaiteurs et fondateurs légitimes". Après nombre de manifestations, et guère de résultats, ils tentèrent de perturber la Chaos Cup ; la rumeur prétend qu'à ce jour, ils errent encore dans la sinistre Chambre des Échos.
+
+[b]LES ANECDOTES DE HACKSPIT QUILLCHEWER ![/b]
+Beaucoup d'équipes ont des règles très strictes quant à l'usage de substances destinées à améliorer les performances (ou altérer la réalité !). Par exemple, tout joueur des Lowdown Rats qui n'a pas sur lui au moins un sachet de Champignons Bonnets-de-fou s'expose à une lourde contravention!
+
+[b]LES POTINS DE VESTIAIRE DE BOB...[/b]
+"La bleusaille, de nos jours, elle a la vie facile. De mon temps, il fallait battre un homme poisson enduit d'huile à la lutte rien que pour gagner sa place sur le banc des remplaçants !"
+
+[b]LE SAVIEZ-VOUS...[/b]
+L'équipe de [wiki=hauts-elfes]Hauts Elfes[/wiki] des Dragon Princes était exclusivement composée de princes et de hauts seigneurs elfes si dédaigneux qu'ils refusèrent de jouer contre quiconque n'était pas d'un rang égal au leur. Par conséquent, ils n'ont jamais joué, et l'équipe fut dissoute après cinq saisons sans avoir disputé le moindre match !
+
+[b]LE SAVIEZ-VOUS...[/b]
+Aucune équipe de [wiki=halflings]Halflings[/wiki] n'a jamais gagné de championnat majeur dans toute l'histoire de la discipline. Pourquoi s'obstinent-ils ? Pour le festin d'après match, pardi !
+
+[b]LE SAVIEZ-VOUS...[/b]
+L'équipe de Halflings des Stunted Stoutfellows a pu remercier sa bonne étoile lorsque ses adversaires, les Chaos All-Stars, ont été retardés pour leur match, n'arrivant qu'après la première mi-temps : à ce moment-là, les hardis petits Stoutfellows tenaient encore bon et n'étaient menés que 2 à 1 !
+
+[b]LE SAVIEZ-VOUS...[/b]
+Les billets saisonniers pour les matchs de Blood Bowl varient de 220 couronnes pour un abonnement aux Reikland Reavers, à un gros panier de petits pains sucrés pour l'équipe de Halflings des Greenfield Grasshuggers, en passant par trois poulets et un sac de rats pour un accès à vie aux matchs des Scarcrag Snivellers !
+
+[b]LES POTIN DE VESTIAIRE DE BOB...[/b]
+Un conseil de pro pour les taches de sang sur votre maillot : si on peut voir encore un peu de la couleur d'origine, c'est que vous ne jouez pas comme il faut !
+
+[b]LES POTINS DE VESTIAIRE DE BOB...[/b]
+Pendant la grève de 2477, les Asgard Ravens en ont profité pour aligner leur escouade de cheerleaders face aux Lowdown Rats. Ça a été un des matchs les plus violents que j'ai pu voir !
+
+[b]LE SAVIEZ-VOUS...[/b]
+L'agence de voyages de [wiki=kiroth-krakeneye]Kiroth Krakeneye[/wiki], les Croisières Corsaires, promet de montrer à ses clients les merveilles du monde, Vieux et Nouveau. Les survivants ne manquent jamais de vanter leur aventure; sûrement parce qu'il faut donner un avis positif si on veut en revenir libre !
+
+[b]LE SAVIEZ-VOUS...[/b]
+Quand les équipes de [wiki=skavens]Skavens[/wiki] sont apparues, les érudits n'eurent plus d'arguments pour nier l'existence des hommes-rats. Pour compenser, ils commencèrent à prétendre que les [wiki=snotlings]Snotlings[/wiki] n'étaient que des Gobelins juvéniles, et qu'il fallait arrêter de les considérer comme deux espèces distinctes. Jusqu'ici, personne n'a osé se lancer dans l'étude de l'origine des Gobelins pour réfuter cette hypothèse.
+
+[b]LE SAVIEZ-VOUS...[/b]
+Le nouveau menu salade de Nurgle Burger est actuellement responsable de la moitié des pathologies associées au Blood Bowl.
+
+[b]LES RUMEURS DE MINDY PIEWHISTLE...[/b]
+On peut en apprendre beaucoup sur une équipe en observant ce qu'elle fait entre deux saisons. Par exemple, les Reikland Reavers se consacrent à leurs tournées et leurs dédicaces. Sur cette seule année, Griff a publié sa dernière autobiographie et d'après les premiers chiffres, les ventes vont sûrement dépasser celles des 22 précédentes !
+
+[b]LE SAVIEZ-VOUS...[/b]
+Les Rejetons du Chaos sont considérés comme l'œuvre des dieux par les règles officielles du Blood Bowl, et aucune équipe ne saurait être disqualifiée d'une compétition en raison de ses actions. En 2426 ces deux préceptes ont permis l'émergence d'équipes entièrement composées de Rejetons, mais l'idée a vite été abandonnée. En effet, en raison de leur physique mutant et changeant, il était difficile de leur enfiler un maillot.
+
+[b]L'AVIS DE TATZINA...[/b]
+"L'or n'est jamais vulgaire, mes chéris, et les [wiki=rois-des-tombes]Rois des Tombes[/wiki] savent porter leur extravagance. Je ne me lasse pas de ces somptueuses coiffes de Nehekhara ; attendez-vous à ce qu'elles partent comme des petits pains plus vite que la collection de heaumes de Borak la saison dernière.
+
+Joueur antique rime avec tenue rétro plus chaude que le soleil du désert. Les Rois des Tombes usent et abusent d'accessoires du meilleur goût, en combinant crânes dorés, somptueux scarabées et le lin au blanc cassé le plus impeccable. Après Geheimnistag, nul doute que ce style s'exportera de Praag à Nuln chez les fêtards !"
+
+[b]CITATIONS[/b]
+
+[i]"Tapez-les jusk'à c'k'ils gigotent plus, pis vous pourrez aller marquer…" - Varag Mâche-goule[/i]
+
+[i]"J'agressais pô ! Et mêm' si k'j'agressais, j'vois pô l'problèm' !" – [wiki=gobbo-le-noir]Le Gob' Noir[/wiki][/i]
+
+[i]"La clé de la victoire est l'excellence. Fort heureusement, j'excelle à l'excellence !" – [wiki=griff-oberwald]Griff Oberwald[/wiki][/i]
+
+[i]"Le plus grand joueur de l'histoire du Blood Bowl est, sans conteste, Lord Borak !" – Lord Borak[/i]
+=== notes ===
+Les encadrés d'anecdotes du livre (« Le saviez-vous... », « Les anecdotes de Hackspit Quillchewer », « Les potins de vestiaire de Bob », « Les rumeurs de Mindy Piewhistle », « L'avis de Tatzina ») et les citations de joueurs sont dispersés dans le livre ; ils sont réunis ici dans l'ordre des pages : 8, 10, 16, 18, 33, 37, 39, 40, 46, 49, 53, 64, 67, 74, 79, 81, 86, 98, 112, 143, 145, 146, 156, 215 ; citations pages 60, 68, 72 et 106. Les titres gardent l'orthographe du livre (« Les potin de vestiaire de Bob » page 86).

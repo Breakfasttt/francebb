@@ -2,9 +2,8 @@
 type: STAR_PLAYER
 title: Kiroth Krakeneye
 sourceKind: GW_BOOK
-sourceRef: 
-fields: {"ma":"6","st":"3","ag":"3+","pa":"-","av":"9+","cost":140000,"skills":["Présence Perturbante","Répulsion","Sur le Ballon","Tacle","Tentacules","Solitaire (4+)"],"playsFor":["Ligue des Royaumes Elfiques"],"specialRule":"Encre Noire"}
+sourceRef: page 204
+fields: {"ma": "7", "st": "3", "ag": "2+", "pa": "3+", "av": "8+", "cost": 160000, "skills": ["Présence Perturbante", "Répulsion", "Solitaire (4+)", "Sur le Ballon", "Tacle", "Tentacules"], "playsFor": ["Ligue des Royaumes Elfiques"], "specialRule": "Encre Noire", "keywords": ["Elfe", "Coureur"]}
 ---
-
-=== notes ===
-Résumé de la règle spéciale (à remplacer par le texte du livre) : Encre Noire : Peut déconcentrer un adversaire marqué au début de son activation.
+[b]RÈGLE SPÉCIALE[/b]
+[b]Encre Noire :[/b] Une fois par match, au début de n'importe laquelle de ses activations, Kiroth a le droit de choisir un joueur adverse qu'il Marque. Le joueur choisit devient Déconcentré jusqu'à sa prochaine activation.

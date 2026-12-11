@@ -1,9 +1,0 @@
----
-type: SPECIAL_RULE
-title: Super-Ligue Lustrienne
-sourceKind: GW_BOOK
-sourceRef: 
----
-
-=== notes ===
-Résumé (à remplacer par le texte du livre) : Règle régionale (Amazones, Hommes-Lézards, Slann). Définit l'accès aux Coups de Pouce et Star Players.

@@ -4,6 +4,7 @@ title: Lanceur Vampire
 sortKey: 3
 parent: vampires
 sourceKind: GW_BOOK
-sourceRef: 
-fields: {"qty":"0-2","ma":"6","st":"4","ag":"2+","pa":"2+","av":"9+","cost":110000,"skills":["Passe","Regard Hypnotique","Régénération","Soif de Sang (2+)"],"primary":"AGP","secondary":"F"}
+sourceRef: page 190
+fields: {"qty": "0-2", "ma": "6", "st": "4", "ag": "2+", "pa": "2+", "av": "9+", "cost": 110000, "skills": ["Passe", "Regard Hypnotique", "Régénération", "Soif de Sang (2+)"], "primary": "A, G, P", "secondary": "F", "keywords": ["Vampire", "Lanceur", "Mort-vivant"]}
 ---
+

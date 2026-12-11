@@ -1,9 +1,10 @@
 ---
 type: POSITIONAL
-title: Trois-quart Gnome
+title: Trois-quarts Gnome
 sortKey: 1
 parent: gnomes
 sourceKind: GW_BOOK
-sourceRef: 
-fields: {"qty":"0-16","ma":"5","st":"2","ag":"3+","pa":"4+","av":"7+","cost":40000,"skills":["Rétablissement","Poids Plume","Minus","Lutte"],"primary":"A","secondary":"SGF"}
+sourceRef: page 167
+fields: {"qty": "0-16", "ma": "5", "st": "2", "ag": "3+", "pa": "4+", "av": "7+", "cost": 40000, "skills": ["Lutte", "Minus", "Poids Plume", "Rétablissement"], "primary": "A", "secondary": "F, G, S", "keywords": ["Gnome", "Trois-quarts"]}
 ---
+

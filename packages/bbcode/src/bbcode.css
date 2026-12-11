@@ -253,3 +253,27 @@
     transition: none;
   }
 }
+
+/* Passage surligné ([mark]) : voile de la couleur d'accent du thème, texte inchangé */
+.bb-mark {
+  background: var(--bb-accent-soft);
+  color: inherit;
+  border-radius: 2px;
+  padding: 0 2px;
+  box-decoration-break: clone;
+  -webkit-box-decoration-break: clone;
+}
+
+/* Lien vers une page du wiki des règles ([wiki]) : couleur du texte, souligné en pointillé discret (le rouge reste au
+   survol, DESIGN.md) ; son aperçu s'ouvre au survol (@bbfrance/wiki-preview) */
+.bb-wiki-link {
+  color: inherit;
+  text-decoration: underline dotted;
+  text-decoration-color: var(--bb-text-muted);
+  text-underline-offset: 3px;
+}
+.bb-wiki-link:hover {
+  color: var(--bb-accent-text);
+  text-decoration-style: solid;
+  text-decoration-color: currentColor;
+}

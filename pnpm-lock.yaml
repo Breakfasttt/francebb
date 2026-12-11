@@ -20,6 +20,9 @@ importers:
 
   apps/bbscheme:
     dependencies:
+      '@bbfrance/ui':
+        specifier: workspace:*
+        version: link:../../packages/ui
       '@prisma/adapter-pg':
         specifier: 7.5.0
         version: 7.5.0
@@ -160,6 +163,9 @@ importers:
       '@bbfrance/ui':
         specifier: workspace:*
         version: link:../../packages/ui
+      '@bbfrance/wiki-preview':
+        specifier: workspace:*
+        version: link:../../packages/wiki-preview
       '@dnd-kit/core':
         specifier: 6.3.1
         version: 6.3.1(react-dom@19.2.4(react@19.2.4))(react@19.2.4)
@@ -272,6 +278,9 @@ importers:
       '@bbfrance/ui':
         specifier: workspace:*
         version: link:../../packages/ui
+      '@bbfrance/wiki-preview':
+        specifier: workspace:*
+        version: link:../../packages/wiki-preview
       '@prisma/adapter-pg':
         specifier: 7.5.0
         version: 7.5.0
@@ -441,6 +450,28 @@ importers:
       tailwind-merge:
         specifier: 3.7.0
         version: 3.7.0
+    devDependencies:
+      '@types/react':
+        specifier: 19.2.14
+        version: 19.2.14
+      '@types/react-dom':
+        specifier: 19.2.3
+        version: 19.2.3(@types/react@19.2.14)
+      react:
+        specifier: 19.2.4
+        version: 19.2.4
+      react-dom:
+        specifier: 19.2.4
+        version: 19.2.4(react@19.2.4)
+      typescript:
+        specifier: 5.9.3
+        version: 5.9.3
+
+  packages/wiki-preview:
+    dependencies:
+      '@bbfrance/ui':
+        specifier: workspace:*
+        version: link:../ui
     devDependencies:
       '@types/react':
         specifier: 19.2.14

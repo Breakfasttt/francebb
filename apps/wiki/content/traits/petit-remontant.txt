@@ -2,5 +2,7 @@
 type: TRAIT
 title: Petit Remontant
 sourceKind: GW_BOOK
-sourceRef: 
+sourceRef: page 132
+fields: {"usage": "Actif"}
 ---
+À la fin de chaque Tour adverse, jetez un D6 pour chaque coéquipier À Terre à 3 cases ou moins d'un ou plusieurs joueurs Debout ayant ce Trait. Sur 5+, le joueur À Terre peut immédiatement se relever. Si un joueur ayant ce Trait se relève suite à un coéquipier utilisant ce Trait, il ne peut pas aussi utiliser ce Trait pendant le même Tour.

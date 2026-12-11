@@ -7,4 +7,7 @@ fields: {"ma":"6","st":"4","ag":"3+","pa":"3+","av":"9+","cost":210000,"skills":
 ---
 
 === notes ===
-Résumé de la règle spéciale (à remplacer par le texte du livre) : Séquelle : Double les chances d'élimination sur un blocage (1x par match).
+Résumé de la règle spéciale (à remplacer par le texte du livre) : [wiki=sequelle]Séquelle[/wiki] : Double les chances d'élimination sur un blocage (1x par match).
+
+=== notes ===
+Ce Star Player ne figure pas dans le livre de règles de 2025 (pages 195 à 211) : il vient sans doute du PDF des [wiki=star-players]Star Players[/wiki] de warhammer-community.com. Sa fiche reprend les anciennes données du dépôt, à vérifier.

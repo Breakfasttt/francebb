@@ -319,6 +319,31 @@ export default function BBCodeEditor({ name, id, defaultValue = "", placeholder,
     setActiveTool(null);
   };
 
+  // Lien vers une page du wiki des règles (carte 229) : l'adresse de la page (« esquive ») ou son adresse complète
+  const [wikiError, setWikiError] = useState<string>();
+  const submitWiki = () => {
+    const raw = toolInputUrl.trim().replace(/[?#].*$/, "").replace(/\/+$/, "");
+    const slug = (raw.split("/").pop() ?? "").toLowerCase();
+    if (!/^[a-z0-9](?:[a-z0-9-]{0,78}[a-z0-9])?$/.test(slug)) {
+      setWikiError("Colle l'adresse de la page du wiki, ou sa fin, par exemple « esquive ».");
+      return;
+    }
+    const textarea = textareaRef.current;
+    if (!textarea) return;
+    const { selectionStart: start, selectionEnd: end, value } = textarea;
+    const label = toolInputText.trim() || value.substring(start, end) || slug;
+    const tag = `[wiki=${slug}]${label}[/wiki]`;
+    handleContentChange(value.substring(0, start) + tag + value.substring(end));
+    setTimeout(() => {
+      textarea.focus();
+      textarea.setSelectionRange(start + tag.length, start + tag.length);
+    }, 0);
+    setToolInputUrl("");
+    setToolInputText("");
+    setWikiError(undefined);
+    setActiveTool(null);
+  };
+
   const submitLink = () => {
     if (toolInputUrl) {
       if (!textareaRef.current) return;
@@ -480,7 +505,7 @@ export default function BBCodeEditor({ name, id, defaultValue = "", placeholder,
       setSelectedTopic(null);
       setMentionQuery("");
       setMentionResults([]);
-      if ((tool === "link" || tool === "topic" || tool === "spoiler" || tool === "accordion") && textareaRef.current) {
+      if ((tool === "link" || tool === "wiki" || tool === "topic" || tool === "spoiler" || tool === "accordion") && textareaRef.current) {
         const textarea = textareaRef.current;
         const selected = content.substring(textarea.selectionStart, textarea.selectionEnd);
         if (selected) {
@@ -605,6 +630,20 @@ export default function BBCodeEditor({ name, id, defaultValue = "", placeholder,
               <Input id={fieldId("link-text")} type="text" value={toolInputText} onChange={(e) => setToolInputText(e.target.value)} />
             </Field>
             <Button type="button" variant="primary" size="tap" onClick={submitLink}>
+              Insérer le lien
+            </Button>
+          </div>
+        );
+      case "wiki":
+        return (
+          <div className="flex flex-col gap-3">
+            <Field label="Page du wiki" htmlFor={fieldId("wiki-page")} hint="Adresse de la page, ou sa fin : « esquive », « star-players/griff-oberwald »…" error={wikiError}>
+              <Input id={fieldId("wiki-page")} type="text" inputMode="url" autoComplete="off" value={toolInputUrl} onChange={(e) => { setToolInputUrl(e.target.value); setWikiError(undefined); }} data-autofocus />
+            </Field>
+            <Field label="Texte affiché (facultatif)" htmlFor={fieldId("wiki-text")} hint="Sans texte, c'est le texte sélectionné ou l'adresse de la page qui s'affiche.">
+              <Input id={fieldId("wiki-text")} type="text" value={toolInputText} onChange={(e) => setToolInputText(e.target.value)} />
+            </Field>
+            <Button type="button" variant="primary" size="tap" onClick={submitWiki}>
               Insérer le lien
             </Button>
           </div>

@@ -2,9 +2,8 @@
 type: STAR_PLAYER
 title: Skrull Halfheight
 sourceKind: GW_BOOK
-sourceRef: 
-fields: {"ma":"6","st":"3","ag":"4+","pa":"3+","av":"9+","cost":150000,"skills":["Prise Sûre","Régénération","Solitaire (4+)"],"playsFor":["Super-Ligue du Bord du Monde"],"specialRule":"Coup d'œil"}
+sourceRef: page 208
+fields: {"ma": "6", "st": "3", "ag": "4+", "pa": "3+", "av": "9+", "cost": 150000, "skills": ["Crâne Épais", "Nerfs d'Acier", "Passe", "Précision", "Prise Sûre", "Régénération", "Solitaire (4+)"], "playsFor": ["Spot de Sylvanie", "Super-ligue du Bord du Monde"], "specialRule": "Fort en Jeu de Passe", "keywords": ["Nain", "Mort-vivant", "Squelette", "Lanceur"]}
 ---
-
-=== notes ===
-Résumé de la règle spéciale (à remplacer par le texte du livre) : Coup d'œil : Peut relancer un jet de passe.
+[b]RÈGLE SPÉCIALE[/b]
+[b]Fort en Jeu de Passe :[/b] Une fois par match, quand Skrull effectue une [wiki=actions-de-passe]Action de Passe[/wiki], il peut modifier le résultat du Test de Compétence de Passe de la valeur de sa caractéristique de F, jusqu'à un maximum de 6.

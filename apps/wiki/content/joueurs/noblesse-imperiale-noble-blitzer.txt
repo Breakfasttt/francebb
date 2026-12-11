@@ -1,9 +1,10 @@
 ---
 type: POSITIONAL
-title: Noble Blitzer
+title: Blitzeur Noble
 sortKey: 4
 parent: noblesse-imperiale
 sourceKind: GW_BOOK
-sourceRef: 
-fields: {"qty":"0-2","ma":"7","st":"3","ag":"3+","pa":"4+","av":"9+","cost":90000,"skills":["Blocage","Réception","Pro"],"primary":"GA","secondary":"PF"}
+sourceRef: page 178
+fields: {"qty": "0-2", "ma": "7", "st": "3", "ag": "3+", "pa": "4+", "av": "9+", "cost": 90000, "skills": ["Blocage", "Pro", "Réception"], "primary": "A, G", "secondary": "F, P", "keywords": ["Humain", "Blitzeur"]}
 ---
+

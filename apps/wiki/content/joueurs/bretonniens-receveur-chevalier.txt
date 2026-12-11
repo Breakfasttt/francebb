@@ -1,9 +1,10 @@
 ---
 type: POSITIONAL
-title: Receveur Chevalier
+title: Receveur Chevalier Bretonnien
 sortKey: 2
 parent: bretonniens
 sourceKind: GW_BOOK
-sourceRef: 
-fields: {"qty":"0-2","ma":"7","st":"3","ag":"3+","pa":"4+","av":"9+","cost":85000,"skills":["Intrépide","Nerfs d’Acier","Réception"],"primary":"AG","secondary":"F"}
+sourceRef: page 163
+fields: {"qty": "0-2", "ma": "7", "st": "3", "ag": "3+", "pa": "4+", "av": "9+", "cost": 85000, "skills": ["Intrépide", "Nerfs d'Acier", "Réception"], "primary": "A, G", "secondary": "F", "keywords": ["Humain", "Receveur"]}
 ---
+

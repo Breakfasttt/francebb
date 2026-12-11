@@ -1,9 +1,12 @@
 ---
 type: SPECIAL_RULE
-title: Maîtres de la Non-Vie
+title: Maîtres de la Non-vie
+sortKey: 5
 sourceKind: GW_BOOK
-sourceRef: 
+sourceRef: page 155
 ---
+[i]Collectivement appelés "morts-vivants", les membres de ces équipes seront souvent rejoints par des défunts récents, qui font de parfaits trois-quarts. Parfois, un Nécromancien un peu trop enthousiaste n'attendra même pas que le cadavre d'un joueur adverse soit froid pour le relever et lui faire changer de maillot avant de l'envoyer sur le terrain affronter ses anciens coéquipiers ![/i]
 
-=== notes ===
-Résumé (à remplacer par le texte du livre) : Si un joueur adverse meurt, on peut Relever le Mort et gagner un Trois-quart Zombie.
+Une fois par match, si un joueur adverse ayant une Force de 4 ou moins et n'ayant pas le Trait [wiki=minus]Minus[/wiki] subit un résultat Mort lors du jet sur le [wiki=tableau-d-elimination]Tableau d'Élimination[/wiki], une équipe avec cette règle spéciale peut Relever le Mort. En ce cas, elle peut immédiatement ajouter un unique joueur [b]Trois-quarts[/b] de sa [wiki=fiches-d-equipe]Fiche d'Équipe[/wiki] à son Box des Réserves. Ceci peut amener une équipe à avoir temporairement plus de 16 joueurs pour le restant du match.
+
+À la Séquence d'Après Match, quand vous embauchez de nouveaux joueurs pour votre équipe, vous pouvez embaucher de façon permanente et gratuitement le nouveau joueur [b]Trois-quarts[/b], tant que votre Liste d'Équipe ne compte pas déjà 16 joueurs, sinon, il est perdu. Le joueur ajoute quand même sa valeur totale à votre Valeur d'Équipe.

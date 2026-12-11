@@ -1,0 +1,35 @@
+---
+type: LORE
+title: Publicités du Vieux Monde
+sortKey: 901
+sourceKind: GW_BOOK
+sourceRef: pages 139, 157, 191
+---
+[b]LIGHTNINGADE ![/b]
+[b]FATIGUÉ? MOROSE? À PLAT? IL VOUS FAUT LIGHTNINGADE![/b]
+
+GOÛTEZ À L'ÉLAN DE LA FOUDRE EN BOUTEILLE! RICHE EN ÉLECTRICLYTES, LIGHTNINGADE EST LE CARBURANT IDÉAL POUR VOTRE JOURNÉE! UNE SEULE GORGÉE DE CE DÉLICIEUX MÉLANGE DE JUS* EXOTIQUES ET D'UNE PINCÉE DE MAGIE CÉLESTE ALLUMERA L'ÉTINCELLE EN VOUS!
+
+DÉMARREZ VOTRE JOURNÉE SUR LES CHAPEAUX DE ROUES AVEC LIGHTNINGADE!
+
+[size=85%]*LIGHTNINGADE CONTIENT DES BAIES DE SUREAU, DE L'EAU, ET DES EXTRAITS DE TROLL ET D'AZYR, LE VENT DE MAGIE. POUR UNE LISTE EXHAUSTIVE DES INGRÉDIENTS, ET SI VOUS AVEZ DES QUESTIONS D'ORDRE SANITAIRE, CONSULTEZ L'APOTHICAIRE APPROUVÉ PAR LIGHTNINGADE LE PLUS PROCHE.[/size]
+
+[b]BURGERS PESTO-LENCE[/b]
+NOUVEAU! MIAM!
+
+[b]L'EN-CAS DES CHAMPIONS![/b]
+Croquez le nouveau burger Pesto-lence: un délicieux sandwich doué d'une vie propre! Mettez votre palais, et votre âme, au défi!
+
+Méritez votre satiété en soumettant votre repas par la force, puis délectez-vous de la gloire de la victoire!
+
+[b]RENDEZ-VOUS CHEZ VOTRE NURGLE BURGER! DISPONIBLE JUSQU'AU 32 ULRICZEIT![/b]
+
+[b]CABALVISION[/b]
+[b]VIVEZ L'ACTION COMME SI VOUS Y ÉTIEZ![/b]
+
+LA NOUVELLE BOULE "SCRYLITE" DE CABALVISION: UN MAX DE DÉTAILS POUR UN PRIX MINI! TOUS LES MATCHS À LA MAISON! FAITES-VOUS PLAISIR POUR SEULEMENT 4 PIÈCES D'OR !*
+
+[size=85%]*17 PIÈCES D'OR DE FRAIS D'INSTALLATION. DES FRAIS D'ABONNEMENT MENSUELS S'APPLIQUENT.[/size]
+
+=== notes ===
+Trois publicités pour rire, chacune sur une page entière du livre : Lightningade (page 139), Burgers Pesto-lence de Nurgle Burger (page 157) et Cabalvision (page 191). Le texte est en capitales dans le livre.

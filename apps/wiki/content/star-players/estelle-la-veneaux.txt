@@ -1,10 +1,9 @@
 ---
 type: STAR_PLAYER
-title: Estelle La Veneaux
+title: Estelle la Veneaux
 sourceKind: GW_BOOK
-sourceRef: 
-fields: {"ma":"6","st":"3","ag":"3+","pa":"4+","av":"8+","cost":190000,"skills":["Esquive","Garde","Glissade Contrôlée","Présence Perturbante","Solitaire (4+)"],"playsFor":["Super-Ligue de Lustrie"],"specialRule":"Malédiction Funeste"}
+sourceRef: page 198
+fields: {"ma": "6", "st": "3", "ag": "3+", "pa": "4+", "av": "8+", "cost": 190000, "skills": ["Esquive", "Garde", "Glissade Contrôlée", "Présence Perturbante", "Solitaire (4+)"], "playsFor": ["Super-ligue de Lustrie"], "specialRule": "Malédiction Funeste", "keywords": ["Humain", "Trois-quarts"]}
 ---
-
-=== notes ===
-Résumé de la règle spéciale (à remplacer par le texte du livre) : Malédiction Funeste : Peut empêcher un adversaire proche d'être activé au tour suivant sur 2+.
+[b]RÈGLE SPÉCIALE[/b]
+[b]Malédiction Funeste :[/b] Une fois par match, au début de l'activation d'Estelle, elle a le droit de choisir un joueur adverse à 5 cases ou moins d'elle puis de jeter un D6. Sur 2+, le joueur choisi devient Déconcentré et on ne peut pas l'activer au tour suivant de son équipe.

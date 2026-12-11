@@ -1,9 +1,10 @@
 ---
 type: POSITIONAL
-title: Rat des Clans des Bas-Fonds
+title: Rat des Clans Skaven
 sortKey: 3
 parent: defi-des-bas-fonds
 sourceKind: GW_BOOK
-sourceRef: 
-fields: {"qty":"0-3","ma":"7","st":"3","ag":"3+","pa":"4+","av":"8+","cost":50000,"skills":["Animosité (Gobelins et Snotlings)"],"primary":"SGM","secondary":"AF"}
+sourceRef: page 162
+fields: {"qty": "0-3", "ma": "7", "st": "3", "ag": "3+", "pa": "4+", "av": "8+", "cost": 50000, "skills": ["Animosité (Gobelins)"], "primary": "G, M, S", "secondary": "A, F", "keywords": ["Skaven", "Trois-quarts"]}
 ---
+

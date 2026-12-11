@@ -7,12 +7,14 @@ import localFont from "next/font/local";
 import Link from "next/link";
 import { Toaster } from "@bbfrance/ui";
 import { cookies } from "next/headers";
-import { DEFAULT_SITE_THEME, THEME_COOKIE, isSiteTheme } from "@/lib/themes";
+import { THEME_COOKIE } from "@/lib/themes";
+import { resolveTheme, safeCookieDomain } from "@bbfrance/ui/theme";
 import { ThemeProvider } from "@/common/components/ThemeProvider/ThemeProvider";
 import AppShell from "@/common/components/AppShell/AppShell";
 import NewLookBanner from "@/common/components/AppShell/NewLookBanner";
 import { getNavCounts } from "@/common/components/AppShell/navCounts";
 import { BBCodeInteractions } from "@bbfrance/bbcode/react";
+import { WikiLinkPreviews } from "@bbfrance/wiki-preview";
 import NavigationProgress from "@/common/components/NavigationProgress/NavigationProgress";
 import InAppHistoryTracker from "@/common/components/BackButton/InAppHistoryTracker";
 import { Suspense } from "react";
@@ -51,11 +53,11 @@ export default async function RootLayout({
   const user = session?.user;
   const userRole = (user?.role as UserRole | undefined) ?? "COACH";
   const isBanned = user?.isBanned ?? false;
-  // Visiteur non connecté : thème gardé dans le cookie `bbfrance_theme` (écrit par ThemeProvider), pour que la page
-  // arrive déjà dans ce thème au lieu de passer un instant par le thème par défaut (carte 147, ADR 0005). La mise en
-  // page lit déjà le cookie de session : lire ce cookie-là ne change rien à la façon dont les pages sont calculées.
-  const visitorTheme = user ? undefined : (await cookies()).get(THEME_COOKIE)?.value;
-  const userTheme = user?.theme || (visitorTheme && isSiteTheme(visitorTheme) ? visitorTheme : DEFAULT_SITE_THEME);
+  // Thème : le cookie `bbfrance_theme`, commun au site, au wiki et à BBScheme (option A du 11/12/2026), sinon le thème
+  // du profil, sinon le thème par défaut. La page arrive déjà dans ce thème (carte 147, ADR 0005). La mise en page lit
+  // déjà le cookie de session : lire ce cookie-là ne change rien à la façon dont les pages sont calculées.
+  const userTheme = resolveTheme((await cookies()).get(THEME_COOKIE)?.value, user?.theme);
+  const themeCookieDomain = safeCookieDomain(process.env.THEME_COOKIE_DOMAIN);
 
   const isMod = isModerator(userRole);
   const isAdmin = getRolePower(userRole) >= ROLE_POWER.ADMIN;
@@ -74,11 +76,13 @@ export default async function RootLayout({
           Aller au contenu
         </a>
 
-        <ThemeProvider attribute="data-theme" defaultTheme={userTheme} preferStoredTheme={!session?.user?.id} enableSystem={false}>
+        <ThemeProvider initialTheme={userTheme} cookieDomain={themeCookieDomain} profileTheme={user?.theme || undefined}>
         <AuthProvider session={session}>
         <BannedRedirect isBanned={isBanned} />
           <Toaster />
           <BBCodeInteractions />
+          {/* Aperçu des pages du wiki des règles au survol d'un lien [wiki] (carte 229), si l'adresse du wiki est réglée */}
+          {process.env.NEXT_PUBLIC_WIKI_URL && <WikiLinkPreviews wikiUrl={process.env.NEXT_PUBLIC_WIKI_URL} />}
           {/* Barre de progression en haut de l'écran pendant une navigation (carte 188). Suspense : la barre lit
               l'adresse de la page (useSearchParams), ce que Next.js demande d'isoler ainsi. */}
           <Suspense fallback={null}>

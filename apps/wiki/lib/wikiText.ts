@@ -1,21 +1,16 @@
 /**
  * Liens entre pages du wiki (carte 229). Dans un texte, `[wiki=esquive]Esquive[/wiki]` (ou `[wiki]esquive[/wiki]`)
- * renvoie vers la page « esquive ». Avant l'affichage, la balise devient un lien BBCode ordinaire vers /fiche/<slug>,
- * qui redirige vers la bonne rubrique : le moteur BBCode partagé (@bbfrance/bbcode) n'a pas à connaître le wiki.
+ * renvoie vers la page « esquive » : le moteur BBCode partagé (@bbfrance/bbcode) en fait un lien vers /fiche/<slug>,
+ * qui redirige vers la bonne rubrique, avec l'aperçu de la page au survol. Ce fichier relève les pages citées.
+ *
+ * Ajouts de la FAQ (le livre les signale par la couleur et l'italique) : `[faq]…[/faq]` pour un commentaire de
+ * conception (en rose dans le livre), `[errata]…[/errata]` pour une correction de la règle (en italique dans le
+ * livre). Ils deviennent un passage surligné ([mark] du BBCode partagé) suivi de la mention « FAQ » ou « Errata ».
  * Ce fichier n'importe que entryTypes.ts, pour être testé seul (tests/unit/wikiText.test.mjs).
  */
 import { SLUG_PATTERN } from "./entryTypes";
 
 const WIKI_TAG = /\[wiki(?:=([a-z0-9-]{1,80}))?\]([\s\S]*?)\[\/wiki\]/gi;
-
-/** Remplace les balises [wiki] par des liens BBCode ; une adresse invalide laisse le texte seul. */
-export function expandWikiLinks(text: string): string {
-  return text.replace(WIKI_TAG, (_match, slug: string | undefined, label: string) => {
-    const target = (slug ?? label).trim().toLowerCase();
-    if (!SLUG_PATTERN.test(target)) return label;
-    return `[url=/fiche/${target}]${label}[/url]`;
-  });
-}
 
 /** Adresses des pages citées par un texte, sans doublon. */
 export function extractWikiSlugs(text: string): string[] {
@@ -25,4 +20,23 @@ export function extractWikiSlugs(text: string): string[] {
     if (SLUG_PATTERN.test(target)) slugs.add(target);
   }
   return [...slugs];
+}
+
+const FAQ_TAG = /\[(faq|errata)\]([\s\S]*?)\[\/\1\]/gi;
+
+/** Remplace [faq] et [errata] par un passage surligné suivi de sa mention. */
+export function expandFaqMarks(text: string): string {
+  return text.replace(FAQ_TAG, (_match, kind: string, inner: string) =>
+    kind.toLowerCase() === "faq" ? `[mark]${inner}[/mark][sup]FAQ[/sup]` : `[mark][i]${inner}[/i][/mark][sup]Errata[/sup]`
+  );
+}
+
+/** Le texte contient-il des ajouts de la FAQ ? */
+export function hasFaqMarks(text: string): boolean {
+  return /\[(faq|errata)\]/i.test(text);
+}
+
+/** Toutes les conversions propres au wiki, avant le rendu BBCode. */
+export function expandWikiMarkup(text: string): string {
+  return expandFaqMarks(text);
 }

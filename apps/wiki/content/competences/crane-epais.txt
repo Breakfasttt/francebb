@@ -2,6 +2,7 @@
 type: SKILL
 title: Crâne Épais
 sourceKind: GW_BOOK
-sourceRef: 
-fields: {"category":"Force"}
+sourceRef: page 127
+fields: {"category": "Force", "usage": "Passive"}
 ---
+Quand on fait un Jet de Blessure pour ce joueur, il n'est K.-O. que sur un jet de 9 ; un jet de 8 est traité comme un résultat Sonné. Si ce joueur a aussi le Trait [wiki=minus]Minus[/wiki], alors il n'est K.-O. que sur un jet de 8 ; un jet de 7 sera traité comme un résultat Sonné.

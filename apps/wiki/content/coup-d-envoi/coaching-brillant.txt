@@ -1,0 +1,9 @@
+---
+type: KICKOFF
+title: Coaching Brillant
+sortKey: 7
+sourceKind: GW_BOOK
+sourceRef: page 48
+fields: {"roll": "7"}
+---
+Chaque Coach jette un D6 et y ajoute le nombre de Coachs Assistants sur sa [wiki=fiches-d-equipe]Fiche d'Équipe[/wiki]. Le Coach qui a obtenu le résultat le plus élevé, ou les deux Coachs en cas d'égalité, gagne immédiatement une Relance d'Équipe gratuite pour la Phase à venir. Si cette Relance d'Équipe gratuite n'est pas été utilisée avant la fin de la Phase, elle est perdue.

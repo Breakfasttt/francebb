@@ -2,9 +2,8 @@
 type: STAR_PLAYER
 title: Fungus le Cinglé
 sourceKind: GW_BOOK
-sourceRef: 
-fields: {"ma":"4","st":"7","ag":"3+","pa":"-","av":"8+","cost":80000,"skills":["Arme Secrète","Chaîne & Boulet","Châtaigne (+1)","Minus","Solitaire (4+)"],"playsFor":["Bagarre des Terres Arides","Défi des Bas-Fonds"],"specialRule":"Derviche Tourbillonnant"}
+sourceRef: page 198
+fields: {"ma": "4", "st": "7", "ag": "3+", "pa": "-", "av": "8+", "cost": 80000, "skills": ["Arme Secrète", "Chaîne et Boulet", "Châtaigne", "Minus", "Sans Ballon", "Solitaire (4+)"], "playsFor": ["Bagarre des Terres Arides", "Défi des Bas-fonds"], "specialRule": "Derviche Tourbillonnant", "keywords": ["Gobelin", "Spécial"]}
 ---
-
-=== notes ===
-Résumé de la règle spéciale (à remplacer par le texte du livre) : Derviche Tourbillonnant : Peut relancer le dé de direction de son déplacement (1x par mi-temps).
+[b]RÈGLE SPÉCIALE[/b]
+[b]Derviche Tourbillonnant :[/b] Une fois par Activation, Fungus peut relancer le D6 quand il détermine dans quelle direction il se déplace.

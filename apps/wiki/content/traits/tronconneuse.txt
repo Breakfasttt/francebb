@@ -2,5 +2,17 @@
 type: TRAIT
 title: Tronçonneuse
 sourceKind: GW_BOOK
-sourceRef: 
+sourceRef: page 138
+fields: {"usage": "Actif", "mandatory": true}
 ---
+Quand on active ce joueur, il peut annoncer une Action Spéciale d'Attaque de Tronçonneuse ; il n'y a pas de limite au nombre de joueurs qui peuvent annoncer cette Action Spéciale à chaque Tour.
+
+Quand un joueur effectue une Action Spéciale d'Attaque de Tronçonneuse, jetez un D6. Sur 2+, ce joueur peut immédiatement faire un Jet d'Armure contre 1 joueur adverse Debout, en appliquant un modificateur de +3 au Jet d'Armure.
+
+Sur un 1, la Tronçonneuse Dérape et ce joueur est Plaqué à la place.
+
+Si ce joueur est Plaqué ou Chute, quelle qu'en soit la raison, alors on applique un modificateur de +3 quand le Coach adverse fait un Jet d'Armure pour ce joueur. On doit toujours appliquer ce modificateur de +3.
+
+S'il le souhaite, ce joueur peut aussi utiliser sa Tronçonneuse lorsqu'il effectue une [wiki=actions-d-agression]Action d'Agression[/wiki], auquel cas il peut appliquer un modificateur de +3 quand il fait le Jet d'Armure pour le joueur adverse. Il doit quand même faire un jet pour voir si la Tronçonneuse Dérape.
+
+Ce joueur peut utiliser l'Action Spéciale d'Attaque de Tronçonneuse pour remplacer l'Action de Blocage faite dans le cadre d'une [wiki=actions-de-blitz]Action de Blitz[/wiki] s'il le souhaite, mais son activation prend quand même fin sitôt qu'il a effectué l'Action Spéciale d'Attaque de Tronçonneuse.

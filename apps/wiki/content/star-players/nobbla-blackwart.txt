@@ -2,9 +2,8 @@
 type: STAR_PLAYER
 title: Nobbla Blackwart
 sourceKind: GW_BOOK
-sourceRef: 
-fields: {"ma":"5","st":"4","ag":"4+","pa":"-","av":"9+","cost":130000,"skills":["Arme Secrète","Saboteur","Sans Ballon","Tronçonneuse","Solitaire (4+)"],"playsFor":["Bagarre des Terres Arides"],"specialRule":"Vaurien"}
+sourceRef: page 205
+fields: {"ma": "6", "st": "2", "ag": "3+", "pa": "-", "av": "8+", "cost": 120000, "skills": ["Arme Secrète", "Blocage", "Esquive", "Minus", "Saboteur", "Sans Ballon", "Solitaire (4+)", "Tronçonneuse"], "playsFor": ["Bagarre des Terres Arides", "Défi des Bas-fonds"], "specialRule": "Fô les kogner tant k'ils sont à terre !", "keywords": ["Gobelin", "Spécial"]}
 ---
-
-=== notes ===
-Résumé de la règle spéciale (à remplacer par le texte du livre) : Vaurien : Peut agresser un joueur déjà plaque sans Turnover.
+[b]RÈGLE SPÉCIALE[/b]
+[b]Fô les kogner tant k'ils sont à terre ! :[/b] Une fois par match, Nobbla peut utiliser l'Action Spéciale d'Attaque de Tronçonneuse contre un joueur adverse À Terre ou Sonné. Ceci ne compte pas comme une [wiki=actions-d-agression]Action d'Agression[/wiki] et Nobbla ne peut pas être Expulsé quand il utilise cette règle spéciale.

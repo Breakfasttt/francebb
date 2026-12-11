@@ -1,9 +1,10 @@
 ---
 type: POSITIONAL
-title: Blitzer Elfe
+title: Blitzeur Elfe
 sortKey: 4
 parent: union-elfique
 sourceKind: GW_BOOK
-sourceRef: 
-fields: {"qty":"0-2","ma":"7","st":"3","ag":"2+","pa":"3+","av":"9+","cost":115000,"skills":["Blocage","Glissade Contrôlée"],"primary":"GA","secondary":"FP"}
+sourceRef: page 189
+fields: {"qty": "0-2", "ma": "7", "st": "3", "ag": "2+", "pa": "3+", "av": "9+", "cost": 115000, "skills": ["Blocage", "Glissade Contrôlée"], "primary": "A, G", "secondary": "F, P", "keywords": ["Elfe", "Blitzeur"]}
 ---
+

@@ -2,9 +2,10 @@
 type: STAR_PLAYER
 title: Valen Swift
 sourceKind: GW_BOOK
-sourceRef: 
-fields: {"ma":"7","st":"3","ag":"2+","pa":"2+","av":"9+","cost":140000,"skills":["Nerfs d’Acier","Passe","Passe Assurée","Précision","Prise Sûre","Solitaire (4+)"],"playsFor":["Ligue des Royaumes Elfiques"],"specialRule":"Tandem"}
+sourceRef: page 209
+fields: {"ma": "7", "st": "3", "ag": "2+", "pa": "2+", "av": "9+", "cost": 300000, "skills": ["Nerfs d'Acier", "Passe", "Passe Assurée", "Précision", "Prise Sûre", "Solitaire (4+)"], "playsFor": ["Ligue des Royaumes Elfiques"], "specialRule": "Travail en Tandem", "keywords": ["Elfe", "Lanceur"]}
 ---
+[b]PO pour les deux :[/b] 300 000
 
-=== notes ===
-Résumé de la règle spéciale (à remplacer par le texte du livre) : Tandem : Ne subit aucun malus de portée vers Lucien Swift.
+[b]RÈGLE SPÉCIALE[/b]
+[b]Travail en Tandem :[/b] Les Jumeaux Swift doivent être embauchés en tant que paire. De plus, si Valen effectue une [wiki=actions-de-passe]Action de Passe[/wiki] qui cible une case où se trouve Lucien, alors Valen ne subit aucun modificateur au Test de CP en raison de la portée de l'Action de Passe.

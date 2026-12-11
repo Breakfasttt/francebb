@@ -1,9 +1,10 @@
 ---
 type: POSITIONAL
-title: Guerrière Piranha (Blitzer)
+title: Guerrière Piranha
 sortKey: 3
 parent: amazones
 sourceKind: GW_BOOK
-sourceRef: 
-fields: {"qty":"0-2","ma":"7","st":"3","ag":"3+","pa":"4+","av":"8+","cost":90000,"skills":["Esquive","Rétablissement","Frappe-et-Court"],"primary":"GA","secondary":"F"}
+sourceRef: page 161
+fields: {"qty": "0-2", "ma": "7", "st": "3", "ag": "3+", "pa": "4+", "av": "8+", "cost": 90000, "skills": ["Esquive", "Frappe-et-court", "Rétablissement"], "primary": "A, G", "secondary": "F", "keywords": ["Humain", "Blitzeur"]}
 ---
+

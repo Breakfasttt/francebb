@@ -2,5 +2,7 @@
 type: TRAIT
 title: Cerveau Lent
 sourceKind: GW_BOOK
-sourceRef: 
+sourceRef: page 125
+fields: {"usage": "Passif", "mandatory": true}
 ---
+Chaque fois qu'on active ce joueur, après avoir annoncé son action, il doit jeter un D6. Sur 2+, le joueur peut effectuer l'action annoncée normalement. Sur un 1, il devient Déconcentré.

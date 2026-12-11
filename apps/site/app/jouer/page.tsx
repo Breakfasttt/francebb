@@ -129,7 +129,7 @@ export default async function HowToPlayPage() {
                   rouges, filets discrets, citations et intertitres lisibles */}
               <div
                 className="max-w-[72ch] px-4 py-5 text-bb-lead leading-relaxed break-words text-bb-text lg:px-6 lg:py-6 [&_a]:text-bb-accent-text [&_a]:underline [&_b]:font-bold [&_strong]:font-bold [&_i]:text-bb-text-muted [&_img]:h-auto [&_img]:max-w-full [&_ul]:my-4 [&_ol]:my-4 [&_li]:my-1.5 [&_li]:pl-1 [&_li::marker]:text-bb-accent-text [&_hr]:my-6"
-                dangerouslySetInnerHTML={{ __html: parseBBCode(content || "Contenu en cours de rédaction...") }}
+                dangerouslySetInnerHTML={{ __html: parseBBCode(content || "Contenu en cours de rédaction...", undefined, undefined, { wikiBaseUrl: process.env.NEXT_PUBLIC_WIKI_URL || undefined }) }}
               />
               </div>
               {nextSection && (

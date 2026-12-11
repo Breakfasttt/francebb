@@ -27,7 +27,7 @@ Noms : composants du site en `PascalCase` (`UserAvatar.tsx`), autres fichiers en
 ## 2. Où écrire le style
 
 - **Classes Tailwind dans le `.tsx`**. Pas de `page.css`, pas de fichier `-mobile.css`. Seule exception : `page.css` et `page-mobile.css` des mentions légales, en attendant leur réécriture.
-- Un fichier `<Nom>.css` à côté d'un composant seulement pour ce que Tailwind exprime mal (sélecteurs `:has()`, animations, cadres de rang) : `AppShell.css`, `MorePanel.css`, `ThemePicker.css`, `UserAvatar.css`, les feuilles de `packages/bbscheme-player`. Ces fichiers n'utilisent que des `var(--bb-…)`.
+- Un fichier `<Nom>.css` à côté d'un composant seulement pour ce que Tailwind exprime mal (sélecteurs `:has()`, animations, cadres de rang) : `AppShell.css`, `MorePanel.css`, `UserAvatar.css`, les feuilles de `packages/bbscheme-player`. Ces fichiers n'utilisent que des `var(--bb-…)`.
 - `app/tailwind.css` : point d'entrée (variables, utilitaires). `app/globals.css` : fond de page, z-index, animation commune. `packages/bbcode/src/bbcode.css` : la seule feuille du rendu BBCode.
 - **Preflight actif** (remise à zéro des styles du navigateur) : un titre, une liste ou un paragraphe n'a ni taille ni marge tant qu'on ne lui en donne pas par des classes.
 - **Piège du cache de Turbopack** (l'outil qui compile le site en développement) : après un changement des `@import` ou des couches de `tailwind.css` ou de `tokens.css`, le serveur peut servir l'ancienne feuille. Arrêter le serveur, supprimer `apps/site/.next/dev`, relancer.
@@ -44,11 +44,13 @@ Saison 3 (`saison3`, par défaut depuis le 22/11/2026), Sombre (`vestiaire`), NA
 
 **Ajouter un thème** : une entrée dans `themeData.mjs` (`id` définitif en minuscules et tirets, `label`, `base` avec `scheme` `dark` ou `light`, `bg`, `surface`, `accent`, et au besoin `text`, `unread`, `rank`, `navBg`, `danger`, `bgImage`). Le script calcule le reste et corrige le contraste. Puis `themes:build`, le test `tests/e2e/contraste.spec.ts`, et une relecture à l'œil sur téléphone (le calcul garantit la lisibilité, pas la beauté). Le sélecteur `ThemePicker` lit la liste générée : rien d'autre à modifier.
 
+**Thème commun à tous les services** (site, wiki, BBScheme ; option A du 11/12/2026) : `ThemeProvider`, `useTheme` et `ThemePicker` viennent de `@bbfrance/ui`, le cookie et sa lecture de `@bbfrance/ui/theme` (`THEME_COOKIE`, `resolveTheme`, `safeCookieDomain`). Le cookie `bbfrance_theme` est la référence du thème affiché, pour un visiteur comme pour un membre ; posé sur le domaine parent (`THEME_COOKIE_DOMAIN`, ex. `.breakyt.fr`), il suit le coach d'un service à l'autre. La mise en page de chaque service lit le cookie côté serveur et pose `data-theme` (pas de clignotement). Le site recopie en plus le thème dans le profil du membre (`ProfileThemeSync`, `common/components/ThemeProvider/`), pour un nouvel appareil. Le hub garde son thème fixe (Saison 3).
+
 ### Aucune couleur écrite en dur
 
 Interdit : `#fff`, `red`, `rgb(…)` dans le code d'un écran ou son CSS. On utilise une classe de variable v2 (`bg-bb-surface`, `text-bb-text-muted`) ou `var(--bb-…)`. ESLint refuse une couleur hexadécimale dans un `.tsx`.
 
-Exceptions : couleurs de jeu de BBScheme (terrain, pions, bulle d'infos d'un pion), cadres de rang de `UserAvatar.css`, pastilles d'aperçu de `ThemePicker.css`.
+Exceptions : couleurs de jeu de BBScheme (terrain, pions, bulle d'infos d'un pion), cadres de rang de `UserAvatar.css`, pastilles d'aperçu de `ThemePicker` (`packages/ui/src/theme-picker.tsx`).
 
 ### Variables v2 (préfixe `--bb-`, les seules qui existent)
 

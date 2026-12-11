@@ -1,9 +1,0 @@
----
-type: SPECIAL_RULE
-title: Défi des Bas-Fonds
-sourceKind: GW_BOOK
-sourceRef: 
----
-
-=== notes ===
-Résumé (à remplacer par le texte du livre) : Règle régionale (Gobelins, Skavens, Bas-Fonds, Snotlings). Définit l'accès aux Coups de Pouce et Star Players.

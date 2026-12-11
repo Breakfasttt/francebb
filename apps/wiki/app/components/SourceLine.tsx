@@ -1,6 +1,6 @@
 /** Ligne de source sous un texte officiel : à qui appartient le texte et où le retrouver. */
 const OWNER: Record<string, string> = {
-  GW_BOOK: "Livre de règles Blood Bowl 2025 © Games Workshop",
+  GW_BOOK: "Livre de règles Blood Bowl 2025, à jour de la FAQ de mai 2026 © Games Workshop",
   GW_FAQ: "FAQ Blood Bowl © Games Workshop",
   NAF: "Recommandation de la NAF",
   COMMUNITY: "Texte de la communauté",

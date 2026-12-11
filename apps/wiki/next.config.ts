@@ -31,7 +31,7 @@ const nextConfig: NextConfig = {
     serverActions: { bodySizeLimit: "4.5mb" },
   },
   // Paquets du monorepo consommés en sources TypeScript (pas d'étape de build), comme sur le site
-  transpilePackages: ["@bbfrance/ui", "@bbfrance/app-shell", "@bbfrance/bbcode", "@bbfrance/bbscheme-player", "@bbfrance/hub-client", "@bbfrance/search", "@bbfrance/image-upload"],
+  transpilePackages: ["@bbfrance/ui", "@bbfrance/app-shell", "@bbfrance/bbcode", "@bbfrance/bbscheme-player", "@bbfrance/hub-client", "@bbfrance/search", "@bbfrance/image-upload", "@bbfrance/wiki-preview"],
   async headers() {
     return [
       {

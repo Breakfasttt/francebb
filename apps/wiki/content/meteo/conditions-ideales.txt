@@ -1,0 +1,9 @@
+---
+type: WEATHER
+title: Conditions Idéales
+sortKey: 4
+sourceKind: GW_BOOK
+sourceRef: page 46
+fields: {"roll": "4-10"}
+---
+Ni trop froid ni trop chaud. C'est un temps parfait pour jouer au Blood Bowl ! Il n'y a pas d'effet supplémentaire.

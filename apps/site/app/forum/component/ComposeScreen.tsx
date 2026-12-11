@@ -128,7 +128,7 @@ export function RecentPostsRecap({
               ) : (
                 <div
                   className="max-h-24 min-w-0 flex-1 overflow-hidden text-[0.95rem] break-words text-bb-text-muted [mask-image:linear-gradient(to_bottom,black_70%,transparent_100%)]"
-                  dangerouslySetInnerHTML={{ __html: parseBBCode(post.content, quoteStatusMap, currentUserId) }}
+                  dangerouslySetInnerHTML={{ __html: parseBBCode(post.content, quoteStatusMap, currentUserId, { wikiBaseUrl: process.env.NEXT_PUBLIC_WIKI_URL || undefined }) }}
                 />
               )}
             </Card>

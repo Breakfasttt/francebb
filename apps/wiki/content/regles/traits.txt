@@ -1,0 +1,60 @@
+---
+type: RULE
+title: Traits
+sortKey: 125
+sourceKind: GW_BOOK
+sourceRef: page 122
+---
+[b]D'une manière générale, les Traits sont des aptitudes qu'on ne peut pas apprendre, mais des aspects uniques de la ménagerie fantastique que sont les joueurs de Blood Bowl. Il est important de savoir quand un joueur peut utiliser ses Traits au cours d'un match. Comme pour les Compétences, chaque Trait sera soit Actif, soit Passif.[/b]
+
+Un joueur peut utiliser un Trait Actif n'importe quand, tant qu'il est Debout et n'est pas Déconcentré. Si un joueur peut utiliser un Trait Actif alors qu'il est À Terre, Sonné ou Déconcentré, la description du Trait le spécifiera. [errata]Si un Trait Actif permet à un joueur d'annoncer une Action Spéciale, alors il peut annoncer l'Action Spéciale même s'il est À Terre, tant que l'Action Spéciale lui permet de d'abord faire une [wiki=actions-de-mouvement]Action de Mouvement[/wiki] gratuite pour utiliser l'Action Spéciale.[/errata]
+
+Un Trait Passif fait toujours effet, quel que soit le statut du joueur, ou s'il est Déconcentré.
+
+Un joueur n'est pas obligé d'utiliser un Trait s'il ne le souhaite pas; leur emploi est optionnel. Toutefois, si un Trait est marqué d'un astérisque (*) alors, le joueur doit toujours utiliser le Trait s'il est applicable.
+
+Si un Trait modifie un jet de dé, alors on peut appliquer ce modificateur après avoir jeté les dés. On peut combiner tout bonus et modificateur appliqués à partir de Compétences et de Traits.
+
+Sauf mention contraire du Trait, plusieurs joueurs peuvent utiliser le même Trait lors d'un même Tour, et un joueur peut utiliser le même Trait plusieurs fois pendant le Tour de son équipe.
+
+Les Traits sont indiqués par ce symbole :
+
+[b]LISTE DES TRAITS[/b]
+[list]
+[*][wiki=animosite-x]Animosité (X)*[/wiki]
+[*][wiki=arme-secrete]Arme Secrète*[/wiki]
+[*][wiki=bombardier]Bombardier[/wiki]
+[*][wiki=botter-de-coequipier]Botter de Coéquipier[/wiki]
+[*][wiki=cerveau-lent]Cerveau Lent*[/wiki]
+[*][wiki=chaines-et-boulet]Chaîne et Boulet*[/wiki]
+[*][wiki=contagieux]Contagieux[/wiki]
+[*][wiki=decomposition]Décomposition*[/wiki]
+[*][wiki=farceur]Farceur[/wiki]
+[*][wiki=fureur-debridee]Fureur Débridée*[/wiki]
+[*][wiki=gerbe-de-vomi]Gerbe de Vomi[/wiki]
+[*][wiki=gros-debile]Gros Débile*[/wiki]
+[*][wiki=haine-x]Haine (X)*[/wiki]
+[*][wiki=insignifiant]Insignifiant*[/wiki]
+[*][wiki=instable]Instable*[/wiki]
+[*][wiki=ivrogne]Ivrogne*[/wiki]
+[*][wiki=lancer-de-coequipier]Lancer de Coéquipier[/wiki]
+[*][wiki=microbe]Microbe*[/wiki]
+[*][wiki=minus]Minus*[/wiki]
+[*][wiki=mon-ballon]Mon Ballon*[/wiki]
+[*][wiki=monte-sur-ressort]Monté sur Ressort[/wiki]
+[*][wiki=petit-remontant]Petit Remontant[/wiki]
+[*][wiki=pique]Piqué[/wiki]
+[*][wiki=poids-plume]Poids Plume*[/wiki]
+[*][wiki=poignard]Poignard[/wiki]
+[*][wiki=prendre-racine]Prendre Racine*[/wiki]
+[*][wiki=regard-hypnotique]Regard Hypnotique[/wiki]
+[*][wiki=regeneration]Régénération[/wiki]
+[*][wiki=sans-ballon]Sans Ballon*[/wiki]
+[*][wiki=sauvagerie-animale]Sauvagerie Animale*[/wiki]
+[*][wiki=soif-de-sang-x]Soif de Sang (X+)*[/wiki]
+[*][wiki=solitaire-x]Solitaire (X+)*[/wiki]
+[*][wiki=souffle-ardent]Souffle Ardent[/wiki]
+[*][wiki=timmm-ber]Timmm-ber ![/wiki]
+[*][wiki=toujours-affame]Toujours Affamé*[/wiki]
+[*][wiki=tronconneuse]Tronçonneuse*[/wiki]
+[/list]

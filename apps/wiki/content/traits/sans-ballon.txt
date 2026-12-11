@@ -2,5 +2,9 @@
 type: TRAIT
 title: Sans Ballon
 sourceKind: GW_BOOK
-sourceRef: 
+sourceRef: page 135
+fields: {"usage": "Passif", "mandatory": true}
 ---
+Un joueur ayant ce Trait ne peut jamais être en possession du ballon. Si ce joueur est censé tenter de Réceptionner ou Ramasser le ballon, il rate automatiquement comme s'il avait obtenu un 1 naturel.
+
+Un joueur ayant ce Trait ne peut pas tenter d'Intercepter une Passe.

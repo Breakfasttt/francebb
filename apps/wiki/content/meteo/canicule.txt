@@ -1,0 +1,9 @@
+---
+type: WEATHER
+title: Canicule
+sortKey: 2
+sourceKind: GW_BOOK
+sourceRef: page 46
+fields: {"roll": "2"}
+---
+Certains joueurs s'évanouissent à cause de la chaleur ! À la fin de chaque Phase lors de laquelle cette condition météo fait effet, un des Coachs jette un D3 et chaque Coach désigne au hasard parmi ses joueurs qui étaient sur le terrain à la fin de la Phase autant de joueurs que le résultat. Les joueurs désignés sont placés dans le Box des Réserves et ne peuvent pas être placés sur le terrain à la Phase suivante.

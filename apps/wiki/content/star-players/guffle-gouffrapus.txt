@@ -1,10 +1,9 @@
 ---
 type: STAR_PLAYER
-title: Guffle Gouffrapus
+title: Guffle Pusmaw
 sourceKind: GW_BOOK
-sourceRef: 
-fields: {"ma":"5","st":"4","ag":"3+","pa":"6+","av":"9+","cost":190000,"skills":["Contagieux","Grande Gueule","Nerfs d’Acier","Répulsion","Solitaire (4+)","Sur le Ballon"],"playsFor":["Favoris de Nurgle"],"specialRule":"Casse-croûte"}
+sourceRef: page 201
+fields: {"ma": "5", "st": "4", "ag": "4+", "pa": "6+", "av": "10+", "cost": 150000, "skills": ["Contagieux", "Grande Gueule", "Nerfs d'Acier", "Répulsion", "Solitaire (4+)", "Sur le Ballon"], "playsFor": ["Favoris de Nurgle"], "specialRule": "Casse-croûte", "keywords": ["Humain", "Bloqueur"]}
 ---
-
-=== notes ===
-Résumé de la règle spéciale (à remplacer par le texte du livre) : Casse-croûte : Peut effectuer un jet d'armure immédiat contre un porteur de balle marqué.
+[b]RÈGLE SPÉCIALE[/b]
+[b]Casse-croûte :[/b] Une fois par match, si Guffle Marque un joueur adverse qui Réceptionne le ballon. Il peut faire immédiatement un Jet d'Armure contre le joueur. Si l'Armure de la cible est pénétrée, Guffle prend immédiatement possession du ballon. Aucun Turnover ne survient suite à l'usage de cette règle spéciale.

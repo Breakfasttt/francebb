@@ -2,5 +2,11 @@
 type: TRAIT
 title: Poignard
 sourceKind: GW_BOOK
-sourceRef: 
+sourceRef: page 132
+fields: {"usage": "Actif"}
 ---
+Quand on active ce joueur, il peut annoncer une Action Spéciale de Poignard; il n'y a pas de limite au nombre de joueurs qui peuvent annoncer cette Action Spéciale à chaque Tour.
+
+Quand ce joueur effectue une Action Spéciale de Poignard, choisissez un joueur adverse Debout adjacent à ce joueur et faites un Jet d'Armure pour le joueur choisi. On ne peut pas modifier ce Jet d'Armure. Si l'armure du joueur est pénétrée, faites un Jet de Blessure pour lui, sinon, rien ne se passe.
+
+Ce joueur peut utiliser l'Action Spéciale de Poignard pour remplacer l'Action de Blocage faite dans le cadre d'une [wiki=actions-de-blitz]Action de Blitz[/wiki] s'il le souhaite, mais son activation prend quand même fin sitôt qu'il a effectué l'Action Spéciale de Poignard.

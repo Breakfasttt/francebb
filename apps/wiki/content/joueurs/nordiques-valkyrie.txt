@@ -4,6 +4,7 @@ title: Valkyrie
 sortKey: 4
 parent: nordiques
 sourceKind: GW_BOOK
-sourceRef: 
-fields: {"qty":"0-2","ma":"7","st":"3","ag":"3+","pa":"3+","av":"8+","cost":95000,"skills":["Réception","Intrépide","Passe","Arracher le Ballon"],"primary":"AGP","secondary":"F"}
+sourceRef: page 179
+fields: {"qty": "0-2", "ma": "7", "st": "3", "ag": "3+", "pa": "3+", "av": "8+", "cost": 95000, "skills": ["Arracher le Ballon", "Intrépide", "Passe", "Réception"], "primary": "A, G, P", "secondary": "F", "keywords": ["Humain", "Receveur", "Lanceur"]}
 ---
+

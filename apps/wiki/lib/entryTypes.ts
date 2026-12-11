@@ -18,7 +18,9 @@ export type EntryTypeName =
   | "KICKOFF"
   | "CASUALTY"
   | "FAQ"
-  | "NAF";
+  | "NAF"
+  | "LORE"
+  | "KEYWORD";
 
 export interface EntryTypeInfo {
   type: EntryTypeName;
@@ -46,6 +48,8 @@ export const ENTRY_TYPES: EntryTypeInfo[] = [
   { type: "CASUALTY", section: "blessures", label: "Blessures", singular: "blessure", description: "Tableaux de blessure et d'élimination, blessures persistantes." },
   { type: "FAQ", section: "faq", label: "FAQ Games Workshop", singular: "question de la FAQ", description: "Les questions-réponses officielles de Games Workshop." },
   { type: "NAF", section: "naf", label: "Recommandations NAF", singular: "recommandation NAF", description: "Les précisions de la NAF pour les tournois." },
+  { type: "KEYWORD", section: "mots-cles", label: "Mots-clés", singular: "mot-clé", description: "Les mots-clés des joueurs : leur poste (Blitzeur, Gros Bras…) et leur peuple (Humain, Elfe…)." },
+  { type: "LORE", section: "univers", label: "Univers du Blood Bowl", singular: "page d'univers", description: "L'histoire du jeu, ses légendes, ses ligues et les anecdotes du livre." },
 ];
 
 const BY_TYPE = new Map(ENTRY_TYPES.map((info) => [info.type, info]));
@@ -83,3 +87,47 @@ export const SLUG_PATTERN = /^[a-z0-9]+(?:-[a-z0-9]+)*$/;
 
 /** Catégories de compétences, dans l'ordre du livre (portail et boîte de navigation « Compétences »). */
 export const SKILL_CATEGORIES = ["Générale", "Agilité", "Force", "Passe", "Mutation", "Scélérate"];
+
+/**
+ * Pages des catégories de compétences (rubrique Règles), par lettre d'accès des feuilles d'équipe : « G / A, F »
+ * mène aux Compétences Générales, puis d'Agilité et de Force.
+ */
+export const SKILL_CATEGORY_PAGES: { letter: string; category: string; slug: string; title: string }[] = [
+  { letter: "G", category: "Générale", slug: "competences-generales", title: "Compétences Générales" },
+  { letter: "A", category: "Agilité", slug: "competences-d-agilite", title: "Compétences d'Agilité" },
+  { letter: "F", category: "Force", slug: "competences-de-force", title: "Compétences de Force" },
+  { letter: "P", category: "Passe", slug: "competences-de-passe", title: "Compétences de Passe" },
+  { letter: "M", category: "Mutation", slug: "competences-de-mutation", title: "Compétences de Mutation" },
+  { letter: "S", category: "Scélérate", slug: "competences-scelerates", title: "Compétences Scélérates" },
+];
+
+/** Lettres d'accès d'un joueur (« F, G », « G / A ») et la page de leur catégorie ; une lettre inconnue reste du texte. */
+export function accessCategories(value: string): { text: string; page: (typeof SKILL_CATEGORY_PAGES)[number] | null }[] {
+  return value
+    .split(/[\s,/]+/)
+    .filter(Boolean)
+    .map((text) => ({ text, page: SKILL_CATEGORY_PAGES.find((page) => page.letter === text.toUpperCase()) ?? null }));
+}
+
+/** Page de la catégorie d'une compétence (« Générale » → Compétences Générales), ou null. */
+export function skillCategoryPage(category: string) {
+  return SKILL_CATEGORY_PAGES.find((page) => page.category.toLowerCase() === category.trim().toLowerCase()) ?? null;
+}
+
+/** Noms des champs dont la page porte une autre adresse que le nom lui-même. */
+const LINK_ALIASES: Record<string, string> = {
+  "chaine-et-boulet": "chaines-et-boulet",
+  "defi-des-bas-fonds": "la-ligue-defi-des-bas-fonds",
+};
+
+/**
+ * Adresses possibles de la page d'un nom cité dans un champ (compétence d'un joueur, ligue, règle spéciale), de la
+ * plus probable à la moins probable : « Solitaire (4+) » mène à « solitaire-x », « Favoris de Khorne » à « favori-de ».
+ */
+export function linkSlugCandidates(name: string): string[] {
+  const base = name.replace(/\s*\(.*\)\s*$/, "").trim();
+  const slug = slugify(base);
+  const candidates = [LINK_ALIASES[slug] ?? slug, `${slug}-x`];
+  if (/^favoris? de\b/i.test(base)) candidates.push("favori-de");
+  return [...new Set(candidates.filter(Boolean))];
+}

@@ -6,7 +6,7 @@
  *   le générateur DiceBear partagé avec l'inscription, « Envoyer une image » vers le service ImgBB) ; contour
  *   d'avatar (les contours pas encore débloqués sont grisés, avec le nombre de messages qui manquent).
  * - Profil de coach : pseudo, numéro NAF, région, équipe ; ligues ; signature (250 caractères au plus).
- * - Thème du site : le même sélecteur que l'inscription et le menu du compte (`AppShell/ThemePicker`), appliqué et
+ * - Thème du site : le même sélecteur que l'inscription et le menu du compte (`ThemePicker` de `@bbfrance/ui`), appliqué et
  *   enregistré tout de suite.
  * Les noms des champs envoyés à l'action `updateProfile` sont inchangés.
  */
@@ -18,7 +18,7 @@ import { getReferenceDataAction, updateProfile } from "@/app/profile/actions";
 import BBCodeEditor from "@/common/components/BBCodeEditor/BBCodeEditor";
 import UserAvatar, { RANK_REQUIREMENTS, type Rank } from "@/common/components/UserAvatar/UserAvatar";
 import MultiLigueSearch from "@/common/components/MultiLigueSearch/MultiLigueSearch";
-import ThemePicker from "@/common/components/AppShell/ThemePicker";
+import { ThemePicker } from "@bbfrance/ui";
 import { AvatarGeneratorSheet, randomDicebearUrl } from "@bbfrance/ui";
 import { uploadImageFile } from "@/common/utils/imageUpload";
 
@@ -226,7 +226,7 @@ export default function ProfileEdit({ user, postCount, onUpdate, isModerator = f
         <CardHeader><CardTitle>Thème du site</CardTitle></CardHeader>
         <CardBody className="flex flex-col gap-3">
           <p className="m-0 text-sm text-bb-text-muted">Le thème change tout de suite et il est enregistré dans ton profil.</p>
-          <ThemePicker isLoggedIn />
+          <ThemePicker label="Thème du site" />
         </CardBody>
       </Card>
 

@@ -4,6 +4,7 @@ title: Écuyer Bretonnien
 sortKey: 1
 parent: bretonniens
 sourceKind: GW_BOOK
-sourceRef: 
-fields: {"qty":"0-16","ma":"6","st":"3","ag":"3+","pa":"4+","av":"8+","cost":50000,"skills":["Lutte"],"primary":"G","secondary":"AF"}
+sourceRef: page 163
+fields: {"qty": "0-16", "ma": "6", "st": "3", "ag": "3+", "pa": "4+", "av": "8+", "cost": 50000, "skills": ["Lutte"], "primary": "G", "secondary": "A, F", "keywords": ["Humain", "Trois-quarts"]}
 ---
+

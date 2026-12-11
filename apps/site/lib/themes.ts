@@ -1,30 +1,26 @@
 /**
- * Liste officielle des thèmes visuels du site (ADR 0006, ADR 0009). Elle vient de la source unique des thèmes,
- * `packages/ui/src/themes/themeData.mjs`, par le fichier généré `themeList.ts` (commande `themes:build`) : pour
- * ajouter, renommer ou recolorer un thème, modifier le fichier de données et relancer le script, jamais cette liste.
- * L'identifiant (`id`) est la valeur enregistrée dans le profil du membre (colonne `theme`) et posée sur la balise
- * <html> (attribut `data-theme`) ; il ne change jamais (ADR-0009). Le nom (`label`) est celui affiché au membre,
- * `swatch` les couleurs d'aperçu.
+ * Thèmes visuels du site (ADR 0006, ADR 0009) : la liste, le thème par défaut et le cookie viennent de `@bbfrance/ui`,
+ * communs à tous les services (site, wiki, BBScheme). Pour ajouter, renommer ou recolorer un thème, modifier
+ * `packages/ui/src/themes/themeData.mjs` et relancer `themes:build`, jamais cette liste.
+ * L'identifiant (`id`) est la valeur enregistrée dans le profil du membre (colonne `theme`) et posée sur <html>
+ * (attribut `data-theme`) ; il ne change jamais (ADR-0009).
  * Ce fichier ne contient que des données : il peut être lu côté serveur comme côté navigateur.
  */
 import { THEME_LIST } from "@bbfrance/ui/themes";
+import { DEFAULT_THEME, THEME_COOKIE, isThemeId } from "@bbfrance/ui/theme";
 
 export const SITE_THEMES = THEME_LIST;
 
 export type SiteThemeId = (typeof SITE_THEMES)[number]["id"];
 
 /** Thème donné à un nouveau membre (même valeur que la colonne `theme` du schéma Prisma). */
-export const DEFAULT_SITE_THEME: SiteThemeId = "saison3";
+export const DEFAULT_SITE_THEME: SiteThemeId = DEFAULT_THEME;
 
 /** Vrai si la valeur reçue est l'identifiant d'un des thèmes du site. */
-export function isSiteTheme(value: string): value is SiteThemeId {
-  return SITE_THEMES.some((theme) => theme.id === value);
-}
+export const isSiteTheme = (value: string): value is SiteThemeId => isThemeId(value);
 
 /**
- * Nom du cookie qui garde le thème choisi sur cet appareil (carte 147). `ThemeProvider` l'écrit à chaque changement
- * de thème ; la mise en page générale (`app/layout.tsx`) le lit pour un visiteur non connecté, afin que le serveur
- * envoie la page directement dans ce thème (ADR 0005 : le thème est posé par le serveur). Pour un membre connecté,
- * c'est le thème de son profil qui compte.
+ * Cookie du thème choisi, commun à tous les services (option A du 11/12/2026) : c'est la référence du thème affiché,
+ * pour un visiteur comme pour un membre ; le profil n'est qu'une copie, pour un nouvel appareil.
  */
-export const THEME_COOKIE = "bbfrance_theme";
+export { THEME_COOKIE };

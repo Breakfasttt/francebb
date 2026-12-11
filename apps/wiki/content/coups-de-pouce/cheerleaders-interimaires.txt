@@ -1,0 +1,11 @@
+---
+type: INDUCEMENT
+title: Cheerleaders Intérimaires
+sortKey: 3
+sourceKind: GW_BOOK
+sourceRef: page 144
+fields: {"max": "0-5", "cost": 5000, "access": "Toute équipe"}
+---
+[i]Toutes les cheerleaders n'ont pas la chance d'avoir une place à demeure chez une équipe, et nombre d'aspirantes iront de stade en stade pour encourager les équipes locales dans l'espoir qu'on les remarque enfin.[/i]
+
+Pour la durée du match, augmentez de 1 le nombre de vos Cheerleaders pour chaque Cheerleader Intérimaire achetée.

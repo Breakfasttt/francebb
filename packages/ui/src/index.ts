@@ -40,3 +40,7 @@ export { ConfirmDialog } from "./confirm-dialog";
 
 // Générateur d'avatar DiceBear, partagé par le site et le passeport du hub (22/11/2026)
 export { AvatarGeneratorSheet, DICEBEAR_STYLES, dicebearUrl, randomDicebearUrl } from "./avatar-generator";
+export { THEME_COOKIE, DEFAULT_THEME, isThemeId, resolveTheme, safeCookieDomain, themeCookieString } from "./theme";
+export { ThemeProvider, useTheme } from "./theme-provider";
+export { ThemePicker } from "./theme-picker";
+export { THEME_LIST, type ThemeId } from "./themes/themeList";

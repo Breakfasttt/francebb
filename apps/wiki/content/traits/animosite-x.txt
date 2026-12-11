@@ -2,5 +2,9 @@
 type: TRAIT
 title: Animosité (X)
 sourceKind: GW_BOOK
-sourceRef: 
+sourceRef: page 123
+fields: {"usage": "Actif", "mandatory": true}
 ---
+Chaque fois que ce joueur tente d'effectuer une [wiki=actions-de-passe]Action de Passe[/wiki] ou une [wiki=actions-de-transmission]Action de Transmission[/wiki] à un coéquipier ayant le même Mot-clé que celui entre parenthèses, jetez un D6. Sur un 1, le joueur refuse d'effectuer l'action et son activation prend immédiatement fin.
+
+Certains joueurs ont le Trait Animosité (tous), auquel cas ils appliquent cette règle à tous leurs coéquipiers, quels que soient leurs Mots-clés.

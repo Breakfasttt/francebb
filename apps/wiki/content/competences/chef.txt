@@ -2,6 +2,9 @@
 type: SKILL
 title: Chef
 sourceKind: GW_BOOK
-sourceRef: 
-fields: {"category":"Passe"}
+sourceRef: page 126
+fields: {"category": "Passe", "usage": "Passive"}
 ---
+Une équipe qui a un ou plusieurs joueurs ayant cette Compétence sur le terrain au début d'une mi-temps gagne une unique Relance d'Équipe bonus: on l'appelle une Relance de Chef. Une équipe peut utiliser une Relance de Chef seulement si elle a un joueur avec la Compétence Chef sur le terrain, et si tous les joueurs ayant cette Compétence sont retirés du jeu, à cause d'une Élimination ou d'une Expulsion, avant que la Relance de Chef ait été utilisée, alors elle est perdue.
+
+Une Relance de Chef suit toutes les règles des Relances d'Équipe normales, à l'exception du fait qu'on ne peut pas la perdre à cause d'un [wiki=chef-cuistot-halfling]Chef Cuistot Halfling[/wiki].

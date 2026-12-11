@@ -1,10 +1,9 @@
 ---
 type: STAR_PLAYER
-title: Gobbo le Noir
+title: Le Gob' Noir
 sourceKind: GW_BOOK
-sourceRef: 
-fields: {"ma":"6","st":"2","ag":"3+","pa":"4+","av":"8+","cost":225000,"skills":["Bombardier","Esquive","Glissade Contrôlée","Minus","Poignard","Présence Perturbante","Solitaire (3+)"],"playsFor":["Bagarre des Terres Arides","Favoris de Khorne"],"specialRule":"Agression bonus"}
+sourceRef: page 199
+fields: {"ma": "6", "st": "2", "ag": "3+", "pa": "3+", "av": "8+", "cost": 210000, "skills": ["Bombardier", "Esquive", "Glissade Contrôlée", "Minus", "Poignard", "Présence Perturbante", "Solitaire (3+)", "Sournois"], "playsFor": ["Bagarre des Terres Arides", "Défi des Bas-fonds"], "specialRule": "Le Plus Sournois de Tous", "keywords": ["Gobelin", "Spécial"]}
 ---
-
-=== notes ===
-Résumé de la règle spéciale (à remplacer par le texte du livre) : Agression bonus : Peut effectuer une agression gratuite par tour.
+[b]RÈGLE SPÉCIALE[/b]
+[b]Le Plus [wiki=sournois]Sournois[/wiki] de Tous :[/b] Si votre équipe inclut le Gob' Noir, vous pouvez déclarer deux [wiki=actions-d-agression]Actions d'Agression[/wiki] par Tour au lieu d'une. Cependant, l'une d'elles doit être déclarée par le Gob' Noir lui-même.

@@ -8,7 +8,7 @@ import Link from "next/link";
 import { notFound } from "next/navigation";
 import { PageHeader, SiteLayout } from "@bbfrance/app-shell";
 import { Button, EmptyState } from "@bbfrance/ui";
-import { entryPath, typeFromSection, type EntryTypeName } from "@/lib/entryTypes";
+import { entryPath, slugify, typeFromSection, type EntryTypeName } from "@/lib/entryTypes";
 import { getWikiIndex, type IndexEntry } from "@/lib/entries";
 import { getWikiMember } from "@/lib/session";
 import WikiAside from "../components/WikiAside";
@@ -22,6 +22,10 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
 }
 
 type Column = { label: string; align?: "center" | "right"; value: (entry: IndexEntry, index: IndexEntry[]) => string };
+
+/** Nombre de fiches d'un type qui portent ce mot-clé. */
+const keywordCount = (type: EntryTypeName) => (entry: IndexEntry, all: IndexEntry[]) =>
+  String(all.filter((item) => item.type === type && Array.isArray(item.fields.keywords) && (item.fields.keywords as unknown[]).some((k) => typeof k === "string" && slugify(k) === entry.slug)).length);
 
 const text = (key: string) => (entry: IndexEntry) => (entry.fields[key] === undefined ? "" : Array.isArray(entry.fields[key]) ? (entry.fields[key] as string[]).join(", ") : String(entry.fields[key]));
 const cost = (entry: IndexEntry) => (typeof entry.fields.cost === "number" ? `${entry.fields.cost.toLocaleString("fr-FR")} po` : "");
@@ -39,6 +43,7 @@ const COLUMNS: Partial<Record<EntryTypeName, Column[]>> = {
   TEAM: [{ label: "Palier", align: "center", value: text("tier") }, { label: "Relance", align: "right", value: (e) => (typeof e.fields.rerollCost === "number" ? `${e.fields.rerollCost.toLocaleString("fr-FR")} po` : "") }, { label: "Apothicaire", value: flag("apothecary") }, { label: "Règles spéciales", value: text("specialRules") }],
   POSITIONAL: [{ label: "Équipe", value: (e, all) => all.find((t) => t.slug === e.parentSlug)?.title ?? "" }, { label: "Nb", value: text("qty") }, ...stats, { label: "Coût", align: "right", value: cost }],
   STAR_PLAYER: [...stats, { label: "Coût", align: "right", value: cost }, { label: "Joue pour", value: text("playsFor") }],
+  KEYWORD: [{ label: "Sorte", value: text("keywordKind") }, { label: "Joueurs", align: "right", value: keywordCount("POSITIONAL") }, { label: "Star Players", align: "right", value: keywordCount("STAR_PLAYER") }],
   INDUCEMENT: [{ label: "Nombre", value: text("max") }, { label: "Coût", align: "right", value: cost }],
   PRAYER: [{ label: "Dé", align: "center", value: text("roll") }],
   WEATHER: [{ label: "Dés", align: "center", value: text("roll") }],
@@ -89,7 +94,7 @@ export default async function SectionPage({ params }: Props) {
                 {entries.map((entry) => (
                   <tr key={entry.slug} className="border-t border-bb-border hover:bg-bb-surface-2">
                     <th scope="row" className="px-3 py-2 text-left font-semibold">
-                      <Link href={entryPath(entry.type, entry.slug)} className="inline-flex min-h-7 items-center text-bb-text hover:text-bb-accent-text">{entry.title}</Link>
+                      <Link href={entryPath(entry.type, entry.slug)} data-wiki-slug={entry.slug} className="inline-flex min-h-7 items-center text-bb-text hover:text-bb-accent-text">{entry.title}</Link>
                     </th>
                     {columns.map((column) => (
                       <td key={column.label} className={`px-3 py-2 text-bb-text ${alignClass(column.align)} ${column.align === "right" ? "whitespace-nowrap" : ""}`}>{column.value(entry, index)}</td>

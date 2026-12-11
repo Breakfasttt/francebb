@@ -1,0 +1,13 @@
+---
+type: LORE
+title: Ligue Sylvestre
+sortKey: 159
+sourceKind: GW_BOOK
+sourceRef: page 153
+---
+[b]LIGUE SYLVESTRE[/b]
+La Ligue Sylvestre est disputée dans les forêts et les bosquets les plus secrets du monde connu. Ses terrains sont envahis d'une végétation luxuriante et ne font qu'un avec la nature, offrant un environnement rassérénant et apaisant. Du moins, jusqu'au coup d'envoi et au moment où les joueurs exploiteront la forêt à leur avantage !
+
+=== notes ===
+
+Une ligue est un mot-clé des [wiki=fiches-d-equipe]Fiches d'Équipe[/wiki] : elle décide des [wiki=acheter-des-coups-de-pouce]Coups de Pouce[/wiki] et des [wiki=star-players]Star Players[/wiki] qu'une équipe peut prendre (voir [wiki=les-ligues-d-equipes]Les Ligues d'Équipes[/wiki]). Ses équipes et ses Star Players sont listés plus bas, d'après leurs fiches.

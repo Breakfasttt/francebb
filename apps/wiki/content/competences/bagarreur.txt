@@ -2,6 +2,9 @@
 type: SKILL
 title: Bagarreur
 sourceKind: GW_BOOK
-sourceRef: 
-fields: {"category":"Force"}
+sourceRef: page 123
+fields: {"category": "Force", "usage": "Active"}
 ---
+[faq]Une fois par activation,[/faq] quand ce joueur annonce une [wiki=actions-de-blocage]Action de Blocage[/wiki], il peut relancer un résultat Les Deux Plaqués.
+
+[faq]Cette Compétence ne peut pas être utilisée durant une [wiki=actions-de-blitz]Action de Blitz[/wiki].[/faq]

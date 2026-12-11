@@ -1,9 +1,10 @@
 ---
 type: POSITIONAL
-title: Troll Entraîné (Gros Bras)
+title: Troll Entraîné
 sortKey: 3
 parent: orques-noirs
 sourceKind: GW_BOOK
-sourceRef: 
-fields: {"qty":"0-1","ma":"4","st":"5","ag":"5+","pa":"5+","av":"10+","cost":115000,"skills":["Toujours Affamé","Gros Débile","Châtaigne","Lancer de Coéquipier","Gerbe de Vomi","Régénération"],"primary":"F","secondary":"AGP"}
+sourceRef: page 183
+fields: {"qty": "0-1", "ma": "4", "st": "5", "ag": "5+", "pa": "5+", "av": "10+", "cost": 115000, "skills": ["Châtaigne", "Gerbe de Vomi", "Gros Débile", "Lancer de Coéquipier", "Régénération", "Toujours Affamé"], "primary": "F", "secondary": "A, G, P", "keywords": ["Troll", "Gros Bras"]}
 ---
+

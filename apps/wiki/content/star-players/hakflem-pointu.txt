@@ -1,10 +1,9 @@
 ---
 type: STAR_PLAYER
-title: Hakflem Pointu
+title: Hakflem Skuttlespike
 sourceKind: GW_BOOK
-sourceRef: 
-fields: {"ma":"9","st":"3","ag":"2+","pa":"4+","av":"8+","cost":210000,"skills":["Bras Supplémentaires","Deux Têtes","Esquive","Queue Préhensile","Solitaire (4+)"],"playsFor":["Défi des Bas-Fonds"],"specialRule":"Traître"}
+sourceRef: page 201
+fields: {"ma": "8", "st": "3", "ag": "2+", "pa": "3+", "av": "8+", "cost": 200000, "skills": ["Bras Supplémentaire", "Deux Têtes", "Esquive", "Queue Préhensile", "Solitaire (4+)"], "playsFor": ["Défi des Bas-fonds"], "specialRule": "Traître", "keywords": ["Skaven", "Coureur"]}
 ---
-
-=== notes ===
-Résumé de la règle spéciale (à remplacer par le texte du livre) : Traître : Peut voler le ballon à un allié adjacent, le plaquant au passage sans Turnover.
+[b]RÈGLE SPÉCIALE[/b]
+[b]Traître :[/b] Une fois par match, si Hakflem est adjacent à un coéquipier qui est en possession du ballon quand il est activé, Hakflem a le droit d'entrer en possession du ballon. S'il le fait, le coéquipier est immédiatement Plaqué. Cela n'entraîne pas de Turnover même si le coéquipier est Éliminé.

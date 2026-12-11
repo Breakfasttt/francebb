@@ -2,5 +2,11 @@
 type: TRAIT
 title: Minus
 sourceKind: GW_BOOK
-sourceRef: 
+sourceRef: page 131
+fields: {"usage": "Passif", "mandatory": true}
 ---
+Quand ce joueur tente d'Esquiver, il ne subit aucun modificateur négatif à ses Test d'Agilité pour être Marqué par les joueurs adverses.
+
+De plus, ce joueur applique un modificateur de -1 au Test d'Agilité quand il tente d'Intercepter le ballon.
+
+Un joueur ayant ce Trait est plus enclin à se blesser et si on fait un Jet de Blessure pour lui, faites le jet sur le [wiki=tableau-de-blessure]Tableau de Blessure[/wiki] de Minus à la place.

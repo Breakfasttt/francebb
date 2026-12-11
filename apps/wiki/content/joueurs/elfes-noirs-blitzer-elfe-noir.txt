@@ -1,9 +1,10 @@
 ---
 type: POSITIONAL
-title: Blitzer Elfe Noir
+title: Blitzeur Elfe Noir
 sortKey: 4
 parent: elfes-noirs
 sourceKind: GW_BOOK
-sourceRef: 
-fields: {"qty":"0-4","ma":"7","st":"3","ag":"2+","pa":"3+","av":"9+","cost":105000,"skills":["Blocage"],"primary":"GA","secondary":"SFP"}
+sourceRef: page 164
+fields: {"qty": "0-2", "ma": "7", "st": "3", "ag": "2+", "pa": "3+", "av": "9+", "cost": 105000, "skills": ["Blocage"], "primary": "A, G", "secondary": "F, P, S", "keywords": ["Elfe", "Blitzeur"]}
 ---
+

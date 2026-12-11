@@ -2,5 +2,9 @@
 type: TRAIT
 title: Piqué
 sourceKind: GW_BOOK
-sourceRef: 
+sourceRef: page 132
+fields: {"usage": "Actif"}
 ---
+Quand ce joueur est lancé par une [wiki=actions-de-lancer-de-coequipier]Action de Lancer de Coéquipier[/wiki], il peut choisir de ne pas Valdinguer avant d'atterrir normalement. En ce cas, Placez le Gabarit de Renvoi sur ce joueur, face à l'une des Zones d'En-but ou l'une des Lignes de Touche. Jetez un D6 pour déterminer la direction vers laquelle ce joueur se déplace, puis un deuxième D6 pour déterminer le nombre de cases dans cette direction que ce joueur va parcourir.
+
+De plus, s'il choisit de ne pas Valdinguer normalement, ce joueur peut relancer le Test d'Agilité quand il tente d'atterrir.

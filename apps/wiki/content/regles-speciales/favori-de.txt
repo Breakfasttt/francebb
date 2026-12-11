@@ -1,9 +1,16 @@
 ---
 type: SPECIAL_RULE
 title: Favori de...
+sortKey: 3
 sourceKind: GW_BOOK
-sourceRef: 
+sourceRef: page 154
 ---
+[i]Les partisans des Dieux du Chaos sont naturellement attirés par la nature violente du Blood Bowl. Certaines équipes rendent hommage à un unique Dieu du Chaos, tandis que d'autres célèbrent le Panthéon du Chaos comme un tout indivisible. Quoi qu'il en soit, ces équipes exaucent les volontés de leur déité sur le terrain.[/i]
 
-=== notes ===
-Résumé (à remplacer par le texte du livre) : Alignement spécifique à un Dieu du Chaos.
+Certaines équipes ont un alignement spécifique automatique (ex : Favoris de Khorne), tandis que d'autres ont le choix. Si une équipe a le choix de son alignement, il sera listé entre parenthèses après la règle spéciale; par exemple, Favoris de (Khorne, Nurgle, Slaanesh ou Tzeentch).
+
+Quand vous créez une Liste d'Équipe avec cette règle spéciale et qu'il vous faut faire un choix, vous devez choisir parmi les options proposées et ne pouvez plus en changer.
+
+Certains [wiki=star-players]Star Players[/wiki] ne peuvent jouer que pour des équipes qui sont Favorites d'un Dieu du Chaos spécifique. Par exemple, le profil d'un Star Player peut dire qu'il ne peut jouer que pour les équipes avec la règle spéciale Favoris de Khorne. Un tel Star Player ne peut donc pas jouer pour une équipe avec la règle spéciale Favoris de Nurgle, Slaanesh, etc.
+
+Si une équipe a un choix de n'importe quel alignement, elle peut choisir parmi les suivants : Hashut, Khorne, Nurgle, Slaanesh, Tzeentch, Chaos Universel.

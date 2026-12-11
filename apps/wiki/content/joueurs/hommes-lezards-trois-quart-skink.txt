@@ -1,9 +1,10 @@
 ---
 type: POSITIONAL
-title: Trois-quart Skink
+title: Trois-quarts Skink
 sortKey: 1
 parent: hommes-lezards
 sourceKind: GW_BOOK
-sourceRef: 
-fields: {"qty":"0-16","ma":"8","st":"2","ag":"3+","pa":"4+","av":"8+","cost":60000,"skills":["Esquive","Minus"],"primary":"A","secondary":"GSPF"}
+sourceRef: page 171
+fields: {"qty": "0-16", "ma": "8", "st": "2", "ag": "3+", "pa": "4+", "av": "8+", "cost": 60000, "skills": ["Esquive", "Minus"], "primary": "A", "secondary": "F, G, P, S", "keywords": ["Homme-lézard", "Trois-quarts"]}
 ---
+

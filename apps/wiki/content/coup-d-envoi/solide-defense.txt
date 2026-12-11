@@ -1,0 +1,9 @@
+---
+type: KICKOFF
+title: Solide Défense
+sortKey: 4
+sourceKind: GW_BOOK
+sourceRef: page 48
+fields: {"roll": "4"}
+---
+Le Coach de l'équipe qui engage choisit jusqu'à D3+3 joueurs Démarqués de son équipe. Les joueurs choisis sont ensuite retirés du terrain et peuvent être à nouveau placés selon les restrictions habituelles du placement d'équipe.

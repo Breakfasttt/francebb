@@ -1,9 +1,10 @@
 ---
 type: POSITIONAL
-title: Lance-Champi
+title: Lance-champis
 sortKey: 4
 parent: snotlings
 sourceKind: GW_BOOK
-sourceRef: 
-fields: {"qty":"0-2","ma":"5","st":"1","ag":"3+","pa":"4+","av":"6+","cost":30000,"skills":["Bombardier","Esquive","Arme Secrète","Minus","Glissade Contrôlée","Poids Plume","Microbe"],"primary":"APS","secondary":"G"}
+sourceRef: page 188
+fields: {"qty": "0-2", "ma": "5", "st": "1", "ag": "3+", "pa": "4+", "av": "6+", "cost": 30000, "skills": ["Arme Secrète", "Bombardier", "Esquive", "Glissade Contrôlée", "Microbe", "Minus", "Poids Plume"], "primary": "A, P, S", "secondary": "G", "keywords": ["Snotling", "Spécial"]}
 ---
+

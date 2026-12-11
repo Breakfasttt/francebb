@@ -1,9 +1,10 @@
 ---
 type: POSITIONAL
-title: Guerrière Python (Lanceuse)
+title: Guerrière Python
 sortKey: 2
 parent: amazones
 sourceKind: GW_BOOK
-sourceRef: 
-fields: {"qty":"0-2","ma":"6","st":"3","ag":"3+","pa":"3+","av":"8+","cost":80000,"skills":["Esquive","Passe","Sur le Ballon","Passe Assurée"],"primary":"GP","secondary":"FA"}
+sourceRef: page 161
+fields: {"qty": "0-2", "ma": "6", "st": "3", "ag": "3+", "pa": "3+", "av": "8+", "cost": 80000, "skills": ["Esquive", "Sur le Ballon", "Passe", "Passe Assurée"], "primary": "G, P", "secondary": "A, F", "keywords": ["Humain", "Lanceur"]}
 ---
+

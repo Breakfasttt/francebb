@@ -2,6 +2,7 @@
 type: SKILL
 title: Appuis Sûrs
 sourceKind: GW_BOOK
-sourceRef: 
-fields: {"category":"Générale"}
+sourceRef: page 123
+fields: {"category": "Générale", "usage": "Active"}
 ---
+Chaque fois que ce joueur est censé être Plaqué ou Chute [faq](Ex : Les Deux Plaqués ou Plaqué sur les dés de Blocage, Foncer, [wiki=esquive]Esquive[/wiki], etc.)[/faq], jetez un D6. Sur un 6, ce joueur n'est pas Plaqué ou ne Chute pas. Si ceci se produit pendant son activation, il peut continuer son activation normalement et aucun Turnover ne s'ensuit. [faq]Par exemple, une Action Spéciale d'Attaque de Tronçonneuse fait un Jet d'Armure directement, tandis que la Compétence [wiki=lutte]Lutte[/wiki] stipule que les deux joueurs sont Mis À Terre. Dans les deux cas, les règles ne disent pas que le joueur est Plaqué ou Chute, et il ne peut donc pas faire un jet d'Appuis Sûrs pour éviter les conséquences.[/faq]

@@ -1,0 +1,9 @@
+---
+type: KICKOFF
+title: Chandelle
+sortKey: 5
+sourceKind: GW_BOOK
+sourceRef: page 48
+fields: {"roll": "5"}
+---
+1 joueur Démarqué de l'équipe qui réceptionne peut immédiatement être placé sur la case sur laquelle le ballon va atterrir.

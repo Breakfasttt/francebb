@@ -14,6 +14,15 @@
 import { NextResponse } from "next/server";
 import { auth } from "./auth";
 
+/** Origine du wiki des règles (NEXT_PUBLIC_WIKI_URL), ou "" si elle n'est pas réglée ou invalide. */
+function wikiOrigin(): string {
+  try {
+    return process.env.NEXT_PUBLIC_WIKI_URL ? new URL(process.env.NEXT_PUBLIC_WIKI_URL).origin : "";
+  } catch {
+    return "";
+  }
+}
+
 /** Politique de sécurité du contenu pour une visite. */
 function contentSecurityPolicy(nonce: string): string {
   const isDev = process.env.NODE_ENV === "development";
@@ -29,7 +38,8 @@ function contentSecurityPolicy(nonce: string): string {
     // Vidéos YouTube des messages, chaînes Twitch de la page Médias.
     "frame-src https://www.youtube.com https://www.youtube-nocookie.com https://player.twitch.tv https://clips.twitch.tv",
     // En développement, le rechargement à chaud passe par une connexion websocket.
-    `connect-src 'self'${isDev ? " ws: wss:" : ""}`,
+    // Aperçu des pages du wiki des règles au survol d'un lien (carte 229) : lecture de /api/apercu sur le wiki.
+    `connect-src 'self'${wikiOrigin() ? ` ${wikiOrigin()}` : ""}${isDev ? " ws: wss:" : ""}`,
     "worker-src 'self' blob:",
     "object-src 'none'",
     "base-uri 'self'",

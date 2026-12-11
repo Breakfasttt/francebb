@@ -2,6 +2,7 @@
 type: SKILL
 title: Passe Désespérée
 sourceKind: GW_BOOK
-sourceRef: 
-fields: {"category":"Passe"}
+sourceRef: page 132
+fields: {"category": "Passe", "usage": "Active"}
 ---
+Quand ce joueur effectue une [wiki=actions-de-passe]Action de Passe[/wiki] ou une Action Spéciale de Lancer de Bombe, il peut annoncer n'importe quelle case sur le terrain comme case cible au lieu d'utiliser la Réglette. Faites un Test de Capacité de Passe normalement en traitant le lancer comme une Longue Bombe, et traitez tout résultat de Passe Précise comme une Passe Imprécise. On ne peut pas Intercepter une Passe Désespérée.

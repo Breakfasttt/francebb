@@ -1,0 +1,11 @@
+---
+type: INDUCEMENT
+title: Entraînement Supplémentaire
+sortKey: 8
+sourceKind: GW_BOOK
+sourceRef: page 145
+fields: {"max": "0-8", "cost": 100000, "access": "Toute équipe"}
+---
+[i]Il est déjà compliqué de réunir l'équipe pour qu'elle s'entraîne en temps normal, alors imaginez quand le Coach souhaite la soumettre à des sessions d'entraînement supplémentaires. Un Coach qui veut inciter ses joueurs à se présenter à des entraînements exceptionnels devra vraisemblablement mettre la main à la poche.[/i]
+
+Chaque Entraînement Supplémentaire confère une Relance d'Équipe supplémentaire pour la durée du match.

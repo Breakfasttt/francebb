@@ -1,0 +1,9 @@
+---
+type: STAR_PLAYER
+title: Lord Borak le Destructeur
+sourceKind: GW_BOOK
+sourceRef: page 204
+fields: {"ma": "5", "st": "5", "ag": "3+", "pa": "5+", "av": "10+", "cost": 270000, "skills": ["Blocage", "Châtaigne", "Chef", "Coup de Crampons", "Joueur Déloyal", "Solitaire (3+)", "Sournois"], "playsFor": ["Clash du Chaos"], "keywords": ["Humain", "Bloqueur"], "specialRule": "Seigneur du Chaos"}
+---
+[b]RÈGLE SPÉCIALE[/b]
+[b]Seigneur du Chaos :[/b] Une fois par match, quand Lord Borak effectue une [wiki=actions-de-blocage]Action de Blocage[/wiki], il peut relancer un unique Dé de Blocage.

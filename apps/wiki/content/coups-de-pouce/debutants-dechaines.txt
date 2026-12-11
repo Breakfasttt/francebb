@@ -1,0 +1,11 @@
+---
+type: INDUCEMENT
+title: Débutants Déchaînés
+sortKey: 11
+sourceKind: GW_BOOK
+sourceRef: page 145
+fields: {"max": "0-1", "cost": 150000, "access": "Toute équipe avec la règle spéciale Trois-quarts à Vil Prix"}
+---
+[i]Certains coachs renforcent les rangs de leur équipe en recrutant quelques heureux fans à qui ils offrent une chance de se faire connaître en échange d'une poignée de "haricots magiques" ou de babioles.[/i]
+
+Après avoir ajouté le ou les Journaliers éventuels pour amener le compte de ses joueurs à 11, une équipe qui a acheté Débutants Déchaînés gagne 2D3+1 Journaliers supplémentaires pour le match. Ces Journaliers supplémentaires peuvent momentanément amener le nombre de joueurs sur votre Liste d'Équipe au-delà de 16. Ces Journaliers supplémentaires sont traités comme des Journaliers normaux à tous les égards et, sauf s'ils sont embauchés après le match, quitteront l'équipe à la fin du match.

@@ -2,6 +2,7 @@
 type: SKILL
 title: Esquive
 sourceKind: GW_BOOK
-sourceRef: 
-fields: {"category":"Agilité"}
+sourceRef: page 128
+fields: {"category": "Agilité", "usage": "Active", "elite": true}
 ---
+Une fois par Tour, ce joueur peut relancer un unique Test d'Agilité quand il tente d'Esquiver. De plus, cette Compétence affecte le résultat Bousculé quand un joueur adverse effectue une [wiki=actions-de-blocage]Action de Blocage[/wiki] contre ce joueur, comme décrit en page 62.

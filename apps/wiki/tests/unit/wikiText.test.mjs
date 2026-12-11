@@ -1,18 +1,8 @@
 /** Tests unitaires des liens entre pages et de la comparaison de versions (carte 229). */
 import { test } from "node:test";
 import assert from "node:assert/strict";
-import { expandWikiLinks, extractWikiSlugs } from "../../lib/wikiText.ts";
+import { expandFaqMarks, extractWikiSlugs, hasFaqMarks } from "../../lib/wikiText.ts";
 import { hasChanges, lineDiff } from "../../lib/lineDiff.ts";
-
-test("[wiki] devient un lien vers /fiche", () => {
-  assert.equal(expandWikiLinks("Voir [wiki=esquive]Esquive[/wiki]."), "Voir [url=/fiche/esquive]Esquive[/url].");
-  assert.equal(expandWikiLinks("[wiki]blocage[/wiki]"), "[url=/fiche/blocage]blocage[/url]");
-});
-
-test("une adresse piégée n'est pas transformée en lien", () => {
-  assert.equal(expandWikiLinks('[wiki]javascript:alert(1)[/wiki]'), "javascript:alert(1)");
-  assert.equal(expandWikiLinks('[wiki=../admin]x[/wiki]'), '[wiki=../admin]x[/wiki]');
-});
 
 test("pages citées, sans doublon", () => {
   assert.deepEqual(extractWikiSlugs("[wiki=esquive]a[/wiki] [wiki]esquive[/wiki] [wiki=blocage]b[/wiki]"), ["esquive", "blocage"]);
@@ -28,4 +18,11 @@ test("comparaison ligne à ligne", () => {
   ]);
   assert.equal(hasChanges(lineDiff("a", "a")), false);
   assert.deepEqual(lineDiff("", "a"), [{ kind: "added", text: "a" }]);
+});
+
+test("ajouts de la FAQ : passage surligné et mention", () => {
+  assert.equal(expandFaqMarks("A [faq]note[/faq] B"), "A [mark]note[/mark][sup]FAQ[/sup] B");
+  assert.equal(expandFaqMarks("[errata]corrigé[/errata]"), "[mark][i]corrigé[/i][/mark][sup]Errata[/sup]");
+  assert.equal(hasFaqMarks("rien"), false);
+  assert.equal(hasFaqMarks("x [errata]y[/errata]"), true);
 });

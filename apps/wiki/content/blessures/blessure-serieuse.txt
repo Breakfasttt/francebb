@@ -1,0 +1,12 @@
+---
+type: CASUALTY
+title: Blessure Sérieuse
+sortKey: 6
+sourceKind: GW_BOOK
+sourceRef: page 67
+fields: {"roll": "11-12"}
+---
+Le joueur subit une Blessure Persistante et doit rater son prochain match.
+
+[b]BLESSURE PERSISTANTE[/b]
+Notez sur votre fiche d'équipe que le joueur a subi une Blessure Persistante. Lors d'un Jet d'Élimination pour un joueur avec une Blessure Persistante, appliquez un modificateur de +1 au jet pour chacune des Blessures Persistantes qu'a le joueur.

@@ -2,6 +2,7 @@
 type: SKILL
 title: Équilibre
 sourceKind: GW_BOOK
-sourceRef: 
-fields: {"category":"Agilité"}
+sourceRef: page 128
+fields: {"category": "Agilité", "usage": "Active"}
 ---
+Une fois par Tour, ce joueur peut relancer un unique D6 quand il tente de Foncer.

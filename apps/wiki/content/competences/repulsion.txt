@@ -2,6 +2,7 @@
 type: SKILL
 title: Répulsion
 sourceKind: GW_BOOK
-sourceRef: 
-fields: {"category":"Mutation"}
+sourceRef: page 135
+fields: {"category": "Mutation", "usage": "Passive", "mandatory": true}
 ---
+Chaque fois qu'un joueur adverse tente d'effectuer une [wiki=actions-de-blocage]Action de Blocage[/wiki] contre ce joueur, ou une Action Spéciale qui cible ce joueur directement, il doit jeter un D6 avant de jeter le moindre autre dé. Sur 2+, l'Action de Blocage continue normalement. Sur un 1, l'Action de Blocage est immédiatement annulée et l'activation du joueur adverse prend immédiatement fin.

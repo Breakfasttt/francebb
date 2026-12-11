@@ -1,0 +1,15 @@
+---
+type: INDUCEMENT
+title: Joueurs Mercenaires
+sortKey: 16
+sourceKind: GW_BOOK
+sourceRef: page 147
+fields: {"max": "0-3", "access": "Toute équipe (prix variable)"}
+---
+[i]Pour chaque joueur contractuel, il y en a des dizaines d'autres prêts à revêtir un maillot contre rémunération. Ces mercenaires ne sont pas loyaux, mais ils n'hésitent pas à faire le sale boulot auquel rechigne le reste de l'équipe.[/i]
+
+Toute équipe peut embaucher des Joueurs Mercenaires. Ce sont des joueurs issus de votre [wiki=fiches-d-equipe]Fiche d'Équipe[/wiki], mais ils coûtent 30 000 pièces d'or de plus. Par exemple, un Trois-quarts Humain Mercenaire coûte 80 000 pièces d'or : 50 000 pour son coût initial, plus 30 000 pour être un Mercenaire.
+
+Les Joueurs Mercenaires conservent le type de joueur auquel ils appartiennent, et ne peuvent donc pas servir à dépasser le nombre maximum d'un type de joueur donné pour votre équipe. Toutefois, les joueurs qui ratent leur prochain match ne comptent pas dans le nombre maximum de leur type de joueur pour leur équipe, et n'empêchent pas le recrutement d'un Joueur Mercenaire de leur type.
+
+Les Joueurs Mercenaires gagnent automatiquement le Trait [wiki=solitaire-x]Solitaire[/wiki] (4+) en plus de leurs Compétences et Traits habituels. Les Joueurs Mercenaires peuvent recevoir une unique Compétence Principale pour 50 000 pièces d'or. Contrairement aux Journaliers, on ne peut pas embaucher un Joueur Mercenaire à la Séquence d'Après Match.

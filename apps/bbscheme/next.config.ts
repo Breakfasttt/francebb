@@ -22,6 +22,8 @@ const contentSecurityPolicy = [
 
 const nextConfig: NextConfig = {
   reactStrictMode: true,
+  // Thèmes communs à tous les services (couleurs et cookie du thème choisi), lus dans les sources de @bbfrance/ui
+  transpilePackages: ["@bbfrance/ui"],
   async headers() {
     return [
       {

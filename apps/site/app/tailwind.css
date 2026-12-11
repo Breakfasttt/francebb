@@ -17,6 +17,7 @@
 
 @source "../../../packages/ui/src";
 @source "../../../packages/bbcode/src";
+@source "../../../packages/wiki-preview/src";
 @source "../../../packages/app-shell/src";
 @source "../app";
 @source "../common";

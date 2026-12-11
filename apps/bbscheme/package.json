@@ -12,6 +12,7 @@
     "vercel-build": "prisma generate && prisma migrate deploy && next build"
   },
   "dependencies": {
+    "@bbfrance/ui": "workspace:*",
     "@prisma/adapter-pg": "7.5.0",
     "@prisma/client": "7.5.0",
     "@prisma/client-runtime-utils": "7.5.0",

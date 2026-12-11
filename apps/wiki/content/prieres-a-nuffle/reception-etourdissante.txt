@@ -1,0 +1,9 @@
+---
+type: PRAYER
+title: Réception Étourdissante
+sortKey: 11
+sourceKind: GW_BOOK
+sourceRef: page 143
+fields: {"roll": "11"}
+---
+Tout joueur de votre équipe qui Réceptionne avec succès le ballon suite à une [wiki=actions-de-passe]Action de Passe[/wiki] gagne 1 PSP.

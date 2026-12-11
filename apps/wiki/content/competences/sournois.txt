@@ -2,6 +2,7 @@
 type: SKILL
 title: Sournois
 sourceKind: GW_BOOK
-sourceRef: 
-fields: {"category":"Scélérate"}
+sourceRef: page 136
+fields: {"category": "Scélérate", "usage": "Active"}
 ---
+Ce joueur n'est pas Expulsé quand il effectue une [wiki=actions-d-agression]Action d'Agression[/wiki] s'il obtient un double naturel pour le Jet d'Armure, tant que l'Armure du joueur cible n'est pas pénétrée. Si l'armure du joueur est pénétrée, ce joueur sera quand même expulsé normalement.

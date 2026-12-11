@@ -2,6 +2,7 @@
 type: SKILL
 title: Canonnier
 sourceKind: GW_BOOK
-sourceRef: 
-fields: {"category":"Passe"}
+sourceRef: page 125
+fields: {"category": "Passe", "usage": "Active"}
 ---
+Quand ce joueur effectue une [wiki=actions-de-passe]Action de Passe[/wiki] qui est une Passe Longue ou une Longue Bombe, il peut appliquer un modificateur de +1 au Test de Capacité de Passe.

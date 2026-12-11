@@ -2,6 +2,15 @@
 type: TEAM
 title: Élus du Chaos
 sourceKind: GW_BOOK
-sourceRef: 
-fields: {"tier":"1","rerollCost":50000,"apothecary":true,"specialRules":["Clash du Chaos"]}
+sourceRef: page 166
+fields: {"tier": "1", "rerollCost": 50000, "apothecary": true, "specialRules": ["Favoris de (au choix)"], "leagues": ["Clash du Chaos"]}
 ---
+[b]ÉQUIPES CÉLÈBRES : DOOM LORDS, EVERCHOSEN, SKULLS OF KATAM[/b]
+Le Blood Bowl semble encore plus populaire chez les adorateurs des Dieux du Chaos que chez les peuples civilisés. Cela tient peut-être à l'allure de secte des clubs de supporters, à la violence constante sur le terrain et en dehors, ou aux fanions bariolés aux couleurs d'un des quatre Dieux du Chaos. En tout cas, partout où on joue au Blood Bowl, leurs supporters vociférants amateurs de violence gratuite ne sont jamais bien loin! Les équipes d'Élus du Chaos sont principalement composées d'Hommes-bêtes, ces mutants hideux qui ont quitté leurs forêts pour une vie de sport, auxquels viennent s'ajouter des Élus surhumains, des Minotaures assoiffés de sang, de sinistres [wiki=ogres]Ogres[/wiki] ou de fétides Trolls, tous déterminés à prouver leur valeur sur le terrain en écrasant tous leurs adversaires au nom de leur divinité tutélaire.
+
+[b]LIGUES :[/b] [wiki=clash-du-chaos]Clash du Chaos[/wiki]
+[b]RÈGLES SPÉCIALES :[/b] [wiki=favori-de]Favoris de[/wiki] (au choix)
+
+Une équipe d'Élus du Chaos peut inclure un seul Gros Bras, choisi parmi les suivants :
+
+0-8 relances d'équipes : 50 000 pièces d'or chacune. Apothicaire : OUI

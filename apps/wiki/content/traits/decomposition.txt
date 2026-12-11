@@ -2,5 +2,7 @@
 type: TRAIT
 title: Décomposition
 sourceKind: GW_BOOK
-sourceRef: 
+sourceRef: page 127
+fields: {"usage": "Passif", "mandatory": true}
 ---
+Appliquez un modificateur de +1 à tout Jet d'Élimination fait contre ce joueur.

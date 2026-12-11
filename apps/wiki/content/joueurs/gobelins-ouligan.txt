@@ -1,9 +1,10 @@
 ---
 type: POSITIONAL
-title: Ouligan’
+title: Ouligan'
 sortKey: 4
 parent: gobelins
 sourceKind: GW_BOOK
-sourceRef: 
-fields: {"qty":"0-1","ma":"6","st":"2","ag":"3+","pa":"5+","av":"8+","cost":60000,"skills":["Joueur Déloyal","Présence Perturbante","Esquive","Poids Plume","Minus","Provocation"],"primary":"AS","secondary":"GF"}
+sourceRef: page 168
+fields: {"qty": "0-1", "ma": "6", "st": "2", "ag": "3+", "pa": "5+", "av": "8+", "cost": 60000, "skills": ["Esquive", "Joueur Déloyal", "Minus", "Présence Perturbante", "Poids Plume", "Provocation"], "primary": "A, S", "secondary": "F, G", "keywords": ["Gobelin", "Spécial"]}
 ---
+

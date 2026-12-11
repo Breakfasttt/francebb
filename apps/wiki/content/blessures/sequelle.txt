@@ -1,0 +1,27 @@
+---
+type: CASUALTY
+title: Séquelle
+sortKey: 7
+sourceKind: GW_BOOK
+sourceRef: page 67
+fields: {"roll": "13-14"}
+---
+Le joueur subit une réduction de Caractéristique et doit rater son prochain match.
+
+[b]RÉDUCTION DE CARACTÉRISTIQUE[/b]
+Le joueur voit une de ses Caractéristiques réduite de 1. Pour déterminer quelle Caractéristique a été réduite, jetez un D6 et consultez le Tableau de Séquelle ci-dessous :
+
+[table]
+[tr][th]D6[/th][th]Séquelle[/th][th]Réduction de Caractéristique[/th][/tr]
+[tr][td]1-2[/td][td]Traumatisme Crânien[/td][td]-1 AR[/td][/tr]
+[tr][td]3[/td][td]Genou Déboîté[/td][td]-1 M[/td][/tr]
+[tr][td]4[/td][td]Bras Cassé[/td][td]-1 CP[/td][/tr]
+[tr][td]5[/td][td]Hanche Disloquée[/td][td]-1 AG[/td][/tr]
+[tr][td]6[/td][td]Cou Brisé[/td][td]-1 F[/td][/tr]
+[/table]
+
+Dans le cas du Mouvement et de la Force, réduisez simplement de 1 la valeur.
+
+Les Caractéristiques représentées par un résultat requis sont affectées un peu différemment. Pour la Capacité de Passe et l'Agilité, augmentez de 1 le nombre devant le symbole +, pour rendre le test concerné plus difficile à réussir. Pour l'Armure, réduisez de 1 le nombre devant le +, pour rendre un Jet d'Armure contre le joueur affecté plus facile pour le Coach adverse.
+
+Si on ne peut pas appliquer la réduction de Caractéristique obtenue, par exemple si la Caractéristique ne peut pas être plus mauvaise qu'elle ne l'est, alors n'appliquez pas la réduction de Caractéristique et traitez le résultat comme Rate le Prochain Match à la place: Nuffle estime manifestement que ce joueur a assez souffert !

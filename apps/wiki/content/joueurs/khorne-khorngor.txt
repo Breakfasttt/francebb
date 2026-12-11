@@ -4,6 +4,7 @@ title: Khorngor
 sortKey: 2
 parent: khorne
 sourceKind: GW_BOOK
-sourceRef: 
-fields: {"qty":"0-2","ma":"6","st":"3","ag":"3+","pa":"4+","av":"9+","cost":70000,"skills":["Cornes","Juggernaut","Rétablissement","Crâne Épais"],"primary":"GFM","secondary":"ASP"}
+sourceRef: page 174
+fields: {"qty": "0-2", "ma": "6", "st": "3", "ag": "3+", "pa": "4+", "av": "9+", "cost": 70000, "skills": ["Cornes", "Crâne Épais", "Juggernaut", "Rétablissement"], "primary": "F, G, M", "secondary": "A, P, S", "keywords": ["Homme-bête", "Coureur"]}
 ---
+

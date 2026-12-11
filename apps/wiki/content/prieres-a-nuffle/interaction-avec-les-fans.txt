@@ -1,0 +1,9 @@
+---
+type: PRAYER
+title: Interaction avec les Fans
+sortKey: 12
+sourceKind: GW_BOOK
+sourceRef: page 143
+fields: {"roll": "12"}
+---
+Si un joueur adverse subit une Élimination en conséquence du fait d'avoir été Poussé dans le Public, le joueur qui l'a poussé dans le public gagne 2 PSP.

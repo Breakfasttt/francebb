@@ -2,9 +2,8 @@
 type: STAR_PLAYER
 title: Comte Luthor von Drakenborg
 sourceKind: GW_BOOK
-sourceRef: 
-fields: {"ma":"6","st":"5","ag":"2+","pa":"3+","av":"10+","cost":300000,"skills":["Blocage","Glissade Contrôlée","Regard Hypnotique","Régénération","Solitaire (4+)"],"playsFor":["Spot de Sylvanie"],"specialRule":"Star du Show"}
+sourceRef: page 197
+fields: {"ma": "6", "st": "5", "ag": "2+", "pa": "3+", "av": "10+", "cost": 300000, "skills": ["Blocage", "Glissade Contrôlée", "Regard Hypnotique", "Régénération", "Solitaire (4+)"], "playsFor": ["Spot de Sylvanie"], "specialRule": "Vedette du Spectacle", "keywords": ["Vampire", "Bloqueur"]}
 ---
-
-=== notes ===
-Résumé de la règle spéciale (à remplacer par le texte du livre) : Star du Show : Gagne une relance d'équipe temporaire s'il marque un Touchdown.
+[b]RÈGLE SPÉCIALE[/b]
+[b]Vedette du Spectacle :[/b] Une fois par match, quand le Comte Luthor marque un [wiki=touchdown]Touchdown[/wiki], le coach qui le contrôle gagne une relance d'équipe jusqu'à la fin de la prochaine phase de jeu. Si cette relance n'est pas utilisée avant la fin de la prochaine phase de jeu, elle est perdue.

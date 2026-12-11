@@ -1,0 +1,9 @@
+---
+type: PRAYER
+title: Lancer de Pierre
+sortKey: 14
+sourceKind: GW_BOOK
+sourceRef: page 143
+fields: {"roll": "14"}
+---
+Une fois par match, au début de n'importe lequel de vos Tours, avant d'activer le moindre joueur, vous pouvez désigner au hasard 1 joueur adverse sur le terrain et jeter un D6. Sur 4+, un fan en colère lui jette une pierre et le joueur désigné est immédiatement Plaqué.

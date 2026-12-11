@@ -2,5 +2,15 @@
 type: TRAIT
 title: Botter de Coéquipier
 sourceKind: GW_BOOK
-sourceRef: 
+sourceRef: pages 124-125
+fields: {"usage": "Passif"}
 ---
+Quand on active ce joueur, il peut annoncer une Action Spéciale de Botter de Coéquipier ; un seul joueur par Tour peut annoncer cette Action Spéciale.
+
+Une Action Spéciale de Botter de Coéquipier fonctionne exactement comme une [wiki=actions-de-lancer-de-coequipier]Action de Lancer de Coéquipier[/wiki], avec les exceptions suivantes:
+
+Effectuer une Action Spéciale de Botter de Coéquipier ne compte pas comme l'Action [wiki=lancer-de-coequipier]Lancer de Coéquipier[/wiki] d'une équipe pour le Tour, donc une équipe peut effectuer à la fois une Action Spéciale de Botter de Coéquipier et une Action de Lancer de Coéquipier pendant le même Tour si elle le souhaite.
+
+Toutefois, si une Action Spéciale de Botter de Coéquipier résulte en une Maladresse sur Lancer, faites immédiatement un Jet de Blessure pour le coéquipier botté, en traitant tout résultat de Sonné comme K.-O. Si le joueur botté était en possession du ballon, celui-ci Rebondit depuis la case où il se trouve.
+
+Toute Compétence ou Trait entrant en jeu quand un joueur effectue une Action de Lancer de Coéquipier s'appliquera aussi à une Action Spéciale de Botter de Coéquipier. Ce joueur gagne aussi des Points de Star Player de la même manière qu'une Action de Lancer de Coéquipier.

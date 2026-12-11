@@ -1,9 +1,10 @@
 ---
 type: POSITIONAL
-title: Planeur de la Mort
+title: Plongeur de la Mort
 sortKey: 5
 parent: gobelins
 sourceKind: GW_BOOK
-sourceRef: 
-fields: {"qty":"0-1","ma":"6","st":"2","ag":"3+","pa":"6+","av":"8+","cost":65000,"skills":["Esquive","Poids Plume","Minus","Piqué"],"primary":"A","secondary":"SGF"}
+sourceRef: page 168
+fields: {"qty": "0-1", "ma": "6", "st": "2", "ag": "3+", "pa": "6+", "av": "8+", "cost": 65000, "skills": ["Esquive", "Minus", "Piqué", "Poids Plume"], "primary": "A", "secondary": "F, G, S", "keywords": ["Gobelin", "Spécial"]}
 ---
+

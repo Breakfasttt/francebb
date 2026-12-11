@@ -2,6 +2,11 @@
 type: SKILL
 title: Pro
 sourceKind: GW_BOOK
-sourceRef: 
-fields: {"category":"Générale"}
+sourceRef: page 133
+fields: {"category": "Générale", "usage": "Active"}
 ---
+Pendant l'activation de ce joueur, il peut tenter de relancer un unique dé. Il peut s'agir d'un dé jeté individuellement, dans le cadre d'un jet de plusieurs dés, ou faisant partie d'un groupe de dés. Pour utiliser cette Compétence, le joueur doit jeter un D6: sur 3+, on peut relancer le dé, sur 1-2, on ne peut pas relancer le dé.
+
+On ne peut pas utiliser la Compétence pour relancer un dé dans le cadre d'un Jet d'Armure, Jet de Blessure, Jet d'Élimination, jet fait en dehors de l'activation du joueur, ou jet n'étant pas fait au nom du joueur (comme Contester la Décision, ou une Intervention du Public).
+
+Une fois qu'un joueur a tenté d'utiliser cette Compétence, il ne peut utiliser aucune autre relance quelle qu'en soit la source pour relancer le dé.

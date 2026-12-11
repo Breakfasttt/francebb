@@ -4,6 +4,7 @@ title: Spectre
 sortKey: 3
 parent: horreurs-necromantiques
 sourceKind: GW_BOOK
-sourceRef: 
-fields: {"qty":"0-2","ma":"6","st":"3","ag":"3+","pa":"-","av":"9+","cost":85000,"skills":["Blocage","Répulsion","Sans le Ballon","Régénération","Glissade Contrôlée"],"primary":"GF","secondary":"AS"}
+sourceRef: page 172
+fields: {"qty": "0-2", "ma": "6", "st": "3", "ag": "3+", "pa": "-", "av": "9+", "cost": 85000, "skills": ["Blocage", "Glissade Contrôlée", "Régénération", "Répulsion", "Sans Ballon"], "primary": "F, G", "secondary": "A, S", "keywords": ["Spectre", "Bloqueur", "Mort-vivant"]}
 ---
+

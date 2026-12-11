@@ -1,10 +1,11 @@
 ---
 type: INDUCEMENT
 title: Médecin de la Peste
+sortKey: 10
 sourceKind: GW_BOOK
-sourceRef: 
-fields: {"cost":100000}
+sourceRef: page 145
+fields: {"cost": 100000, "max": "0-1", "access": "Toute équipe avec la règle spéciale Favoris de Nurgle"}
 ---
+[i]On aperçoit souvent des Médecins de la Peste sur le banc de touche des équipes vouées à Nurgle. Ces experts médicaux sont coutumiers des souches virulentes qui affectent leurs joueurs, et bien placés pour s'en occuper le cas échéant.[/i]
 
-=== notes ===
-Résumé (à remplacer par le texte du livre) : Relance d'un jet de Régénération.
+Une fois par match, une équipe qui a acheté un Médecin de la Peste peut l'utiliser pour relancer un Jet de Régénération raté pour l'un de ses joueurs. Alternativement, une équipe qui a acheté un Médecin de la Peste peut l'utiliser de la même façon qu'un Apothicaire.

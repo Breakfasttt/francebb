@@ -1,9 +1,10 @@
 ---
 type: POSITIONAL
-title: Trois-quart Putrescent
+title: Trois-quarts Putrescent
 sortKey: 1
 parent: nurgle
 sourceKind: GW_BOOK
-sourceRef: 
-fields: {"qty":"0-16","ma":"5","st":"3","ag":"4+","pa":"6+","av":"9+","cost":40000,"skills":["Décomposition","Contagieux"],"primary":"SGM","secondary":"AF"}
+sourceRef: page 180
+fields: {"qty": "0-16", "ma": "5", "st": "3", "ag": "4+", "pa": "6+", "av": "9+", "cost": 40000, "skills": ["Contagieux", "Décomposition"], "primary": "G, M, S", "secondary": "A, F", "keywords": ["Humain", "Trois-quarts"]}
 ---
+

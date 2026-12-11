@@ -4,6 +4,7 @@ title: Illusionniste Gnome
 sortKey: 3
 parent: gnomes
 sourceKind: GW_BOOK
-sourceRef: 
-fields: {"qty":"0-2","ma":"5","st":"2","ag":"3+","pa":"3+","av":"7+","cost":50000,"skills":["Rétablissement","Minus","Farceur","Lutte"],"primary":"AP","secondary":"SG"}
+sourceRef: page 167
+fields: {"qty": "0-2", "ma": "5", "st": "2", "ag": "3+", "pa": "3+", "av": "7+", "cost": 50000, "skills": ["Farceur", "Lutte", "Minus", "Rétablissement"], "primary": "A, P", "secondary": "G, S", "keywords": ["Gnome", "Spécial"]}
 ---
+

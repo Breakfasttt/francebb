@@ -2,6 +2,7 @@
 type: SKILL
 title: Libération Contrôlée
 sourceKind: GW_BOOK
-sourceRef: 
-fields: {"category":"Agilité"}
+sourceRef: page 130
+fields: {"category": "Agilité", "usage": "Active"}
 ---
+Si ce joueur est Plaqué, Chute ou est Mis À Terre alors qu'il est en possession du ballon, alors avant qu'il soit À Terre, il peut placer le ballon sur n'importe quelle case inoccupée adjacente à celle où il se retrouve À Terre au lieu que le ballon Rebondisse normalement.

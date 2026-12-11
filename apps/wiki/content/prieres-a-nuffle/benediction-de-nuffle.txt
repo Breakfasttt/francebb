@@ -1,0 +1,9 @@
+---
+type: PRAYER
+title: Bénédiction de Nuffle
+sortKey: 8
+sourceKind: GW_BOOK
+sourceRef: page 143
+fields: {"roll": "8"}
+---
+Désignez au hasard 1 joueur de votre équipe qui joue à ce match. Le joueur désigné gagne la Compétence [wiki=pro]Pro[/wiki] pour la durée du match.

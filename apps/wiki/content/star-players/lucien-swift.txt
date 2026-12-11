@@ -2,9 +2,10 @@
 type: STAR_PLAYER
 title: Lucien Swift
 sourceKind: GW_BOOK
-sourceRef: 
-fields: {"ma":"7","st":"3","ag":"2+","pa":"3+","av":"8+","cost":160000,"skills":["Blocage","Esquive","Glissade Contrôlée","Sur le Ballon","Solitaire (4+)"],"playsFor":["Ligue des Royaumes Elfiques"],"specialRule":"Tandem"}
+sourceRef: page 208
+fields: {"ma": "7", "st": "3", "ag": "2+", "pa": "3+", "av": "9+", "cost": 300000, "skills": ["Blocage", "Châtaigne", "Solitaire (4+)", "Tacle"], "playsFor": ["Ligue des Royaumes Elfiques"], "specialRule": "Travail en Tandem", "keywords": ["Elfe", "Blitzeur"]}
 ---
+[b]PO pour les deux :[/b] 300 000
 
-=== notes ===
-Résumé de la règle spéciale (à remplacer par le texte du livre) : Tandem : Relance un dé de blocage si Valen Swift marque aussi la cible.
+[b]RÈGLE SPÉCIALE[/b]
+[b]Travail en Tandem :[/b] Les Jumeaux Swift doivent être embauchés en tant que paire. De plus, si Lucien effectue une [wiki=actions-de-blocage]Action de Blocage[/wiki] contre un joueur adverse que Valen Marque aussi, Lucien peut relancer un unique dé de Blocage.

@@ -11,6 +11,7 @@ import type { LucideIcon } from "lucide-react";
 import {
   AlignCenter,
   Bold,
+  BookOpen,
   ChevronDown,
   Code,
   Ghost,
@@ -37,6 +38,7 @@ import {
 /** Outils qui ouvrent un formulaire d'options. */
 export type PanelToolId =
   | "link"
+  | "wiki"
   | "youtube"
   | "twitch"
   | "image"
@@ -81,6 +83,7 @@ const TOOLS = {
   accordion: { id: "accordion", label: "Accordéon (bloc repliable)", icon: ChevronDown, kind: "panel" },
   spoiler: { id: "spoiler", label: "Spoiler (texte caché)", icon: Ghost, kind: "panel" },
   link: { id: "link", label: "Ajouter un lien", icon: LinkIcon, kind: "panel" },
+  wiki: { id: "wiki", label: "Lien vers une page du wiki des règles", icon: BookOpen, kind: "panel" },
   image: { id: "image", label: "Ajouter une image", icon: ImageIcon, kind: "panel" },
   topic: { id: "topic", label: "Lien vers un sujet du forum", icon: Hash, kind: "panel" },
   mention: { id: "mention", label: "Mentionner un membre", icon: AtSign, kind: "panel" },
@@ -100,7 +103,7 @@ export const TOOLBAR_GROUPS: { title: string; tools: EditorTool[] }[] = [
   { title: "Blocs", tools: [TOOLS.list, TOOLS.table, TOOLS.hr, TOOLS.code, TOOLS.spoiler, TOOLS.accordion] },
   {
     title: "Liens et médias",
-    tools: [TOOLS.link, TOOLS.image, TOOLS.gallery, TOOLS.youtube, TOOLS.twitch, TOOLS.topic, TOOLS.mention, TOOLS.smileys],
+    tools: [TOOLS.link, TOOLS.wiki, TOOLS.image, TOOLS.gallery, TOOLS.youtube, TOOLS.twitch, TOOLS.topic, TOOLS.mention, TOOLS.smileys],
   },
   { title: "Aide", tools: [TOOLS.ai] },
 ];

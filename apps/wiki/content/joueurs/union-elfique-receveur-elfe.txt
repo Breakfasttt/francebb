@@ -4,6 +4,7 @@ title: Receveur Elfe
 sortKey: 3
 parent: union-elfique
 sourceKind: GW_BOOK
-sourceRef: 
-fields: {"qty":"0-4","ma":"8","st":"3","ag":"2+","pa":"4+","av":"8+","cost":100000,"skills":["Réception","Nerfs d’Acier","Réception Plongeante"],"primary":"GA","secondary":"F"}
+sourceRef: page 189
+fields: {"qty": "0-2", "ma": "8", "st": "3", "ag": "2+", "pa": "4+", "av": "8+", "cost": 100000, "skills": ["Nerfs d'Acier", "Réception", "Réception Plongeante"], "primary": "A, G", "secondary": "F", "keywords": ["Elfe", "Receveur"]}
 ---
+

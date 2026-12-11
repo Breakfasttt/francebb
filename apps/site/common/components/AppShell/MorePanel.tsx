@@ -14,7 +14,7 @@ import Link from "next/link";
 import { usePathname } from "next/navigation";
 import { ChevronRight, LogOut } from "lucide-react";
 import { Avatar, Button, CountBadge } from "@bbfrance/ui";
-import ThemePicker from "./ThemePicker";
+import { ThemePicker } from "@bbfrance/ui";
 import { NAV_GROUPS, isActive, moreNavFor } from "./navItems";
 import { signOutUser } from "@/common/utils/signOutUser";
 import "./MorePanel.css";
@@ -138,7 +138,7 @@ export default function MorePanel({ isOpen, onClose, user, hubLogout, isAdmin, i
 
           <section className="flex flex-col gap-2" aria-labelledby="more-theme">
             <h2 id="more-theme" className={sectionTitle}>Thème</h2>
-            <ThemePicker isLoggedIn={!!user} />
+            <ThemePicker label="Thème du site" />
           </section>
 
           {/* Déconnexion : un bloc à part, loin des liens du pied de page, pour ne pas l'appuyer par erreur */}

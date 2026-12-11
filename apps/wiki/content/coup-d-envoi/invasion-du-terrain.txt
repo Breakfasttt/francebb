@@ -1,0 +1,9 @@
+---
+type: KICKOFF
+title: Invasion du Terrain
+sortKey: 12
+sourceKind: GW_BOOK
+sourceRef: page 48
+fields: {"roll": "12"}
+---
+Chaque Coach jette un D6 et y ajoute son Facteur de Popularité. Le Coach au résultat le plus bas, ou les deux en cas d'égalité, désigne au hasard D3 de ses joueurs sur le terrain. Les joueurs choisis sont immédiatement Mis à Terre et deviennent Sonnés.

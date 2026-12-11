@@ -1,0 +1,9 @@
+---
+type: KICKOFF
+title: Météo Capricieuse
+sortKey: 8
+sourceKind: GW_BOOK
+sourceRef: page 48
+fields: {"roll": "8"}
+---
+Faites immédiatement un nouveau jet sur le Tableau de Météo. Si le nouveau résultat est Conditions Idéales, le ballon Valdingue (3) dans les airs avant d'atterrir.

@@ -2,6 +2,7 @@
 type: SKILL
 title: Passe
 sourceKind: GW_BOOK
-sourceRef: 
-fields: {"category":"Passe"}
+sourceRef: page 131
+fields: {"category": "Passe", "usage": "Active"}
 ---
+Ce joueur peut relancer tout Test de Capacité de Passe lorsqu'il effectue une [wiki=actions-de-passe]Action de Passe[/wiki].

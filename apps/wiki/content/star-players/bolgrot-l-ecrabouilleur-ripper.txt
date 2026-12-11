@@ -1,10 +1,9 @@
 ---
 type: STAR_PLAYER
-title: Bolgrot l’Écrabouilleur (Ripper)
+title: Ripper Bolgrot
 sourceKind: GW_BOOK
-sourceRef: 
-fields: {"ma":"5","st":"6","ag":"5+","pa":"4+","av":"10+","cost":250000,"skills":["Châtaigne (+1)","Lancer de Coéquipier","Projection","Régénération","Solitaire (4+)"],"playsFor":["Bagarre des Terres Arides","Défi des Bas-Fonds"],"specialRule":"Cerveau des Trolls"}
+sourceRef: page 206
+fields: {"ma": "5", "st": "6", "ag": "5+", "pa": "4+", "av": "10+", "cost": 250000, "skills": ["Dans le Mille", "Projection", "Solitaire (4+)", "Châtaigne", "Régénération", "Lancer de Coéquipier"], "playsFor": ["Bagarre des Terres Arides", "Défi des Bas-fonds"], "specialRule": "Troll Intellectuel", "keywords": ["Troll", "Gros Bras"]}
 ---
-
-=== notes ===
-Résumé de la règle spéciale (à remplacer par le texte du livre) : Cerveau des Trolls : Peut relancer un unique dé (hors jet d'armure/blessure) par mi-temps.
+[b]RÈGLE SPÉCIALE[/b]
+[b]Troll Intellectuel :[/b] Une fois par match, Ripper peut relancer un dé qui a été jeté soit pour un jet d'un seul dé, pour un jet de plusieurs dés ou pour un jet faisant partie d'un groupe de dés, néamnoins, il ne peut pas s'agir d'un dé jeté pour un jet d'Armure, de Blessure ou d'Élimination.

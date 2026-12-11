@@ -1,0 +1,47 @@
+---
+type: RULE
+title: Acheter des Coups de Pouce
+sortKey: 140
+sourceKind: GW_BOOK
+sourceRef: pages 141-142
+---
+[b]L'argent coule toujours à flots autour des matchs de Blood Bowl, et à l'approche du coup d'envoi, une équipe économe peut mettre la main sur tout ce qui pourrait lui rendre service ! Ceux qui empochent cet argent ne s'inquiètent pas de savoir d'où il vient. Parfois, il sortira des caisses de l'équipe elle-même, mais il peut aussi s'agir du don d'un généreux bienfaiteur qui veut donner un coup de main à son équipe, d'un bookmaker qui veut faire pencher la balance en sa faveur, ou même de la ligue elle-même, désireuse de faire du match en question une rencontre équilibrée et palpitante entre deux équipes tout aussi bien dotées.[/b]
+
+Qu'il s'agisse d'une saine réserve de Bière de Bugman pour désaltérer les joueurs, de staff de banc de touche en renfort offrant exceptionnellement ses services, d'un arbitre peu scrupuleux qui fermera volontiers les yeux sur les tactiques les moins honnêtes en échange d'un dessous-de-table, voire d'un Star Player légendaire volontaire pour se joindre à l'équipe si le Coach en a les moyens, les Coups de Pouce sont aussi divers que variés !
+
+[b]COUPS DE POUCE EN JEU EN LIGUE[/b]
+Comme décrit en page 94, on achète les Coups de Pouce en [wiki=jeu-en-ligue]Jeu en Ligue[/wiki] en utilisant de la Petite Monnaie, la Trésorerie d'une équipe, voire un mélange des deux. On détermine les Coups de Pouce qu'une équipe peut prendre pendant la Séquence d'Avant Match.
+
+[b]COUPS DE POUCE EN JEU ÉGAL ET JEU HORS-CONCOURS[/b]
+Comme décrit en pages 110 et 116, on achète les Coups de Pouce en [wiki=jeu-egal]Jeu Égal[/wiki] et [wiki=jeu-hors-concours]Jeu Hors-concours[/wiki] avec le Budget de Sélection d'Équipe.
+
+[b]ACHETER DES COUPS DE POUCE ![/b]
+[b]Les pages qui suivent listent les Coups de Pouce couramment accessibles à Blood Bowl. D'autres publications consacrées à Blood Bowl peuvent inclure des Coups de Pouce supplémentaires qui ne seront pas forcément autorisés: il vous revient de discuter en amont avec votre Commissaire de Ligue, Organisateur de Tournoi ou adversaire régulier si vous prévoyez d'utiliser de tels Coups de Pouce.[/b]
+
+Chaque Coup de Pouce a un coût en pièces d'or, et indique le nombre de fois qu'on peut le prendre (ex : 0-2). Il indique aussi quelles équipes peuvent le prendre. Parfois, il faudra que l'équipe dispose d'une règle spéciale particulière si elle souhaite acheter le Coup de Pouce en question. Les règles spéciales des équipes sont expliquées en page 154.
+
+Certains Coups de Pouce sont moins chers pour certaines équipes, ou des équipes avec une règle spéciale spécifique.
+
+[b]COUPS DE POUCE COMMUNS[/b]
+Voici une liste des Coups de Pouce communs et de leurs coûts associés pour vous y référer aisément. Chacun est ensuite expliqué en détail sur les pages suivantes.
+
+[list]
+[*]0-3 [wiki=prieres-a-nuffle]Prières à Nuffle[/wiki] – 10 000 pièces d'or
+[*]0-5 [wiki=coachs-assistants-a-temps-partiel]Coachs Assistants à Temps Partiel[/wiki] – 20 000 pièces d'or
+[*]0-5 [wiki=cheerleaders-interimaires]Cheerleaders Intérimaires[/wiki] – 5 000 pièces d'or
+[*]0-1 [wiki=mascotte-d-equipe]Mascotte d'Équipe[/wiki] – 25 000 pièces d'or
+[*]0-1 [wiki=mage-meteo]Mage Météo[/wiki] – 25 000 pièces d'or
+[*]0-2 [wiki=futs-de-blitz-premium]Fûts de Blitz Premium[/wiki] – 50 000 pièces d'or
+[*]0-3 [wiki=pot-de-vin]Pots-de-vin[/wiki] (0-6 pour les équipes avec la règle spéciale [wiki=chantage-et-corruption]Chantage et Corruption[/wiki]) – 100 000 pièces d'or (50000 pièces d'or pour les équipes avec la règle spéciale Chantage et Corruption)
+[*]0-8 [wiki=entrainement-supplementaire]Entraînement Supplémentaire[/wiki] – 100 000 pièces d'or
+[*]0-1 [wiki=assistant-funeraire]Assistant Funéraire[/wiki] – 100 000 pièces d'or (équipes avec la règle spéciale [wiki=maitres-de-la-non-vie]Maîtres de la Non-vie[/wiki] seulement)
+[*]0-1 [wiki=medecin-de-la-peste]Médecin de la Peste[/wiki] – 100 000 pièces d'or (équipes avec la règle spéciale [wiki=favori-de]Favoris de[/wiki] Nurgle seulement)
+[*]0-1 [wiki=debutants-dechaines]Débutants Déchaînés[/wiki] – 150 000 pièces d'or (équipes avec la règle spéciale [wiki=trois-quarts-a-vil-prix]Trois-quarts à Vil Prix[/wiki] seulement)
+[*]0-2 [wiki=apothicaire-ambulant]Apothicaire Ambulant[/wiki] – 100 000 pièces d'or (inaccessible aux équipes qui ne peuvent pas embaucher d'Apothicaire)
+[*]0-1 [wiki=chef-cuistot-halfling]Chef Cuistot Halfling[/wiki] – 300 000 pièces d'or (100 000 pièces d'or pour les équipes de [wiki=halflings]Halflings[/wiki])
+[*]0-1 [wiki=arbitre-partial]Arbitre Partial[/wiki] – prix variable
+[*]0-1 [wiki=staff-celebre]Staff Célèbre[/wiki] – prix variable
+[*]0-3 [wiki=joueurs-mercenaires]Joueurs Mercenaires[/wiki] – prix variable
+[*]0-2 [wiki=star-players]Star Players[/wiki] – prix variable
+[*]0-1 [wiki=sorcier]Sorcier[/wiki] – prix variable
+[/list]

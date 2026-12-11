@@ -1,9 +1,10 @@
 ---
 type: POSITIONAL
-title: Blitzer Slann
+title: Blitzeur Slann
 sortKey: 3
 parent: slanns-naf
 sourceKind: GW_BOOK
-sourceRef: 
-fields: {"qty":"0-4","ma":"7","st":"3","ag":"3+","pa":"4+","av":"9+","cost":110000,"skills":["Tacle Plongeant","Saut","Très Longues Jambes"],"primary":"GA","secondary":"S"}
+sourceRef: page 187
+fields: {"qty": "0-2", "ma": "7", "st": "3", "ag": "3+", "pa": "4+", "av": "9+", "cost": 100000, "skills": ["Frappe-et-court", "Monté sur Ressort", "Rétablissement", "Tacle Plongeant", "Très Longues Jambes"], "primary": "A, F, G", "secondary": "P", "keywords": ["Homme-lézard", "Blitzeur"]}
 ---
+

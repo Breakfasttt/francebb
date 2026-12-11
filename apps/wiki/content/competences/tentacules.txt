@@ -2,6 +2,9 @@
 type: SKILL
 title: Tentacules
 sourceKind: GW_BOOK
-sourceRef: 
-fields: {"category":"Mutation"}
+sourceRef: page 137
+fields: {"category": "Mutation", "usage": "Active"}
 ---
+Quand un joueur adverse tente d'Esquiver, de Bondir ou de Sauter depuis une case dans la Zone de Tacle de ce joueur, ce joueur peut utiliser cette Compétence. Quand un joueur utilise cette Compétence, il jette un D6 et ajoute sa Caractéristique de Force au jet ; il soustrait ensuite la Caractéristique de Force du joueur adverse au résultat. Si le résultat est 6 ou plus, ou si le jet est un 6 naturel, alors le joueur adverse ne quitte pas la case qu'il tentait de quitter et son activation prend fin. Si le résultat est 5 ou moins, ou si le jet est un 1 naturel, cette Compétence n'a pas d'effet.
+
+Si un joueur tente de quitter la Zone de Tacle de plusieurs joueurs ayant cette Compétence en même temps, un seul de ces joueurs peututiliser cette Compétence.

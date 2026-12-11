@@ -1,10 +1,9 @@
 ---
 type: STAR_PLAYER
-title: Érable Hautbocage
+title: Maple Highgrove
 sourceKind: GW_BOOK
-sourceRef: 
-fields: {"ma":"3","st":"5","ag":"5+","pa":"5+","av":"11+","cost":210000,"skills":["Bagarreur","Châtaigne (+1)","Crâne Épais","Projection","Solitaire (4+)","Stabilité","Tentacules"],"playsFor":["Ligue Sylvestre"],"specialRule":"Sarments Cruels"}
+sourceRef: page 204
+fields: {"ma": "3", "st": "5", "ag": "5+", "pa": "5+", "av": "11+", "cost": 210000, "skills": ["Bagarreur", "Châtaigne", "Crâne Épais", "Projection", "Solitaire (4+)", "Stabilité", "Tentacules"], "playsFor": ["Ligue Sylvestre"], "specialRule": "Sarments Cruels", "keywords": ["Homme-arbre", "Gros Bras"]}
 ---
-
-=== notes ===
-Résumé de la règle spéciale (à remplacer par le texte du livre) : Sarments Cruels : Peut bloquer un adversaire à 2 cases de distance (1x par mi-temps).
+[b]RÈGLE SPÉCIALE[/b]
+[b]Sarments Cruels :[/b] Une fois par mi-temps, quand Maple annonce une [wiki=actions-de-blocage]Action de Blocage[/wiki], il peut le faire contre un joueur adverse qui est à 2 cases de lui, selon toutes les règles normales pour effectuer une action de Blocage, sauf qu'il ne peut pas poursuivre.

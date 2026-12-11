@@ -4,6 +4,7 @@ title: Pillard Nordique
 sortKey: 1
 parent: nordiques
 sourceKind: GW_BOOK
-sourceRef: 
-fields: {"qty":"0-16","ma":"6","st":"3","ag":"3+","pa":"4+","av":"8+","cost":50000,"skills":["Blocage","Crâne Épais","Ivrogne"],"primary":"G","secondary":"APF"}
+sourceRef: page 179
+fields: {"qty": "0-16", "ma": "6", "st": "3", "ag": "3+", "pa": "4+", "av": "8+", "cost": 50000, "skills": ["Blocage", "Crâne Épais", "Instable", "Ivrogne"], "primary": "G", "secondary": "A, F, P", "keywords": ["Humain", "Trois-quarts"]}
 ---
+

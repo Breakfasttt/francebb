@@ -1,7 +1,14 @@
 ---
 type: TEAM
-title: Hommes-Lézards
+title: Hommes-lézards
 sourceKind: GW_BOOK
-sourceRef: 
-fields: {"tier":"1","rerollCost":50000,"apothecary":true,"specialRules":["Super-ligue de Lustrie"]}
+sourceRef: page 171
+fields: {"tier": "1", "rerollCost": 70000, "apothecary": true, "specialRules": [], "leagues": ["Super-ligue de Lustrie"]}
 ---
+[b]ÉQUIPES CÉLÈBRES : GWAKA'MOLI CRATER GATORS, SOTEK VIPERS, LUSTRIA CROAKERS[/b]
+C'est une chose admise parmi les historiens du Blood Bowl que les Hommes-lézards furent l'une des premières races à jouer au Jeu Sacré. Les découvertes d'immenses temples-stades, d'antiques bas-reliefs représentant des matchs, et autres reliques datant pour certaines de plus de 8 000 ans semblent corroborer ces affirmations, même si le jeu qui se jouait il y a plusieurs millénaires de cela n'avait sans doute pas grand-chose à voir avec la version moderne. Quoi qu'il en soit, les Hommes-lézards ont eu un profond impact sur la scène sportive au fil des dernières années, et on les retrouve de plus en plus souvent dans les stades de Lustrie et d'ailleurs. Leurs équipes sont composées de différentes espèces reptiliennes oeuvrant de concert. Les Skinks rapides comme l'éclair traversent le terrain, tandis que leurs cousins caméléons s'attellent à retrouver la balle et à la leur transmettre. La vitesse des Skinks est complétée par la force et la bestialité des Saurus, capables de laminer les lignes adverses. Et n'oublions pas les Kroxigors, ces colosses à écailles sont si féroces que même un Ogre y réfléchirait à deux fois avant de les attaquer !
+
+[b]LIGUES :[/b] [wiki=super-ligue-de-lustrie]Super-ligue de Lustrie[/wiki]
+[b]RÈGLES SPÉCIALES :[/b] Néant
+
+0-8 relances d'équipe : 70 000 pièces d'or chacune. Apothicaire : OUI

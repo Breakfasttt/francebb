@@ -4,6 +4,7 @@ title: Rabatteur Sanglant
 sortKey: 3
 parent: khorne
 sourceKind: GW_BOOK
-sourceRef: 
-fields: {"qty":"0-4","ma":"5","st":"4","ag":"4+","pa":"6+","av":"10+","cost":105000,"skills":["Frénésie"],"primary":"GFM","secondary":"AS"}
+sourceRef: page 174
+fields: {"qty": "0-4", "ma": "5", "st": "4", "ag": "4+", "pa": "6+", "av": "10+", "cost": 105000, "skills": ["Frénésie"], "primary": "F, G, M", "secondary": "A, S", "keywords": ["Humain", "Bloqueur"]}
 ---
+

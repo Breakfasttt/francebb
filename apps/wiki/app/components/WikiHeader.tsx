@@ -1,13 +1,14 @@
 /**
  * Barre du haut du wiki : le nom FranceBB, la mention « Règles », la recherche (sur ordinateur ; sur téléphone, une
  * icône mène à la page de recherche) et le compte : « Connexion » pour un visiteur, sinon le pseudo, et « Relecture »
- * pour les relecteurs.
+ * pour les relecteurs. Le bouton « Changer de thème » ouvre le choix commun à tous les services.
  */
 import Link from "next/link";
 import { Search } from "lucide-react";
 import { BrandName, Button, Input } from "@bbfrance/ui";
 import { getWikiMember } from "@/lib/session";
 import { canReview } from "@/lib/wikiRoles";
+import ThemeButton from "./ThemeButton";
 
 export default async function WikiHeader() {
   const member = await getWikiMember();
@@ -30,6 +31,7 @@ export default async function WikiHeader() {
         <Link href="/recherche" aria-label="Chercher une règle" className="ml-auto inline-flex size-11 items-center justify-center rounded-bb-md text-bb-nav-text lg:hidden">
           <Search size={20} aria-hidden="true" />
         </Link>
+        <ThemeButton />
         {member ? (
           <div className="flex items-center gap-2">
             {canReview(member) && (

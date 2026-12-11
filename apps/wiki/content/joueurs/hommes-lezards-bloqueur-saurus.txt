@@ -4,6 +4,7 @@ title: Bloqueur Saurus
 sortKey: 3
 parent: hommes-lezards
 sourceKind: GW_BOOK
-sourceRef: 
-fields: {"qty":"0-6","ma":"6","st":"4","ag":"5+","pa":"6+","av":"10+","cost":90000,"skills":["Juggernaut","Instable"],"primary":"GF","secondary":"A"}
+sourceRef: page 171
+fields: {"qty": "0-6", "ma": "6", "st": "4", "ag": "5+", "pa": "6+", "av": "10+", "cost": 90000, "skills": ["Instable", "Juggernaut"], "primary": "F, G", "secondary": "A", "keywords": ["Homme-lézard", "Bloqueur"]}
 ---
+
