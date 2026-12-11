@@ -3,6 +3,7 @@
  * Les composants de la refonte (ADR 0006) n'utilisent que les variables v2 `--bb-*` (src/tokens.css).
  */
 export { cn } from "./cn";
+export { BrandName } from "./brand-name";
 export { Button, buttonVariants, type ButtonProps } from "./button";
 export {
   Dialog,

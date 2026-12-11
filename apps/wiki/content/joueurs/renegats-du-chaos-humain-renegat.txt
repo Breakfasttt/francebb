@@ -1,0 +1,9 @@
+---
+type: POSITIONAL
+title: Humain Renégat
+sortKey: 1
+parent: renegats-du-chaos
+sourceKind: GW_BOOK
+sourceRef: 
+fields: {"qty":"0-16","ma":"6","st":"3","ag":"3+","pa":"4+","av":"9+","cost":50000,"skills":["Animosité (tous coéquipiers)"],"primary":"SGM","secondary":"AF"}
+---

@@ -139,9 +139,24 @@ importers:
       '@auth/prisma-adapter':
         specifier: 2.11.1
         version: 2.11.1(@prisma/client@7.5.0(prisma@7.5.0(@types/react@19.2.14)(react-dom@19.2.4(react@19.2.4))(react@19.2.4)(typescript@5.9.3))(typescript@5.9.3))(nodemailer@7.0.13)
+      '@bbfrance/app-shell':
+        specifier: workspace:*
+        version: link:../../packages/app-shell
+      '@bbfrance/bbcode':
+        specifier: workspace:*
+        version: link:../../packages/bbcode
       '@bbfrance/bbscheme-player':
         specifier: workspace:*
         version: link:../../packages/bbscheme-player
+      '@bbfrance/hub-client':
+        specifier: workspace:*
+        version: link:../../packages/hub-client
+      '@bbfrance/image-upload':
+        specifier: workspace:*
+        version: link:../../packages/image-upload
+      '@bbfrance/search':
+        specifier: workspace:*
+        version: link:../../packages/search
       '@bbfrance/ui':
         specifier: workspace:*
         version: link:../../packages/ui
@@ -237,6 +252,129 @@ importers:
         specifier: 5.9.3
         version: 5.9.3
 
+  apps/wiki:
+    dependencies:
+      '@bbfrance/app-shell':
+        specifier: workspace:*
+        version: link:../../packages/app-shell
+      '@bbfrance/bbcode':
+        specifier: workspace:*
+        version: link:../../packages/bbcode
+      '@bbfrance/hub-client':
+        specifier: workspace:*
+        version: link:../../packages/hub-client
+      '@bbfrance/image-upload':
+        specifier: workspace:*
+        version: link:../../packages/image-upload
+      '@bbfrance/search':
+        specifier: workspace:*
+        version: link:../../packages/search
+      '@bbfrance/ui':
+        specifier: workspace:*
+        version: link:../../packages/ui
+      '@prisma/adapter-pg':
+        specifier: 7.5.0
+        version: 7.5.0
+      '@prisma/client':
+        specifier: 7.5.0
+        version: 7.5.0(prisma@7.5.0(@types/react@19.2.14)(react-dom@19.2.4(react@19.2.4))(react@19.2.4)(typescript@5.9.3))(typescript@5.9.3)
+      '@prisma/client-runtime-utils':
+        specifier: 7.5.0
+        version: 7.5.0
+      lucide-react:
+        specifier: 0.577.0
+        version: 0.577.0(react@19.2.4)
+      next:
+        specifier: 16.2.0
+        version: 16.2.0(@babel/core@7.29.7)(@opentelemetry/api@1.9.1)(@playwright/test@1.64.1)(react-dom@19.2.4(react@19.2.4))(react@19.2.4)
+      next-auth:
+        specifier: 5.0.0-beta.30
+        version: 5.0.0-beta.30(next@16.2.0(@babel/core@7.29.7)(@opentelemetry/api@1.9.1)(@playwright/test@1.64.1)(react-dom@19.2.4(react@19.2.4))(react@19.2.4))(nodemailer@7.0.13)(react@19.2.4)
+      prisma:
+        specifier: 7.5.0
+        version: 7.5.0(@types/react@19.2.14)(react-dom@19.2.4(react@19.2.4))(react@19.2.4)(typescript@5.9.3)
+      react:
+        specifier: 19.2.4
+        version: 19.2.4
+      react-dom:
+        specifier: 19.2.4
+        version: 19.2.4(react@19.2.4)
+    devDependencies:
+      '@tailwindcss/postcss':
+        specifier: 4.1.11
+        version: 4.1.11
+      '@types/node':
+        specifier: 20.19.37
+        version: 20.19.37
+      '@types/react':
+        specifier: 19.2.14
+        version: 19.2.14
+      '@types/react-dom':
+        specifier: 19.2.3
+        version: 19.2.3(@types/react@19.2.14)
+      tailwindcss:
+        specifier: 4.1.11
+        version: 4.1.11
+      typescript:
+        specifier: 5.9.3
+        version: 5.9.3
+
+  packages/app-shell:
+    dependencies:
+      '@bbfrance/ui':
+        specifier: workspace:*
+        version: link:../ui
+      lucide-react:
+        specifier: 0.577.0
+        version: 0.577.0(react@19.2.4)
+    devDependencies:
+      '@types/react':
+        specifier: 19.2.14
+        version: 19.2.14
+      '@types/react-dom':
+        specifier: 19.2.3
+        version: 19.2.3(@types/react@19.2.14)
+      next:
+        specifier: 16.2.0
+        version: 16.2.0(@babel/core@7.29.7)(@opentelemetry/api@1.9.1)(@playwright/test@1.64.1)(react-dom@19.2.4(react@19.2.4))(react@19.2.4)
+      react:
+        specifier: 19.2.4
+        version: 19.2.4
+      react-dom:
+        specifier: 19.2.4
+        version: 19.2.4(react@19.2.4)
+      typescript:
+        specifier: 5.9.3
+        version: 5.9.3
+
+  packages/bbcode:
+    dependencies:
+      '@bbfrance/bbscheme-player':
+        specifier: workspace:*
+        version: link:../bbscheme-player
+      '@bbfrance/ui':
+        specifier: workspace:*
+        version: link:../ui
+      lucide-react:
+        specifier: 0.577.0
+        version: 0.577.0(react@19.2.4)
+    devDependencies:
+      '@types/react':
+        specifier: 19.2.14
+        version: 19.2.14
+      '@types/react-dom':
+        specifier: 19.2.3
+        version: 19.2.3(@types/react@19.2.14)
+      react:
+        specifier: 19.2.4
+        version: 19.2.4
+      react-dom:
+        specifier: 19.2.4
+        version: 19.2.4(react@19.2.4)
+      typescript:
+        specifier: 5.9.3
+        version: 5.9.3
+
   packages/bbscheme-player:
     dependencies:
       '@bbfrance/ui':
@@ -258,6 +396,30 @@ importers:
       react-dom:
         specifier: 19.2.4
         version: 19.2.4(react@19.2.4)
+      typescript:
+        specifier: 5.9.3
+        version: 5.9.3
+
+  packages/hub-client:
+    devDependencies:
+      '@types/node':
+        specifier: 20.19.37
+        version: 20.19.37
+      typescript:
+        specifier: 5.9.3
+        version: 5.9.3
+
+  packages/image-upload:
+    devDependencies:
+      '@types/node':
+        specifier: 20.19.37
+        version: 20.19.37
+      typescript:
+        specifier: 5.9.3
+        version: 5.9.3
+
+  packages/search:
+    devDependencies:
       typescript:
         specifier: 5.9.3
         version: 5.9.3

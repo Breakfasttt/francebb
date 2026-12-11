@@ -1,0 +1,10 @@
+---
+type: STAR_PLAYER
+title: Lucien Swift
+sourceKind: GW_BOOK
+sourceRef: 
+fields: {"ma":"7","st":"3","ag":"2+","pa":"3+","av":"8+","cost":160000,"skills":["Blocage","Esquive","Glissade Contrôlée","Sur le Ballon","Solitaire (4+)"],"playsFor":["Ligue des Royaumes Elfiques"],"specialRule":"Tandem"}
+---
+
+=== notes ===
+Résumé de la règle spéciale (à remplacer par le texte du livre) : Tandem : Relance un dé de blocage si Valen Swift marque aussi la cible.

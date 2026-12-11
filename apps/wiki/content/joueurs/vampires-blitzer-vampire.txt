@@ -1,0 +1,9 @@
+---
+type: POSITIONAL
+title: Blitzer Vampire
+sortKey: 4
+parent: vampires
+sourceKind: GW_BOOK
+sourceRef: 
+fields: {"qty":"0-2","ma":"6","st":"4","ag":"2+","pa":"4+","av":"9+","cost":110000,"skills":["Juggernaut","Regard Hypnotique","Régénération","Soif de Sang (3+)"],"primary":"AGF","secondary":"-"}
+---

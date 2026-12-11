@@ -1,0 +1,10 @@
+---
+type: STAR_PLAYER
+title: Bilerot Vomipeau
+sourceKind: GW_BOOK
+sourceRef: 
+fields: {"ma":"4","st":"5","ag":"4+","pa":"6+","av":"10+","cost":180000,"skills":["Agresseur Solitaire","Instable","Joueur Déloyal","Solitaire (4+)"],"playsFor":["Favoris de Nurgle"],"specialRule":"Régurgitation Putride"}
+---
+
+=== notes ===
+Résumé de la règle spéciale (à remplacer par le texte du livre) : Régurgitation Putride : Peut utiliser l'action Spéciale Gerbe de Vomi (1x par mi-temps), même après un blocage.

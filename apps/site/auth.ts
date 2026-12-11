@@ -8,6 +8,7 @@ import Discord from "next-auth/providers/discord";
 import Google from "next-auth/providers/google";
 import Credentials from "next-auth/providers/credentials";
 import Nodemailer from "next-auth/providers/nodemailer";
+import { hubProvider, isHubProfileAccepted } from "@bbfrance/hub-client";
 import type { DefaultSession } from "next-auth";
 
 declare module "next-auth" {
@@ -39,18 +40,14 @@ declare module "next-auth" {
 export const isHubAuthMode = process.env.AUTH_MODE === "hub" && !!process.env.HUB_ISSUER;
 const hubProviders = isHubAuthMode
   ? [
-      {
-        id: "hub",
-        name: "Compte FranceBB",
-        type: "oidc" as const,
+      hubProvider({
         issuer: process.env.HUB_ISSUER,
         clientId: process.env.HUB_CLIENT_ID,
         clientSecret: process.env.HUB_CLIENT_SECRET,
-        checks: ["pkce", "state"] as ("pkce" | "state")[],
-        allowDangerousEmailAccountLinking: true,
-        // Profil du passeport (lecture) et modification depuis le profil du site (ADR-0007, carte 122)
-        authorization: { params: { scope: "openid profile email offline_access bbfrance:profile bbfrance:profile:write" } },
-      },
+        allowEmailLinking: true,
+        // Modification du profil du passeport depuis le profil du site (ADR-0007, carte 122)
+        extraScopes: ["bbfrance:profile:write"],
+      }),
     ]
   : [];
 
@@ -126,7 +123,7 @@ export const { handlers, signIn, signOut, auth } = NextAuth({
     async signIn({ user, account, profile }) {
       // Refuser un compte dont l'email n'est pas certifié : sinon, il serait rattaché à un membre existant qui a la
       // même adresse, et n'importe qui pourrait prendre son compte (hub, puis Discord et Google, carte 160).
-      if (account?.provider === "hub" && profile?.email_verified !== true) return false;
+      if (!isHubProfileAccepted(account?.provider, profile)) return false;
       if (account?.provider === "discord" && (profile as { verified?: boolean } | undefined)?.verified !== true) {
         return "/auth/error?error=EmailNotVerified";
       }

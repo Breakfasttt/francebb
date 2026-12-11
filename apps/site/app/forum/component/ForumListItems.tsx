@@ -9,7 +9,7 @@ import type { ReactNode } from "react";
 import Link from "next/link";
 import { Lock, Pin, Trophy } from "lucide-react";
 import { Avatar, Badge } from "@bbfrance/ui";
-import { parseInlineBBCode } from "@/lib/bbcode";
+import { parseInlineBBCode } from "@bbfrance/bbcode";
 import { isTournamentOver } from "@/lib/tournamentDates";
 
 /** Date courte à la française (jj/mm/aaaa), comme dans le reste du forum. */

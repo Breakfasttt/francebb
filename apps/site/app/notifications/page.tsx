@@ -9,7 +9,7 @@ import Link from "next/link";
 import { redirect } from "next/navigation";
 import { AlertTriangle, AtSign, Bell, CheckCircle2, Mail, MessageSquareReply, ShieldCheck, Trophy } from "lucide-react";
 import { Avatar, Card, PageNav, cn } from "@bbfrance/ui";
-import { parseInlineBBCode } from "@/lib/bbcode";
+import { parseInlineBBCode } from "@bbfrance/bbcode";
 import ForumListHeader from "@/app/forum/component/ForumListHeader";
 import RelativeTime from "@/common/components/RelativeTime/RelativeTime";
 import { getNotifications } from "./actions";

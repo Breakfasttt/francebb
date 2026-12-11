@@ -1,0 +1,9 @@
+---
+type: POSITIONAL
+title: Roule-Mort (Gros Bras)
+sortKey: 5
+parent: nains
+sourceKind: GW_BOOK
+sourceRef: 
+fields: {"qty":"0-1","ma":"5","st":"7","ag":"5+","pa":"-","av":"11+","cost":170000,"skills":["Esquive en Force","Joueur Déloyal","Juggernaut","Solitaire (4+)","Châtaigne","Sans le Ballon","Arme Secrète","Stabilité"],"primary":"SF","secondary":"G"}
+---

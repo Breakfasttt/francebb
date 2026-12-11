@@ -48,7 +48,7 @@ Actions serveur (`app/ligues/actions.ts`) : `createLigue`, `updateLigue`, `delet
 - Le blason est envoyé à ImgBB par le serveur (`uploadImageFile`, puis l'action `uploadImage` de `app/imageUploadActions.ts`), qui garde la clé secrète et refuse un fichier de plus de 4 Mo ou qui n'est pas une image (carte 141).
 - Les coordonnées : si latitude et longitude manquent, le serveur les calcule depuis la ville et l'adresse (géocodage) ; une ligue sans coordonnées n'apparaît pas sur la carte.
 - La feuille de style de Leaflet (`leaflet.css`) l'emporte sur les classes Tailwind du site : `CarteClient.tsx` habille la bulle, le zoom et les repères avec des classes à priorité forcée (suffixe `!`).
-- Les blocs BBCode de la présentation d'une ligue (spoiler, accordéon…) sont mis en forme par `common/components/BBCodeContent/bbcode.css`, chargé pour tout le site (carte 101).
+- Les blocs BBCode de la présentation d'une ligue (spoiler, accordéon…) sont mis en forme par `packages/bbcode/src/bbcode.css`, chargé pour tout le site (carte 101).
 
 ## Les mots expliqués
 

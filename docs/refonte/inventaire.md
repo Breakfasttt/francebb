@@ -70,7 +70,7 @@ Fichier actuel : `common/components/BBCodeEditor/BBCodeEditor.tsx`. Le BBCode es
 - [x] L'événement `bbcode-insert-text` insère une citation depuis le bouton « Citer » d'un message.
 - [x] La zone de texte garde son attribut `name`, parce que les formulaires lisent son contenu par `FormData`.
 
-**Rendu des messages** (`BBCodeContent`, `lib/bbcode.ts`) :
+**Rendu des messages** (`BBCodeContent`, `packages/bbcode/src/parser.ts`) :
 - [ ] Toutes les balises sont affichées correctement : `b i u s color size center right justify code sup sub hr bbscheme spoiler accordion quote url topic mention img youtube list table gallery`, plus les smileys écrits en texte.
 - [x] Une citation affiche les onglets « Citation », « Par @nom » (lien vers le profil) et « Voir le message » (ancre `#post-id`). Si le message cité a été supprimé ou modéré, un texte d'explication remplace son contenu.
 - [x] Une mention `@Pseudo` mène à `/spy/id`, ou à `/profile` quand il s'agit de soi.

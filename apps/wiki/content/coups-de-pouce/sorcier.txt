@@ -1,0 +1,10 @@
+---
+type: INDUCEMENT
+title: Sorcier
+sourceKind: GW_BOOK
+sourceRef: 
+fields: {"cost":150000}
+---
+
+=== notes ===
+Résumé (à remplacer par le texte du livre) : Lancer un sort pendant le match.

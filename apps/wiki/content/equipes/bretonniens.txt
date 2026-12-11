@@ -1,0 +1,7 @@
+---
+type: TEAM
+title: Bretonniens
+sourceKind: GW_BOOK
+sourceRef: 
+fields: {"tier":"1","rerollCost":50000,"apothecary":true,"specialRules":["Classique du Vieux Monde"]}
+---

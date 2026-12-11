@@ -5,7 +5,7 @@
  */
 import { test } from "node:test";
 import assert from "node:assert/strict";
-import { HEADLINE_START, HEADLINE_STOP, headlineSnippet, plainSnippet, stripBBCode } from "../../lib/forumSearchSnippet.ts";
+import { HEADLINE_START, HEADLINE_STOP, headlineSnippet, plainSnippet, stripBBCode } from "@bbfrance/search";
 
 const mark = (word) => `${HEADLINE_START}${word}${HEADLINE_STOP}`;
 

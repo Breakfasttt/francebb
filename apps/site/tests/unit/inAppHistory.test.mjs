@@ -5,7 +5,7 @@
  */
 import { test } from "node:test";
 import assert from "node:assert/strict";
-import { canGoBackInApp, nextHistoryStack } from "../../common/utils/inAppHistory.ts";
+import { canGoBackInApp, nextHistoryStack } from "@bbfrance/app-shell/history";
 
 /** Pile obtenue en visitant les adresses dans l'ordre. */
 function visit(...pathnames) {

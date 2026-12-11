@@ -1,0 +1,9 @@
+---
+type: POSITIONAL
+title: Malabar Gobelin
+sortKey: 1
+parent: orques-noirs
+sourceKind: GW_BOOK
+sourceRef: 
+fields: {"qty":"0-16","ma":"6","st":"2","ag":"3+","pa":"4+","av":"8+","cost":45000,"skills":["Esquive","Poids Plume","Minus","Crâne Épais"],"primary":"AS","secondary":"GPF"}
+---

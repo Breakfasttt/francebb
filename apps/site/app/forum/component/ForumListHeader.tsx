@@ -4,7 +4,7 @@
  * du haut) ; sur ordinateur, la navigation et le fil d'Ariane suffisent.
  */
 import type { ReactNode } from "react";
-import BackButton from "@/common/components/BackButton/BackButton";
+import { BackButton } from "@bbfrance/app-shell";
 
 interface ForumListHeaderProps {
   title: ReactNode;

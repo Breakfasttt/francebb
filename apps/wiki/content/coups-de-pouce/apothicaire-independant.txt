@@ -1,0 +1,10 @@
+---
+type: INDUCEMENT
+title: Apothicaire Indépendant
+sourceKind: GW_BOOK
+sourceRef: 
+fields: {"cost":100000}
+---
+
+=== notes ===
+Résumé (à remplacer par le texte du livre) : Un Apothicaire supplémentaire pour le match.

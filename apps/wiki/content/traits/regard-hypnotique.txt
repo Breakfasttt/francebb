@@ -1,0 +1,6 @@
+---
+type: TRAIT
+title: Regard Hypnotique
+sourceKind: GW_BOOK
+sourceRef: 
+---

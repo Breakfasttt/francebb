@@ -1,0 +1,7 @@
+---
+type: SKILL
+title: Fourchette
+sourceKind: GW_BOOK
+sourceRef: 
+fields: {"category":"Scélérate"}
+---

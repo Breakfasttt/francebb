@@ -1,0 +1,9 @@
+---
+type: POSITIONAL
+title: Loup-garou
+sortKey: 5
+parent: horreurs-necromantiques
+sourceKind: GW_BOOK
+sourceRef: 
+fields: {"qty":"0-2","ma":"8","st":"3","ag":"3+","pa":"3+","av":"9+","cost":120000,"skills":["Griffes","Frénésie","Régénération"],"primary":"AG","secondary":"SPF"}
+---

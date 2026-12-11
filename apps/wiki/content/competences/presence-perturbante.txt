@@ -1,0 +1,7 @@
+---
+type: SKILL
+title: Présence Perturbante
+sourceKind: GW_BOOK
+sourceRef: 
+fields: {"category":"Mutation"}
+---

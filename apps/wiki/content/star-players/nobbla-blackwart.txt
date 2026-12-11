@@ -1,0 +1,10 @@
+---
+type: STAR_PLAYER
+title: Nobbla Blackwart
+sourceKind: GW_BOOK
+sourceRef: 
+fields: {"ma":"5","st":"4","ag":"4+","pa":"-","av":"9+","cost":130000,"skills":["Arme Secrète","Saboteur","Sans Ballon","Tronçonneuse","Solitaire (4+)"],"playsFor":["Bagarre des Terres Arides"],"specialRule":"Vaurien"}
+---
+
+=== notes ===
+Résumé de la règle spéciale (à remplacer par le texte du livre) : Vaurien : Peut agresser un joueur déjà plaque sans Turnover.

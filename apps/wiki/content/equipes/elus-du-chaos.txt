@@ -1,0 +1,7 @@
+---
+type: TEAM
+title: Élus du Chaos
+sourceKind: GW_BOOK
+sourceRef: 
+fields: {"tier":"1","rerollCost":50000,"apothecary":true,"specialRules":["Clash du Chaos"]}
+---

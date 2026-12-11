@@ -13,7 +13,7 @@ import { useState, type ElementType } from "react";
 import Link from "next/link";
 import { ChevronRight, Menu } from "lucide-react";
 import { Button, Sheet, SheetContent, cn } from "@bbfrance/ui";
-import { panelItemClass } from "@/common/components/SiteLayout/SiteLayout";
+import { panelItemClass } from "@bbfrance/app-shell";
 
 export interface SectionDrawerItem {
   label: string;

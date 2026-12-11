@@ -1,0 +1,7 @@
+---
+type: SKILL
+title: Tentacules
+sourceKind: GW_BOOK
+sourceRef: 
+fields: {"category":"Mutation"}
+---

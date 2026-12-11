@@ -1,0 +1,10 @@
+---
+type: STAR_PLAYER
+title: Estelle La Veneaux
+sourceKind: GW_BOOK
+sourceRef: 
+fields: {"ma":"6","st":"3","ag":"3+","pa":"4+","av":"8+","cost":190000,"skills":["Esquive","Garde","Glissade Contrôlée","Présence Perturbante","Solitaire (4+)"],"playsFor":["Super-Ligue de Lustrie"],"specialRule":"Malédiction Funeste"}
+---
+
+=== notes ===
+Résumé de la règle spéciale (à remplacer par le texte du livre) : Malédiction Funeste : Peut empêcher un adversaire proche d'être activé au tour suivant sur 2+.

@@ -1,0 +1,10 @@
+---
+type: STAR_PLAYER
+title: Whilhelm Chaney
+sourceKind: GW_BOOK
+sourceRef: 
+fields: {"ma":"8","st":"4","ag":"3+","pa":"4+","av":"9+","cost":220000,"skills":["Frénésie","Griffes","Lutte","Réception","Régénération","Solitaire (4+)"],"playsFor":["Spot de Sylvanie"],"specialRule":"Mutilation Sauvage"}
+---
+
+=== notes ===
+Résumé de la règle spéciale (à remplacer par le texte du livre) : Mutilation Sauvage : Peut relancer un jet de blessure.

@@ -8,7 +8,7 @@
 import { format, isToday } from "date-fns";
 import { fr } from "date-fns/locale";
 import { Avatar, cn } from "@bbfrance/ui";
-import { parseBBCode } from "@/lib/bbcode";
+import { parseBBCode } from "@bbfrance/bbcode";
 
 interface ChatBubbleProps {
   message: {

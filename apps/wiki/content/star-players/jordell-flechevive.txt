@@ -1,0 +1,10 @@
+---
+type: STAR_PLAYER
+title: Jordell Flêchevive
+sourceKind: GW_BOOK
+sourceRef: 
+fields: {"ma":"8","st":"3","ag":"1+","pa":"3+","av":"8+","cost":280000,"skills":["Appuis Sûrs","Blocage","Esquive","Glissade Contrôlée","Solitaire (4+)"],"playsFor":["Ligue Sylvestre"],"specialRule":"Vif comme la Bise"}
+---
+
+=== notes ===
+Résumé de la règle spéciale (à remplacer par le texte du livre) : Vif comme la Bise : Réussit un test d'esquive, saut ou foncer sur 2+ (1x par match).

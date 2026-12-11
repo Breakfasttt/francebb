@@ -31,7 +31,7 @@ import MemberAvatarImage from "@/common/components/MemberAvatarImage/MemberAvata
 import { readPositiveInt, useSyncUrlFilters } from "@/common/hooks/useUrlFilters";
 import BanUserDialog from "@/common/components/BanUserDialog/BanUserDialog";
 import type { BanDurationDays } from "@/lib/banDuration";
-import { PanelTitle } from "@/common/components/SiteLayout/SiteLayout";
+import { PanelTitle } from "@bbfrance/app-shell";
 
 const USERS_PER_PAGE = 25;
 

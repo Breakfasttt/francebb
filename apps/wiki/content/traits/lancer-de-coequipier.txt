@@ -1,0 +1,6 @@
+---
+type: TRAIT
+title: Lancer de Coéquipier
+sourceKind: GW_BOOK
+sourceRef: 
+---

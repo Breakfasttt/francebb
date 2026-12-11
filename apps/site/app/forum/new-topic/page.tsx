@@ -9,7 +9,7 @@ import { getForumAccess, canAccessForum, forumAccessWhere } from "@/lib/forumAcc
 import { prisma } from "@/lib/prisma";
 import ComposeScreen from "@/app/forum/component/ComposeScreen";
 import NewTopicForm from "@/app/forum/component/NewTopicForm";
-import { parseInlineBBCode } from "@/lib/bbcode";
+import { parseInlineBBCode } from "@bbfrance/bbcode";
 
 /**
  * Page de création d'un sujet classique (carte 087 : écran de rédaction plein écran sur téléphone, voir

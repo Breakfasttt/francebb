@@ -15,7 +15,7 @@ import DeletionToast from "@/app/forum/component/DeletionToast";
 import { ForumVisitorBanner } from "@/app/forum/component/ForumVisitorInvite";
 import { getUnreadState } from "@/app/forum/unreadState";
 import { getForumAccess, topicAccessWhere } from "@/lib/forumAccess";
-import SiteLayout, { PanelTitle } from "@/common/components/SiteLayout/SiteLayout";
+import { SiteLayout, PanelTitle } from "@bbfrance/app-shell";
 import ForumQuickSearch from "@/app/forum/component/ForumQuickSearch";
 import { Button } from "@bbfrance/ui";
 

@@ -28,7 +28,7 @@ Les mots techniques et acronymes utilisés dans le projet, expliqués simplement
 | **Carte** (kanban) | Fichier qui décrit un gros chantier : pourquoi, quoi faire, résultat. Les petites modifications n'ont pas de carte. Voir `kanban/README.md`. |
 | **CI** (*Continuous Integration*, intégration continue) | Vérifications lancées automatiquement par GitHub à chaque envoi de code : types, qualité, tests. Définies dans `.github/workflows/ci.yml`. |
 | **Chargement différé** (*lazy loading*, `loading="lazy"`) | Une image n'est téléchargée qu'au moment où elle approche de l'écran, au lieu de l'être dès l'ouverture de la page. Cela allège les pages longues, comme un sujet du forum plein d'avatars. |
-| **Chargeur Node** (*loader*, `--import`) | Petit fichier que Node exécute avant les tests et qui change la façon dont il trouve les fichiers importés. Celui des tests unitaires du site (`tests/unit/alias-loader.mjs`, carte 198) traduit l'alias `@/` en chemin du dossier `apps/site/`. |
+| **Chargeur Node** (*loader*, `--import`) | Petit fichier que Node exécute avant les tests et qui change la façon dont il trouve les fichiers importés. Celui des tests unitaires du site (`scripts/test-loader/alias-loader.mjs`, carte 198) traduit l'alias `@/` en chemin du dossier `apps/site/`. |
 | **Claim** | Une information sur l'utilisateur contenue dans un jeton de connexion (pseudo, email, « email vérifié »). |
 | **CLS** (*Cumulative Layout Shift*, décalage cumulé de la mise en page) | Mesure de Lighthouse : à quel point le contenu saute pendant le chargement (une image qui apparaît et pousse le texte vers le bas, par exemple). 0 = rien ne bouge ; bon en dessous de 0,1. |
 | **Coach** | Joueur de Blood Bowl, donc membre du site. |

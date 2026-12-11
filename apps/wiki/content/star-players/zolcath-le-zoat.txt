@@ -1,0 +1,10 @@
+---
+type: STAR_PLAYER
+title: Zolcath le Zoat
+sourceKind: GW_BOOK
+sourceRef: 
+fields: {"ma":"5","st":"5","ag":"4+","pa":"5+","av":"10+","cost":220000,"skills":["Châtaigne (+1)","Équilibre","Juggernaut","Présence Perturbante","Queue Préhensile","Régénération","Solitaire (4+)"],"playsFor":["Ligue des Royaumes Elfiques","Super-Ligue de Lustrie"],"specialRule":"Énigme"}
+---
+
+=== notes ===
+Résumé de la règle spéciale (à remplacer par le texte du livre) : Énigme : Peut supprimer la zone de tacle d'un adversaire proche.

@@ -1,0 +1,9 @@
+---
+type: POSITIONAL
+title: Trois-quart Slann
+sortKey: 1
+parent: slanns-naf
+sourceKind: GW_BOOK
+sourceRef: 
+fields: {"qty":"0-16","ma":"6","st":"3","ag":"3+","pa":"4+","av":"9+","cost":60000,"skills":["Tacle Plongeant","Saut","Très Longues Jambes"],"primary":"GA","secondary":"SF"}
+---

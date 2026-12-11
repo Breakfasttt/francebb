@@ -1,0 +1,6 @@
+---
+type: TRAIT
+title: Poignard
+sourceKind: GW_BOOK
+sourceRef: 
+---

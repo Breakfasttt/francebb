@@ -11,8 +11,8 @@ import type { ReactNode } from "react";
 import { Avatar, Card, cn } from "@bbfrance/ui";
 import { Clock } from "lucide-react";
 import ForumBreadcrumbs from "@/app/forum/component/ForumBreadcrumbs";
-import BackButton from "@/common/components/BackButton/BackButton";
-import { hiddenQuoteText, parseBBCode } from "@/lib/bbcode";
+import { BackButton } from "@bbfrance/app-shell";
+import { hiddenQuoteText, parseBBCode } from "@bbfrance/bbcode";
 import { postDeletedBy } from "@/lib/forumDeletion";
 
 interface ComposeScreenProps {

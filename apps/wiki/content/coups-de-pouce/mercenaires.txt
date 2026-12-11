@@ -1,0 +1,10 @@
+---
+type: INDUCEMENT
+title: Mercenaires
+sourceKind: GW_BOOK
+sourceRef: 
+fields: {"cost":0}
+---
+
+=== notes ===
+Résumé (à remplacer par le texte du livre) : Ajout de joueurs solitaires pour le match.

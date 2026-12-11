@@ -1,0 +1,7 @@
+---
+type: TEAM
+title: Hommes-Lézards
+sourceKind: GW_BOOK
+sourceRef: 
+fields: {"tier":"1","rerollCost":50000,"apothecary":true,"specialRules":["Super-ligue de Lustrie"]}
+---

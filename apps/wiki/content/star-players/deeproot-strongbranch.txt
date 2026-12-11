@@ -1,0 +1,10 @@
+---
+type: STAR_PLAYER
+title: Deeproot Strongbranch
+sourceKind: GW_BOOK
+sourceRef: 
+fields: {"ma":"2","st":"7","ag":"5+","pa":"4+","av":"11+","cost":280000,"skills":["Châtaigne (+1)","Dans le Mille","Lancer de Coéquipier","Stabilité","Prendre Racine","Solitaire (4+)"],"playsFor":["Moot"],"specialRule":"Force de la Nature"}
+---
+
+=== notes ===
+Résumé de la règle spéciale (à remplacer par le texte du livre) : Force de la Nature : Ne peut pas être repousse.

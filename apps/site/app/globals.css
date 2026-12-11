@@ -20,21 +20,7 @@ html body[data-scroll-locked] {
 }
 
 :root {
-  /* Échelle des superpositions (z-index) : un élément ne choisit pas sa valeur au hasard, il prend une de celles-ci. */
-  --z-index-base: 1;
-  --z-index-page-content: 1100;
-  --z-index-dropdown: 1500;
-  --z-index-page-bar: 4000;
-  --z-index-nav: 5000;
-  /* Écran plein écran du téléphone (conversation) : juste au-dessus de la barre basse, qu'il doit recouvrir */
-  --z-index-screen: 5001;
-  --z-index-fab: 6000;
-  /* Carte en plein écran : au-dessus du bandeau des cookies, sous le panneau « Plus » */
-  --z-index-fullscreen: 6500;
-  --z-index-sidebar-overlay: 7000;
-  --z-index-sidebar: 7100;
-  --z-index-modal-bottom: 8000;
-  --z-index-toast: 9000;
+  /* Échelle des superpositions (z-index) : dans packages/ui/src/tokens.css, commune à toutes les applications */
   /* Les contrôles natifs (cases, barres de défilement, listes déroulantes) suivent le thème clair ou sombre */
   color-scheme: var(--bb-scheme, dark);
 }

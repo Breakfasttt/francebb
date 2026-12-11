@@ -1,0 +1,6 @@
+---
+type: TRAIT
+title: Soif de Sang (X+)
+sourceKind: GW_BOOK
+sourceRef: 
+---

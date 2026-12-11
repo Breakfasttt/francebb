@@ -1,0 +1,7 @@
+---
+type: SKILL
+title: Sur le Ballon
+sourceKind: GW_BOOK
+sourceRef: 
+fields: {"category":"Passe"}
+---

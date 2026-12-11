@@ -21,7 +21,7 @@
 import { useEffect, useRef, useState } from "react";
 import { MessageSquareQuote } from "lucide-react";
 import { Button, DESKTOP_QUERY, toast, useMediaQuery } from "@bbfrance/ui";
-import { buildQuote, type QuoteSource } from "@/lib/forumQuote";
+import { buildQuote, type QuoteSource } from "@bbfrance/bbcode";
 
 const QUICK_REPLY_ID = "quick-reply-area";
 // Délai avant de lire la sélection : la sélection change à chaque mouvement du doigt ou de la souris

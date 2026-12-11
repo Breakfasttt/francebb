@@ -1,0 +1,10 @@
+---
+type: INDUCEMENT
+title: Pot-de-vin
+sourceKind: GW_BOOK
+sourceRef: 
+fields: {"cost":100000}
+---
+
+=== notes ===
+Résumé (à remplacer par le texte du livre) : Relancer le jet d'expulsion (Argutie).

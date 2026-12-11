@@ -1,0 +1,9 @@
+---
+type: POSITIONAL
+title: Coureur d’Égout des Bas-Fonds
+sortKey: 5
+parent: defi-des-bas-fonds
+sourceKind: GW_BOOK
+sourceRef: 
+fields: {"qty":"0-1","ma":"9","st":"2","ag":"2+","pa":"4+","av":"8+","cost":85000,"skills":["Animosité (Gobelins et Snotlings)","Esquive","Poignard"],"primary":"ASGM","secondary":"F"}
+---

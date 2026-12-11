@@ -1,0 +1,9 @@
+---
+type: POSITIONAL
+title: Aspirant Halfling
+sortKey: 1
+parent: halflings
+sourceKind: GW_BOOK
+sourceRef: 
+fields: {"qty":"0-16","ma":"5","st":"2","ag":"3+","pa":"4+","av":"7+","cost":30000,"skills":["Esquive","Poids Plume","Minus"],"primary":"A","secondary":"SGF"}
+---

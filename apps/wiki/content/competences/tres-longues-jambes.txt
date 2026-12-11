@@ -1,0 +1,7 @@
+---
+type: SKILL
+title: Très Longues Jambes
+sourceKind: GW_BOOK
+sourceRef: 
+fields: {"category":"Mutation"}
+---

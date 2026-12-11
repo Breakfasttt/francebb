@@ -1,0 +1,9 @@
+---
+type: POSITIONAL
+title: Boursouflé
+sortKey: 3
+parent: nurgle
+sourceKind: GW_BOOK
+sourceRef: 
+fields: {"qty":"0-4","ma":"4","st":"4","ag":"4+","pa":"6+","av":"10+","cost":110000,"skills":["Présence Perturbante","Répulsion","Contagieux","Régénération","Instable","Stabilité"],"primary":"GMF","secondary":"AS"}
+---

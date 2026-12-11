@@ -1,0 +1,10 @@
+---
+type: STAR_PLAYER
+title: Capitaine Karina Von Riesz
+sourceKind: GW_BOOK
+sourceRef: 
+fields: {"ma":"7","st":"4","ag":"2+","pa":"3+","av":"9+","cost":230000,"skills":["Esquive","Regard Hypnotique","Régénération","Soif de Sang (2+)","Rétablissement","Solitaire (4+)"],"playsFor":["Spot de Sylvanie"],"specialRule":"Morceau de Choix"}
+---
+
+=== notes ===
+Résumé de la règle spéciale (à remplacer par le texte du livre) : Morceau de Choix : Peut mordre un adversaire (ST 3-) sur un échec de Soif de Sang.

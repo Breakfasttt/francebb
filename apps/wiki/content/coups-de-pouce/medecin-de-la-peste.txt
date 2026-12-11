@@ -1,0 +1,10 @@
+---
+type: INDUCEMENT
+title: Médecin de la Peste
+sourceKind: GW_BOOK
+sourceRef: 
+fields: {"cost":100000}
+---
+
+=== notes ===
+Résumé (à remplacer par le texte du livre) : Relance d'un jet de Régénération.

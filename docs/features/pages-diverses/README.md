@@ -34,7 +34,7 @@ Les requêtes de la page sont dans `app/component/homeData.ts` ; les tournois et
 
 ### Jouer — `/jouer` (`app/jouer/page.tsx`)
 Le « Guide du coach » : six sections (C'est quoi Blood Bowl, plateformes, communauté, tournois, NAF/CdF/RTC, challenges régionaux), dont le texte en BBCode est saisi par un admin dans l'administration (`getHowToPlaySettings`). Une section sans texte est masquée, sauf la première.
-Depuis la carte 220, c'est une page de lecture : sur ordinateur, le sommaire « Les étapes » (numéro et titre de chaque section affichée) est dans le panneau gauche de `SiteLayout` ; le texte est calé à gauche, à largeur de lecture (75 caractères environ), chaque section séparée par un filet (« Étape N », titre, texte, lien « Étape suivante : … » vers l'ancre de la section suivante). Puis « Et maintenant ? » avec « Créer mon compte » et « Parcourir le forum ». Les six illustrations générées et les icônes ont été retirées par la carte 220. Le texte lui-même reste à reprendre dans l'administration (tutoiement). Les styles des blocs BBCode (accordéons, spoilers, galeries) viennent de `common/components/BBCodeContent/bbcode.css`, chargé pour tout le site (carte 101).
+Depuis la carte 220, c'est une page de lecture : sur ordinateur, le sommaire « Les étapes » (numéro et titre de chaque section affichée) est dans le panneau gauche de `SiteLayout` ; le texte est calé à gauche, à largeur de lecture (75 caractères environ), chaque section séparée par un filet (« Étape N », titre, texte, lien « Étape suivante : … » vers l'ancre de la section suivante). Puis « Et maintenant ? » avec « Créer mon compte » et « Parcourir le forum ». Les six illustrations générées et les icônes ont été retirées par la carte 220. Le texte lui-même reste à reprendre dans l'administration (tutoiement). Les styles des blocs BBCode (accordéons, spoilers, galeries) viennent de `packages/bbcode/src/bbcode.css`, chargé pour tout le site (carte 101).
 **Sur téléphone** : le sommaire est masqué, les sections se suivent sur une colonne ; boutons de 44 pixels, empilés en pleine largeur.
 
 ### Profil public — `/spy/[id]` (`app/spy/[id]/page.tsx`)
@@ -78,7 +78,7 @@ Une carte sobre, alignée à gauche (revue 221 : plus d'icône géante ni de « 
 | Fichier | Rôle |
 |---|---|
 | `apps/site/app/page.tsx` | Accueil : lit les données et choisit l'accueil du visiteur ou du membre (carte 210) |
-| `apps/site/common/components/SiteLayout/SiteLayout.tsx` | Coquille des pages (carte 220) : en-tête, panneau gauche, contenu, colonne de contexte ; `contextFrom="lg"` pour les tableaux de bord sans panneau gauche (accueils) |
+| `packages/app-shell/src/SiteLayout.tsx` | Coquille des pages (carte 220) : en-tête, panneau gauche, contenu, colonne de contexte ; `contextFrom="lg"` pour les tableaux de bord sans panneau gauche (accueils) |
 | `apps/site/common/components/RelativeTime/RelativeTime.tsx` | Date relative des listes et des blocs, date complète au survol (carte 220) |
 | `apps/site/app/component/VisitorHome.tsx`, `MemberHome.tsx` | Les deux accueils (carte 210), en tableau de bord depuis la carte 220 |
 | `apps/site/app/component/HomeSections.tsx` | Blocs des deux accueils : forum, classement, ligues, articles, ressources, médias |

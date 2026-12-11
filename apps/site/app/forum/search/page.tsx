@@ -18,19 +18,19 @@ import { formatDistanceToNow } from "date-fns";
 import { fr } from "date-fns/locale";
 import { Badge, Card, EmptyState, PageNav } from "@bbfrance/ui";
 import { prisma } from "@/lib/prisma";
-import { parseInlineBBCode } from "@/lib/bbcode";
+import { parseInlineBBCode } from "@bbfrance/bbcode";
 import { getActiveSession } from "@/lib/authGuard";
 import { rateLimitRefusal } from "@/lib/rateLimit";
 import { getForumAccess, forumAccessWhere, topicAccessWhere } from "@/lib/forumAccess";
 import { isModerator } from "@/lib/roles";
 import { forumPostHrefFor } from "@/lib/forumPostLink";
-import { headlineSnippet, plainSnippet } from "@/lib/forumSearchSnippet";
+import { headlineSnippet, plainSnippet } from "@bbfrance/search";
 import { filteredPostHits, headlinesFor, searchPostHits, type SearchSort } from "@/lib/forumSearch";
 import { groupHitsByTopic, topicHitsLabel, type SearchHit } from "@/lib/forumSearchGroups";
 import type { Prisma } from "@/prisma/generated-client";
 import SearchForm, { SearchFilterPanel, SearchFormProvider, type ForumOption } from "@/app/forum/component/SearchForm";
 import ForumListHeader from "@/app/forum/component/ForumListHeader";
-import SiteLayout from "@/common/components/SiteLayout/SiteLayout";
+import { SiteLayout } from "@bbfrance/app-shell";
 
 export const dynamic = "force-dynamic";
 

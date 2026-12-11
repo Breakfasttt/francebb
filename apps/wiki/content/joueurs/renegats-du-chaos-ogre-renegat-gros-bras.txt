@@ -1,0 +1,9 @@
+---
+type: POSITIONAL
+title: Ogre Renégat (Gros Bras)
+sortKey: 8
+parent: renegats-du-chaos
+sourceKind: GW_BOOK
+sourceRef: 
+fields: {"qty":"0-1","ma":"5","st":"5","ag":"4+","pa":"5+","av":"10+","cost":140000,"skills":["Cerveau Lent","Crâne Épais","Solitaire (4+)","Châtaigne","Lancer de Coéquipier"],"primary":"F","secondary":"GAM"}
+---

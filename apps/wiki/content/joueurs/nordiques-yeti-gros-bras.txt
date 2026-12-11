@@ -1,0 +1,9 @@
+---
+type: POSITIONAL
+title: Yeti (Gros Bras)
+sortKey: 6
+parent: nordiques
+sourceKind: GW_BOOK
+sourceRef: 
+fields: {"qty":"0-1","ma":"5","st":"5","ag":"4+","pa":"6+","av":"9+","cost":140000,"skills":["Solitaire (4+)","Griffes","Présence Perturbante","Frénésie","Fureur débridée"],"primary":"F","secondary":"GA"}
+---

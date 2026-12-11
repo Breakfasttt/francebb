@@ -1,0 +1,9 @@
+---
+type: POSITIONAL
+title: Trois-quart Elfe
+sortKey: 1
+parent: hauts-elfes
+sourceKind: GW_BOOK
+sourceRef: 
+fields: {"qty":"0-16","ma":"6","st":"3","ag":"2+","pa":"3+","av":"9+","cost":65000,"skills":[],"primary":"GA","secondary":"FP"}
+---

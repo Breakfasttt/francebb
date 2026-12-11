@@ -1,0 +1,9 @@
+---
+type: POSITIONAL
+title: Trois-quart Gnoblar
+sortKey: 1
+parent: ogres
+sourceKind: GW_BOOK
+sourceRef: 
+fields: {"qty":"0-16","ma":"5","st":"1","ag":"3+","pa":"4+","av":"6+","cost":15000,"skills":["Esquive","Poids Plume","Minus","Glissade Contrôlée","Microbe"],"primary":"AS","secondary":"G"}
+---

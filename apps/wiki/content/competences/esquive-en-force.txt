@@ -1,0 +1,7 @@
+---
+type: SKILL
+title: Esquive en Force
+sourceKind: GW_BOOK
+sourceRef: 
+fields: {"category":"Force"}
+---

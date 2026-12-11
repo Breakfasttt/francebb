@@ -1,0 +1,9 @@
+---
+type: POSITIONAL
+title: Trois-quart Gobelin des Bas-Fonds
+sortKey: 2
+parent: defi-des-bas-fonds
+sourceKind: GW_BOOK
+sourceRef: 
+fields: {"qty":"0-6","ma":"6","st":"2","ag":"3+","pa":"4+","av":"8+","cost":40000,"skills":["Esquive","Poids Plume","Minus"],"primary":"ASM","secondary":"GPF"}
+---

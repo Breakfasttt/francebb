@@ -1,0 +1,7 @@
+---
+type: SKILL
+title: Prise Sûre
+sourceKind: GW_BOOK
+sourceRef: 
+fields: {"category":"Générale"}
+---

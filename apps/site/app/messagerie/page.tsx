@@ -17,7 +17,7 @@ import ConversationList from "./component/ConversationList";
 import ConversationView from "./component/ConversationView";
 import NewConversationModal, { ENCRYPTION_NOTE } from "./component/NewConversationModal";
 import { startConversation } from "./actions";
-import BackButton from "@/common/components/BackButton/BackButton";
+import { BackButton } from "@bbfrance/app-shell";
 
 function MessagerieContent() {
   const searchParams = useSearchParams();

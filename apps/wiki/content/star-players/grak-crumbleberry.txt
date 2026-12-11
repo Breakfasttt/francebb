@@ -1,0 +1,10 @@
+---
+type: STAR_PLAYER
+title: Grak & Crumbleberry
+sourceKind: GW_BOOK
+sourceRef: 
+fields: {"ma":"5/5","st":"5/2","ag":"4+/3+","pa":"4+/5+","av":"10+/7+","cost":250000,"skills":["Grak: Châtaigne, Solitaire; Crumble: Esquive, Minus, Prise Sûre"],"playsFor":["Toutes"],"specialRule":"Je Te Porte"}
+---
+
+=== notes ===
+Résumé de la règle spéciale (à remplacer par le texte du livre) : Je Te Porte : Grak peut transporter Crumberry lors de son activation.

@@ -1,0 +1,6 @@
+---
+type: TRAIT
+title: Farceur
+sourceKind: GW_BOOK
+sourceRef: 
+---

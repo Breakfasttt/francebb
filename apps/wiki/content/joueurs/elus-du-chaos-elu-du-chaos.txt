@@ -1,0 +1,9 @@
+---
+type: POSITIONAL
+title: Élu du Chaos
+sortKey: 2
+parent: elus-du-chaos
+sourceKind: GW_BOOK
+sourceRef: 
+fields: {"qty":"0-4","ma":"5","st":"4","ag":"3+","pa":"5+","av":"10+","cost":100000,"skills":["Clef de Bras"],"primary":"GFM","secondary":"AS"}
+---

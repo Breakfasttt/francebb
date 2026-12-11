@@ -1,0 +1,10 @@
+---
+type: STAR_PLAYER
+title: Scrappa Sorehead
+sourceKind: GW_BOOK
+sourceRef: 
+fields: {"ma":"7","st":"2","ag":"3+","pa":"4+","av":"8+","cost":120000,"skills":["Minus","Poids Plume","Sur Ressort","Sprint","Solitaire (4+)"],"playsFor":["Bagarre des Terres Arides"],"specialRule":"Boing !"}
+---
+
+=== notes ===
+Résumé de la règle spéciale (à remplacer par le texte du livre) : Boing ! : Peut ignorer un jet de Chute une fois par match.

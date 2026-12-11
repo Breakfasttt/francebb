@@ -1,0 +1,7 @@
+---
+type: SKILL
+title: Frappe-et-Court
+sourceKind: GW_BOOK
+sourceRef: 
+fields: {"category":"Agilité"}
+---

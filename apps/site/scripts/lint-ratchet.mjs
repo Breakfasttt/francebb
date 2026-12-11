@@ -7,7 +7,7 @@
  *
  * Le cliquet contrôle trois cibles, chacune avec son propre plafond :
  *  - le site (apps/site, configuration eslint.config.mjs, plafond lint-baseline.json) ;
- *  - packages/ui et packages/bbscheme-player (configuration eslint.packages.config.mjs,
+ *  - packages/ui, packages/bbscheme-player et packages/bbcode (configuration eslint.packages.config.mjs,
  *    plafond lint-baseline.json dans le dossier de chaque paquet). Les paquets n'installent
  *    pas ESLint : ils utilisent celui du site.
  * Quand le compte baisse, lancer `npm run lint:ratchet -- --update` pour abaisser les plafonds.
@@ -22,11 +22,17 @@ const PACKAGES_CONFIG = path.join(SITE_DIR, "eslint.packages.config.mjs");
 
 const TARGETS = [
   { name: "site", cwd: SITE_DIR, options: {} },
-  ...["ui", "bbscheme-player"].map((paquet) => ({
+  ...["ui", "bbscheme-player", "bbcode", "hub-client", "app-shell", "search", "image-upload"].map((paquet) => ({
     name: `packages/${paquet}`,
     cwd: path.resolve(SITE_DIR, "../../packages", paquet),
     options: { overrideConfigFile: PACKAGES_CONFIG },
   })),
+  // Le wiki des règles (carte 229) : mêmes règles que les paquets (couleurs en dur, boutons natifs)
+  {
+    name: "apps/wiki",
+    cwd: path.resolve(SITE_DIR, "../wiki"),
+    options: { overrideConfigFile: PACKAGES_CONFIG, overrideConfig: { ignores: [".next/**", "prisma/generated-client/**", "next-env.d.ts"] } },
+  },
 ];
 
 const update = process.argv.includes("--update");

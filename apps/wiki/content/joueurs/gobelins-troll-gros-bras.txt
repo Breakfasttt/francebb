@@ -1,0 +1,9 @@
+---
+type: POSITIONAL
+title: Troll (Gros Bras)
+sortKey: 8
+parent: gobelins
+sourceKind: GW_BOOK
+sourceRef: 
+fields: {"qty":"0-2","ma":"4","st":"5","ag":"5+","pa":"5+","av":"10+","cost":115000,"skills":["Toujours Affamé","Gros Débile","Châtaigne","Lancer de Coéquipier","Gerbe de Vomi","Régénération"],"primary":"F","secondary":"AGP"}
+---

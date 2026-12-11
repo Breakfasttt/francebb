@@ -1,0 +1,9 @@
+---
+type: POSITIONAL
+title: Échassier
+sortKey: 3
+parent: snotlings
+sourceKind: GW_BOOK
+sourceRef: 
+fields: {"qty":"0-2","ma":"6","st":"1","ag":"3+","pa":"4+","av":"6+","cost":20000,"skills":["Esquive","Poids Plume","Minus","Glissade Contrôlée","Sprint"],"primary":"AS","secondary":"G"}
+---

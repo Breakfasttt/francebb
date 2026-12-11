@@ -1,0 +1,6 @@
+---
+type: TRAIT
+title: Animosité (X)
+sourceKind: GW_BOOK
+sourceRef: 
+---

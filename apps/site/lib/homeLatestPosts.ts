@@ -4,7 +4,7 @@
  * visiteur, mise à jour en direct (carte 205) ; elle a disparu le 17 novembre 2026, quand cet accueil a repris les
  * blocs de celui du membre.
  */
-import { stripBBCode } from "@/lib/bbcode";
+import { stripBBCode } from "@bbfrance/bbcode";
 
 /** Longueur maximale du début de message affiché, en caractères. */
 const EXCERPT_LENGTH = 140;

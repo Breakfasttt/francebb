@@ -34,7 +34,7 @@ import { forumPostPage } from "@/lib/forumPostLink";
 import { closedTopicMessage, isAllowedReaction, isTopicClosedFor, postContentError, topicTitleError } from "@/lib/forumWriteRules";
 import { canReplyToTopic, canSavePostEdit } from "@/lib/forumRights";
 import { canManagePayments, canManageTournament } from "@/lib/tournamentRights";
-import type { QuoteStatusMap } from "@/lib/bbcode";
+import type { QuoteStatusMap } from "@bbfrance/bbcode";
 import type { ActionResult } from "@/lib/actionResult";
 import type { Prisma } from "@/prisma/generated-client";
 import { isTournamentOver } from "@/lib/tournamentDates";

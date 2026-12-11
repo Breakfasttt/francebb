@@ -1,0 +1,10 @@
+---
+type: STAR_PLAYER
+title: Kreek Rustgouger
+sourceKind: GW_BOOK
+sourceRef: 
+fields: {"ma":"5","st":"3","ag":"3+","pa":"4+","av":"9+","cost":180000,"skills":["Arme Secrète","Chaîne & Boulet","Châtaigne (+1)","Queue Préhensile","Sans Ballon","Solitaire (4+)"],"playsFor":["Défi des Bas-Fonds"],"specialRule":"Je Reviendrai !"}
+---
+
+=== notes ===
+Résumé de la règle spéciale (à remplacer par le texte du livre) : Je Reviendrai ! : Peut éviter une expulsion sur 4+.

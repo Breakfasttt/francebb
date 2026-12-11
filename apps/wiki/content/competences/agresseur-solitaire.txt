@@ -1,0 +1,7 @@
+---
+type: SKILL
+title: Agresseur Solitaire
+sourceKind: GW_BOOK
+sourceRef: 
+fields: {"category":"Scélérate"}
+---

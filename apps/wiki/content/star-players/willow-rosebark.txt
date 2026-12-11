@@ -1,0 +1,10 @@
+---
+type: STAR_PLAYER
+title: Willow Rosebark
+sourceKind: GW_BOOK
+sourceRef: 
+fields: {"ma":"5","st":"4","ag":"3+","pa":"5+","av":"9+","cost":160000,"skills":["Crâne Épais","Glissade Contrôlée","Intrépide","Solitaire (4+)"],"playsFor":["Ligue Sylvestre"],"specialRule":"Fureur Sylvestre"}
+---
+
+=== notes ===
+Résumé de la règle spéciale (à remplacer par le texte du livre) : Fureur Sylvestre : Peut relancer un dé de blocage si elle est plaque.

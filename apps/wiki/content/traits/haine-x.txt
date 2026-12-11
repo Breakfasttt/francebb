@@ -1,0 +1,6 @@
+---
+type: TRAIT
+title: Haine (X)
+sourceKind: GW_BOOK
+sourceRef: 
+---

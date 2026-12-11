@@ -1,0 +1,10 @@
+---
+type: STAR_PLAYER
+title: Bolgrot l’Écrabouilleur (Ripper)
+sourceKind: GW_BOOK
+sourceRef: 
+fields: {"ma":"5","st":"6","ag":"5+","pa":"4+","av":"10+","cost":250000,"skills":["Châtaigne (+1)","Lancer de Coéquipier","Projection","Régénération","Solitaire (4+)"],"playsFor":["Bagarre des Terres Arides","Défi des Bas-Fonds"],"specialRule":"Cerveau des Trolls"}
+---
+
+=== notes ===
+Résumé de la règle spéciale (à remplacer par le texte du livre) : Cerveau des Trolls : Peut relancer un unique dé (hors jet d'armure/blessure) par mi-temps.

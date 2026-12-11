@@ -1,0 +1,9 @@
+---
+type: SPECIAL_RULE
+title: Favori de...
+sourceKind: GW_BOOK
+sourceRef: 
+---
+
+=== notes ===
+Résumé (à remplacer par le texte du livre) : Alignement spécifique à un Dieu du Chaos.

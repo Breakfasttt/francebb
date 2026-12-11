@@ -1,0 +1,7 @@
+---
+type: SKILL
+title: Dégagement
+sourceKind: GW_BOOK
+sourceRef: 
+fields: {"category":"Passe"}
+---

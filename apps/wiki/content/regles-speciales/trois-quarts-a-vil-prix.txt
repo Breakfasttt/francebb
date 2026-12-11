@@ -1,0 +1,9 @@
+---
+type: SPECIAL_RULE
+title: Trois-quarts à vil prix
+sourceKind: GW_BOOK
+sourceRef: 
+---
+
+=== notes ===
+Résumé (à remplacer par le texte du livre) : Le Coût d'Embauche des Trois-quarts compte pour 0.

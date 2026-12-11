@@ -1,0 +1,7 @@
+---
+type: SKILL
+title: Frénésie
+sourceKind: GW_BOOK
+sourceRef: 
+fields: {"category":"Générale"}
+---

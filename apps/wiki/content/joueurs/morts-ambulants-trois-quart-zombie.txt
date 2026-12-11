@@ -1,0 +1,9 @@
+---
+type: POSITIONAL
+title: Trois-quart Zombie
+sortKey: 2
+parent: morts-ambulants
+sourceKind: GW_BOOK
+sourceRef: 
+fields: {"qty":"0-16","ma":"4","st":"3","ag":"4+","pa":"6+","av":"9+","cost":40000,"skills":["Régénération"],"primary":"SG","secondary":"AF"}
+---

@@ -1,0 +1,7 @@
+---
+type: SKILL
+title: Saut
+sourceKind: GW_BOOK
+sourceRef: 
+fields: {"category":"Agilité"}
+---

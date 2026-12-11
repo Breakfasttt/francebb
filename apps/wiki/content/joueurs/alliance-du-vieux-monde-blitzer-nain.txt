@@ -1,0 +1,9 @@
+---
+type: POSITIONAL
+title: Blitzer Nain
+sortKey: 8
+parent: alliance-du-vieux-monde
+sourceKind: GW_BOOK
+sourceRef: 
+fields: {"qty":"0-1","ma":"5","st":"3","ag":"4+","pa":"4+","av":"10+","cost":100000,"skills":["Crâne Épais","Blocage","Tacle","Tacle Plongeant"],"primary":"GF","secondary":"P"}
+---

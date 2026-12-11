@@ -5,7 +5,7 @@
  * la migration 20261105150000_recherche_plein_texte.
  */
 import { prisma } from "@/lib/prisma";
-import { BBCODE_TAG_PATTERN, HEADLINE_OPTIONS } from "@/lib/forumSearchSnippet";
+import { BBCODE_TAG_PATTERN, HEADLINE_OPTIONS } from "@bbfrance/search";
 import type { Prisma } from "@/prisma/generated-client";
 import type { SearchHit } from "@/lib/forumSearchGroups";
 
@@ -59,7 +59,7 @@ async function searchCandidates(q: string, sort: SearchSort): Promise<string[]> 
 
 /**
  * Extraits des messages affichés, préparés par Postgres (`ts_headline`) : les passages qui contiennent les mots
- * cherchés, chaque mot trouvé étant marqué pour être surligné (lib/forumSearchSnippet.ts). Une seule requête pour la
+ * cherchés, chaque mot trouvé étant marqué pour être surligné (packages/search/src/snippet.ts). Une seule requête pour la
  * page, 20 messages au plus.
  */
 export async function headlinesFor(postIds: string[], q: string): Promise<Map<string, string>> {

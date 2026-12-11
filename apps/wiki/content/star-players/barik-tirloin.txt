@@ -1,0 +1,10 @@
+---
+type: STAR_PLAYER
+title: Barik Tirloin
+sourceKind: GW_BOOK
+sourceRef: 
+fields: {"ma":"6","st":"3","ag":"4+","pa":"3+","av":"9+","cost":80000,"skills":["Arme Secrète","Canonnier","Crâne Épais","Passe","Passe Désespérée","Prise Sûre","Solitaire (4+)"],"playsFor":["Classique du Vieux Monde","Super-Ligue du Bord du Monde"],"specialRule":"Et Boum !"}
+---
+
+=== notes ===
+Résumé de la règle spéciale (à remplacer par le texte du livre) : Et Boum ! : Relance les déviations de Passe Désespérée et donne +1 aux alliés pour la réception.

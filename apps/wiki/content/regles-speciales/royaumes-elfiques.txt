@@ -1,0 +1,9 @@
+---
+type: SPECIAL_RULE
+title: Royaumes Elfiques
+sourceKind: GW_BOOK
+sourceRef: 
+---
+
+=== notes ===
+Résumé (à remplacer par le texte du livre) : Règle régionale (Elfes Noirs, Sylvains, Union Elfique, Hauts Elfes). Définit l'accès aux Coups de Pouce et Star Players.

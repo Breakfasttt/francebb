@@ -8,8 +8,8 @@
 import { useRef, useState } from "react";
 import { Smile } from "lucide-react";
 import { Button, Input, cn } from "@bbfrance/ui";
-import { parseInlineBBCode } from "@/lib/bbcode";
-import SmileyGrid from "@/common/components/SmileyGrid/SmileyGrid";
+import { parseInlineBBCode } from "@bbfrance/bbcode";
+import { SmileyGrid } from "@bbfrance/bbcode/react";
 
 interface TitleInputWithSmileyProps {
   initialValue?: string;

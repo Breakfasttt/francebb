@@ -1,0 +1,10 @@
+---
+type: STAR_PLAYER
+title: Boomer Morvonez
+sourceKind: GW_BOOK
+sourceRef: 
+fields: {"ma":"6","st":"2","ag":"3+","pa":"3+","av":"8+","cost":80000,"skills":["Arme Secrète","Bombardier","Esquive","Minus","Poids Plume","Précision","Solitaire (4+)"],"playsFor":["Bagarre des Terres Arides","Défi des Bas-Fonds"],"specialRule":"Ka boum !"}
+---
+
+=== notes ===
+Résumé de la règle spéciale (à remplacer par le texte du livre) : Ka boum ! : Peut faire exploser une bombe réceptionnée par l'adversaire immédiatement.

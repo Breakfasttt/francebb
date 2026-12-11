@@ -1,0 +1,7 @@
+---
+type: SKILL
+title: Joueur Déloyal
+sourceKind: GW_BOOK
+sourceRef: 
+fields: {"category":"Scélérate"}
+---

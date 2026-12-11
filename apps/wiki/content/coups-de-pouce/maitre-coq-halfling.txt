@@ -1,0 +1,10 @@
+---
+type: INDUCEMENT
+title: Maître-coq Halfling
+sourceKind: GW_BOOK
+sourceRef: 
+fields: {"cost":300000}
+---
+
+=== notes ===
+Résumé (à remplacer par le texte du livre) : Volez des relances à l'adversaire (sur 4+).

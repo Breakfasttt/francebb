@@ -1,0 +1,10 @@
+---
+type: STAR_PLAYER
+title: Guffle Gouffrapus
+sourceKind: GW_BOOK
+sourceRef: 
+fields: {"ma":"5","st":"4","ag":"3+","pa":"6+","av":"9+","cost":190000,"skills":["Contagieux","Grande Gueule","Nerfs d’Acier","Répulsion","Solitaire (4+)","Sur le Ballon"],"playsFor":["Favoris de Nurgle"],"specialRule":"Casse-croûte"}
+---
+
+=== notes ===
+Résumé de la règle spéciale (à remplacer par le texte du livre) : Casse-croûte : Peut effectuer un jet d'armure immédiat contre un porteur de balle marqué.

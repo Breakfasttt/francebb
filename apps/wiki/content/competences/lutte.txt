@@ -1,0 +1,7 @@
+---
+type: SKILL
+title: Lutte
+sourceKind: GW_BOOK
+sourceRef: 
+fields: {"category":"Générale"}
+---

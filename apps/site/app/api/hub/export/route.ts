@@ -2,7 +2,7 @@
  * POST /api/hub/export : le passeport demande les données d'un membre pour l'export RGPD (carte 125).
  * La demande doit être signée avec HUB_EVENTS_SECRET et récente, comme les événements (lib/hub/verifyHubEvent.ts).
  */
-import { markHubEventHandled, verifyHubEvent } from "@/lib/hub/verifyHubEvent";
+import { markHubEventHandled, verifyHubEvent } from "@bbfrance/hub-client";
 import { findUserByHubId } from "@/lib/hub/hubAccount";
 import { exportMember } from "@/lib/hub/memberExport";
 

@@ -1,0 +1,6 @@
+---
+type: TRAIT
+title: Gerbe de Vomi
+sourceKind: GW_BOOK
+sourceRef: 
+---

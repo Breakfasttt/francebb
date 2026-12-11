@@ -1,0 +1,6 @@
+---
+type: TRAIT
+title: Petit Remontant
+sourceKind: GW_BOOK
+sourceRef: 
+---

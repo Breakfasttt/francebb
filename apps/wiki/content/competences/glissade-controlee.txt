@@ -1,0 +1,7 @@
+---
+type: SKILL
+title: Glissade Contrôlée
+sourceKind: GW_BOOK
+sourceRef: 
+fields: {"category":"Agilité"}
+---

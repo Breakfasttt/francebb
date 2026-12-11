@@ -1,0 +1,10 @@
+---
+type: STAR_PLAYER
+title: Varag Mâche-Goule
+sourceKind: GW_BOOK
+sourceRef: 
+fields: {"ma":"6","st":"5","ag":"3+","pa":"5+","av":"10+","cost":260000,"skills":["Blocage","Châtaigne (+1)","Crâne Épais","Rétablissement","Solitaire (4+)"],"playsFor":["Bagarre des Terres Arides","Favoris de Khorne"],"specialRule":"Krazer et Klater"}
+---
+
+=== notes ===
+Résumé de la règle spéciale (à remplacer par le texte du livre) : Krazer et Klater : Peut relancer le jet d'Armure sur un plaquage réussi.

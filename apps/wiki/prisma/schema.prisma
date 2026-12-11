@@ -1,0 +1,179 @@
+// Base du wiki des règles (carte 229), distincte de celles du site et du hub.
+// Une page (Entry) = un élément de règle. Son contenu vit dans ses versions (Revision) : un membre propose une
+// version, un relecteur la valide ou la refuse. Rien n'est jamais supprimé : une page se masque (hidden).
+
+generator client {
+  provider = "prisma-client-js"
+  output   = "./generated-client"
+}
+
+datasource db {
+  provider = "postgresql"
+}
+
+/// Rôle dans le wiki, indépendant des rôles du site (le hub ne transmet aucun rôle, ADR 0003 et 0007).
+enum WikiRole {
+  CONTRIBUTOR
+  REVIEWER
+  ADMIN
+}
+
+/// Sorte d'élément de règle.
+enum EntryType {
+  RULE
+  SKILL
+  TRAIT
+  TEAM
+  POSITIONAL
+  STAR_PLAYER
+  PRAYER
+  INDUCEMENT
+  SPECIAL_RULE
+  WEATHER
+  KICKOFF
+  CASUALTY
+  FAQ
+  NAF
+}
+
+enum RevisionStatus {
+  PENDING
+  APPROVED
+  REJECTED
+  WITHDRAWN
+}
+
+/// Origine du texte officiel d'une version.
+enum SourceKind {
+  GW_BOOK
+  GW_FAQ
+  NAF
+  COMMUNITY
+}
+
+enum LinkKind {
+  /// Le texte d'une page cite une autre page ([wiki=slug])
+  MENTIONS
+  /// Une FAQ ou une recommandation NAF précise une règle
+  CLARIFIES
+}
+
+/// Membre du wiki, rattaché à son compte du hub par `hubSub` (jamais par le pseudo ni l'email, ADR 0007).
+model WikiMember {
+  id        String   @id @default(cuid())
+  hubSub    String   @unique
+  name      String
+  image     String?
+  role      WikiRole @default(CONTRIBUTOR)
+  isBanned  Boolean  @default(false)
+  createdAt DateTime @default(now())
+  updatedAt DateTime @updatedAt
+
+  revisions Revision[]  @relation("RevisionAuthor")
+  reviews   Revision[]  @relation("RevisionReviewer")
+  logs      ReviewLog[]
+}
+
+model Entry {
+  id                String    @id @default(cuid())
+  type              EntryType
+  slug              String    @unique
+  /// Titre de la dernière version validée (copié pour les listes et la recherche)
+  title             String
+  /// Rang d'affichage dans une liste (ordre du livre), facultatif
+  sortKey           Int?
+  /// Page parente : l'équipe d'un positionnel, par exemple
+  parentId          String?
+  currentRevisionId String?   @unique
+  hidden            Boolean   @default(false)
+  createdAt         DateTime  @default(now())
+  updatedAt         DateTime  @updatedAt
+
+  parent          Entry?      @relation("EntryParent", fields: [parentId], references: [id])
+  children        Entry[]     @relation("EntryParent")
+  currentRevision Revision?   @relation("CurrentRevision", fields: [currentRevisionId], references: [id])
+  revisions       Revision[]  @relation("EntryRevisions")
+  linksFrom       EntryLink[] @relation("LinkFrom")
+  linksTo         EntryLink[] @relation("LinkTo")
+
+  @@index([type, sortKey])
+  @@index([parentId])
+}
+
+model Revision {
+  id             String         @id @default(cuid())
+  entryId        String
+  /// Auteur ; vide pour une version créée par l'import (`importSource` dit d'où)
+  authorId       String?
+  importSource   String?
+  /// Version validée sur laquelle la proposition s'appuie (pour signaler une page changée entre-temps)
+  baseRevisionId String?
+  title          String
+  /// Texte officiel, mot pour mot (livre, FAQ GW, NAF), en BBCode
+  officialText   String         @default("")
+  sourceKind     SourceKind     @default(GW_BOOK)
+  /// Référence de la source : page du livre, date et numéro de FAQ, adresse NAF…
+  sourceRef      String         @default("")
+  /// Traduction non officielle quand le texte d'origine est en anglais
+  translation    String         @default("")
+  /// Notes et exemples des membres, en BBCode
+  body           String         @default("")
+  /// Conseils de jeu des membres, en BBCode
+  tips           String         @default("")
+  /// Historique des règles : ce qui a changé d'une édition à l'autre, en BBCode
+  history        String         @default("")
+  /// Champs propres au type de page (caractéristiques, coût…), décrits dans lib/entryFields.ts
+  fields         Json           @default("{}")
+  /// Résumé de la modification, écrit par l'auteur
+  summary        String         @default("")
+  status         RevisionStatus @default(PENDING)
+  reviewerId     String?
+  reviewNote     String?
+  reviewedAt     DateTime?
+  createdAt      DateTime       @default(now())
+  /// Colonne générée par Postgres pour la recherche (migration 20261210211000_recherche_plein_texte), jamais écrite par le code.
+  searchVector   Unsupported("tsvector")? @default(dbgenerated("((setweight(to_tsvector('french_unaccent'::regconfig, title), 'A'::\"char\") || setweight(to_tsvector('french_unaccent'::regconfig, regexp_replace(((\"officialText\" || ' '::text) || translation), '\\[[^\\]]*\\]'::text, ' '::text, 'g'::text)), 'B'::\"char\")) || setweight(to_tsvector('french_unaccent'::regconfig, regexp_replace(body, '\\[[^\\]]*\\]'::text, ' '::text, 'g'::text)), 'C'::\"char\"))"))
+
+  entry     Entry       @relation("EntryRevisions", fields: [entryId], references: [id])
+  author    WikiMember? @relation("RevisionAuthor", fields: [authorId], references: [id])
+  reviewer  WikiMember? @relation("RevisionReviewer", fields: [reviewerId], references: [id])
+  currentOf Entry?      @relation("CurrentRevision")
+
+  @@index([entryId, createdAt])
+  @@index([status, createdAt])
+  @@index([authorId])
+  @@index([searchVector], type: Gin)
+}
+
+model EntryLink {
+  fromId String
+  toId   String
+  kind   LinkKind
+
+  from Entry @relation("LinkFrom", fields: [fromId], references: [id])
+  to   Entry @relation("LinkTo", fields: [toId], references: [id])
+
+  @@id([fromId, toId, kind])
+  @@index([toId])
+}
+
+/// Journal de la modération du wiki (validations, refus, rôles, masquages).
+model ReviewLog {
+  id        String   @id @default(cuid())
+  actorId   String
+  action    String
+  targetId  String?
+  note      String?
+  createdAt DateTime @default(now())
+
+  actor WikiMember @relation(fields: [actorId], references: [id])
+
+  @@index([createdAt])
+}
+
+/// Réglages du wiki (ex. `gwContentHidden` : masquer tout le texte de Games Workshop).
+model WikiSetting {
+  key       String   @id
+  value     Json
+  updatedAt DateTime @updatedAt
+}

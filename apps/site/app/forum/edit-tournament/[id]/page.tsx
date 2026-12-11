@@ -5,7 +5,7 @@ import { canManageTournament } from "@/lib/tournamentRights";
 // Styles des blocs BBCode (spoiler, accordéon, galerie) affichés dans l'aperçu de l'éditeur
 import { notFound, redirect } from "next/navigation";
 import { prisma } from "@/lib/prisma";
-import { parseInlineBBCode } from "@/lib/bbcode";
+import { parseInlineBBCode } from "@bbfrance/bbcode";
 import TournamentForm from "@/app/forum/component/TournamentForm";
 import ComposeScreen from "@/app/forum/component/ComposeScreen";
 

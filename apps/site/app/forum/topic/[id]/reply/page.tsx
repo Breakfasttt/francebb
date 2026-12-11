@@ -6,9 +6,9 @@ import { prisma } from "@/lib/prisma";
 import { notFound, redirect } from "next/navigation";
 import { getForumAccess, canAccessForum } from "@/lib/forumAccess";
 import { getTopicLatestPosts, getPostById, getQuoteStatusMap } from "@/app/forum/actions";
-import { parseInlineBBCode } from "@/lib/bbcode";
+import { parseInlineBBCode } from "@bbfrance/bbcode";
 import { canQuotePost } from "@/lib/forumPostPrivacy";
-import { stripNestedQuotes } from "@/lib/forumQuote";
+import { stripNestedQuotes } from "@bbfrance/bbcode";
 import ReplyForm from "@/app/forum/component/ReplyForm";
 import ComposeScreen, { RecentPostsRecap } from "@/app/forum/component/ComposeScreen";
 // Styles des blocs BBCode (spoiler, accordéon, galerie) affichés dans l'aperçu et le rappel des messages

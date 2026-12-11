@@ -1,0 +1,9 @@
+---
+type: POSITIONAL
+title: Balaise Halfling
+sortKey: 2
+parent: halflings
+sourceKind: GW_BOOK
+sourceRef: 
+fields: {"qty":"0-2","ma":"5","st":"2","ag":"3+","pa":"3+","av":"8+","cost":50000,"skills":["Esquive","Parade","Minus"],"primary":"AP","secondary":"SGF"}
+---

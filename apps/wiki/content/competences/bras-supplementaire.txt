@@ -1,0 +1,7 @@
+---
+type: SKILL
+title: Bras Supplémentaire
+sourceKind: GW_BOOK
+sourceRef: 
+fields: {"category":"Mutation"}
+---

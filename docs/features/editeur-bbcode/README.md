@@ -9,10 +9,10 @@ Le coach met en forme ses textes avec le BBCode : des balises entre crochets com
 ## Ce que voit le coach
 
 - **La barre d'outils** (carte 087, revue le 22/11/2026) : tous les outils sont visibles d'un coup, rangés en quatre groupes séparés par un filet (Texte, Blocs, Liens et médias, Aide) ; sur téléphone, la barre passe sur plusieurs lignes. Il n'y a plus de bouton « + » qui cachait la plupart des outils. « Aperçu » montre le rendu. Un outil à options ouvre son formulaire sous la barre sur ordinateur, dans un panneau qui monte du bas sur téléphone. Échap ferme l'outil ouvert.
-- **Les balises** (`lib/bbcode.ts`) :
+- **Les balises** (`packages/bbcode/src/parser.ts`) :
   - texte : `b`, `i`, `u`, `s`, `sub`, `sup`, `color=`, `size=` ;
   - mise en page : `center`, `right`, `justify`, `hr`, `list`, `list=1` avec `[*]`, `table`, `tr`, `th`, `td` ;
-  - liens et médias : `url`, `url=`, `img` (options `align`), `gallery` (`gallery=2` pour deux colonnes), `youtube` (un lien YouTube collé est aussi reconnu ; lecteur `youtube-nocookie.com`, sans cookie de Google tant que la vidéo n'est pas lancée), `twitch` (nom d'une chaîne, ou adresse d'une chaîne, d'une vidéo ou d'un clip ; mêmes options que `youtube` ; cadre d'accord avant le lecteur, `common/components/TwitchEmbed`, `lib/twitchEmbed.ts`) ;
+  - liens et médias : `url`, `url=`, `img` (options `align`), `gallery` (`gallery=2` pour deux colonnes), `youtube` (un lien YouTube collé est aussi reconnu ; lecteur `youtube-nocookie.com`, sans cookie de Google tant que la vidéo n'est pas lancée), `twitch` (nom d'une chaîne, ou adresse d'une chaîne, d'une vidéo ou d'un clip ; mêmes options que `youtube` ; cadre d'accord avant le lecteur, `common/components/TwitchEmbed`, `packages/bbcode/src/twitch/twitchUrls.ts`) ;
   - blocs : `code`, `quote`, `quote=membre|message|pseudo`, `spoiler`, `spoiler=titre`, `accordion=titre` ;
   - propres au site : `mention=id`, `topic=id` (lien vers un sujet), `bbscheme` (schéma animé), et les smileys (`:)`, `;)`, `:D`, `:p`, `:(`…).
 - **Mentions** (carte 112) : le « @ » s'écrit toujours. Tapé en début de mot, il ouvre en plus la recherche d'un membre (`/api/users/search`, par pseudo seulement). On peut donc encore écrire une adresse électronique. 10 mentions au plus comptent par message (`lib/mentionRules.ts`).
@@ -28,12 +28,13 @@ Le coach met en forme ses textes avec le BBCode : des balises entre crochets com
 
 | Fichier | Rôle |
 |---|---|
-| `apps/site/lib/bbcode.ts` | Transforme le BBCode en HTML : `parseBBCode`, `parseInlineBBCode`, `stripBBCode` (texte brut pour les extraits), `hiddenQuoteText` (phrase d'un message cité caché), `smileysMap`. |
-| `apps/site/common/components/BBCodeContent/` | Affichage d'un texte BBCode, `bbcode.css` (seule feuille des blocs) et `BBCodeInteractions.tsx` (ouverture des spoilers). |
-| `apps/site/common/components/BBCodeEditor/` | `BBCodeEditor.tsx` (barre, formulaires, aperçu, mentions), `editorTools.ts` (liste des outils), `AIAssistantSheet.tsx` et `aiPrompt.ts` (assistant de mise en forme). |
+| `packages/bbcode/src/parser.ts` | Transforme le BBCode en HTML : `parseBBCode`, `parseInlineBBCode`, `stripBBCode` (texte brut pour les extraits), `hiddenQuoteText` (phrase d'un message cité caché), `smileysMap`. |
+| `packages/bbcode/src/content/` | Affichage d'un texte BBCode et `BBCodeInteractions.tsx` (ouverture des spoilers) ; `packages/bbcode/src/bbcode.css` est la seule feuille des blocs. Paquet partagé avec le wiki (carte 229), voir son [README](../../../packages/bbcode/README.md). |
+| `apps/site/common/components/BBCodeContent/BBCodeContent.tsx`, `apps/site/common/components/BBCodeEditor/BBCodeEditor.tsx` | Adaptateurs du site : ils branchent sur les composants du paquet la lecture des schémas, l'envoi des photos et les recherches de sujets et de membres. Le reste du site importe ces deux fichiers. |
+| `packages/bbcode/src/editor/` | `BBCodeEditor.tsx` (barre, formulaires, aperçu, mentions), `editorTools.ts` (liste des outils), `AIAssistantSheet.tsx` et `aiPrompt.ts` (assistant de mise en forme). |
 | `apps/site/common/hooks/useDraft.ts`, `common/utils/draftRules.ts`, `common/components/DraftBanner/` | Brouillons. Règles vérifiées par `tests/unit/draftRules.test.mjs`. |
-| `apps/site/common/utils/photoUpload.ts`, `app/imageUploadActions.ts` | Photos : galerie, progression, réduction ; envoi par le serveur (`uploadImage`). |
-| `apps/site/lib/forumQuote.ts`, `app/forum/component/QuoteSelectionButton.tsx` | Citations : `buildQuote`, `stripNestedQuotes`, `appendQuote` ; bouton « Citer la sélection ». |
+| `packages/bbcode/src/editor/photoUpload.ts`, `app/imageUploadActions.ts` | Photos : galerie, progression, réduction ; envoi par le serveur (`uploadImage`). |
+| `packages/bbcode/src/quote.ts`, `app/forum/component/QuoteSelectionButton.tsx` | Citations : `buildQuote`, `stripNestedQuotes`, `appendQuote` ; bouton « Citer la sélection ». |
 | `apps/site/lib/bbschemeBoard.ts` | Lecture d'un schéma auprès de l'application BBScheme. |
 
 ## Les pièges

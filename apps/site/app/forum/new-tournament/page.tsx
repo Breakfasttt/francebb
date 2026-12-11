@@ -5,7 +5,7 @@ import { isModerator } from "@/lib/roles";
 import { notFound, redirect } from "next/navigation";
 import { getForumAccess, canAccessForum } from "@/lib/forumAccess";
 import { prisma } from "@/lib/prisma";
-import { parseInlineBBCode } from "@/lib/bbcode";
+import { parseInlineBBCode } from "@bbfrance/bbcode";
 import TournamentForm from "@/app/forum/component/TournamentForm";
 import ComposeScreen from "@/app/forum/component/ComposeScreen";
 

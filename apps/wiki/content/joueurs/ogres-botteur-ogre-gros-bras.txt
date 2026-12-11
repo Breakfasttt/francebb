@@ -1,0 +1,9 @@
+---
+type: POSITIONAL
+title: Botteur Ogre (Gros Bras)
+sortKey: 3
+parent: ogres
+sourceKind: GW_BOOK
+sourceRef: 
+fields: {"qty":"0-1","ma":"5","st":"5","ag":"4+","pa":"4+","av":"10+","cost":145000,"skills":["Cerveau Lent","Châtaigne","Crâne Épais","Botter de Coéquipier"],"primary":"PF","secondary":"ASG"}
+---

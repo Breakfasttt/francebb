@@ -15,11 +15,11 @@ import Image from "next/image";
 import { ExternalLink, Play, Twitch } from "lucide-react";
 import { Button, Card, Skeleton } from "@bbfrance/ui";
 import MediaCarousel, { type CarouselItem } from "@/app/media/component/MediaCarousel";
-import { setTwitchConsent } from "@/common/components/TwitchEmbed/TwitchEmbed";
+import { setTwitchConsent } from "@bbfrance/bbcode/react";
 import {
   TWITCH_CONSENT_EVENT, TWITCH_CONSENT_KEY, isTwitchConsentValid, twitchCarouselPlayerUrl, twitchLivePreview, twitchPageUrl,
   twitchPlayerUrl, type TwitchLive, type TwitchOffline, type TwitchStatus,
-} from "@/lib/twitchEmbed";
+} from "@bbfrance/bbcode";
 
 type TwitchPlayerApi = {
   Player: (new (el: HTMLElement, options: Record<string, unknown>) => { addEventListener: (event: string, cb: () => void) => void }) & {

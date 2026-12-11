@@ -1,0 +1,10 @@
+---
+type: STAR_PLAYER
+title: Jeremiah Kool
+sourceKind: GW_BOOK
+sourceRef: 
+fields: {"ma":"6","st":"4","ag":"3+","pa":"4+","av":"9+","cost":215000,"skills":["Blocage","Esquive","Délestage","Glissade Contrôlée","Solitaire (4+)","Sur le Ballon"],"playsFor":["Ligue des Royaumes Elfiques"],"specialRule":"La Lame Éclair"}
+---
+
+=== notes ===
+Résumé de la règle spéciale (à remplacer par le texte du livre) : La Lame Éclair : Peut utiliser Poignard avant d'effectuer son mouvement normal.

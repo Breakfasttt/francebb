@@ -8,7 +8,7 @@
 
 import { useEffect } from "react";
 import { usePathname } from "next/navigation";
-import { recordPathname } from "@/common/utils/inAppHistory";
+import { recordPathname } from "@bbfrance/app-shell";
 
 export default function InAppHistoryTracker() {
   const pathname = usePathname();

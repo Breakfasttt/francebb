@@ -11,7 +11,7 @@ import Image from "next/image";
 import Link from "next/link";
 import { ArrowRight, ExternalLink } from "lucide-react";
 import { Avatar, Skeleton, cn } from "@bbfrance/ui";
-import { parseInlineBBCode } from "@/lib/bbcode";
+import { parseInlineBBCode } from "@bbfrance/bbcode";
 import { UnreadDot } from "@/app/forum/component/ForumListItems";
 import LigueBlason from "@/app/ligues/component/LigueBlason";
 import { CreateLink, MoreLink, blockSurface, blockTitle, focusRing } from "./HomeBlocks";

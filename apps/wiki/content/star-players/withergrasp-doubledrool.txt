@@ -1,0 +1,10 @@
+---
+type: STAR_PLAYER
+title: Withergrasp Doubledrool
+sourceKind: GW_BOOK
+sourceRef: 
+fields: {"ma":"6","st":"3","ag":"3+","pa":"4+","av":"9+","cost":170000,"skills":["Deux Têtes","Lutte","Queue Préhensile","Répulsion","Solitaire (4+)","Tacle","Tentacules"],"playsFor":["Favoris de Nurgle"],"specialRule":"Attention !"}
+---
+
+=== notes ===
+Résumé de la règle spéciale (à remplacer par le texte du livre) : Attention ! : Compte comme ayant Esquive face à un blocage (1x par mi-temps).

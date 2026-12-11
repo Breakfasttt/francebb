@@ -8,7 +8,7 @@
 import { getReferenceData } from "@/lib/referenceData";
 import Link from "next/link";
 import { Button, Card, PageNav } from "@bbfrance/ui";
-import SiteLayout, { PanelLink, PanelTitle } from "@/common/components/SiteLayout/SiteLayout";
+import { SiteLayout, PanelLink, PanelTitle } from "@bbfrance/app-shell";
 import { prisma } from "@/lib/prisma";
 import type { Prisma } from "@/prisma/generated-client";
 import ForumListHeader from "@/app/forum/component/ForumListHeader";

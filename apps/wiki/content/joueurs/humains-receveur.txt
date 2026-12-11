@@ -1,0 +1,9 @@
+---
+type: POSITIONAL
+title: Receveur
+sortKey: 3
+parent: humains
+sourceKind: GW_BOOK
+sourceRef: 
+fields: {"qty":"0-2","ma":"8","st":"3","ag":"3+","pa":"4+","av":"8+","cost":75000,"skills":["Réception","Esquive"],"primary":"GA","secondary":"SFP"}
+---

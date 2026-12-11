@@ -1,0 +1,10 @@
+---
+type: STAR_PLAYER
+title: Gretchen Wächter
+sourceKind: GW_BOOK
+sourceRef: 
+fields: {"ma":"7","st":"3","ag":"2+","pa":"-","av":"9+","cost":180000,"skills":["Esquive","Glissade Contrôlée","Poursuite","Présence Perturbante","Rétablissement","Sans Ballon","Solitaire (4+)"],"playsFor":["Spot de Sylvanie"],"specialRule":"Éthérée"}
+---
+
+=== notes ===
+Résumé de la règle spéciale (à remplacer par le texte du livre) : Éthérée : N'a pas besoin de jet d'esquive pour quitter une zone de tacle (1x par match).

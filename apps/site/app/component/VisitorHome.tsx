@@ -10,7 +10,7 @@
 import Link from "next/link";
 import { Button } from "@bbfrance/ui";
 import { DiscordIcon } from "@/common/components/Icons/SocialIcons";
-import SiteLayout from "@/common/components/SiteLayout/SiteLayout";
+import { SiteLayout } from "@bbfrance/app-shell";
 import type { YoutubeChannel } from "@/lib/mediaChannels";
 import { NextTournaments } from "./HomeBlocks";
 import { ArticlesBlock, ForumBlock, LiguesBlock, MediaBlock, RankingBlock, ResourcesBlock } from "./HomeSections";

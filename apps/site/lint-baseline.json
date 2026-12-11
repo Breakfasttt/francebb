@@ -1,10 +1,10 @@
 {
-  "maxErrors": 159,
+  "maxErrors": 156,
   "rules": {
     "@typescript-eslint/ban-ts-comment": 6,
-    "@typescript-eslint/no-explicit-any": 139,
+    "@typescript-eslint/no-explicit-any": 137,
     "no-restricted-syntax": 4,
-    "prefer-const": 6,
+    "prefer-const": 5,
     "react-hooks/purity": 1,
     "react-hooks/set-state-in-effect": 2,
     "react/forbid-elements": 1

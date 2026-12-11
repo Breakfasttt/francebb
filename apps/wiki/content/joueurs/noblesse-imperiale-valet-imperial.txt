@@ -1,0 +1,9 @@
+---
+type: POSITIONAL
+title: Valet Impérial
+sortKey: 1
+parent: noblesse-imperiale
+sourceKind: GW_BOOK
+sourceRef: 
+fields: {"qty":"0-16","ma":"6","st":"3","ag":"3+","pa":"4+","av":"8+","cost":45000,"skills":["Parade"],"primary":"G","secondary":"AF"}
+---

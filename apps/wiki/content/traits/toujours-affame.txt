@@ -1,0 +1,6 @@
+---
+type: TRAIT
+title: Toujours Affamé
+sourceKind: GW_BOOK
+sourceRef: 
+---

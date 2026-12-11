@@ -1,0 +1,9 @@
+---
+type: POSITIONAL
+title: Blitzer Elfe
+sortKey: 4
+parent: hauts-elfes
+sourceKind: GW_BOOK
+sourceRef: 
+fields: {"qty":"0-2","ma":"7","st":"3","ag":"2+","pa":"4+","av":"9+","cost":100000,"skills":["Blocage"],"primary":"GA","secondary":"FP"}
+---

@@ -12,10 +12,12 @@
 @import "tailwindcss/preflight.css" layer(base);
 @import "@bbfrance/ui/tokens.css";
 @import "./globals.css";
-@import "../common/components/BBCodeContent/bbcode.css";
+@import "@bbfrance/bbcode/bbcode.css";
 @import "tailwindcss/utilities.css" layer(utilities) source(none);
 
 @source "../../../packages/ui/src";
+@source "../../../packages/bbcode/src";
+@source "../../../packages/app-shell/src";
 @source "../app";
 @source "../common";
 @source "../lib";

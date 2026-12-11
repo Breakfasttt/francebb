@@ -6,7 +6,7 @@
   La zone cliquable fait au moins 44 pixels de haut.
 */
 import Link from "next/link";
-import { cn } from "@bbfrance/ui";
+import { BrandName, cn } from "@bbfrance/ui";
 
 interface SiteLogoProps {
   /** Taille relative du nom (1 = 28 px de haut de lettre environ) */
@@ -25,10 +25,7 @@ export default function SiteLogo({ scale = 1, className }: SiteLogoProps) {
       )}
       style={{ fontSize: `${Math.round(36 * scale)}px` }}
     >
-      <span aria-hidden="true">
-        <span className="text-bb-nav-text brightness-[1.35]">FRANCE</span>
-        <span className="text-bb-logo-accent">BB</span>
-      </span>
+      <BrandName />
     </Link>
   );
 }

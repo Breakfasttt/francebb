@@ -1,0 +1,10 @@
+---
+type: STAR_PLAYER
+title: Skrorg Gelfourure
+sourceKind: GW_BOOK
+sourceRef: 
+fields: {"ma":"5","st":"5","ag":"3+","pa":"5+","av":"10+","cost":270000,"skills":["Blocage","Châtaigne (+1)","Griffes","Juggernaut","Présence Perturbante","Solitaire (4+)"],"playsFor":["Classique du Vieux Monde","Super-Ligue du Bord du Monde"],"specialRule":"Faire Vibrer le Public"}
+---
+
+=== notes ===
+Résumé de la règle spéciale (à remplacer par le texte du livre) : Faire Vibrer le Public : Gagne une relance temporaire s'il élimine un adversaire.

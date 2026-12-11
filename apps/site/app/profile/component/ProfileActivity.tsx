@@ -10,7 +10,7 @@ import { formatDistanceToNow } from "date-fns";
 import { fr } from "date-fns/locale";
 import { MessageSquare } from "lucide-react";
 import { Card, CardHeader, CardTitle, EmptyState } from "@bbfrance/ui";
-import { parseInlineBBCode } from "@/lib/bbcode";
+import { parseInlineBBCode } from "@bbfrance/bbcode";
 import { postExcerpt } from "@/lib/homeLatestPosts";
 
 interface ActivityPost {

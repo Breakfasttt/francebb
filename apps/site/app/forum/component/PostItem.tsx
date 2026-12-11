@@ -29,7 +29,7 @@ import PostMoreMenu from "./PostMoreMenu";
 import PostAuthorSheet, { type PostAuthor } from "./PostAuthorSheet";
 import { SplitPostCheckbox } from "./TopicTools";
 import { postDeletedBy } from "@/lib/forumDeletion";
-import type { QuoteStatusMap } from "@/lib/bbcode";
+import type { QuoteStatusMap } from "@bbfrance/bbcode";
 
 /**
  * Un message tel que la page du sujet le confie à ce composant. Le texte (`content`) est déjà vidé quand le lecteur

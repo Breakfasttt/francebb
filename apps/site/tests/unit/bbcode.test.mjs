@@ -2,11 +2,11 @@
  * Tests unitaires du moteur BBCode (carte 159) : aucune formule, même en imbriquant des balises, ne doit produire
  * un attribut HTML actif (onerror, onmouseover…) ni une adresse javascript:.
  * Lancement : `pnpm test:unit` dans apps/site (lanceur de tests intégré à Node, sans navigateur ni serveur).
- * Le fichier est en .mjs pour être lu directement par Node, qui sait retirer les types de lib/bbcode.ts.
+ * Le fichier est en .mjs pour être lu directement par Node, qui sait retirer les types de packages/bbcode/src/parser.ts.
  */
 import { test } from "node:test";
 import assert from "node:assert/strict";
-import { parseBBCode, parseInlineBBCode } from "../../lib/bbcode.ts";
+import { parseBBCode, parseInlineBBCode } from "@bbfrance/bbcode";
 
 /** Formules piégées relevées par l'audit du 4 novembre 2026 (section 2.1), et variantes. */
 const TRAPS = [

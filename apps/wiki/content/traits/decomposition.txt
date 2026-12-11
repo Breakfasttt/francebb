@@ -1,0 +1,6 @@
+---
+type: TRAIT
+title: Décomposition
+sourceKind: GW_BOOK
+sourceRef: 
+---

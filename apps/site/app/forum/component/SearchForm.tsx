@@ -16,7 +16,7 @@ import Link from "next/link";
 import { useRouter } from "next/navigation";
 import { Search, SlidersHorizontal, X } from "lucide-react";
 import { Button, Card, CountBadge, DESKTOP_QUERY, Field, Input, Select, Sheet, SheetContent, useMediaQuery } from "@bbfrance/ui";
-import { PanelTitle } from "@/common/components/SiteLayout/SiteLayout";
+import { PanelTitle } from "@bbfrance/app-shell";
 
 export interface ForumOption {
   id: string;

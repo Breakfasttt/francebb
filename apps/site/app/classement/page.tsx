@@ -41,7 +41,7 @@ import {
   cn,
 } from "@bbfrance/ui";
 import ForumListHeader from "@/app/forum/component/ForumListHeader";
-import { PanelTitle, panelItemClass } from "@/common/components/SiteLayout/SiteLayout";
+import { PanelTitle, panelItemClass } from "@bbfrance/app-shell";
 import SectionDrawer from "@/common/components/SectionDrawer/SectionDrawer";
 import { useSyncUrlFilters } from "@/common/hooks/useUrlFilters";
 import { isAdmin, isModerator } from "@/lib/roles";

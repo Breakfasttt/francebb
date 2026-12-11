@@ -1,0 +1,10 @@
+---
+type: STAR_PLAYER
+title: Vrilléclaire Eclalumineux
+sourceKind: GW_BOOK
+sourceRef: 
+fields: {"ma":"6","st":"3","ag":"3+","pa":"4+","av":"9+","cost":120000,"skills":["Glissade Contrôlée","Minus","Parade","Présence Perturbante","Solitaire (4+)"],"playsFor":["Ligue Sylvestre"],"specialRule":"Explosion de Fureur"}
+---
+
+=== notes ===
+Résumé de la règle spéciale (à remplacer par le texte du livre) : Explosion de Fureur : Peut utiliser Poignard avant de s'éloigner de 3 cases.

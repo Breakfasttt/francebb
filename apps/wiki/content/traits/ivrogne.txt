@@ -1,0 +1,6 @@
+---
+type: TRAIT
+title: Ivrogne
+sourceKind: GW_BOOK
+sourceRef: 
+---

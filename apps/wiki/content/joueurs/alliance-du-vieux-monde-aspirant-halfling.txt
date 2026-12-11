@@ -1,0 +1,9 @@
+---
+type: POSITIONAL
+title: Aspirant Halfling
+sortKey: 2
+parent: alliance-du-vieux-monde
+sourceKind: GW_BOOK
+sourceRef: 
+fields: {"qty":"0-3","ma":"5","st":"2","ag":"3+","pa":"4+","av":"7+","cost":30000,"skills":["Minus","Esquive","Poids Plume"],"primary":"A","secondary":"GF"}
+---

@@ -28,7 +28,7 @@ Noms : composants du site en `PascalCase` (`UserAvatar.tsx`), autres fichiers en
 
 - **Classes Tailwind dans le `.tsx`**. Pas de `page.css`, pas de fichier `-mobile.css`. Seule exception : `page.css` et `page-mobile.css` des mentions légales, en attendant leur réécriture.
 - Un fichier `<Nom>.css` à côté d'un composant seulement pour ce que Tailwind exprime mal (sélecteurs `:has()`, animations, cadres de rang) : `AppShell.css`, `MorePanel.css`, `ThemePicker.css`, `UserAvatar.css`, les feuilles de `packages/bbscheme-player`. Ces fichiers n'utilisent que des `var(--bb-…)`.
-- `app/tailwind.css` : point d'entrée (variables, utilitaires). `app/globals.css` : fond de page, z-index, animation commune. `common/components/BBCodeContent/bbcode.css` : la seule feuille du rendu BBCode.
+- `app/tailwind.css` : point d'entrée (variables, utilitaires). `app/globals.css` : fond de page, z-index, animation commune. `packages/bbcode/src/bbcode.css` : la seule feuille du rendu BBCode.
 - **Preflight actif** (remise à zéro des styles du navigateur) : un titre, une liste ou un paragraphe n'a ni taille ni marge tant qu'on ne lui en donne pas par des classes.
 - **Piège du cache de Turbopack** (l'outil qui compile le site en développement) : après un changement des `@import` ou des couches de `tailwind.css` ou de `tokens.css`, le serveur peut servir l'ancienne feuille. Arrêter le serveur, supprimer `apps/site/.next/dev`, relancer.
 
@@ -173,7 +173,7 @@ Une autre largeur ne sert qu'à ajuster une grille (3 colonnes de cartes à 2, u
 
 ### Mise en page
 
-- **Toute page de liste ou de détail utilise `SiteLayout`** (`common/components/SiteLayout/SiteLayout.tsx`) : `header` (en-tête de page), `aside` (panneau gauche : action principale puis navigation de la rubrique, avec `PanelTitle` et `PanelLink`), contenu, `context` (colonne de droite à partir de 1440 px, ou 1025 px avec `contextFrom="lg"` pour un tableau de bord). Largeur bornée à 1760 px : la page utilise l'écran, jamais une colonne étroite centrée.
+- **Toute page de liste ou de détail utilise `SiteLayout`** (`packages/app-shell/src/SiteLayout.tsx`) : `header` (en-tête de page), `aside` (panneau gauche : action principale puis navigation de la rubrique, avec `PanelTitle` et `PanelLink`), contenu, `context` (colonne de droite à partir de 1440 px, ou 1025 px avec `contextFrom="lg"` pour un tableau de bord). Largeur bornée à 1760 px : la page utilise l'écran, jamais une colonne étroite centrée.
 - Titres : voix Display (`font-bb-display`) pour le titre de page, voix Heading (`font-bb-heading`) pour les en-têtes de section, de tableau et de panneau (`CardTitle` l'applique déjà). Le texte des membres (titre de sujet, message) reste en casse normale.
 - Sur téléphone, on empile en une colonne et on garde de l'air.
 - Un tableau trop large passe en liste de cartes (exemple : `app/membres/component/MembersTable.tsx`) ou défile dans son propre cadre (`overflow-x-auto`), jamais la page entière.

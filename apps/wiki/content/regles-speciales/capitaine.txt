@@ -1,0 +1,9 @@
+---
+type: SPECIAL_RULE
+title: Capitaine
+sourceKind: GW_BOOK
+sourceRef: 
+---
+
+=== notes ===
+Résumé (à remplacer par le texte du livre) : Un joueur gagne Pro. S'il est sur le terrain, chaque Relance d'Équipe est gratuite sur un 6.

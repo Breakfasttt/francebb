@@ -1,0 +1,6 @@
+---
+type: TRAIT
+title: Chaînes et Boulet
+sourceKind: GW_BOOK
+sourceRef: 
+---

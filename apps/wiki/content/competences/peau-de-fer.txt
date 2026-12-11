@@ -1,0 +1,7 @@
+---
+type: SKILL
+title: Peau de Fer
+sourceKind: GW_BOOK
+sourceRef: 
+fields: {"category":"Mutation"}
+---

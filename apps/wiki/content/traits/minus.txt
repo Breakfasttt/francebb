@@ -1,0 +1,6 @@
+---
+type: TRAIT
+title: Minus
+sourceKind: GW_BOOK
+sourceRef: 
+---

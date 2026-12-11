@@ -1,0 +1,31 @@
+/*
+ * Point d'entrée CSS du wiki : Tailwind v4, variables de thème et composants partagés (packages/ui, app-shell,
+ * bbcode). Thème par défaut « Saison 3 » (posé sur :root par packages/ui) : le wiki ne propose pas de choix de thème.
+ */
+@layer theme, base, components, utilities;
+
+/* Tailwind importé par morceaux, avec la liste exacte des dossiers à lire (source(none) puis @source), comme le
+   site : Tailwind ne devine plus son dossier de départ (deviné de travers le 10/12/2026, voir next.config.ts). */
+@import "tailwindcss/theme.css" layer(theme);
+@import "tailwindcss/preflight.css" layer(base);
+@import "@bbfrance/ui/tokens.css";
+@import "@bbfrance/bbcode/bbcode.css";
+@import "tailwindcss/utilities.css" layer(utilities) source(none);
+
+@source "../app";
+@source "../lib";
+@source "../../../packages/ui/src";
+@source "../../../packages/app-shell/src";
+@source "../../../packages/bbcode/src";
+
+@layer base {
+  body {
+    min-height: 100dvh;
+    background: var(--bb-bg);
+    background-image: var(--bb-bg-image, none);
+    background-attachment: fixed;
+    color: var(--bb-text);
+    font-family: var(--bb-font-sans);
+    color-scheme: var(--bb-scheme);
+  }
+}

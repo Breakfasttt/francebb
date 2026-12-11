@@ -1,0 +1,9 @@
+---
+type: SPECIAL_RULE
+title: Chantage et Corruption
+sourceKind: GW_BOOK
+sourceRef: 
+---
+
+=== notes ===
+Résumé (à remplacer par le texte du livre) : Une fois par match, sur 1 pour Contester la Décision, peut relancer le D6.

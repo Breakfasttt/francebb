@@ -1,0 +1,6 @@
+---
+type: TRAIT
+title: Tronçonneuse
+sourceKind: GW_BOOK
+sourceRef: 
+---

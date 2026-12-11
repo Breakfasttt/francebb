@@ -1,0 +1,10 @@
+---
+type: STAR_PLAYER
+title: Helmut Wulf
+sourceKind: GW_BOOK
+sourceRef: 
+fields: {"ma":"6","st":"3","ag":"3+","pa":"-","av":"9+","cost":140000,"skills":["Arme Secrète","Pro","Sans Ballon","Stabilité","Tronçonneuse","Solitaire (4+)"],"playsFor":["Classique du Vieux Monde"],"specialRule":"Vieux Pro"}
+---
+
+=== notes ===
+Résumé de la règle spéciale (à remplacer par le texte du livre) : Vieux Pro : Peut utiliser sa compétence Pro pour relancer un jet d'Armure.

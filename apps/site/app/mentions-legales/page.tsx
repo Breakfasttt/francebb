@@ -1,8 +1,8 @@
 import React from 'react';
 import { Metadata } from 'next';
-import PageHeader from '@/common/components/PageHeader/PageHeader';
+import { PageHeader } from "@bbfrance/app-shell";
 import PremiumCard from '@/common/components/PremiumCard/PremiumCard';
-import TwitchConsentReset from '@/common/components/TwitchEmbed/TwitchConsentReset';
+import { TwitchConsentReset } from "@bbfrance/bbcode/react";
 
 /**
  * Mentions légales et politique de confidentialité du site FranceBB (carte 126).

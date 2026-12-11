@@ -1,0 +1,9 @@
+---
+type: SPECIAL_RULE
+title: Maîtres de la Non-Vie
+sourceKind: GW_BOOK
+sourceRef: 
+---
+
+=== notes ===
+Résumé (à remplacer par le texte du livre) : Si un joueur adverse meurt, on peut Relever le Mort et gagner un Trois-quart Zombie.

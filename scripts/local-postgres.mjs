@@ -29,9 +29,10 @@ const DEV_ENV = {
   "site-exemple": { file: `${ROOT}apps/site/.env.local`, variable: "DATABASE_URL" },
   "site-prod": { file: `${ROOT}apps/site/.env.local`, variable: "DATABASE_URL" },
   hub: { file: `${ROOT}apps/hub/.env.local`, variable: "HUB_DATABASE_URL" },
+  wiki: { file: `${ROOT}apps/wiki/.env.local`, variable: "WIKI_DATABASE_URL" },
   bbscheme: { file: `${ROOT}apps/bbscheme/.env.local`, variable: "BBSCHEME_DATABASE_URL" },
 };
-export const LOCAL_DATABASES = ["site-vide", "site-exemple", "site-prod", "site-e2e", "hub", "hub-e2e", "bbscheme", "shadow", "import-test", "site-prodtest", "hub-prodtest"];
+export const LOCAL_DATABASES = ["site-vide", "site-exemple", "site-prod", "site-e2e", "hub", "hub-e2e", "bbscheme", "wiki", "shadow", "import-test", "site-prodtest", "hub-prodtest"];
 
 // `npx prisma` doit être lancé depuis une application qui a Prisma dans ses dépendances
 const PRISMA_CWD = `${ROOT}apps/site`;

@@ -12,7 +12,7 @@
 import { prisma } from "@/lib/prisma";
 import { findUserByHubId } from "./hubAccount";
 import { anonymizeAndDeleteUser } from "@/lib/accountDeletion";
-import type { HubEvent } from "./verifyHubEvent";
+import type { HubEvent } from "@bbfrance/hub-client";
 
 export const HUB_BAN_REASON = "Compte suspendu sur le passeport FranceBB.";
 export const HUB_DELETION_REASON = "Suppression du compte demandée sur le passeport FranceBB.";

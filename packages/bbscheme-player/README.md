@@ -2,7 +2,7 @@
 
 Le lecteur des schémas tactiques BBScheme : un terrain de Blood Bowl, des pions de joueurs, des tracés de déplacement, et l'enchaînement des images d'une action. Il est partagé par :
 
-- **le site** : il affiche, animés, les schémas cités dans les messages par la balise `[bbscheme]` (`apps/site/common/components/BBCodeContent/BBCodeContent.tsx`), en lisant le schéma auprès de l'application BBScheme (`BBSCHEME_URL`) ;
+- **le site** : il affiche, animés, les schémas cités dans les messages par la balise `[bbscheme]` (`packages/bbcode/src/content/BBCodeContent.tsx`), en lisant le schéma auprès de l'application BBScheme (`BBSCHEME_URL`) ;
 - **l'application BBScheme** : son éditeur (en attente, `apps/bbscheme/editeur-en-attente/`).
 
 Ce paquet n'est pas déployé seul : il est compilé avec l'application qui l'utilise.

@@ -1,0 +1,9 @@
+---
+type: POSITIONAL
+title: Berserker Nordique
+sortKey: 3
+parent: nordiques
+sourceKind: GW_BOOK
+sourceRef: 
+fields: {"qty":"0-2","ma":"6","st":"3","ag":"3+","pa":"5+","av":"8+","cost":90000,"skills":["Blocage","Frénésie","Rétablissement"],"primary":"GF","secondary":"AP"}
+---

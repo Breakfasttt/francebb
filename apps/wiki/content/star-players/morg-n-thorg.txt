@@ -1,0 +1,10 @@
+---
+type: STAR_PLAYER
+title: Morg 'n' Thorg
+sourceKind: GW_BOOK
+sourceRef: 
+fields: {"ma":"6","st":"6","ag":"3+","pa":"4+","av":"11+","cost":340000,"skills":["Blocage","Châtaigne (+1)","Crâne Épais","Lancer de Coéquipier","Solitaire (4+)"],"playsFor":["Toutes (sauf Favoris de...)"],"specialRule":"Balle de Morg"}
+---
+
+=== notes ===
+Résumé de la règle spéciale (à remplacer par le texte du livre) : Balle de Morg : Relance n'importe quel dé (hors armure/blessure) par match.

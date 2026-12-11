@@ -49,6 +49,7 @@ backup.sql
 /apps/hub/prisma/generated-client/
 # Application BBScheme : client Prisma généré par `pnpm db:generate`, comme pour le hub (carte 179)
 /apps/bbscheme/prisma/generated-client/
+/apps/wiki/prisma/generated-client/
 
 # Fichiers système et journaux d'erreurs des gestionnaires de paquets
 .DS_Store

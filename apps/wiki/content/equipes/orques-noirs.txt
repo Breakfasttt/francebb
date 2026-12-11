@@ -1,0 +1,7 @@
+---
+type: TEAM
+title: Orques Noirs
+sourceKind: GW_BOOK
+sourceRef: 
+fields: {"tier":"1","rerollCost":50000,"apothecary":true,"specialRules":["Chantage & Corruption","Bagarre des Terres Arides"]}
+---

@@ -1,0 +1,10 @@
+---
+type: STAR_PLAYER
+title: Anqi Panqi
+sourceKind: GW_BOOK
+sourceRef: 
+fields: {"ma":"7","st":"4","ag":"5+","pa":"6+","av":"10+","cost":190000,"skills":["Blocage","Instable","Projection","Solitaire (4+)","Stabilité"],"playsFor":["Super-Ligue de Lustrie"],"specialRule":"Coup Sauvage"}
+---
+
+=== notes ===
+Résumé de la règle spéciale (à remplacer par le texte du livre) : Coup Sauvage : Peut relancer certains ou tous les dés de Blocage lors d'une action de blocage (1x par match).

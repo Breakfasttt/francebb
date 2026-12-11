@@ -1,0 +1,9 @@
+---
+type: POSITIONAL
+title: Receveur Halfling
+sortKey: 3
+parent: halflings
+sourceKind: GW_BOOK
+sourceRef: 
+fields: {"qty":"0-2","ma":"5","st":"2","ag":"3+","pa":"4+","av":"7+","cost":55000,"skills":["Réception","Esquive","Poids Plume","Minus","Sprint"],"primary":"A","secondary":"SGF"}
+---

@@ -61,10 +61,10 @@ Une nouvelle bibliothèque (dépendance npm) n'est jamais ajoutée sans l'accord
 | Bannir ou débannir un membre (raisons rapides, durée, précisions) | `BanUserDialog`, partagé par `/spy/[id]`, `/membres` et les signalements ; durées et date de fin : `lib/banDuration.ts` (carte 222) |
 | Rechercher et choisir un membre ou une ligue | `UserSearch`, `UserMapper`, `LigueSearch` (prop `inputId` pour le relier à un libellé), `MultiLigueSearch` (choix de plusieurs ligues) |
 | Saisie d'étiquettes (tags) avec suggestions | `TagSelector` (props `id` et `aria-label` pour le relier à un libellé) ; pour afficher un statut, `Badge` de `@bbfrance/ui` |
-| Écrire et afficher un message BBCode | `BBCodeEditor` (édition), `BBCodeContent` (rendu, styles dans `BBCodeContent/bbcode.css`) |
+| Écrire et afficher un message BBCode | Dans le site : `BBCodeEditor` (édition) et `BBCodeContent` (rendu) de `common/components/`, qui branchent les services du site sur le paquet `@bbfrance/bbcode` (styles dans `packages/bbcode/src/bbcode.css`). Une autre application importe `@bbfrance/bbcode/react` et donne ses propres services |
 | Smileys | `SmileyGrid` |
 | Bouton retour d'une page ouverte depuis plusieurs endroits (panneau « Plus », menu du compte) | `BackButton` avec `preferHistory` (ou `ForumListHeader` avec `backPreferHistory`) : revient à la page précédente si elle fait partie du site, suit `href` sinon. Les pages visitées sont notées par `InAppHistoryTracker`, monté dans `app/layout.tsx` |
-| Coquille d'une page | `SiteLayout` (`common/components/SiteLayout/`) : en-tête, panneau gauche, contenu, contexte à droite ; `PanelTitle` (intitulé de groupe en voix Heading), `PanelLink` (ligne de navigation avec trait d'accent et compteur) et `panelItemClass` (même allure pour un bouton d'onglet tenu par l'état) pour remplir les panneaux |
+| Coquille d'une page | `SiteLayout` (`packages/app-shell/src/SiteLayout.tsx`) : en-tête, panneau gauche, contenu, contexte à droite ; `PanelTitle` (intitulé de groupe en voix Heading), `PanelLink` (ligne de navigation avec trait d'accent et compteur) et `panelItemClass` (même allure pour un bouton d'onglet tenu par l'état) pour remplir les panneaux |
 | Date d'une liste | `RelativeTime` (`common/components/RelativeTime/`) : « il y a 2 heures », date complète au survol ; `fullFrenchDateTime` pour « 21/11/2026 à 14:32 » |
 | En-tête de page et bouton retour | `PageHeader` (titre en voix Display, bouton retour sur téléphone), `ForumListHeader` (`app/forum/component/`, même style pour les pages du forum et des tournois), `BackButton` |
 | Nom du site | `SiteLogo` : « BBFRANCE » composé en typographie, lien vers l'accueil (aucune image de logo) |
@@ -82,7 +82,7 @@ Une nouvelle bibliothèque (dépendance npm) n'est jamais ajoutée sans l'accord
 | Détection mobile | `common/hooks/useIsMobile.ts` (`useIsMobile()` et la constante `MOBILE_BREAKPOINT`, seuil unique de 1024 pixels) |
 | Temporiser une saisie | `common/hooks/useDebounce.ts` |
 | Garder le texte d'un formulaire en brouillon dans le navigateur (restauré après un rechargement, expiré après 7 jours) | `useDraft(scope, initialValue, { warnBeforeLeave })` de `common/hooks/useDraft.ts` (règles pures dans `common/utils/draftRules.ts`), avec le bandeau `DraftBanner` (`common/components/DraftBanner/`). Bouton « Annuler » qui confirme si le texte a changé : `CancelComposeButton` (`app/forum/component/`) |
-| Envoyer plusieurs photos depuis un formulaire (galerie, progression, réduction des grandes photos avant l'envoi) | `common/utils/photoUpload.ts` (`shrinkPhoto`, `galleryTag`, `uploadProgressLabel`, `photoFailureMessage`), puis `uploadImageFile` pour chaque photo |
+| Envoyer plusieurs photos depuis un formulaire (galerie, progression, réduction des grandes photos avant l'envoi) | `packages/bbcode/src/editor/photoUpload.ts` (`shrinkPhoto`, `galleryTag`, `uploadProgressLabel`, `photoFailureMessage`), puis `uploadImageFile` pour chaque photo |
 | Envoyer une image choisie par un membre (hébergée chez ImgBB, clé gardée par le serveur) | `uploadImageFile(file)` de `common/utils/imageUpload.ts`, qui appelle l'action `uploadImage` (`app/imageUploadActions.ts`) ; jamais d'appel direct à ImgBB depuis le navigateur |
 | Zoom au pincement à deux doigts sur un cadre qui défile | `usePinchZoom(ref, { zoom, min, max, onZoomChange })`, parti avec l'éditeur BBScheme dans `apps/bbscheme/editeur-en-attente/hooks/` : le déplacer dans un paquet partagé avant de s'en servir dans le site |
 | Écrire au journal de modération | `lib/moderationLog.ts` (`logModerationAction`), interne au serveur |
@@ -95,10 +95,10 @@ Une nouvelle bibliothèque (dépendance npm) n'est jamais ajoutée sans l'accord
 | Rôles et niveau de pouvoir | `lib/roles.ts` (`isModerator`, `getRolePower`…) |
 | Libellé lisible d'un rôle, rôles personnalisés compris | `getRoleLabel(role, labels)` de `lib/roles.ts`, avec `labels` lus par `getRoleLabelMap()` (`lib/roleLabels.ts`, serveur) ou l'action `getRoleLabels` (`app/profile/actions.ts`, composant client) |
 | Accès forum par rôle (`allowedRoles`) | `lib/forumAccess.ts` (`getForumAccess`, `forumAccessWhere`, `topicAccessWhere`, `canAccessForum`) — toute requête catégorie/forum/topic/post |
-| Citer un message du forum : texte de la balise, retrait des citations imbriquées, ajout à la fin d'une réponse | `lib/forumQuote.ts` (`buildQuote`, `buildFullPostQuote`, `stripNestedQuotes`, `appendQuote`) ; envoi à la réponse rapide avec la notification « Citation ajoutée » : `sendQuoteToQuickReply` de `app/forum/component/QuoteSelectionButton.tsx` |
+| Citer un message du forum : texte de la balise, retrait des citations imbriquées, ajout à la fin d'une réponse | `packages/bbcode/src/quote.ts` (`buildQuote`, `buildFullPostQuote`, `stripNestedQuotes`, `appendQuote`) ; envoi à la réponse rapide avec la notification « Citation ajoutée » : `sendQuoteToQuickReply` de `app/forum/component/QuoteSelectionButton.tsx` |
 | Champs d'un membre envoyés au navigateur, texte d'un message supprimé ou masqué, citation autorisée | `lib/forumPostPrivacy.ts` (`POST_AUTHOR_SELECT`, `PUBLIC_MEMBER_SELECT`, `POST_MODERATOR_SELECT`, `hidePostContent`, `canQuotePost`) |
 | Client Prisma | `lib/prisma.ts` → `prisma` (ne renvoie jamais `User.email`) ; `prismaWithEmail` réservé à la connexion et aux mails |
-| BBCode → HTML | `lib/bbcode.ts` |
+| BBCode → HTML | `packages/bbcode/src/parser.ts` |
 | Début lisible d'un message du forum (sans citations ni balises, coupé avec « … ») | `postExcerpt` de `lib/homeLatestPosts.ts` |
 | Chiffrement | `lib/crypto.ts` |
 | Départements / régions | `lib/france.ts` |

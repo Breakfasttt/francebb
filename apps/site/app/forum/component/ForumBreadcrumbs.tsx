@@ -1,6 +1,6 @@
 import Link from "next/link";
 import { ChevronRight, Home } from "lucide-react";
-import { parseInlineBBCode } from "@/lib/bbcode";
+import { parseInlineBBCode } from "@bbfrance/bbcode";
 
 /**
  * Fil d'Ariane du forum (accueil du forum › catégorie › forum parent › page courante), partagé par les pages du forum.

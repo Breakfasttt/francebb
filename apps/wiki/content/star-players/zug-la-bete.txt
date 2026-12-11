@@ -1,0 +1,10 @@
+---
+type: STAR_PLAYER
+title: Zug la Bête
+sourceKind: GW_BOOK
+sourceRef: 
+fields: {"ma":"5","st":"5","ag":"4+","pa":"6+","av":"10+","cost":220000,"skills":["Blocage","Châtaigne (+1)","Instable","Solitaire (4+)"],"playsFor":["Classique du Vieux Monde","Super-Ligue du Bord du Monde"],"specialRule":"Coup Destructeur"}
+---
+
+=== notes ===
+Résumé de la règle spéciale (à remplacer par le texte du livre) : Coup Destructeur : Donne +1 au jet d'armure sur un plaquage réussi.

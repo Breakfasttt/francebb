@@ -1,0 +1,10 @@
+---
+type: INDUCEMENT
+title: Spécialiste des Paris Clandestins
+sourceKind: GW_BOOK
+sourceRef: 
+fields: {"cost":100000}
+---
+
+=== notes ===
+Résumé (à remplacer par le texte du livre) : Gain bonus d'argent en fin de match.

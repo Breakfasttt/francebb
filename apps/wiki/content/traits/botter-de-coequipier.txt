@@ -1,0 +1,6 @@
+---
+type: TRAIT
+title: Botter de Coéquipier
+sourceKind: GW_BOOK
+sourceRef: 
+---

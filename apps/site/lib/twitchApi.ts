@@ -8,7 +8,7 @@
  * Résultat gardé 2 minutes en cache. Aucune donnée de membre n'est envoyée à Twitch.
  */
 import { unstable_cache } from "next/cache";
-import { twitchThumbnail, type TwitchStatus } from "@/lib/twitchEmbed";
+import { twitchThumbnail, type TwitchStatus } from "@bbfrance/bbcode";
 
 const HELIX = "https://api.twitch.tv/helix";
 

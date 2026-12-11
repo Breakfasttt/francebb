@@ -1,0 +1,9 @@
+---
+type: POSITIONAL
+title: Troll (Gros Bras)
+sortKey: 3
+parent: elus-du-chaos
+sourceKind: GW_BOOK
+sourceRef: 
+fields: {"qty":"0-1","ma":"4","st":"5","ag":"5+","pa":"5+","av":"10+","cost":115000,"skills":["Toujours Affamé","Solitaire (4+)","Gerbe de Vomi","Châtaigne","Gros Débile","Régénération","Lancer de Coéquipier"],"primary":"FM","secondary":"GAP"}
+---

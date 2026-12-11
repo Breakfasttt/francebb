@@ -1,0 +1,6 @@
+---
+type: TRAIT
+title: Gros Débile
+sourceKind: GW_BOOK
+sourceRef: 
+---

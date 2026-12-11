@@ -11,7 +11,7 @@
 import Link from "next/link";
 import type { ComponentProps, ReactNode } from "react";
 import { Skeleton, type LinkTab } from "@bbfrance/ui";
-import { PanelLink } from "@/common/components/SiteLayout/SiteLayout";
+import { PanelLink } from "@bbfrance/app-shell";
 import SectionDrawer from "@/common/components/SectionDrawer/SectionDrawer";
 import ForumListHeader from "@/app/forum/component/ForumListHeader";
 

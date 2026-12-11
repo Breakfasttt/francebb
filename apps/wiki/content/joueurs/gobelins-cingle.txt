@@ -1,0 +1,9 @@
+---
+type: POSITIONAL
+title: Cinglé
+sortKey: 2
+parent: gobelins
+sourceKind: GW_BOOK
+sourceRef: 
+fields: {"qty":"0-1","ma":"6","st":"2","ag":"3+","pa":"-","av":"8+","cost":40000,"skills":["Tronçonneuse","Arme Secrète","Minus","Sans le Ballon"],"primary":"S","secondary":"AGF"}
+---

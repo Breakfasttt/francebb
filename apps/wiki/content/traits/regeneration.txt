@@ -1,0 +1,6 @@
+---
+type: TRAIT
+title: Régénération
+sourceKind: GW_BOOK
+sourceRef: 
+---

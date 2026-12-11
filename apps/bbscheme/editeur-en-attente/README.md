@@ -17,7 +17,7 @@ Ce dossier contient l'éditeur de schémas tactiques BBScheme tel qu'il tournait
 
 1. Déplacer `page.tsx` et ses voisins dans `app/` de l'application (par exemple `app/editeur/`), retirer `editeur-en-attente` de l'exclusion de `tsconfig.json`.
 2. Remplacer les imports du site, qu'une application n'a pas le droit d'utiliser :
-   - `@/common/components/BackButton/BackButton` : utiliser un lien de `@bbfrance/ui` ou un petit composant propre à l'application ;
+   - `@/packages/app-shell/src/BackButton.tsxBackButton` : utiliser un lien de `@bbfrance/ui` ou un petit composant propre à l'application ;
    - `@/common/hooks/useIsMobile` : ce hook est resté dans le site (il y est la règle documentée du seuil téléphone de 1024 pixels) ; l'importer depuis un paquet partagé s'il y est déplacé, ou le recopier, en supprimant alors la copie du site si plus rien ne l'y utilise ;
    - `@/common/hooks/usePinchZoom` : il est dans `hooks/` de ce dossier.
 3. Ajouter au `package.json` de l'application les dépendances de l'éditeur : `@bbfrance/ui`, `@bbfrance/bbscheme-player`, `lucide-react`, Tailwind (comme le hub). `html2canvas` et `gifshot` y sont déjà.

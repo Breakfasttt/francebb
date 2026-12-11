@@ -1,0 +1,6 @@
+---
+type: TRAIT
+title: Fureur Débridée
+sourceKind: GW_BOOK
+sourceRef: 
+---

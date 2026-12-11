@@ -12,7 +12,7 @@ import { isAdmin, isModerator } from "@/lib/roles";
 import { revalidatePath } from "next/cache";
 import { LOG_RETENTION_MONTHS, logModerationAction } from "@/lib/moderationLog";
 import { toggleBanUser } from "@/app/membres/actions";
-import { stripBBCode } from "@/lib/bbcode";
+import { stripBBCode } from "@bbfrance/bbcode";
 import { forumPostHrefFor } from "@/lib/forumPostLink";
 import { getForumAccess } from "@/lib/forumAccess";
 import { canSeeReportTarget, closeReports } from "@/lib/moderationReports";

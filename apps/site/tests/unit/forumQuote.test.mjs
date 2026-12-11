@@ -5,7 +5,7 @@
  */
 import { test } from "node:test";
 import assert from "node:assert/strict";
-import { appendQuote, buildFullPostQuote, buildQuote, stripNestedQuotes } from "../../lib/forumQuote.ts";
+import { appendQuote, buildFullPostQuote, buildQuote, stripNestedQuotes } from "@bbfrance/bbcode";
 
 const SOURCE = { authorId: "u1", postId: "p1", authorName: "Grombrindal" };
 

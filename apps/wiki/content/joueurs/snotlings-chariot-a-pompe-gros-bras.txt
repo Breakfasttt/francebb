@@ -1,0 +1,9 @@
+---
+type: POSITIONAL
+title: Chariot à Pompe (Gros Bras)
+sortKey: 5
+parent: snotlings
+sourceKind: GW_BOOK
+sourceRef: 
+fields: {"qty":"0-2","ma":"5","st":"5","ag":"5+","pa":"6+","av":"9+","cost":100000,"skills":["Joueur Déloyal","Gros Débile","Juggernaut","Châtaigne","Stabilité"],"primary":"SF","secondary":"AG"}
+---

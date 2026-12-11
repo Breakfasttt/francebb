@@ -1,0 +1,9 @@
+---
+type: POSITIONAL
+title: Vargheist (Gros Bras)
+sortKey: 5
+parent: vampires
+sourceKind: GW_BOOK
+sourceRef: 
+fields: {"qty":"0-1","ma":"5","st":"5","ag":"4+","pa":"6+","av":"10+","cost":150000,"skills":["Frénésie","Griffes","Régénération","Soif de Sang (3+)","Solitaire (4+)"],"primary":"F","secondary":"AG"}
+---

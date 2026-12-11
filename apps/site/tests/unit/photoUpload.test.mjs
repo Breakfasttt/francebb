@@ -14,7 +14,7 @@ import {
   photoFailureMessage,
   shouldShrinkPhoto,
   uploadProgressLabel,
-} from "../../common/utils/photoUpload.ts";
+} from "@bbfrance/bbcode";
 
 const LIMIT = 4 * 1024 * 1024;
 

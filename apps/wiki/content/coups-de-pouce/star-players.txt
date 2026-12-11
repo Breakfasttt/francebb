@@ -1,0 +1,10 @@
+---
+type: INDUCEMENT
+title: Star Players
+sourceKind: GW_BOOK
+sourceRef: 
+fields: {"cost":0}
+---
+
+=== notes ===
+Résumé (à remplacer par le texte du livre) : Embaucher une légende pour le match.

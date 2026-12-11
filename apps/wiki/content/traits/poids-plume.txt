@@ -1,0 +1,6 @@
+---
+type: TRAIT
+title: Poids Plume
+sourceKind: GW_BOOK
+sourceRef: 
+---

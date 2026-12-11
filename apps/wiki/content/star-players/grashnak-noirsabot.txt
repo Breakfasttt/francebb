@@ -1,0 +1,10 @@
+---
+type: STAR_PLAYER
+title: Grashnak Noirsabot
+sourceKind: GW_BOOK
+sourceRef: 
+fields: {"ma":"7","st":"4","ag":"2+","pa":"3+","av":"9+","cost":300000,"skills":["Châtaigne (+1)","Cornes","Crâne Épais","Frénésie","Fureur Débridée","Solitaire (4+)"],"playsFor":["Clash du Chaos"],"specialRule":"Encorné par le Taureau"}
+---
+
+=== notes ===
+Résumé de la règle spéciale (à remplacer par le texte du livre) : Encorné par le Taureau : Lance 1 dé de blocage supplémentaire en Blitz (max 3).

@@ -1,0 +1,7 @@
+---
+type: SKILL
+title: Crâne Épais
+sourceKind: GW_BOOK
+sourceRef: 
+fields: {"category":"Force"}
+---

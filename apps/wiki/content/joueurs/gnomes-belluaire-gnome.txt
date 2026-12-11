@@ -1,0 +1,9 @@
+---
+type: POSITIONAL
+title: Belluaire Gnome
+sortKey: 4
+parent: gnomes
+sourceKind: GW_BOOK
+sourceRef: 
+fields: {"qty":"0-2","ma":"5","st":"2","ag":"3+","pa":"4+","av":"8+","cost":55000,"skills":["Garde","Rétablissement","Minus","Lutte"],"primary":"A","secondary":"SGF"}
+---

@@ -1,0 +1,6 @@
+---
+type: TRAIT
+title: Microbe
+sourceKind: GW_BOOK
+sourceRef: 
+---

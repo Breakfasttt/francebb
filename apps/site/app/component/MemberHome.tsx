@@ -6,7 +6,7 @@
  *   région, les dernières ressources, la tête du classement de l'année.
  * Les blocs sont dans `HomeSections.tsx` et `HomeBlocks.tsx`, partagés avec l'accueil du visiteur.
  */
-import SiteLayout from "@/common/components/SiteLayout/SiteLayout";
+import { SiteLayout } from "@bbfrance/app-shell";
 import type { YoutubeChannel } from "@/lib/mediaChannels";
 import { NextTournaments } from "./HomeBlocks";
 import { ArticlesBlock, ForumBlock, LiguesBlock, MediaBlock, RankingBlock, ResourcesBlock } from "./HomeSections";

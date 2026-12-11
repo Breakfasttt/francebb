@@ -3,12 +3,12 @@ import type { NextConfig } from "next";
 const nextConfig: NextConfig = {
   reactStrictMode: true,
   // Paquets du monorepo consommés en sources TypeScript (pas d'étape de build)
-  transpilePackages: ["@bbfrance/ui", "@bbfrance/bbscheme-player"],
+  transpilePackages: ["@bbfrance/app-shell", "@bbfrance/ui", "@bbfrance/bbscheme-player", "@bbfrance/bbcode", "@bbfrance/hub-client", "@bbfrance/search", "@bbfrance/image-upload"],
   allowedDevOrigins: (process.env.ALLOWED_DEV_ORIGINS || 'localhost:3000').split(','),
   // Carte 141 : les images des membres passent par l'action serveur `uploadImage` (app/imageUploadActions.ts).
   // Une action serveur refuse par défaut un envoi de plus de 1 mégaoctet, trop peu pour une photo de téléphone.
   // On monte à 4,5 mégaoctets, la limite de Vercel ; l'image elle-même est bornée à 4 Mo
-  // (common/utils/imageUploadLimits.ts).
+  // (packages/image-upload/src/limits.ts).
   experimental: {
     serverActions: {
       bodySizeLimit: "4.5mb",

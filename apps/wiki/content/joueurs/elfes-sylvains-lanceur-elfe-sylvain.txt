@@ -1,0 +1,9 @@
+---
+type: POSITIONAL
+title: Lanceur Elfe Sylvain
+sortKey: 2
+parent: elfes-sylvains
+sourceKind: GW_BOOK
+sourceRef: 
+fields: {"qty":"0-2","ma":"7","st":"3","ag":"2+","pa":"2+","av":"8+","cost":95000,"skills":["Passe"],"primary":"GAP","secondary":"F"}
+---

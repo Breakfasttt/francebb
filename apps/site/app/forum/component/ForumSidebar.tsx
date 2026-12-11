@@ -10,7 +10,7 @@ import { getUnreadTopicsCount, getSubForumCount } from "@/app/forum/actions";
 import Link from "next/link";
 import { Lock as LockIcon } from "lucide-react";
 import { Button } from "@bbfrance/ui";
-import { PanelLink, PanelTitle } from "@/common/components/SiteLayout/SiteLayout";
+import { PanelLink, PanelTitle } from "@bbfrance/app-shell";
 import { getActiveSession } from "@/lib/authGuard";
 import { isModerator } from "@/lib/roles";
 import { canModerateForum } from "@/lib/forumModerators";

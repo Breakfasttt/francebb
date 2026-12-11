@@ -1,0 +1,6 @@
+---
+type: TRAIT
+title: Contagieux
+sourceKind: GW_BOOK
+sourceRef: 
+---

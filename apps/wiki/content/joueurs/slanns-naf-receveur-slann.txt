@@ -1,0 +1,9 @@
+---
+type: POSITIONAL
+title: Receveur Slann
+sortKey: 2
+parent: slanns-naf
+sourceKind: GW_BOOK
+sourceRef: 
+fields: {"qty":"0-4","ma":"7","st":"2","ag":"2+","pa":"4+","av":"8+","cost":80000,"skills":["Réception Plongeante","Saut","Très Longues Jambes"],"primary":"GA","secondary":"SF"}
+---

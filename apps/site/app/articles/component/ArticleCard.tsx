@@ -11,7 +11,7 @@ import { fr } from "date-fns/locale";
 import { Eye, ShieldAlert, SmilePlus } from "lucide-react";
 import { Badge, cn } from "@bbfrance/ui";
 import UserAvatar, { type Rank } from "@/common/components/UserAvatar/UserAvatar";
-import { stripBBCode } from "@/lib/bbcode";
+import { stripBBCode } from "@bbfrance/bbcode";
 import { isModerator } from "@/lib/roles";
 
 export interface ArticleListItem {

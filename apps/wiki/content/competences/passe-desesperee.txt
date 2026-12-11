@@ -1,0 +1,7 @@
+---
+type: SKILL
+title: Passe Désespérée
+sourceKind: GW_BOOK
+sourceRef: 
+fields: {"category":"Passe"}
+---

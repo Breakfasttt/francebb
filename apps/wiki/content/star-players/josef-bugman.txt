@@ -1,0 +1,10 @@
+---
+type: STAR_PLAYER
+title: Josef Bugman
+sourceKind: GW_BOOK
+sourceRef: 
+fields: {"ma":"5","st":"4","ag":"4+","pa":"6+","av":"10+","cost":150000,"skills":["Blocage","Crâne Épais","Ivrogne","Parade","Solitaire (4+)"],"playsFor":["Classique du Vieux Monde","Super-Ligue du Bord du Monde"],"specialRule":"Robustesse des Nains"}
+---
+
+=== notes ===
+Résumé de la règle spéciale (à remplacer par le texte du livre) : Robustesse des Nains : Peut faire relancer un jet d'armure adverse réussi contre lui.

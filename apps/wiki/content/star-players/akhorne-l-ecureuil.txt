@@ -1,0 +1,10 @@
+---
+type: STAR_PLAYER
+title: Akhorne l'Écureuil
+sourceKind: GW_BOOK
+sourceRef: 
+fields: {"ma":"7","st":"1","ag":"2+","pa":"-","av":"6+","cost":80000,"skills":["Griffes","Intrépide","Esquive","Frénésie","Glissade Contrôlée","Minus","Microbe","Solitaire (4+)"],"playsFor":["Toutes"],"specialRule":"Rage Aveugle"}
+---
+
+=== notes ===
+Résumé de la règle spéciale (à remplacer par le texte du livre) : Rage Aveugle : Akhorne peut relancer le D6 lors du jet d’Intrépide.

@@ -1,0 +1,10 @@
+---
+type: STAR_PLAYER
+title: Hakflem Pointu
+sourceKind: GW_BOOK
+sourceRef: 
+fields: {"ma":"9","st":"3","ag":"2+","pa":"4+","av":"8+","cost":210000,"skills":["Bras Supplémentaires","Deux Têtes","Esquive","Queue Préhensile","Solitaire (4+)"],"playsFor":["Défi des Bas-Fonds"],"specialRule":"Traître"}
+---
+
+=== notes ===
+Résumé de la règle spéciale (à remplacer par le texte du livre) : Traître : Peut voler le ballon à un allié adjacent, le plaquant au passage sans Turnover.

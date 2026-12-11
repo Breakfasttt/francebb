@@ -1,0 +1,10 @@
+---
+type: STAR_PLAYER
+title: Cindy Piffretarte
+sourceKind: GW_BOOK
+sourceRef: 
+fields: {"ma":"5","st":"2","ag":"3+","pa":"3+","av":"7+","cost":100000,"skills":["Arme Secrète","Bombardier","Esquive","Minus","Précision","Solitaire (4+)"],"playsFor":["Classique du Vieux Monde","Coupe du Dé à Coudre"],"specialRule":"Buffet à Volonté"}
+---
+
+=== notes ===
+Résumé de la règle spéciale (à remplacer par le texte du livre) : Buffet à Volonté : Peut lancer 2 bombes au cours d'une même action (risque d'expulsion).

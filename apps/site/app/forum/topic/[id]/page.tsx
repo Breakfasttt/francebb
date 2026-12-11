@@ -11,7 +11,7 @@ import TournamentSummary from "@/app/forum/component/TournamentSummary";
 import TournamentResultWidget from "@/app/forum/component/TournamentResultWidget";
 import { getActiveSession } from "@/lib/authGuard";
 import { getForumAccess, canAccessForum, forumAccessWhere } from "@/lib/forumAccess";
-import { parseInlineBBCode } from "@/lib/bbcode";
+import { parseInlineBBCode } from "@bbfrance/bbcode";
 import { prisma } from "@/lib/prisma";
 import { effectiveReadPosition, firstUnreadPostId, type ReadPosition } from "@/lib/forumReadPosition";
 import { forumPostHrefFor, TOPIC_POSTS_PER_PAGE } from "@/lib/forumPostLink";
@@ -34,7 +34,7 @@ import { getBlockedUsersIds } from "@/app/profile/actions";
 import { Badge, Card } from "@bbfrance/ui";
 import Link from "next/link";
 import { Fragment } from "react";
-import BackButton from "@/common/components/BackButton/BackButton";
+import { BackButton } from "@bbfrance/app-shell";
 import { notFound, redirect } from "next/navigation";
 import { isCdf } from "@/lib/championships";
 // Styles des blocs BBCode (spoiler, accordéon, galerie) et animation du nouveau message, partagés par le forum

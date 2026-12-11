@@ -1,0 +1,7 @@
+---
+type: SKILL
+title: Sournois
+sourceKind: GW_BOOK
+sourceRef: 
+fields: {"category":"Scélérate"}
+---

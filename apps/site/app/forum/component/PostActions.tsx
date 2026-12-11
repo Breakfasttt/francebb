@@ -14,7 +14,7 @@ import { MessageSquareQuote } from "lucide-react";
 import { Button } from "@bbfrance/ui";
 import PostReactions from "@/app/forum/component/PostReactions";
 import { sendQuoteToQuickReply } from "@/app/forum/component/QuoteSelectionButton";
-import { buildFullPostQuote } from "@/lib/forumQuote";
+import { buildFullPostQuote } from "@bbfrance/bbcode";
 
 interface PostActionsProps {
   postId: string;

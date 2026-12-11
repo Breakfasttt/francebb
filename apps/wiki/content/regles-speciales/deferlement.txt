@@ -1,0 +1,9 @@
+---
+type: SPECIAL_RULE
+title: Déferlement
+sourceKind: GW_BOOK
+sourceRef: 
+---
+
+=== notes ===
+Résumé (à remplacer par le texte du livre) : Placer D3 Trois-quarts supplémentaires sur le terrain après placement.

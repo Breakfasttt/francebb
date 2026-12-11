@@ -17,7 +17,7 @@ Depuis la carte 179 (décision ADR-0008), BBScheme n'est plus dans le site : c'e
 
 ## Comment le site lit un schéma
 
-1. `lib/bbcode.ts` transforme la balise en élément `<bb-scheme data-board-id=…>`.
+1. `packages/bbcode/src/parser.ts` transforme la balise en élément `<bb-scheme data-board-id=…>`.
 2. `common/components/BBCodeContent/BBCodeContent.tsx` y monte le lecteur du paquet `@bbfrance/bbscheme-player` et lui passe l'action serveur `getBoardState` (`app/bbschemeBoardActions.ts`).
 3. Cette action appelle `fetchBoardData` (`lib/bbschemeBoard.ts`), qui demande `GET <BBSCHEME_URL>/api/boards/<identifiant>` depuis le serveur du site : pas de réglage CORS nécessaire, même si les deux applications vivent sur des domaines différents. L'identifiant est vérifié avant (lettres, chiffres, tiret, soulignement, 64 caractères au plus) ; la réponse est gardée une minute par le cache de Next.js.
 4. L'application cherche le schéma par identifiant, puis par empreinte, et renvoie `{ "data": "<JSON du plateau>" }`, sans l'identifiant du créateur (cache d'une minute, 404 si inconnu).
@@ -57,7 +57,7 @@ Depuis la carte 179 (décision ADR-0008), BBScheme n'est plus dans le site : c'e
 
 | Fonctionnalité | Endroit | Effet |
 |---|---|---|
-| Forum, articles | Balise `[bbscheme]` (`lib/bbcode.ts`) | Le schéma s'affiche, animé, dans le texte. |
+| Forum, articles | Balise `[bbscheme]` (`packages/bbcode/src/parser.ts`) | Le schéma s'affiche, animé, dans le texte. |
 
 **Elle dépend de**
 

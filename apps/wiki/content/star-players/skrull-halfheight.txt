@@ -1,0 +1,10 @@
+---
+type: STAR_PLAYER
+title: Skrull Halfheight
+sourceKind: GW_BOOK
+sourceRef: 
+fields: {"ma":"6","st":"3","ag":"4+","pa":"3+","av":"9+","cost":150000,"skills":["Prise Sûre","Régénération","Solitaire (4+)"],"playsFor":["Super-Ligue du Bord du Monde"],"specialRule":"Coup d'œil"}
+---
+
+=== notes ===
+Résumé de la règle spéciale (à remplacer par le texte du livre) : Coup d'œil : Peut relancer un jet de passe.

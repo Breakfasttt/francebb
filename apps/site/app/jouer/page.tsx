@@ -1,10 +1,10 @@
 import Link from "next/link";
 import { getHowToPlaySettings } from "@/app/administration/actions";
-import { parseBBCode } from "@/lib/bbcode";
+import { parseBBCode } from "@bbfrance/bbcode";
 import { Button } from "@bbfrance/ui";
 import { ArrowDown } from "lucide-react";
 import Image from "next/image";
-import SiteLayout, { PanelTitle, panelItemClass } from "@/common/components/SiteLayout/SiteLayout";
+import { SiteLayout, PanelTitle, panelItemClass } from "@bbfrance/app-shell";
 import ForumListHeader from "@/app/forum/component/ForumListHeader";
 
 /**

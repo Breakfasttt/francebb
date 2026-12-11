@@ -1,0 +1,7 @@
+---
+type: SKILL
+title: Coup de Crampons
+sourceKind: GW_BOOK
+sourceRef: 
+fields: {"category":"Scélérate"}
+---

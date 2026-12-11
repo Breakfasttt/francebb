@@ -1,0 +1,9 @@
+---
+type: POSITIONAL
+title: Assassin
+sortKey: 3
+parent: elfes-noirs
+sourceKind: GW_BOOK
+sourceRef: 
+fields: {"qty":"0-2","ma":"7","st":"3","ag":"2+","pa":"4+","av":"8+","cost":90000,"skills":["Poursuite","Poignard","Frappe-et-Court"],"primary":"SA","secondary":"FG"}
+---

@@ -1,0 +1,9 @@
+---
+type: SPECIAL_RULE
+title: Bagarreurs Brutaux
+sourceKind: GW_BOOK
+sourceRef: 
+---
+
+=== notes ===
+Résumé (à remplacer par le texte du livre) : 3 PSP pour une Élimination (au lieu de 2). 2 PSP pour un Touchdown.

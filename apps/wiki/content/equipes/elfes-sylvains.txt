@@ -1,0 +1,7 @@
+---
+type: TEAM
+title: Elfes Sylvains
+sourceKind: GW_BOOK
+sourceRef: 
+fields: {"tier":"1","rerollCost":50000,"apothecary":true,"specialRules":["Ligue des Royaumes Elfiques","Ligue Sylvestre"]}
+---

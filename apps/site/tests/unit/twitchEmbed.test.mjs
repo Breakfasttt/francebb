@@ -1,11 +1,11 @@
 /**
- * Tests unitaires des lecteurs Twitch (`lib/twitchEmbed.ts`) et de la balise BBCode `[twitch]`.
+ * Tests unitaires des lecteurs Twitch (`packages/bbcode/src/twitch/twitchUrls.ts`) et de la balise BBCode `[twitch]`.
  * Lancement : `pnpm test:unit` dans apps/site.
  */
 import { test } from "node:test";
 import assert from "node:assert/strict";
-import { isTwitchConsentValid, parseTwitchInput, twitchPageUrl, twitchPlayerUrl } from "../../lib/twitchEmbed.ts";
-import { parseBBCode } from "../../lib/bbcode.ts";
+import { isTwitchConsentValid, parseTwitchInput, twitchPageUrl, twitchPlayerUrl } from "@bbfrance/bbcode";
+import { parseBBCode } from "@bbfrance/bbcode";
 
 test("nom de chaîne, adresse de chaîne, de vidéo et de clip sont reconnus", () => {
   assert.deepEqual(parseTwitchInput("BBFrance_TV"), { kind: "channel", id: "bbfrance_tv" });
@@ -46,7 +46,7 @@ test("la balise [twitch] produit un cadre bb-twitch, jamais un lecteur chargé d
 });
 
 test("images de Twitch : taille complétée, aperçu public d'un direct", async () => {
-  const { twitchThumbnail, twitchLivePreview, twitchCarouselPlayerUrl } = await import("../../lib/twitchEmbed.ts");
+  const { twitchThumbnail, twitchLivePreview, twitchCarouselPlayerUrl } = await import("@bbfrance/bbcode");
   assert.equal(twitchThumbnail("https://x/live_user_a-{width}x{height}.jpg"), "https://x/live_user_a-640x360.jpg");
   assert.equal(twitchThumbnail("https://x/thumb-%{width}x%{height}.jpg"), "https://x/thumb-640x360.jpg");
   assert.equal(twitchLivePreview("breakytt"), "https://static-cdn.jtvnw.net/previews-ttv/live_user_breakytt-640x360.jpg");
