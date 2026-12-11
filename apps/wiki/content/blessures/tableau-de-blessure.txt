@@ -6,11 +6,11 @@ sourceKind: GW_BOOK
 sourceRef: page 66
 fields: {"roll": "2D6"}
 ---
-Quand on doit faire un Jet de Blessure pour un joueur, le Coach de l'équipe adverse jette 2D6 et consulte le Tableau de Blessure ci-dessous:
+Quand on doit faire un [wiki=armure-et-blessures#t-jets-de-blessure]Jet de Blessure[/wiki] pour un joueur, le Coach de l'équipe adverse jette 2D6 et consulte le Tableau de Blessure ci-dessous:
 
 [table]
 [tr][th]2D6[/th][th]Résultat[/th][/tr]
-[tr][td]2-7[/td][td][b]SONNÉ :[/b] Le joueur est immédiatement Sonné.[/td][/tr]
-[tr][td]8-9[/td][td][b]K.-O. :[/b] Le joueur est immédiatement K.-O. Retirez-le du terrain et placez-le dans le Box des Joueurs K.-O. de sa Fosse.[/td][/tr]
-[tr][td]10-12[/td][td][b]ÉLIMINÉ :[/b] Le joueur subit une Élimination. Retirez-le du terrain et placez-le dans le Box des Joueurs Éliminés de sa Fosse. Le Coach de l'équipe adverse fait ensuite un Jet d'Élimination contre lui.[/td][/tr]
+[tr][td]2-7[/td][td][b]SONNÉ :[/b] Le joueur est immédiatement [wiki=etat-des-joueurs#t-sonne]Sonné[/wiki].[/td][/tr]
+[tr][td]8-9[/td][td][b]K.-O. :[/b] Le joueur est immédiatement [wiki=la-fin-d-une-phase#t-retablissement-des-joueurs-k-o]K.-O.[/wiki] Retirez-le du terrain et placez-le dans le Box des Joueurs K.-O. de sa [wiki=le-sol-sacre-de-nuffle#t-fosses]Fosse[/wiki].[/td][/tr]
+[tr][td]10-12[/td][td][b]ÉLIMINÉ :[/b] Le joueur subit une Élimination. Retirez-le du terrain et placez-le dans le Box des Joueurs Éliminés de sa Fosse. Le Coach de l'équipe adverse fait ensuite un [wiki=armure-et-blessures#t-jets-d-elimination]Jet d'Élimination[/wiki] contre lui.[/td][/tr]
 [/table]

@@ -6,11 +6,11 @@ sourceKind: GW_FAQ
 sourceRef: Blood Bowl Designer's Commentary, novembre 2026 — https://assets.warhammer-community.com/eng_09-12_blood_bowl_faq_errata_designers_commentary_nov26-98nwzpmdtj-rdvqbkuvbg.pdf
 fields: {"faqKind": "Question-réponse", "faqStatus": "Déjà dans la FAQ de mai 2026", "bookPages": "124", "faqDate": "novembre 2026 (publiée le 9 décembre 2026)", "clarifies": ["chaines-et-boulet"]}
 ---
-[b]Q:[/b] What happens if my Ball & Chain player moves off the pitch?
-(pg. 124)
-[b]A:[/b] They count as having been Pushed Into the Crowd. The normal rules for this apply, including causing a Turnover.
+[b]Q:[/b] What happens if my Ball & Chain player moves off the pitch? (pg. 124)
+
+[box][b]A:[/b] They count as having been Pushed Into the Crowd. The normal rules for this apply, including causing a [wiki=principes-generaux#t-le-turnover]Turnover[/wiki].[/box]
 
 === traduction ===
-Q : Que se passe-t-il si mon joueur avec Chaîne et Boulet sort du terrain ? (p. 124)
+[b]Q :[/b] Que se passe-t-il si mon joueur avec [wiki=chaines-et-boulet]Chaîne et Boulet[/wiki] sort du terrain ? (p. 124)
 
-R : Il est considéré comme Repoussé dans le Public. Les règles habituelles s'appliquent, y compris le Turnover.
+[box][b]R :[/b] Il est considéré comme [wiki=actions-de-blocage#t-pousse-dans-le-public]Repoussé dans le Public[/wiki]. Les règles habituelles s'appliquent, y compris le [wiki=principes-generaux#t-le-turnover]Turnover[/wiki].[/box]

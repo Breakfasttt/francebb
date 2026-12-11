@@ -8,11 +8,15 @@ fields: {"max": "0-1", "cost": 25000, "access": "Toute équipe"}
 ---
 [i]Les mascottes d'équipe sont incroyablement populaires, et la plupart des fans se délectent de voir leurs gesticulations hilarantes le long des lignes de touche. Invariablement vêtues d'atours grotesques, les mascottes d'équipe sont là pour chauffer le stade avec leurs pas de danse facétieux, leur humour potache et une malice sans borne ![/i]
 
-Une équipe ayant une Mascotte d'Équipe gagne une Relance d'Équipe supplémentaire pour chaque mi-temps. Toutefois, chaque fois que l'équipe veut utiliser cette Relance d'Équipe, elle doit d'abord jeter un D6. Sur 4+, elle peut utiliser la Relance d'Équipe normalement. Sur 1-3, la Mascotte d'Équipe s'est avérée inefficace et la Relance d'Équipe est perdue pour cette mi-temps. On peut alors utiliser une autre Relance d'Équipe à la place.
+Une équipe ayant une Mascotte d'Équipe gagne une [wiki=principes-generaux#t-relances-d-equipe]Relance d'Équipe[/wiki] supplémentaire pour chaque mi-temps. Toutefois, chaque fois que l'équipe veut utiliser cette Relance d'Équipe, elle doit d'abord jeter un D6.
+[list]
+[*]Sur 4+, elle peut utiliser la Relance d'Équipe normalement.
+[*]Sur 1-3, la Mascotte d'Équipe s'est avérée inefficace et la Relance d'Équipe est perdue pour cette mi-temps. On peut alors utiliser une autre Relance d'Équipe à la place.
+[/list]
 
 [faq]La règle du [wiki=capitaine]Capitaine[/wiki] d'Équipe s'applique aussi à la Mascotte d'Équipe.[/faq]
 
-De plus, une équipe ayant une Mascotte d'Équipe peut relancer tout jet de 1 naturel lorsqu'elle jette le D6 pour le résultat Fans en Folie sur le Tableau d'Événement de Coup d'Envoi.
+De plus, une équipe ayant une Mascotte d'Équipe peut relancer tout jet de 1 naturel lorsqu'elle jette le D6 pour le résultat [wiki=fans-en-folie]Fans en Folie[/wiki] sur le [wiki=le-debut-d-une-phase#t-tableau-des-evenements-de-coup-d-envoi]Tableau d'Événement de Coup d'Envoi[/wiki].
 
 === historique ===
 [b]FAQ de mai 2026 (intégrée au livre de règles)[/b]

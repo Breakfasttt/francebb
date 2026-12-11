@@ -21,11 +21,11 @@ At the end of any Turn, before the next Turn begins, you may select any square o
 
 [b](150 000 pièces d'or) Disponible pour toute équipe[/b]
 
-Une fois par match, une Damoiselle Bretonnienne peut lancer soit Zap ! (voir page 149 du livre de règles de Blood Bowl), soit Vents Violents :
+Une fois par match, une Damoiselle Bretonnienne peut lancer soit [wiki=sorcier#t-zap]Zap ![/wiki] (voir page 149 du livre de règles de Blood Bowl), soit Vents Violents :
 
 [b]Vents Violents[/b]
 
-À la fin de n'importe quel Tour, avant que le Tour suivant ne commence, vous pouvez choisir n'importe quelle case du terrain. Jetez un D6 pour chaque joueur qui se trouve dans la case choisie ou qui lui est adjacent. Pour les joueurs adjacents, sur un résultat de 2+, le joueur est Repoussé en s'éloignant de la case choisie, dans une case de votre choix. Pour un joueur dans la case choisie, sur un résultat de 4+, il est immédiatement Plaqué. Sur tout autre résultat, il ne se passe rien.
+À la fin de n'importe quel Tour, avant que le Tour suivant ne commence, vous pouvez choisir n'importe quelle case du terrain. Jetez un D6 pour chaque joueur qui se trouve dans la case choisie ou qui lui est adjacent. Pour les joueurs adjacents, sur un résultat de 2+, le joueur est [wiki=actions-de-blocage#t-repousse]Repoussé[/wiki] en s'éloignant de la case choisie, dans une case de votre choix. Pour un joueur dans la case choisie, sur un résultat de 4+, il est immédiatement [wiki=etat-des-joueurs#t-etre-plaque]Plaqué[/wiki]. Sur tout autre résultat, il ne se passe rien.
 
 === notes ===
 Contenu du [wiki=spike-journal-19]Spike! Journal 19[/wiki] ([wiki=bretonniens]Bretonniens[/wiki]), en anglais seulement ; texte repris du site communautaire Blood Bowl Base, à vérifier avec le magazine. [wiki=acheter-des-coups-de-pouce]Coup de Pouce[/wiki] de la ligue à thème [wiki=jolly-jouster-cup]Jolly Jouster Cup[/wiki], si le Commissaire de la ligue le permet.

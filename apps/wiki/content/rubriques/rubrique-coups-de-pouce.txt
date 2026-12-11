@@ -1,0 +1,10 @@
+---
+type: SECTION
+title: Coups de Pouce
+sortKey: 130
+sourceKind: COMMUNITY
+fields: {"group":"Équipes et joueurs","homeOrder":130,"image":"https://assets.warhammer-community.com/bb_starplayers-oct30-terrain-3rvwk1bv1s.jpg","imageSource":"https://www.warhammer-community.com/en-gb/articles/toadzzpx/download-star-player-rules-in-preparation-for-the-new-edition-of-blood-bowl/"}
+---
+
+=== notes ===
+Ce qu'une équipe peut acheter avant le match.

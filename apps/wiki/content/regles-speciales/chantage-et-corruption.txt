@@ -7,4 +7,4 @@ sourceRef: page 154
 ---
 [i]Ces équipes sont notoirement sans scrupule, et connues pour l'expertise avec laquelle elles tordent les règles à la limite de l'infraction. Elles n'ont pas non plus peur de faire pression sur les officiels du match afin de les convaincre de voir les choses à leur manière, que ce soit par le chantage, l'extorsion, le graissage de patte, ou tout autre moyen innovant de pousser l'arbitre à fermer les yeux ![/i]
 
-Une fois par match, quand une équipe ayant cette règle spéciale obtient un 1 pour Contester la Décision, elle peut relancer le D6.
+Une fois par match, quand une équipe ayant cette règle spéciale obtient un 1 pour [wiki=actions-d-agression#t-contester-la-decision]Contester la Décision[/wiki], elle peut relancer le D6.

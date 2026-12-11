@@ -8,7 +8,7 @@ fields: {"nafKind": "Changement depuis BB2020", "nafSection": "Règles général
 ---
 [b]Apothecary[/b] — Page(s): 32, 68 — Change
 
-Apothecaries may be used on any player, also [wiki=star-players]Star Players[/wiki].
+[box]Apothecaries may be used on any player, also [wiki=star-players]Star Players[/wiki].[/box]
 
 === traduction ===
-Les Apothicaires peuvent être utilisés sur n'importe quel joueur, y compris les Star Players.
+[box]Les [wiki=armure-et-blessures#t-apothicaires]Apothicaires[/wiki] peuvent être utilisés sur n'importe quel joueur, y compris les [wiki=star-players]Star Players[/wiki].[/box]

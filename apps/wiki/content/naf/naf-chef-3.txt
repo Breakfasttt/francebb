@@ -8,10 +8,10 @@ fields: {"nafKind": "FAQ", "nafSection": "Compétences", "bookPages": "130, 155"
 ---
 [b]Leader[/b] — Page(s): 130, 155 — FAQ
 
-Team Captain can be used with Leader rerolls.
+[box]Team Captain can be used with Leader rerolls.[/box]
 
 === traduction ===
-Le Capitaine peut être utilisé avec les relances de Chef.
+[box]Le [wiki=capitaine]Capitaine[/wiki] peut être utilisé avec les relances de [wiki=chef]Chef[/wiki].[/box]
 
 === notes ===
-Depuis l'errata de la FAQ de novembre 2026 ([wiki=faq-2026-11-errata-capitaine]Capitaine[/wiki]), le [wiki=capitaine]Capitaine[/wiki] ne donne plus de relance gratuite sur un 6 au D6 : cette recommandation de la NAF, écrite avant, porte sur une règle qui n'existe plus.
+Depuis l'errata de la FAQ de novembre 2026 ([wiki=faq-2026-11-errata-capitaine]Capitaine[/wiki]), le Capitaine ne donne plus de relance gratuite sur un 6 au D6 : cette recommandation de la NAF, écrite avant, porte sur une règle qui n'existe plus.

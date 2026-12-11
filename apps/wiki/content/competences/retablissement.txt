@@ -5,6 +5,6 @@ sourceKind: GW_BOOK
 sourceRef: page 135
 fields: {"category": "Agilité", "usage": "Active"}
 ---
-Un joueur peut utiliser cette Compétence alors qu'il est À Terre. Un joueur À Terre ayant cette Compétence peut se relever gratuitement, sans dépenser 3 cases de mouvement pour cela.
+Un joueur peut utiliser cette Compétence alors qu'il est [wiki=etat-des-joueurs#t-a-terre]À Terre[/wiki]. Un joueur À Terre ayant cette Compétence peut [wiki=actions-de-mouvement#t-se-relever]se relever[/wiki] gratuitement, sans dépenser 3 cases de mouvement pour cela.
 
-De plus, un joueur À Terre ayant cette Compétence peut annoncer une [wiki=actions-de-blocage]Action de Blocage[/wiki] alors qu'il est À Terre. En ce cas, il doit faire un Test d'Agilité, en appliquant un modificateur de +1 au résultat. Si le Test d'Agilité est réussi, il peut immédiatement se relever et effectuer l'Action de Blocage. Si le Test d'Agilité est raté, alors le joueur reste À Terre et son activation prend immédiatement fin.
+De plus, un joueur À Terre ayant cette Compétence peut annoncer une [wiki=actions-de-blocage]Action de Blocage[/wiki] alors qu'il est À Terre. En ce cas, il doit faire un [wiki=profils-de-joueurs-et-tests-de-caracteristiques#t-7-ag-agilite]Test d'Agilité[/wiki], en appliquant un modificateur de +1 au résultat. Si le Test d'Agilité est réussi, il peut immédiatement se relever et effectuer l'Action de Blocage. Si le Test d'Agilité est raté, alors le joueur reste À Terre et son activation prend immédiatement fin.

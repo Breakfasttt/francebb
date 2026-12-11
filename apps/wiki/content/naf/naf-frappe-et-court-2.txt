@@ -8,7 +8,7 @@ fields: {"nafKind": "FAQ", "nafSection": "Compétences", "bookPages": "39, 128",
 ---
 [b]Hit and Run[/b] — Page(s): 39, 128 — FAQ
 
-Hit and Run may not be used in the opponent’s turn.
+[box]Hit and Run may not be used in the opponent’s turn.[/box]
 
 === traduction ===
-Frappe-et-court ne peut pas être utilisée pendant le tour de l'adversaire.
+[box][wiki=frappe-et-court]Frappe-et-court[/wiki] ne peut pas être utilisée pendant le tour de l'adversaire.[/box]

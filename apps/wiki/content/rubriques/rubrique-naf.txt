@@ -1,0 +1,10 @@
+---
+type: SECTION
+title: Recommandations NAF
+sortKey: 150
+sourceKind: COMMUNITY
+fields: {"group":"Sources et univers","homeOrder":150,"image":"https://assets.warhammer-community.com/gallery/all/bloodbowl-feb19-trophy3nc.jpg","imageSource":"https://www.warhammer-community.com/en-gb/articles/xETlPus8/jim-and-bobs-guide-to-blood-bowl-leagues/"}
+---
+
+=== notes ===
+Les précisions de la NAF pour les tournois.

@@ -6,7 +6,7 @@ sourceKind: GW_BOOK
 sourceRef: page 153
 ---
 [b]SUPER-LIGUE DU BORD DU MONDE[/b]
-Disputée sur les sommets et dans les forts alpestres des Montagnes du Bord du Monde, la Super-ligue est sans concession. Si elle n'était jadis qu'une ligue lors de laquelle les équipes de [wiki=nains]Nains[/wiki] faisaient étalage de leurs talents, ces dernières années, d'autres royaumes montagnards se sont joints à eux, la plupart du temps grâce à leur force brute et leur opiniâtreté !
+Disputée sur les sommets et dans les forts alpestres des [wiki=blood-bowl-a-travers-le-monde#t-montagnes-du-bord-du-monde]Montagnes du Bord du Monde[/wiki], la Super-ligue est sans concession. Si elle n'était jadis qu'une ligue lors de laquelle les équipes de [wiki=nains]Nains[/wiki] faisaient étalage de leurs talents, ces dernières années, d'autres royaumes montagnards se sont joints à eux, la plupart du temps grâce à leur force brute et leur opiniâtreté !
 
 === notes ===
 

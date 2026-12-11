@@ -6,4 +6,4 @@ sourceRef: page 204
 fields: {"ma": "7", "st": "3", "ag": "2+", "pa": "3+", "av": "8+", "cost": 160000, "skills": ["Présence Perturbante", "Répulsion", "Solitaire (4+)", "Sur le Ballon", "Tacle", "Tentacules"], "playsFor": ["Ligue des Royaumes Elfiques"], "specialRule": "Encre Noire", "keywords": ["Elfe", "Coureur"], "image": "https://assets.warhammer-community.com/articles/e762d2fa-1033-492a-bec4-0c4e19ab45f2/eudghqtrb6cbc2px.jpg", "imageSource": "https://www.warhammer-community.com/en-gb/articles/cpw3hjeg/tackle-the-terrors-of-the-deep-with-blood-bowl-star-player-kiroth-krakeneye/"}
 ---
 [b]RÈGLE SPÉCIALE[/b]
-[b]Encre Noire :[/b] Une fois par match, au début de n'importe laquelle de ses activations, Kiroth a le droit de choisir un joueur adverse qu'il Marque. Le joueur choisit devient Déconcentré jusqu'à sa prochaine activation.
+[box][b]Encre Noire :[/b] Une fois par match, au début de n'importe laquelle de ses activations, Kiroth a le droit de choisir un joueur adverse qu'il [wiki=etat-des-joueurs#t-marquer-et-etre-marque]Marque[/wiki]. Le joueur choisit devient [wiki=etat-des-joueurs#t-deconcentre]Déconcentré[/wiki] jusqu'à sa prochaine activation.[/box]

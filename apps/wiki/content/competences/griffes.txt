@@ -5,4 +5,4 @@ sourceKind: GW_BOOK
 sourceRef: page 129
 fields: {"category": "Mutation", "usage": "Passive"}
 ---
-Chaque fois qu'on fait un Jet d'Armure pour un joueur adverse qui a été Plaqué par ce joueur lors d'une [wiki=actions-de-blocage]Action de Blocage[/wiki], même si ce joueur est aussi Plaqué, alors tout jet de 8+ naturel sur le Jet d'Armure pénètre l'armure du joueur adverse quelle que soit sa Caractéristique d'Armure.
+Chaque fois qu'on fait un [wiki=armure-et-blessures]Jet d'Armure[/wiki] pour un joueur adverse qui a été [wiki=etat-des-joueurs#t-etre-plaque]Plaqué[/wiki] par ce joueur lors d'une [wiki=actions-de-blocage]Action de Blocage[/wiki], même si ce joueur est aussi Plaqué, alors tout jet de 8+ [wiki=principes-generaux#t-jets-naturels]naturel[/wiki] sur le Jet d'Armure pénètre l'armure du joueur adverse quelle que soit sa [wiki=profils-de-joueurs-et-tests-de-caracteristiques#t-9-ar-armure]Caractéristique d'Armure[/wiki].

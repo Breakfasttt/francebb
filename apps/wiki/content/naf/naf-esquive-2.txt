@@ -8,7 +8,7 @@ fields: {"nafKind": "Errata", "nafSection": "Compétences", "bookPages": "39, 12
 ---
 [b]Dodge[/b] — Page(s): 39, 127 — Errata
 
-The use of Dodge is optional when being blocked.
+[box]The use of Dodge is optional when being blocked.[/box]
 
 === traduction ===
-L'utilisation d'Esquive est facultative quand on est bloqué.
+[box]L'utilisation d'[wiki=esquive]Esquive[/wiki] est facultative quand on est bloqué.[/box]

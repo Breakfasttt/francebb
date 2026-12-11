@@ -8,7 +8,7 @@ fields: {"nafKind": "Changement depuis BB2020", "nafSection": "Compétences", "b
 ---
 [b]Jump Up[/b] — Page(s): 53, 130 — Change
 
-The Jump Up Block cannot be replaced with a Special Action.
+[box]The Jump Up Block cannot be replaced with a Special Action.[/box]
 
 === traduction ===
-Le Blocage de Rétablissement ne peut pas être remplacé par une Action Spéciale.
+[box]Le [wiki=actions-de-blocage]Blocage[/wiki] de [wiki=retablissement]Rétablissement[/wiki] ne peut pas être remplacé par une [wiki=le-tour-d-equipe#t-actions-speciales]Action Spéciale[/wiki].[/box]

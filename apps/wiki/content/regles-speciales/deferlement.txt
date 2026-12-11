@@ -7,4 +7,6 @@ sourceRef: page 155
 ---
 [i]Ces équipes sont pleines de petits joueurs prêts à tous les mauvais coups, et les tenir éloignés du terrain est plus facile à dire qu'à faire. Garder un oeil sur ces petites pestes est presque impossible, et la plupart des arbitres préfèrent se montrer plus laxistes sur la règle des onze joueurs, d'autant que ces joueurs finiront rapidement réduits en purée sur le gazon ou l'astrogranite ![/i]
 
-Pendant la Séquence de Début de Phase, après que les deux équipes ont placé leurs joueurs, une équipe avec cette règle spéciale peut placer sur le terrain D3 joueurs [b]Trois-quarts[/b] supplémentaires depuis son Box des Réserves, selon toutes les règles normales de placement des joueurs. Ceci permet à une équipe de dépasser le maximum habituel de 11 joueurs sur le terrain.
+Pendant la [wiki=le-debut-d-une-phase#t-sequence-de-debut-de-phase]Séquence de Début de Phase[/wiki], après que les deux équipes ont placé leurs joueurs, une équipe avec cette règle spéciale peut placer sur le terrain D3 joueurs [b][wiki=trois-quarts]Trois-quarts[/wiki][/b] supplémentaires depuis son [wiki=le-sol-sacre-de-nuffle#t-fosses]Box des Réserves[/wiki], selon toutes les règles normales de placement des joueurs.
+
+Ceci permet à une équipe de dépasser le maximum habituel de 11 joueurs sur le terrain.

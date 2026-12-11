@@ -6,15 +6,15 @@ sourceKind: GW_BOOK
 sourceRef: pages 152-153
 ---
 [b]LES ÉQUIPES DE BLOOD BOWL ![/b]
-[b]Dans cette section, nous présenterons toutes les différentes [wiki=fiches-d-equipe]Fiches d'Équipe[/wiki] à partir desquelles vous pouvez composer vos équipes. Dans chaque Fiche d'Équipe, vous trouverez les différents types de joueurs que l'équipe peut aligner, leur profil, et combien on peut en embaucher. Une Fiche d'Équipe indique aussi le coût d'une Relance d'Équipe et si l'équipe peut embaucher un Apothicaire. Elle stipule aussi la ou les Ligues pour lesquelles joue l'équipe, et ses règles spéciales. Nous vous expliquons ceci ci-après.[/b]
+[b]Dans cette section, nous présenterons toutes les différentes [wiki=fiches-d-equipe]Fiches d'Équipe[/wiki] à partir desquelles vous pouvez composer vos équipes. Dans chaque Fiche d'Équipe, vous trouverez les différents types de joueurs que l'équipe peut aligner, leur profil, et combien on peut en embaucher. Une Fiche d'Équipe indique aussi le coût d'une [wiki=principes-generaux#t-relances-d-equipe]Relance d'Équipe[/wiki] et si l'équipe peut embaucher un [wiki=armure-et-blessures#t-apothicaires]Apothicaire[/wiki]. Elle stipule aussi la ou les Ligues pour lesquelles joue l'équipe, et ses règles spéciales. Nous vous expliquons ceci ci-après.[/b]
 
 [b]LES LIGUES D'ÉQUIPES ![/b]
 [b]Certains [wiki=acheter-des-coups-de-pouce]Coups de Pouce[/wiki] ne sont accessibles qu'aux équipes d'une Ligue donnée. C'est notamment le cas des [wiki=star-players]Star Players[/wiki], dont les cartes indiquent les Ligues pour lesquelles ils peuvent jouer. Ainsi, une équipe doit avoir choisi précisément cette Ligue pour acheter ces Coups de Pouce et embaucher ces Star Players.[/b]
 
-La plupart des équipes n'auront qu'une seule Ligue, mais certaines peuvent en avoir plusieurs. Si une équipe a plusieurs Ligues, alors quand vous créez votre Liste d'Équipe pour celle-ci, vous devez choisir une de ces Ligues : vous ne pouvez pas choisir les deux. Voici ci-dessous la liste des Ligues auxquelles une équipe peut appartenir :
+La plupart des équipes n'auront qu'une seule Ligue, mais certaines peuvent en avoir plusieurs. Si une équipe a plusieurs Ligues, alors quand vous créez votre [wiki=recruter-une-equipe#t-listes-d-equipe]Liste d'Équipe[/wiki] pour celle-ci, vous devez choisir une de ces Ligues : vous ne pouvez pas choisir les deux. Voici ci-dessous la liste des Ligues auxquelles une équipe peut appartenir :
 
 [b]BAGARRE DES TERRES ARIDES[/b]
-Foyer de nombre d'équipes de Peaux-vertes et d'Ogres, la Bagarre des Terres Arides est une affaire violente et brutale où les équipes font la part belle au carnage plutôt qu'aux touchdowns. Personne ne sera surpris d'apprendre que les matchs des Terres Arides sont malhonnêtes et truqués, et c'est d'ailleurs ce qui en fait la popularité !
+Foyer de nombre d'équipes de Peaux-vertes et d'[wiki=ogres]Ogres[/wiki], la Bagarre des Terres Arides est une affaire violente et brutale où les équipes font la part belle au carnage plutôt qu'aux touchdowns. Personne ne sera surpris d'apprendre que les matchs des Terres Arides sont malhonnêtes et truqués, et c'est d'ailleurs ce qui en fait la popularité !
 
 [b]CLASH DU CHAOS[/b]
 Les équipes dédiées à un (ou plusieurs !) Dieux du Chaos jouent pour le Clash du Chaos. Il s'agit d'une ligue à juste titre chaotique, et on raconte que les Dieux du Chaos s'y investissent parfois, pour des résultats spectaculaires et le plus grand plaisir des fans !
@@ -23,7 +23,7 @@ Les équipes dédiées à un (ou plusieurs !) Dieux du Chaos jouent pour le Clas
 La Ligue des Royaumes Elfiques est le pinacle du Blood Bowl techniquement correct et bien exécuté, et ses équipes s'enorgueillissent de leur bon droit. Les amoureux d'un jeu de passe élégant, d'époustouflantes courses sinueuses et de maillots somptueusement taillés n'ont pas à chercher plus loin que la Ligue des Royaumes Elfiques !
 
 [b]COUPE DÉ À COUDRE HALFLING[/b]
-La Coupe Dé à Coudre Halfling est un pilier du calendrier du Blood Bowl, et plusieurs équipes de [wiki=halflings]Halflings[/wiki] et de gnomes s'affrontent non seulement lors de matchs du jeu divin de Nuffle, mais aussi lors de nombreux défis culinaires en marge du terrain !
+La Coupe Dé à Coudre Halfling est un pilier du calendrier du Blood Bowl, et plusieurs équipes de [wiki=halflings]Halflings[/wiki] et de [wiki=gnomes]gnomes[/wiki] s'affrontent non seulement lors de matchs du jeu divin de Nuffle, mais aussi lors de nombreux défis culinaires en marge du terrain !
 
 [b]SUPER-LIGUE DE LUSTRIE[/b]
 De loin la plus ancienne compétition du monde connu, la Super-ligue de Lustrie accueille certaines des plus anciennes équipes de la discipline. Lors des premiers millénaires, la compétition ne rassemblait que des [wiki=hommes-lezards]Hommes-lézards[/wiki]; plus récemment, la Super-ligue de Lustrie s'est mise à accueillir d'autres peuples venus de la jungle.

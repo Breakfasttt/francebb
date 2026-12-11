@@ -6,7 +6,7 @@ sourceKind: GW_BOOK
 sourceRef: page 153
 ---
 [b]CLASSIQUE DU VIEUX MONDE[/b]
-À l'effondrement de la NAF, le Blood Bowl s'est retrouvé en difficulté dans le Vieux Monde. Ce ne fut qu'à l'instauration de la Classique du Vieux Monde que les équipes du continent retrouvèrent une nouvelle ligue structurée dans laquelle jouer. Grâce aux dons de mécènes impériaux et la couverture constante de Cabalvision, la Classique du Vieux Monde est devenue la ligue la plus influente du monde connu.
+À l'[wiki=une-longue-histoire#t-nikk-threehorn-et-l-effondrement-de-la-naf]effondrement de la NAF[/wiki], le Blood Bowl s'est retrouvé en difficulté dans le Vieux Monde. Ce ne fut qu'à l'instauration de la Classique du Vieux Monde que les équipes du continent retrouvèrent une nouvelle ligue structurée dans laquelle jouer. Grâce aux dons de mécènes impériaux et la couverture constante de [wiki=publicites-du-vieux-monde#t-cabalvision]Cabalvision[/wiki], la Classique du Vieux Monde est devenue la ligue la plus influente du monde connu.
 
 === notes ===
 

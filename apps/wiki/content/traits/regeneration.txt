@@ -5,6 +5,6 @@ sourceKind: GW_BOOK
 sourceRef: page 135
 fields: {"usage": "Passif"}
 ---
-Chaque fois que ce joueur subit une Élimination, avant de faire le Jet d'Élimination pour lui, jetez un D6.
+Chaque fois que ce joueur subit une Élimination, avant de faire le [wiki=armure-et-blessures#t-jets-d-elimination]Jet d'Élimination[/wiki] pour lui, jetez un D6.
 
-Sur un 1-3, ce joueur subit l'Élimination ; faites le Jet d'Élimination normalement. Sur 4+, ce joueur se régénère et ignore l'Élimination (mais les Points de Star Player gagnés pour avoir infligé une Élimination sont quand même gagnés), et il est placé dans le Box des Réserves de son équipe.
+Sur un 1-3, ce joueur subit l'Élimination ; faites le Jet d'Élimination normalement. Sur 4+, ce joueur se régénère et ignore l'Élimination (mais les [wiki=jeu-en-ligue#t-gagner-des-points-de-star-player]Points de Star Player[/wiki] gagnés pour avoir infligé une Élimination sont quand même gagnés), et il est placé dans le Box des Réserves de son équipe.

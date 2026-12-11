@@ -5,6 +5,6 @@ sourceKind: GW_BOOK
 sourceRef: page 133
 fields: {"category": "Générale", "usage": "Active"}
 ---
-Quand un joueur ayant cette Compétence est Repoussé suite à une [wiki=actions-de-blocage]Action de Blocage[/wiki] effectuée contre lui, le Coach de ce joueur peut choisir de forcer le joueur adverse à Poursuivre.
+Quand un joueur ayant cette Compétence est [wiki=actions-de-blocage#t-repousse]Repoussé[/wiki] suite à une [wiki=actions-de-blocage]Action de Blocage[/wiki] effectuée contre lui, le Coach de ce joueur peut choisir de forcer le joueur adverse à [wiki=actions-de-blocage#t-poursuivre]Poursuivre[/wiki].
 
 On ne peut pas utiliser cette Compétence contre un joueur adverse Enraciné en raison du Trait [wiki=prendre-racine]Prendre Racine[/wiki].

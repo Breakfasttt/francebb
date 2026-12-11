@@ -1,0 +1,10 @@
+---
+type: SECTION
+title: FAQ Games Workshop
+sortKey: 140
+sourceKind: COMMUNITY
+fields: {"group":"Sources et univers","homeOrder":140,"image":"https://assets.warhammer-community.com/bb_teamupdates-oct28-norse-w1otxibqy8.jpg","imageSource":"https://www.warhammer-community.com/en-gb/articles/64evk1wu/find-out-what-team-changes-the-warhammer-studio-are-looking-forward-to-in-blood-bowl/"}
+---
+
+=== notes ===
+Les questions-réponses officielles de Games Workshop.

@@ -7,9 +7,10 @@ sourceRef: Blood Bowl Designer's Commentary, novembre 2026 — https://assets.wa
 fields: {"faqKind": "Question-réponse", "faqStatus": "Déjà dans la FAQ de mai 2026", "bookPages": "132", "faqDate": "novembre 2026 (publiée le 9 décembre 2026)", "clarifies": ["blocage-multiple", "actions-de-blitz"]}
 ---
 [b]Q:[/b] Can I use Multiple Block as part of a Blitz Action? (pg. 132)
-[b]A:[/b] No. The Multiple Block Skill states it is used when a player declares a Block Action – a Blitz Action involves declaring a Blitz Action and performing a Block Action as part of that, therefore Multiple Block does not trigger.
+
+[box][b]A:[/b] No. The Multiple Block Skill states it is used when a player declares a Block Action – a Blitz Action involves declaring a Blitz Action and performing a Block Action as part of that, therefore Multiple Block does not trigger.[/box]
 
 === traduction ===
-Q : Puis-je utiliser Blocage Multiple dans une Action de Blitz ? (p. 132)
+[b]Q :[/b] Puis-je utiliser [wiki=blocage-multiple]Blocage Multiple[/wiki] dans une [wiki=actions-de-blitz]Action de Blitz[/wiki] ? (p. 132)
 
-R : Non. La Compétence Blocage Multiple s'utilise quand un joueur annonce une Action de Blocage – une Action de Blitz consiste à annoncer une Action de Blitz et à effectuer une Action de Blocage dans son cadre, donc Blocage Multiple ne se déclenche pas.
+[box][b]R :[/b] Non. La Compétence Blocage Multiple s'utilise quand un joueur annonce une [wiki=actions-de-blocage]Action de Blocage[/wiki] – une Action de Blitz consiste à annoncer une Action de Blitz et à effectuer une Action de Blocage dans son cadre, donc Blocage Multiple ne se déclenche pas.[/box]

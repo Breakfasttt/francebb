@@ -8,7 +8,7 @@ fields: {"nafKind": "Changement depuis BB2020", "nafSection": "Compétences", "b
 ---
 [b][wiki=bombardier]Bombardier[/wiki][/b] — Page(s): 125 — Change
 
-All skills applicable to resolving a Pass action (e.g. Catch) are applicable to the Throw Bomb action, except On the Ball.
+[box]All skills applicable to resolving a Pass action (e.g. Catch) are applicable to the Throw Bomb action, except On the Ball.[/box]
 
 === traduction ===
-Toutes les compétences applicables à la résolution d'une Action de Passe (ex. Réception) s'appliquent à l'action Lancer une Bombe, sauf Sur le Ballon.
+[box]Toutes les compétences applicables à la résolution d'une [wiki=actions-de-passe]Action de Passe[/wiki] (ex. [wiki=reception]Réception[/wiki]) s'appliquent à l'action Lancer une Bombe, sauf [wiki=sur-le-ballon]Sur le Ballon[/wiki].[/box]

@@ -5,4 +5,4 @@ sourceKind: GW_BOOK
 sourceRef: page 136
 fields: {"category": "Agilité", "usage": "Active"}
 ---
-Quand ce joueur effectue une [wiki=actions-de-mouvement]Action de Mouvement[/wiki], il peut tenter de Foncer une fois de plus que le nombre de fois auxquelles il a normalement droit.
+Quand ce joueur effectue une [wiki=actions-de-mouvement]Action de Mouvement[/wiki], il peut tenter de [wiki=actions-de-mouvement#t-foncer]Foncer[/wiki] une fois de plus que le nombre de fois auxquelles il a normalement droit.

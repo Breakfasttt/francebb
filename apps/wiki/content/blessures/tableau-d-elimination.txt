@@ -6,9 +6,9 @@ sourceKind: GW_BOOK
 sourceRef: page 67
 fields: {"roll": "D16"}
 ---
-Chaque fois qu'un joueur subit une Élimination, le Coach adverse fait un Jet d'Élimination contre lui en jetant un D16 et en consultant le Tableau d'Élimination ci-dessous. Dans tous les cas, le joueur rate le reste du match en cours, mais il peut aussi subir des effets à long terme.
+Chaque fois qu'un joueur subit une Élimination, le Coach adverse fait un [wiki=armure-et-blessures#t-jets-d-elimination]Jet d'Élimination[/wiki] contre lui en jetant un D16 et en consultant le Tableau d'Élimination ci-dessous. Dans tous les cas, le joueur rate le reste du match en cours, mais il peut aussi subir des effets à long terme.
 
-En Match Hors-concours et de [wiki=jeu-egal]Jeu Égal[/wiki], cela n'a que peu d'effet sur le match, et vous pouvez même sauter cette étape entièrement pour accélérer les choses. Toutefois, si votre adversaire a un Apothicaire ou une Règle Spéciale associée à un résultat spécifique du Tableau d'Élimination (en général le résultat Mort) alors faites le jet, au cas où.
+En [wiki=jeu-hors-concours]Match Hors-concours[/wiki] et de [wiki=jeu-egal]Jeu Égal[/wiki], cela n'a que peu d'effet sur le match, et vous pouvez même sauter cette étape entièrement pour accélérer les choses. Toutefois, si votre adversaire a un [wiki=armure-et-blessures#t-apothicaires]Apothicaire[/wiki] ou une Règle Spéciale associée à un résultat spécifique du Tableau d'Élimination (en général le résultat Mort) alors faites le jet, au cas où.
 
 [table]
 [tr][th]D16[/th][th]Résultat[/th][/tr]

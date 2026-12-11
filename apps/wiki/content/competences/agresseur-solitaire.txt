@@ -5,7 +5,7 @@ sourceKind: GW_BOOK
 sourceRef: page 123
 fields: {"category": "Scélérate", "usage": "Active"}
 ---
-Quand ce joueur effectue une [wiki=actions-d-agression]Action d'Agression[/wiki], s'il n'y a aucun joueur fournissant un Soutien Offensif ni Défensif, alors ce joueur peut relancer un Jet d'Armure raté.
+Quand ce joueur effectue une [wiki=actions-d-agression]Action d'Agression[/wiki], s'il n'y a aucun joueur fournissant un [wiki=actions-de-blocage#t-soutiens-offensifs]Soutien Offensif[/wiki] ni [wiki=actions-de-blocage#t-soutiens-defensifs]Défensif[/wiki], alors ce joueur peut relancer un [wiki=armure-et-blessures]Jet d'Armure[/wiki] raté.
 
 [faq]Notez que seul le résultat final est pris en compte, un double sur le premier jet sera ignoré.[/faq]
 

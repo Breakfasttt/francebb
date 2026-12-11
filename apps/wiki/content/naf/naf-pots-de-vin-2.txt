@@ -8,7 +8,7 @@ fields: {"nafKind": "Changement depuis BB2020", "nafSection": "Règles général
 ---
 [b]Bribes[/b] — Page(s): 69, 144, FAQ — Change
 
-Bribes may be used after rolling a 1 for Argue the Call.
+[box]Bribes may be used after rolling a 1 for Argue the Call.[/box]
 
 === traduction ===
-Les Pots-de-vin peuvent être utilisés après avoir obtenu un 1 en Contestant la Décision.
+[box]Les [wiki=pot-de-vin]Pots-de-vin[/wiki] peuvent être utilisés après avoir obtenu un 1 en [wiki=actions-d-agression#t-contester-la-decision]Contestant la Décision[/wiki].[/box]

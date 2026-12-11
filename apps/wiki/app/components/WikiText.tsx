@@ -10,7 +10,7 @@ export default function WikiText({ text, className }: { text: string; className?
   // Largeur de lecture bornée (environ 75 caractères) : sur ordinateur, une ligne trop longue se lit mal
   // (le composant partagé fixe sa largeur en style en ligne : la borne va sur un conteneur autour)
   return (
-    <div className="max-w-[60ch]">
+    <div className="wiki-prose max-w-[60ch]">
       <BBCodeContent content={expandWikiMarkup(text)} className={className} wikiBaseUrl="" />
     </div>
   );

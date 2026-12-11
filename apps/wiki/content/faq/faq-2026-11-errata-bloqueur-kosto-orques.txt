@@ -7,8 +7,11 @@ sourceRef: Blood Bowl Designer's Commentary, novembre 2026 — https://assets.wa
 fields: {"faqKind": "Errata", "faqStatus": "Nouveau en novembre 2026", "bookPages": "181", "faqDate": "novembre 2026 (publiée le 9 décembre 2026)", "clarifies": ["orques", "orques-bloqueur-kosto"]}
 ---
 [b]Page 181 – Orc Teams – Big Un Blocker[/b]
+
 - Remove General (G) from Primary Skills
 - Add General (G) to Secondary Skills.
 
 === traduction ===
-Page 181 – Équipes d'Orques – Bloqueur Kosto. Retirer Générales (G) de ses Compétences Principales et ajouter Générales (G) à ses Compétences Secondaires.
+[b]Page 181 – Équipes d'[wiki=orques]Orques[/wiki] – [wiki=orques-bloqueur-kosto]Bloqueur Kosto[/wiki].[/b]
+
+Retirer [wiki=competences-generales]Générales[/wiki] (G) de ses [wiki=profils-de-joueurs-et-tests-de-caracteristiques#t-11-principale-secondaire]Compétences Principales[/wiki] et ajouter Générales (G) à ses Compétences Secondaires.

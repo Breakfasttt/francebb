@@ -5,7 +5,7 @@ sourceKind: GW_BOOK
 sourceRef: page 128
 fields: {"category": "Scélérate", "usage": "Active"}
 ---
-Quand un joueur adverse[faq], qui est la cible d'une [wiki=actions-de-blocage]Action de Blocage[/wiki] de ce joueur, [/faq] est Repoussé par ce joueur, le joueur adverse ne peut plus fournir de Soutien Offensif ni Défensif [faq]pour les Actions de Blocage et d'Agression[/faq] jusqu'à la fin de sa prochaine activation.
+Quand un joueur adverse[faq], qui est la cible d'une [wiki=actions-de-blocage]Action de Blocage[/wiki] de ce joueur, [/faq] est [wiki=actions-de-blocage#t-repousse]Repoussé[/wiki] par ce joueur, le joueur adverse ne peut plus fournir de [wiki=actions-de-blocage#t-soutiens-offensifs]Soutien Offensif[/wiki] ni [wiki=actions-de-blocage#t-soutiens-defensifs]Défensif[/wiki] [faq]pour les Actions de Blocage et d'[wiki=actions-d-agression]Agression[/wiki][/faq] jusqu'à la fin de sa prochaine activation.
 
 === historique ===
 [b]FAQ de mai 2026 (intégrée au livre de règles)[/b]

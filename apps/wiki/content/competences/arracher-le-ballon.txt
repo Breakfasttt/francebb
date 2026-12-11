@@ -5,4 +5,4 @@ sourceKind: GW_BOOK
 sourceRef: page 123
 fields: {"category": "Générale", "usage": "Active"}
 ---
-Quand ce joueur effectue une [wiki=actions-de-blocage]Action de Blocage[/wiki] contre un joueur adverse en possession du ballon, si le joueur adverse est Repoussé, alors il fait tomber le ballon sur la case où il est Repoussé, puis le ballon Rebondit depuis cette case. Ce Rebond se produit avant que le joueur adverse devienne À Terre (le cas échéant) mais après que ce joueur a choisi de Poursuivre ou non.
+Quand ce joueur effectue une [wiki=actions-de-blocage]Action de Blocage[/wiki] contre un joueur adverse en possession du ballon, si le joueur adverse est [wiki=actions-de-blocage#t-repousse]Repoussé[/wiki], alors il fait tomber le ballon sur la case où il est Repoussé, puis le ballon [wiki=principes-generaux#t-ballons-rebondissants]Rebondit[/wiki] depuis cette case. Ce Rebond se produit avant que le joueur adverse devienne [wiki=etat-des-joueurs#t-a-terre]À Terre[/wiki] (le cas échéant) mais après que ce joueur a choisi de [wiki=actions-de-blocage#t-poursuivre]Poursuivre[/wiki] ou non.

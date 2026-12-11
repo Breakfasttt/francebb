@@ -11,7 +11,7 @@ To make your game even more exciting, you can use the following special rules an
 
 [b]Clingy Customer:[/b]
 
-Whenever the Karond Kar Cleavers are the kicking team for a Drive, the ball is replaced with an Octopus Ball. Whenever a player in possession of an Octopus Ball is activated, the player's Coach rolls a D6. If a 1 is rolled, until the end of the Turn, the player's Move Allowance is 3 and they gain the Ball & Chain Trait. The player must attempt to move a number of squares equal to its Move Allowance - a Turnover can end the Turn early as normal.
+Whenever the Karond Kar Cleavers are the kicking team for a Drive, the ball is replaced with an Octopus Ball. Whenever a player in possession of an Octopus Ball is activated, the player's Coach rolls a D6. If a 1 is rolled, until the end of the Turn, the player's Move Allowance is 3 and they gain the Ball & Chain Trait. The player must attempt to move a number of squares equal to its Move Allowance - a [wiki=principes-generaux#t-le-turnover]Turnover[/wiki] can end the Turn early as normal.
 
 Once a player has been affected by this rule, the ball becomes a normal ball.
 
@@ -48,31 +48,31 @@ Pour rendre votre match encore plus palpitant, vous pouvez utiliser les règles 
 
 [b]Client Collant :[/b]
 
-Chaque fois que les Karond Kar Cleavers sont l'équipe qui engage lors d'une Phase, le ballon est remplacé par un Ballon Pieuvre. Chaque fois qu'un joueur en possession d'un Ballon Pieuvre est activé, le Coach du joueur jette un D6. Si un 1 est obtenu, jusqu'à la fin du Tour, le Mouvement du joueur est de 3 et il gagne le Trait Chaîne et Boulet. Le joueur doit tenter de se déplacer d'un nombre de cases égal à son Mouvement ; un Turnover peut mettre fin au Tour plus tôt, normalement.
+Chaque fois que les Karond Kar Cleavers sont l'équipe qui engage lors d'une Phase, le ballon est remplacé par un Ballon Pieuvre. Chaque fois qu'un joueur en possession d'un Ballon Pieuvre est activé, le Coach du joueur jette un D6. Si un 1 est obtenu, jusqu'à la fin du Tour, le [wiki=profils-de-joueurs-et-tests-de-caracteristiques#t-5-m-mouvement]Mouvement[/wiki] du joueur est de 3 et il gagne le Trait [wiki=chaines-et-boulet]Chaîne et Boulet[/wiki]. Le joueur doit tenter de se déplacer d'un nombre de cases égal à son Mouvement ; un [wiki=principes-generaux#t-le-turnover]Turnover[/wiki] peut mettre fin au Tour plus tôt, normalement.
 
 Une fois qu'un joueur a été affecté par cette règle, le ballon redevient un ballon normal.
 
 [b]Mers Agitées :[/b]
 
-Si un Joueur est Repoussé dans le Public et devrait être placé dans le Box des Réserves, il est placé dans le Box des Joueurs K.-O. à la place.
+Si un Joueur est [wiki=actions-de-blocage#t-pousse-dans-le-public]Repoussé dans le Public[/wiki] et devrait être placé dans le [wiki=le-sol-sacre-de-nuffle#t-fosses]Box des Réserves[/wiki], il est placé dans le Box des Joueurs K.-O. à la place.
 
 [b]Un Coup de Tentacule :[/b]
 
-Au début du Tour de chaque équipe, le Coach adverse peut choisir jusqu'à un joueur de l'équipe active qui occupe une case adjacente à la Ligne de Touche et faire un Jet d'Armure pour ce joueur. Si l'Armure du joueur est pénétrée, il est Plaqué normalement. Si un double 6 est obtenu au Jet d'Armure, le joueur est à la place attrapé par un tentacule, retiré du terrain et considéré comme ayant été Repoussé dans le Public. Cela ne provoque pas de Turnover, même si le joueur choisi était en possession du ballon.
+Au début du Tour de chaque équipe, le Coach adverse peut choisir jusqu'à un joueur de l'équipe active qui occupe une case adjacente à la [wiki=le-sol-sacre-de-nuffle#t-le-terrain-de-blood-bowl]Ligne de Touche[/wiki] et faire un [wiki=armure-et-blessures]Jet d'Armure[/wiki] pour ce joueur. Si l'Armure du joueur est pénétrée, il est [wiki=etat-des-joueurs#t-etre-plaque]Plaqué[/wiki] normalement. Si un double 6 est obtenu au Jet d'Armure, le joueur est à la place attrapé par un tentacule, retiré du terrain et considéré comme ayant été Repoussé dans le Public. Cela ne provoque pas de Turnover, même si le joueur choisi était en possession du ballon.
 
 [b]Exploits[/b]
 
 [b]Caledor Dragons[/b]
 
-[b]Le Lion à l'Affût :[/b] Ayez au moins un Blitzeur Elfe Noir, un Assassin Elfe Noir et une Furie Elfe Noire À Terre et Sonnés, K.-O. et/ou dans le Box des Joueurs Éliminés en même temps. Au moins l'un d'entre eux doit l'avoir été à la suite d'un Blocage effectué par un Lion Blanc.
+[b]Le Lion à l'Affût :[/b] Ayez au moins un [wiki=elfes-noirs-blitzer-elfe-noir]Blitzeur Elfe Noir[/wiki], un [wiki=elfes-noirs-assassin]Assassin Elfe Noir[/wiki] et une [wiki=elfes-noirs-furie]Furie Elfe Noire[/wiki] [wiki=etat-des-joueurs#t-a-terre]À Terre[/wiki] et [wiki=etat-des-joueurs#t-sonne]Sonnés[/wiki], K.-O. et/ou dans le Box des Joueurs Éliminés en même temps. Au moins l'un d'entre eux doit l'avoir été à la suite d'un [wiki=actions-de-blocage]Blocage[/wiki] effectué par un Lion Blanc.
 
-[b]Apprends à Partager ! :[/b] Marquez un Touchdown sans qu'un Prince Dragon soit entré en possession du ballon pendant la Phase.
+[b]Apprends à Partager ! :[/b] Marquez un [wiki=touchdown]Touchdown[/wiki] sans qu'un Prince Dragon soit entré en possession du ballon pendant la Phase.
 
-[b]Grâce des Hauts Elfes :[/b] À la fin du match, ayez réalisé plus de Réussites que les Karond Kar Cleavers.
+[b]Grâce des Hauts Elfes :[/b] À la fin du match, ayez réalisé plus de [wiki=jeu-en-ligue#t-reussites]Réussites[/wiki] que les Karond Kar Cleavers.
 
 [b]Kar Karond Cleavers[/b]
 
-[b]Pour Khaine ! :[/b] Faites en sorte que deux joueurs adverses ou plus deviennent À Terre et Sonnés, et/ou soient placés dans le Box des Joueurs K.-O. ou dans le Box des Joueurs Éliminés pendant le même Tour, à la suite d'actions effectuées par des Furies Elfes Noires et des Assassins Elfes Noirs.
+[b]Pour Khaine ! :[/b] Faites en sorte que deux joueurs adverses ou plus deviennent À Terre et Sonnés, et/ou soient placés dans le Box des Joueurs K.-O. ou dans le Box des Joueurs Éliminés pendant le même Tour, à la suite d'actions effectuées par des Furies Elfes Noires et des Assassins [wiki=elfes-noirs]Elfes Noirs[/wiki].
 
 [b]À la Mer Bientôt ! :[/b] Au cours du match, faites Repousser dans le Public quatre joueurs des Caledor Dragons ou plus.
 

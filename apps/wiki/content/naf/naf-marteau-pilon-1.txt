@@ -8,7 +8,7 @@ fields: {"nafKind": "FAQ", "nafSection": "Compétences", "bookPages": "69, 133, 
 ---
 [b]Pile Driver[/b] — Page(s): 69, 133, FAQ — FAQ
 
-Pile Driver does not count towards the limit of fouls per turn.
+[box]Pile Driver does not count towards the limit of fouls per turn.[/box]
 
 === traduction ===
-Marteau-pilon ne compte pas dans la limite d'Agressions par tour.
+[box][wiki=marteau-pilon]Marteau-pilon[/wiki] ne compte pas dans la limite d'[wiki=actions-d-agression]Agressions[/wiki] par tour.[/box]

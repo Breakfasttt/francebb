@@ -8,7 +8,7 @@ fields: {"nafKind": "Errata", "nafSection": "Règles générales", "bookPages": 
 ---
 [b]Throw-ins[/b] — Page(s): 34, 73 — Errata
 
-A ball thrown-in by the crowd Bounces.
+[box]A ball thrown-in by the crowd Bounces.[/box]
 
 === traduction ===
-Un ballon renvoyé par le public Rebondit.
+[box]Un ballon [wiki=actions-de-passe#t-renvois]renvoyé par le public[/wiki] [wiki=principes-generaux#t-ballons-rebondissants]Rebondit[/wiki].[/box]

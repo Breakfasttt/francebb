@@ -8,4 +8,4 @@ fields: {"ma": "8", "st": "2", "ag": "3+", "pa": "4+", "av": "8+", "cost": 23000
 [b]PO pour les deux :[/b] 230 000
 
 [b]RÈGLE SPÉCIALE[/b]
-[b]Duo [wiki=sournois]Sournois[/wiki] :[/b] [wiki=dribl]Dribl[/wiki] et Drull doivent être embauchés en tant que paire. De plus, chaque fois que Dribl ou Drull effectue soit une [wiki=actions-d-agression]Action d'Agression[/wiki] soit une Action Spéciale de Poigand contre un joueur adverse Marqué à la fois par Dribl et Drull, il peut appliquer un modificateur de +1 au jet.
+[box][b]Duo [wiki=sournois]Sournois[/wiki] :[/b] [wiki=dribl]Dribl[/wiki] et Drull doivent être embauchés en tant que paire. De plus, chaque fois que Dribl ou Drull effectue soit une [wiki=actions-d-agression]Action d'Agression[/wiki] soit une [wiki=le-tour-d-equipe#t-actions-speciales]Action Spéciale[/wiki] de [wiki=poignard]Poignard[/wiki] contre un joueur adverse [wiki=etat-des-joueurs#t-marquer-et-etre-marque]Marqué[/wiki] à la fois par Dribl et Drull, il peut appliquer un modificateur de +1 au jet.[/box]

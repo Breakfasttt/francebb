@@ -8,4 +8,4 @@ fields: {"max": "0-5", "cost": 20000, "access": "Toute équipe"}
 ---
 [i]Tout le monde est un expert ou, du moins, prétend l'être ! Les équipes ont l'habitude de payer une petite fortune ces soi-disant spécialistes afin qu'ils rejoignent les coachs titulaires et leur fassent part de leurs conseils.[/i]
 
-Pour la durée du match, augmentez de 1 le nombre de vos Coachs Assistants pour chaque Coach Assistant à Temps Partiel acheté.
+Pour la durée du match, augmentez de 1 le nombre de vos [wiki=recruter-une-equipe#t-coachs-assistants]Coachs Assistants[/wiki] pour chaque Coach Assistant à Temps Partiel acheté.

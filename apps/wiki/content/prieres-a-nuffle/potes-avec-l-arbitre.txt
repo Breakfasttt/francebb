@@ -6,4 +6,4 @@ sourceKind: GW_BOOK
 sourceRef: page 143
 fields: {"roll": "2"}
 ---
-Chaque fois que vous Contestez la Décision, traitez tout jet de 5 ou 6 comme "Ah oui, présenté comme ça..."
+Chaque fois que vous [wiki=actions-d-agression#t-contester-la-decision]Contestez la Décision[/wiki], traitez tout jet de 5 ou 6 comme "Ah oui, présenté comme ça..."

@@ -5,7 +5,7 @@ sortKey: 234
 sourceKind: COMMUNITY
 sourceRef: Spike! Journal 22 (août 2026), texte repris par Blood Bowl Base (bloodbowlbase.ru/bb2025/spike_journal/issue_22)
 ---
-Matched Play is a great way to play Blood Bowl Sevens, and is perfect for tournaments and events where you want to get plenty of games in. Matched Play for Blood Bowl Sevens functions in the same way as for standard Blood Bowl as described on pages 110-113 of the [i]Blood Bowl Rulebook[/i]. However, there are a few differences to take into account for Sevens, and so here we will highlight where the rules for Sevens differ from the standard. The pages that follow detail where the rules differ when playing Matched Play games of Blood Bowl Sevens.
+Matched Play is a great way to play Blood Bowl Sevens, and is perfect for tournaments and events where you want to get plenty of games in. Matched Play for Blood Bowl Sevens functions in the same way as for standard Blood Bowl as described on [wiki=jeu-egal]pages 110-113[/wiki] of the [i]Blood Bowl Rulebook[/i]. However, there are a few differences to take into account for Sevens, and so here we will highlight where the rules for Sevens differ from the standard. The pages that follow detail where the rules differ when playing Matched Play games of Blood Bowl Sevens.
 
 [b]Drafting a Team[/b]
 
@@ -57,21 +57,21 @@ Each player can only be given a maximum of one additional Skill, though there is
 It's important to note that, unlike in League Play, Skills purchased for players in Matched Play do not add to a player's Current Value and as a result, the team's value will not increase.
 
 === traduction ===
-Le Jeu Égal est une excellente façon de jouer au Blood Bowl Sevens, et il est parfait pour les tournois et les événements où l'on veut disputer beaucoup de matchs. Le Jeu Égal en Blood Bowl Sevens fonctionne de la même façon qu'au Blood Bowl standard, comme décrit en pages 110-113 du [i]Livre de règles de Blood Bowl[/i]. Toutefois, il y a quelques différences à prendre en compte pour le Sevens, et nous allons donc souligner ici en quoi les règles du Sevens diffèrent des règles standard. Les pages qui suivent détaillent les différences de règles quand on joue des matchs de Blood Bowl Sevens en Jeu Égal.
+Le [wiki=jeu-egal]Jeu Égal[/wiki] est une excellente façon de jouer au Blood Bowl Sevens, et il est parfait pour les tournois et les événements où l'on veut disputer beaucoup de matchs. Le Jeu Égal en Blood Bowl Sevens fonctionne de la même façon qu'au Blood Bowl standard, comme décrit en pages 110-113 du [i]Livre de règles de Blood Bowl[/i]. Toutefois, il y a quelques différences à prendre en compte pour le Sevens, et nous allons donc souligner ici en quoi les règles du Sevens diffèrent des règles standard. Les pages qui suivent détaillent les différences de règles quand on joue des matchs de Blood Bowl Sevens en Jeu Égal.
 
 [b]Sélectionner une Équipe[/b]
 
-Pour la majeure partie, sélectionner une équipe pour le Jeu Égal se fait de la même façon que pour le Jeu en Ligue, comme décrit en page 14. Toutefois, il existe quelques différences essentielles :
+Pour la majeure partie, sélectionner une équipe pour le Jeu Égal se fait de la même façon que pour le [wiki=jeu-en-ligue]Jeu en Ligue[/wiki], comme décrit en [wiki=sevens-recruter-une-equipe]page 14[/wiki]. Toutefois, il existe quelques différences essentielles :
 
-En Jeu Égal, les Coachs reçoivent toujours un Budget de Sélection d'Équipe de 600 000 pièces d'or (même si, en de rares occasions, certains événements peuvent le fixer légèrement plus haut) ; un point important à noter, toutefois, est que toute pièce d'or non dépensée lors de la sélection de votre équipe est perdue, il vaut donc toujours la peine d'essayer de toutes les dépenser si vous le pouvez.
+En Jeu Égal, les Coachs reçoivent toujours un [wiki=jeu-egal#t-budget-de-selection-d-equipe]Budget de Sélection d'Équipe[/wiki] de 600 000 pièces d'or (même si, en de rares occasions, certains événements peuvent le fixer légèrement plus haut) ; un point important à noter, toutefois, est que toute pièce d'or non dépensée lors de la sélection de votre équipe est perdue, il vaut donc toujours la peine d'essayer de toutes les dépenser si vous le pouvez.
 
-Une Liste d'Équipe de Sevens doit faire figurer tout Staff de Banc de Touche et tous les Coups de Pouce achetés, afin que tous les Coachs sachent exactement ce qu'il en est.
+Une Liste d'Équipe de Sevens doit faire figurer tout [wiki=recruter-une-equipe#t-embaucher-du-staff-de-banc-de-touche]Staff de Banc de Touche[/wiki] et tous les [wiki=acheter-des-coups-de-pouce]Coups de Pouce[/wiki] achetés, afin que tous les Coachs sachent exactement ce qu'il en est.
 
-De plus, une Liste d'Équipe de Jeu Égal commence avec une Caractéristique de Fans Dévoués de 0, mais elle peut quand même acheter des Fans Dévoués supplémentaires normalement.
+De plus, une Liste d'Équipe de Jeu Égal commence avec une Caractéristique de [wiki=recruter-une-equipe#t-fans-devoues]Fans Dévoués[/wiki] de 0, mais elle peut quand même acheter des Fans Dévoués supplémentaires normalement.
 
 [b]Coups de Pouce[/b]
 
-Puisqu'il faut dépenser toutes ses pièces d'or en établissant sa Liste d'Équipe, les Coups de Pouce fonctionnent légèrement différemment en Jeu Égal. Plutôt que de calculer leurs Valeurs d'Équipe Actuelles (VEA) puis d'octroyer de la Petite Monnaie comme en Jeu en Ligue, en Jeu Égal les Coachs ont simplement le droit d'acheter des Coups de Pouce pour leur Liste d'Équipe.
+Puisqu'il faut dépenser toutes ses pièces d'or en établissant sa Liste d'Équipe, les Coups de Pouce fonctionnent légèrement différemment en Jeu Égal. Plutôt que de calculer leurs [wiki=recruter-une-equipe#t-valeur-d-equipe]Valeurs d'Équipe Actuelles[/wiki] (VEA) puis d'octroyer de la [wiki=acheter-des-coups-de-pouce#t-coups-de-pouce-en-jeu-en-ligue]Petite Monnaie[/wiki] comme en Jeu en Ligue, en Jeu Égal les Coachs ont simplement le droit d'acheter des Coups de Pouce pour leur Liste d'Équipe.
 
 Les Coachs peuvent dépenser autant ou aussi peu qu'ils le souhaitent en Coups de Pouce, tant qu'ils ont toujours le minimum requis de sept joueurs sur leur Liste d'Équipe.
 
@@ -79,13 +79,13 @@ Certains événements peuvent décider d'omettre certains Coups de Pouce, voire 
 
 [b]Sélectionner une Équipe[/b]
 
-En Jeu Égal, chaque Fiche d'Équipe est assignée à une des quatre Catégories selon les performances de l'équipe ; la Catégorie 1 contient les équipes aux meilleures performances, tandis que la Catégorie 4 contient les équipes les plus ardues à maîtriser. Pour faire simple, meilleure est la Catégorie de l'équipe, meilleure est l'équipe d'un point de vue général. Cependant, afin d'équilibrer le jeu, meilleure est la Catégorie d'une équipe et moins elle reçoit de Points de Compétence pour acheter des Compétences supplémentaires.
+En Jeu Égal, chaque [wiki=fiches-d-equipe]Fiche d'Équipe[/wiki] est assignée à une des quatre [wiki=sevens-categories-d-equipe]Catégories[/wiki] selon les performances de l'équipe ; la Catégorie 1 contient les équipes aux meilleures performances, tandis que la Catégorie 4 contient les équipes les plus ardues à maîtriser. Pour faire simple, meilleure est la Catégorie de l'équipe, meilleure est l'équipe d'un point de vue général. Cependant, afin d'équilibrer le jeu, meilleure est la Catégorie d'une équipe et moins elle reçoit de Points de Compétence pour acheter des Compétences supplémentaires.
 
 En ce qui concerne le Blood Bowl Sevens, le nombre réduit de joueurs et la taille plus petite du terrain font que certaines équipes ont de moins bonnes performances que leurs homologues standard, tandis que d'autres excellent dans ce style de jeu plus resserré et plus rapide. Par conséquent, la Liste des Catégories du Blood Bowl Sevens diffère de celle utilisée pour le Blood Bowl habituel, et vous trouverez la Liste des Catégories la plus à jour dans les Commentaires de Conception de Blood Bowl sur warhammer-community.com.
 
 [b]Points de Star Player[/b]
 
-Tout comme en Jeu en Ligue, les joueurs ne gagnent pas de Points de Star Player en Jeu Égal. Toutes les Compétences qu'un joueur gagne auront déjà été décidées lors de l'établissement de votre Liste d'Équipe, et par conséquent les joueurs ne peuvent gagner aucune amélioration, de quelque sorte que ce soit, lors des matchs de Jeu Égal.
+Tout comme en Jeu en Ligue, les joueurs ne gagnent pas de [wiki=jeu-en-ligue#t-gagner-des-points-de-star-player]Points de Star Player[/wiki] en Jeu Égal. Toutes les Compétences qu'un joueur gagne auront déjà été décidées lors de l'établissement de votre Liste d'Équipe, et par conséquent les joueurs ne peuvent gagner aucune amélioration, de quelque sorte que ce soit, lors des matchs de Jeu Égal.
 
 [b]Points de Compétence[/b]
 
@@ -104,9 +104,9 @@ Acheter une Compétence Principale à un joueur coûte 1 Point de Compétence. I
 
 Acheter une Compétence Secondaire à un joueur coûte 2 Points de Compétence. Toutefois, une équipe ne peut jamais acheter qu'une seule Compétence Secondaire pour son équipe, même s'il lui reste assez de Points de Compétence. De telles Compétences sont déjà assez rares au vrai Blood Bowl, alors au Blood Bowl Sevens !
 
-Chaque joueur peut recevoir au maximum une Compétence supplémentaire, mais il n'y a aucune limite au nombre de fois qu'on peut choisir une Compétence particulière. La seule exception concerne les Compétences d'Élite : on ne peut prendre qu'un maximum de deux Compétences d'Élite supplémentaires (quelle que soit la combinaison) sur une liste de Jeu Égal.
+Chaque joueur peut recevoir au maximum une Compétence supplémentaire, mais il n'y a aucune limite au nombre de fois qu'on peut choisir une Compétence particulière. La seule exception concerne les [wiki=jeu-egal#t-acheter-des-competences]Compétences d'Élite[/wiki] : on ne peut prendre qu'un maximum de deux Compétences d'Élite supplémentaires (quelle que soit la combinaison) sur une liste de Jeu Égal.
 
-Notez que, contrairement au Jeu en Ligue, les Compétences achetées pour les joueurs en Jeu Égal ne s'ajoutent pas à la Valeur Actuelle d'un joueur, si bien que la valeur de l'équipe n'en est pas augmentée.
+Notez que, contrairement au Jeu en Ligue, les Compétences achetées pour les joueurs en Jeu Égal ne s'ajoutent pas à la [wiki=jeu-en-ligue#t-hausse-de-valeur]Valeur Actuelle[/wiki] d'un joueur, si bien que la valeur de l'équipe n'en est pas augmentée.
 
 === notes ===
 Contenu du [wiki=spike-journal-22]Spike! Journal 22[/wiki] (Blood Bowl Sevens), en anglais seulement ; texte repris du site communautaire Blood Bowl Base, à vérifier avec le magazine.

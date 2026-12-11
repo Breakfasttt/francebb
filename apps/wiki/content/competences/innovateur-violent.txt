@@ -5,6 +5,6 @@ sourceKind: GW_BOOK
 sourceRef: page 130
 fields: {"category": "Scélérate", "usage": "Active"}
 ---
-Si un joueur adverse subit une Élimination suite à une Action Spéciale que ce joueur a effectuée, ce joueur gagne les Points de Star Player correspondants pour avoir infligé une Élimination.
+Si un joueur adverse subit une [wiki=armure-et-blessures#t-jets-d-elimination]Élimination[/wiki] suite à une [wiki=le-tour-d-equipe#t-actions-speciales]Action Spéciale[/wiki] que ce joueur a effectuée, ce joueur gagne les [wiki=jeu-en-ligue#t-gagner-des-points-de-star-player]Points de Star Player[/wiki] correspondants pour avoir infligé une Élimination.
 
-Un joueur peut avoir cette Compétence seulement s'il a un Trait qui lui permet d'effectuer une Action Spéciale.
+Un joueur peut avoir cette Compétence seulement s'il a un [wiki=traits]Trait[/wiki] qui lui permet d'effectuer une Action Spéciale.

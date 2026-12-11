@@ -5,6 +5,6 @@ sourceKind: GW_BOOK
 sourceRef: page 131
 fields: {"category": "Générale", "usage": "Active"}
 ---
-Quand un joueur ayant cette Compétence est Repoussé suite à une [wiki=actions-de-blocage]Action de Blocage[/wiki] effectuée contre lui, alors le joueur adverse ne peut pas Poursuivre.
+Quand un joueur ayant cette Compétence est [wiki=actions-de-blocage#t-repousse]Repoussé[/wiki] suite à une [wiki=actions-de-blocage]Action de Blocage[/wiki] effectuée contre lui, alors le joueur adverse ne peut pas [wiki=actions-de-blocage#t-poursuivre]Poursuivre[/wiki].
 
 On ne peut pas utiliser cette Compétence contre un joueur ayant le Trait [wiki=chaines-et-boulet]Chaîne et Boulet[/wiki] ni contre un joueur ayant la Compétence [wiki=juggernaut]Juggernaut[/wiki] qui effectue une [wiki=actions-de-blitz]Action de Blitz[/wiki].

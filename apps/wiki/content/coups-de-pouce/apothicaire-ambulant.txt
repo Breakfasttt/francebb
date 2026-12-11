@@ -8,4 +8,4 @@ fields: {"cost": 100000, "max": "0-2", "access": "Toute équipe qui peut embauch
 ---
 [i]Nombre de membres de la profession médicale exercent en indépendant, voyageant d'un stade à l'autre pour fournir, contre rémunération bien sûr, leurs services aux équipes dans le besoin.[/i]
 
-Une équipe qui a acheté un Apothicaire Ambulant peut l'utiliser, une fois par partie, de la même façon qu'un Apothicaire normal.
+Une équipe qui a acheté un Apothicaire Ambulant peut l'utiliser, une fois par partie, de la même façon qu'un [wiki=armure-et-blessures#t-apothicaires]Apothicaire[/wiki] normal.

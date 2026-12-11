@@ -8,7 +8,7 @@ fields: {"nafKind": "Errata", "nafSection": "Compétences", "bookPages": "132, F
 ---
 [b]Multiple Block[/b] — Page(s): 132, FAQ — Errata
 
-Targets of Multiple Block provide assists to each other.
+[box]Targets of Multiple Block provide assists to each other.[/box]
 
 === traduction ===
-Les cibles de Blocage Multiple se soutiennent mutuellement.
+[box]Les cibles de [wiki=blocage-multiple]Blocage Multiple[/wiki] se soutiennent mutuellement.[/box]

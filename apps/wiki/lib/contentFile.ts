@@ -23,7 +23,7 @@
  *
  * Ce fichier n'importe que entryTypes.ts, pour être testé seul (tests/unit/contentFile.test.mjs).
  */
-import { ENTRY_TYPES, SLUG_PATTERN, type EntryTypeName } from "./entryTypes";
+import { ENTRY_TYPES, SECTION_INFO, SLUG_PATTERN, type EntryTypeName } from "./entryTypes";
 
 export interface ContentFile {
   slug: string;
@@ -54,7 +54,7 @@ export function parseContentFile(slug: string, raw: string): { ok: true; file: C
     if (index > 0) header.set(line.slice(0, index).trim(), line.slice(index + 1).trim());
   }
   const type = header.get("type") as EntryTypeName;
-  if (!ENTRY_TYPES.some((info) => info.type === type)) return { ok: false, error: `type inconnu « ${header.get("type")} »` };
+  if (![...ENTRY_TYPES, SECTION_INFO].some((info) => info.type === type)) return { ok: false, error: `type inconnu « ${header.get("type")} »` };
   const title = header.get("title") ?? "";
   if (!title) return { ok: false, error: "titre manquant" };
   const sourceKind = (header.get("sourceKind") || "GW_BOOK") as ContentFile["sourceKind"];

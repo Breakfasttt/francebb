@@ -20,7 +20,8 @@ export type EntryTypeName =
   | "FAQ"
   | "NAF"
   | "LORE"
-  | "KEYWORD";
+  | "KEYWORD"
+  | "SECTION";
 
 export interface EntryTypeInfo {
   type: EntryTypeName;
@@ -52,8 +53,20 @@ export const ENTRY_TYPES: EntryTypeInfo[] = [
   { type: "LORE", section: "univers", label: "Univers du Blood Bowl", singular: "page d'univers", description: "L'histoire du jeu, ses légendes, ses ligues et les anecdotes du livre." },
 ];
 
-const BY_TYPE = new Map(ENTRY_TYPES.map((info) => [info.type, info]));
-const BY_SECTION = new Map(ENTRY_TYPES.map((info) => [info.section, info]));
+/**
+ * Page d'une rubrique (carte 230) : une par rubrique, adresse `rubrique-<rubrique>` (ex. rubrique-regles). Elle porte
+ * l'introduction, l'image, les sous-groupes, le nom et la place de la rubrique sur l'accueil. Ce n'est pas une rubrique
+ * de règles : elle n'est pas dans ENTRY_TYPES (accueil, panneau, choix de rubrique d'une nouvelle page).
+ */
+export const SECTION_INFO: EntryTypeInfo = { type: "SECTION", section: "rubriques", label: "Rubriques", singular: "rubrique", description: "Les pages des rubriques : introduction, image, sous-groupes et place sur l'accueil." };
+
+/** Adresse de la page qui règle une rubrique. */
+export function sectionEntrySlug(type: EntryTypeName): string {
+  return `rubrique-${typeInfo(type).section}`;
+}
+
+const BY_TYPE = new Map([...ENTRY_TYPES, SECTION_INFO].map((info) => [info.type, info]));
+const BY_SECTION = new Map([...ENTRY_TYPES, SECTION_INFO].map((info) => [info.section, info]));
 
 export function typeInfo(type: EntryTypeName): EntryTypeInfo {
   return BY_TYPE.get(type)!;

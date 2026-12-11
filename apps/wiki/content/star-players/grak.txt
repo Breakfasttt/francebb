@@ -8,4 +8,4 @@ fields: {"ma": "5", "st": "5", "ag": "4+", "pa": "4+", "av": "10+", "cost": 2500
 [b]PO pour les deux :[/b] 250 000
 
 [b]RÈGLE SPÉCIALE[/b]
-[b]Je Te Porte :[/b] Grak & [wiki=crumbleberry]Crumbleberry[/wiki] doivent être embauchés en tant que paire. De plus, une fois par mi-temps, si Grak commence son activation adjacent à Crumbleberry, il peut le ramasser ; retirez Crumbleberry du terrain temporairement. À la fin de l'activation de Grak, placez Crumbleberry sur une case inoccupée adjacente à Grak.
+[box][b]Je Te Porte :[/b] Grak & [wiki=crumbleberry]Crumbleberry[/wiki] doivent être embauchés en tant que paire. De plus, une fois par mi-temps, si Grak commence son activation adjacent à Crumbleberry, il peut le ramasser ; retirez Crumbleberry du terrain temporairement. À la fin de l'activation de Grak, placez Crumbleberry sur une case inoccupée adjacente à Grak.[/box]

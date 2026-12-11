@@ -7,9 +7,10 @@ sourceRef: Blood Bowl Designer's Commentary, novembre 2026 — https://assets.wa
 fields: {"faqKind": "Question-réponse", "faqStatus": "Déjà dans la FAQ de mai 2026", "bookPages": "56", "faqDate": "novembre 2026 (publiée le 9 décembre 2026)", "clarifies": ["actions-de-mouvement"]}
 ---
 [b]Q:[/b] Can a player Jump multiple times in a turn? (pg. 56)
-[b]A:[/b] Yes.
+
+[box][b]A:[/b] Yes.[/box]
 
 === traduction ===
-Q : Un joueur peut-il Sauter plusieurs fois dans un tour ? (p. 56)
+[b]Q :[/b] Un joueur peut-il [wiki=actions-de-mouvement#t-bondir-par-dessus-des-joueurs]Sauter[/wiki] plusieurs fois dans un tour ? (p. 56)
 
-R : Oui.
+[box][b]R :[/b] Oui.[/box]

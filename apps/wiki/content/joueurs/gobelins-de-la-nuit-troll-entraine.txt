@@ -10,4 +10,4 @@ fields: {"qty": "0-1", "ma": "4", "st": "5", "ag": "5+", "pa": "5+", "av": "10+"
 
 
 === notes ===
-Nom anglais : Trained Troll. Données de la communauté (site Blood Bowl Base), reprises du Spike! Journal 23 : à vérifier avec le magazine. Les noms français sont des traductions provisoires, le Spike! n'étant pas publié en français.
+Nom anglais : Trained Troll. Données de la communauté (site Blood Bowl Base), reprises du [wiki=spike-journal-23]Spike! Journal 23[/wiki] : à vérifier avec le magazine. Les noms français sont des traductions provisoires, le Spike! n'étant pas publié en français.

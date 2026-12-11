@@ -7,16 +7,16 @@ sourceRef: pages 141-142
 ---
 [b]L'argent coule toujours à flots autour des matchs de Blood Bowl, et à l'approche du coup d'envoi, une équipe économe peut mettre la main sur tout ce qui pourrait lui rendre service ! Ceux qui empochent cet argent ne s'inquiètent pas de savoir d'où il vient. Parfois, il sortira des caisses de l'équipe elle-même, mais il peut aussi s'agir du don d'un généreux bienfaiteur qui veut donner un coup de main à son équipe, d'un bookmaker qui veut faire pencher la balance en sa faveur, ou même de la ligue elle-même, désireuse de faire du match en question une rencontre équilibrée et palpitante entre deux équipes tout aussi bien dotées.[/b]
 
-Qu'il s'agisse d'une saine réserve de Bière de Bugman pour désaltérer les joueurs, de staff de banc de touche en renfort offrant exceptionnellement ses services, d'un arbitre peu scrupuleux qui fermera volontiers les yeux sur les tactiques les moins honnêtes en échange d'un dessous-de-table, voire d'un Star Player légendaire volontaire pour se joindre à l'équipe si le Coach en a les moyens, les Coups de Pouce sont aussi divers que variés !
+Qu'il s'agisse d'une saine réserve de Bière de Bugman pour désaltérer les joueurs, de [wiki=recruter-une-equipe#t-embaucher-du-staff-de-banc-de-touche]staff de banc de touche[/wiki] en renfort offrant exceptionnellement ses services, d'un arbitre peu scrupuleux qui fermera volontiers les yeux sur les tactiques les moins honnêtes en échange d'un dessous-de-table, voire d'un [wiki=les-star-players]Star Player[/wiki] légendaire volontaire pour se joindre à l'équipe si le Coach en a les moyens, les Coups de Pouce sont aussi divers que variés !
 
 [b]COUPS DE POUCE EN JEU EN LIGUE[/b]
-Comme décrit en page 94, on achète les Coups de Pouce en [wiki=jeu-en-ligue]Jeu en Ligue[/wiki] en utilisant de la Petite Monnaie, la Trésorerie d'une équipe, voire un mélange des deux. On détermine les Coups de Pouce qu'une équipe peut prendre pendant la Séquence d'Avant Match.
+Comme décrit en [wiki=jeu-en-ligue]page 94[/wiki], on achète les Coups de Pouce en [wiki=jeu-en-ligue]Jeu en Ligue[/wiki] en utilisant de la [wiki=jeu-en-ligue#t-coups-de-pouce]Petite Monnaie[/wiki], la [wiki=recruter-une-equipe#t-tresorerie]Trésorerie[/wiki] d'une équipe, voire un mélange des deux. On détermine les Coups de Pouce qu'une équipe peut prendre pendant la [wiki=jeu-en-ligue#t-sequence-d-avant-match]Séquence d'Avant Match[/wiki].
 
 [b]COUPS DE POUCE EN JEU ÉGAL ET JEU HORS-CONCOURS[/b]
-Comme décrit en pages 110 et 116, on achète les Coups de Pouce en [wiki=jeu-egal]Jeu Égal[/wiki] et [wiki=jeu-hors-concours]Jeu Hors-concours[/wiki] avec le Budget de Sélection d'Équipe.
+Comme décrit en [wiki=jeu-egal]pages 110[/wiki] et 116, on achète les Coups de Pouce en [wiki=jeu-egal]Jeu Égal[/wiki] et [wiki=jeu-hors-concours]Jeu Hors-concours[/wiki] avec le [wiki=jeu-egal#t-budget-de-selection-d-equipe]Budget de Sélection d'Équipe[/wiki].
 
 [b]ACHETER DES COUPS DE POUCE ![/b]
-[b]Les pages qui suivent listent les Coups de Pouce couramment accessibles à Blood Bowl. D'autres publications consacrées à Blood Bowl peuvent inclure des Coups de Pouce supplémentaires qui ne seront pas forcément autorisés: il vous revient de discuter en amont avec votre Commissaire de Ligue, Organisateur de Tournoi ou adversaire régulier si vous prévoyez d'utiliser de tels Coups de Pouce.[/b]
+[box]Les pages qui suivent listent les Coups de Pouce couramment accessibles à Blood Bowl. D'autres publications consacrées à Blood Bowl peuvent inclure des Coups de Pouce supplémentaires qui ne seront pas forcément autorisés: il vous revient de discuter en amont avec votre [wiki=organiser-une-ligue]Commissaire de Ligue[/wiki], Organisateur de Tournoi ou adversaire régulier si vous prévoyez d'utiliser de tels Coups de Pouce.[/box]
 
 Chaque Coup de Pouce a un coût en pièces d'or, et indique le nombre de fois qu'on peut le prendre (ex : 0-2). Il indique aussi quelles équipes peuvent le prendre. Parfois, il faudra que l'équipe dispose d'une règle spéciale particulière si elle souhaite acheter le Coup de Pouce en question. Les règles spéciales des équipes sont expliquées en page 154.
 

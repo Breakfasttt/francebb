@@ -5,4 +5,4 @@ sourceKind: GW_BOOK
 sourceRef: page 128
 fields: {"category": "Générale", "usage": "Active"}
 ---
-Si ce joueur est désigné comme le joueur qui engage, alors quand le coup d'envoi Dévie, le Coach de ce joueur peut décider qu'il ne Dévie que de D3 cases plutôt que de D6 cases.
+Si ce joueur est désigné comme le [wiki=le-debut-d-une-phase#t-designer-le-joueur-qui-engage]joueur qui engage[/wiki], alors quand le coup d'envoi [wiki=principes-generaux#t-devier]Dévie[/wiki], le Coach de ce joueur peut décider qu'il ne Dévie que de D3 cases plutôt que de D6 cases.

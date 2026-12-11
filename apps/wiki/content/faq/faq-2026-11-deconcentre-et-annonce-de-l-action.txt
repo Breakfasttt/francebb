@@ -7,14 +7,23 @@ sourceRef: Blood Bowl Designer's Commentary, novembre 2026 — https://assets.wa
 fields: {"faqKind": "Question-réponse", "faqStatus": "Déjà dans la FAQ de mai 2026", "bookPages": "39", "faqDate": "novembre 2026 (publiée le 9 décembre 2026)", "clarifies": ["etat-des-joueurs"]}
 ---
 [b]Q:[/b] What is the sequence in which the Distracted condition is removed and the Distracted player declares their Action? How does this affect what Skills I can use to declare Special Actions?
-[b]A:[/b] The sequence is as follows:
+
+[box][b]A:[/b] The sequence is as follows:
 • Choose a player to activate.
 • Activate the player.
 • The Distracted condition is removed. (pg. 39)
 • Declare the player’s action.
-As the Distracted condition is removed before the action is declared, Active Skills and Traits can be used, therefore relevant Special Actions can be declared.
+
+As the Distracted condition is removed before the action is declared, Active Skills and Traits can be used, therefore relevant Special Actions can be declared.[/box]
 
 === traduction ===
-Q : Dans quel ordre retire-t-on l'état Déconcentré et le joueur annonce-t-il son action ? Quel effet sur les Compétences permettant d'annoncer des Actions Spéciales ?
+[b]Q :[/b] Dans quel ordre retire-t-on l'état [wiki=etat-des-joueurs#t-deconcentre]Déconcentré[/wiki] et le joueur annonce-t-il son action ? Quel effet sur les Compétences permettant d'annoncer des [wiki=le-tour-d-equipe#t-actions-speciales]Actions Spéciales[/wiki] ?
 
-R : L'ordre est le suivant : choisir le joueur à activer ; activer le joueur ; retirer l'état Déconcentré (p. 39) ; annoncer l'action du joueur. Comme l'état Déconcentré est retiré avant l'annonce de l'action, les Compétences et Traits Actifs peuvent être utilisés, et les Actions Spéciales correspondantes peuvent donc être annoncées.
+[box][b]R :[/b] L'ordre est le suivant :
+[list]
+[*]choisir le joueur à activer ;
+[*]activer le joueur ;
+[*]retirer l'état Déconcentré (p. 39) ;
+[*]annoncer l'action du joueur.
+[/list]
+Comme l'état Déconcentré est retiré avant l'[wiki=le-tour-d-equipe#t-annoncer-et-effectuer]annonce de l[/wiki]'action, les [wiki=competences#t-emploi-des-competences]Compétences et Traits Actifs[/wiki] peuvent être utilisés, et les Actions Spéciales correspondantes peuvent donc être annoncées.[/box]

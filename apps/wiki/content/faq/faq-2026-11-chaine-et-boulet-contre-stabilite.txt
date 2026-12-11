@@ -7,9 +7,10 @@ sourceRef: Blood Bowl Designer's Commentary, novembre 2026 — https://assets.wa
 fields: {"faqKind": "Question-réponse", "faqStatus": "Déjà dans la FAQ de mai 2026", "bookPages": "124, 136", "faqDate": "novembre 2026 (publiée le 9 décembre 2026)", "clarifies": ["chaines-et-boulet", "stabilite"]}
 ---
 [b]Q:[/b] What happens if my Ball & Chain player tries to move into a square containing a player with the Stand Firm Skill and that player isn’t Pushed Back? (pg. 124, pg. 136)
-[b]A:[/b] The Ball & Chain player remains in the square they started in. If their movement takes them into an occupied square you resolve anything that needs to be resolved (such as a Block in the above case) then, if the square is still occupied, your Ball & Chain player remains where they are. This still counts as one square of movement though.
+
+[box][b]A:[/b] The Ball & Chain player remains in the square they started in. If their movement takes them into an occupied square you resolve anything that needs to be resolved (such as a Block in the above case) then, if the square is still occupied, your Ball & Chain player remains where they are. This still counts as one square of movement though.[/box]
 
 === traduction ===
-Q : Que se passe-t-il si mon joueur avec Chaîne et Boulet tente d'entrer dans une case occupée par un joueur ayant Stabilité, et que ce joueur n'est pas Repoussé ? (p. 124, p. 136)
+[b]Q :[/b] Que se passe-t-il si mon joueur avec [wiki=chaines-et-boulet]Chaîne et Boulet[/wiki] tente d'entrer dans une case occupée par un joueur ayant [wiki=stabilite]Stabilité[/wiki], et que ce joueur n'est pas [wiki=actions-de-blocage#t-repousse]Repoussé[/wiki] ? (p. 124, p. 136)
 
-R : Le joueur avec Chaîne et Boulet reste dans sa case de départ. Si son mouvement l'amène dans une case occupée, résolvez ce qui doit l'être (comme un Blocage dans ce cas), puis, si la case est toujours occupée, il reste où il est. Cela compte quand même comme une case de mouvement.
+[box][b]R :[/b] Le joueur avec Chaîne et Boulet reste dans sa case de départ. Si son mouvement l'amène dans une case occupée, résolvez ce qui doit l'être (comme un [wiki=actions-de-blocage]Blocage[/wiki] dans ce cas), puis, si la case est toujours occupée, il reste où il est. Cela compte quand même comme une case de mouvement.[/box]

@@ -7,9 +7,10 @@ sourceRef: Blood Bowl Designer's Commentary, novembre 2026 — https://assets.wa
 fields: {"faqKind": "Question-réponse", "faqStatus": "Déjà dans la FAQ de mai 2026", "bookPages": "128", "faqDate": "novembre 2026 (publiée le 9 décembre 2026)", "clarifies": ["delestage", "bombardier"]}
 ---
 [b]Q:[/b] Can I use the Dump-off Skill with a bomb? (pg. 128)
-[b]A:[/b] No. A player must be in possession of the ball to use Dump-off and can only Quick Pass the ball.
+
+[box][b]A:[/b] No. A player must be in possession of the ball to use Dump-off and can only Quick Pass the ball.[/box]
 
 === traduction ===
-Q : Puis-je utiliser la Compétence Délestage avec une bombe ? (p. 128)
+[b]Q :[/b] Puis-je utiliser la Compétence [wiki=delestage]Délestage[/wiki] avec une [wiki=bombardier]bombe[/wiki] ? (p. 128)
 
-R : Non. Un joueur doit être en possession du ballon pour utiliser Délestage, et il ne peut faire qu'une Passe Rapide avec le ballon.
+[box][b]R :[/b] Non. Un joueur doit être en possession du ballon pour utiliser Délestage, et il ne peut faire qu'une [wiki=actions-de-passe#t-mesurer-la-portee]Passe Rapide[/wiki] avec le ballon.[/box]

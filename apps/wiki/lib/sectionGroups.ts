@@ -14,6 +14,5 @@ export const SECTION_GROUPS: { label: string; types: EntryTypeName[] }[] = [
 export const WIKI_TOOLS: { href: string; label: string }[] = [
   { href: "/modifications-recentes", label: "Modifications récentes" },
   { href: "/hasard", label: "Page au hasard" },
-  { href: "/relecture", label: "Propositions en attente" },
   { href: "/contribuer", label: "Contribuer" },
 ];

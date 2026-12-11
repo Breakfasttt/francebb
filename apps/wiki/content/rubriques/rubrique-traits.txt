@@ -1,0 +1,10 @@
+---
+type: SECTION
+title: Traits
+sortKey: 30
+sourceKind: COMMUNITY
+fields: {"group":"Le jeu","homeOrder":30,"image":"https://assets.warhammer-community.com/gallery/all/u6wcs6chrbq2ugtn.jpg","imageSource":"https://www.warhammer-community.com/en-gb/articles/xETlPus8/jim-and-bobs-guide-to-blood-bowl-leagues/"}
+---
+
+=== notes ===
+Les traits des joueurs, qu'on ne choisit pas en progression.

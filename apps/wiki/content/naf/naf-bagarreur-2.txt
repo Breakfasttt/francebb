@@ -8,7 +8,7 @@ fields: {"nafKind": "Changement depuis BB2020", "nafSection": "Compétences", "b
 ---
 [b]Brawler[/b] — Page(s): 33, 126, 133 — Change
 
-Brawler cannot be used together with Pro to reroll two dice of a pool.
+[box]Brawler cannot be used together with Pro to reroll two dice of a pool.[/box]
 
 === traduction ===
-Bagarreur ne peut pas être utilisé avec Pro pour relancer deux dés d'un même lot.
+[box][wiki=bagarreur]Bagarreur[/wiki] ne peut pas être utilisé avec [wiki=pro]Pro[/wiki] pour relancer deux dés d'un même lot.[/box]

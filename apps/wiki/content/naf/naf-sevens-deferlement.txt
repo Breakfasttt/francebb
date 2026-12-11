@@ -8,7 +8,7 @@ fields: {"nafKind": "Errata", "nafSection": "Sevens", "bookPages": "137", "nafDa
 ---
 [b]Swarming[/b] — Page(s): 137 — Errata
 
-Swarming may take a team above seven players on the pitch.
+[box]Swarming may take a team above seven players on the pitch.[/box]
 
 === traduction ===
-Déferlement peut faire passer une équipe au-dessus de sept joueurs sur le terrain.
+[box][wiki=deferlement]Déferlement[/wiki] peut faire passer une équipe au-dessus de sept joueurs sur le terrain.[/box]

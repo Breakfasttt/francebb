@@ -7,7 +7,10 @@ sourceRef: Blood Bowl Designer's Commentary, novembre 2026 — https://assets.wa
 fields: {"faqKind": "Errata", "faqStatus": "Déjà dans la FAQ de mai 2026", "bookPages": "167", "faqDate": "novembre 2026 (publiée le 9 décembre 2026)", "clarifies": ["nains"]}
 ---
 [b]Page 167 – Dwarf Teams – Dwarf Runner[/b]
+
 - Add Agility (A) to their Secondary Skills.
 
 === traduction ===
-Page 167 – Équipes de Nains – Coureur Nain. Ajouter Agilité (A) à ses Compétences Secondaires.
+[b]Page 167 – Équipes de [wiki=nains]Nains[/wiki] – [wiki=nains-coureur-nain]Coureur Nain[/wiki].[/b]
+
+Ajouter [wiki=competences-d-agilite]Agilité[/wiki] (A) à ses [wiki=profils-de-joueurs-et-tests-de-caracteristiques#t-11-principale-secondaire]Compétences Secondaires[/wiki].

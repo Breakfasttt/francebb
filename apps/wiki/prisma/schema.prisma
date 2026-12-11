@@ -36,6 +36,8 @@ enum EntryType {
   NAF
   LORE
   KEYWORD
+  /// Page d'une rubrique (carte 230) : son introduction, son image, ses sous-groupes, sa place sur l'accueil
+  SECTION
 }
 
 enum RevisionStatus {

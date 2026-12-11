@@ -8,7 +8,7 @@ fields: {"nafKind": "FAQ", "nafSection": "Compétences", "bookPages": "56, 123, 
 ---
 [b]Arm Bar[/b] — Page(s): 56, 123, 133 — FAQ
 
-Arm Bar applies to players with the Pogo skill.
+[box]Arm Bar applies to players with the Pogo skill.[/box]
 
 === traduction ===
-Clé de Bras s'applique aux joueurs ayant Monté sur Ressort.
+[box][wiki=cle-de-bras]Clé de Bras[/wiki] s'applique aux joueurs ayant [wiki=monte-sur-ressort]Monté sur Ressort[/wiki].[/box]

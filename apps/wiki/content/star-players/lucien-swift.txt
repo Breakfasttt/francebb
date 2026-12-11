@@ -8,4 +8,4 @@ fields: {"ma": "7", "st": "3", "ag": "2+", "pa": "3+", "av": "9+", "cost": 30000
 [b]PO pour les deux :[/b] 300 000
 
 [b]RÈGLE SPÉCIALE[/b]
-[b]Travail en Tandem :[/b] Les Jumeaux Swift doivent être embauchés en tant que paire. De plus, si Lucien effectue une [wiki=actions-de-blocage]Action de Blocage[/wiki] contre un joueur adverse que Valen Marque aussi, Lucien peut relancer un unique dé de Blocage.
+[box][b]Travail en Tandem :[/b] Les Jumeaux Swift doivent être embauchés en tant que paire. De plus, si Lucien effectue une [wiki=actions-de-blocage]Action de Blocage[/wiki] contre un joueur adverse que [wiki=valen-swift]Valen[/wiki] [wiki=etat-des-joueurs#t-marquer-et-etre-marque]Marque[/wiki] aussi, Lucien peut relancer un unique [wiki=actions-de-blocage#t-des-de-blocage]dé de Blocage[/wiki].[/box]

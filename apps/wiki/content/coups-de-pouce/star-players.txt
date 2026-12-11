@@ -14,6 +14,6 @@ Les Star Players qu'on doit recruter par paire comptent pour un seul choix de St
 
 Il est possible que les deux équipes aient embauché le même Star Player, auquel cas, les deux équipes peuvent aligner le Star Player: l'un d'eux est simplement un sosie très talentueux!
 
-Les Star Players ne peuvent pas gagner de Points de Star Players, être élu JDM, ni gagner d'Améliorations de Joueur, et les Jets d'Élimination qu'on fait contre eux n'ont pas de conséquence après la fin du match: les Star Players sont assez fortunés pour se payer les meilleurs traitements médicaux et sorts de résurrection !
+Les Star Players ne peuvent pas gagner de [wiki=jeu-en-ligue#t-gagner-des-points-de-star-player]Points de Star Players[/wiki], être élu [wiki=jeu-en-ligue#t-joueur-du-match]JDM[/wiki], ni gagner d'[wiki=jeu-en-ligue#t-amelioration-de-joueur]Améliorations de Joueur[/wiki], et les [wiki=armure-et-blessures#t-jets-d-elimination]Jets d'Élimination[/wiki] qu'on fait contre eux n'ont pas de conséquence après la fin du match: les Star Players sont assez fortunés pour se payer les meilleurs traitements médicaux et sorts de résurrection !
 
-La liste des Star Players disponibles se trouve en pages 193-196. Le profil de chaque Star Player indique quelles équipes peut les embaucher et combien de pièces d'or leur embauche coûte. Vous trouverez d'autres Star Players dans le PDF de Star Players sur warhammer-community.com
+La liste des Star Players disponibles se trouve en [wiki=les-star-players]pages 193[/wiki]-196. Le profil de chaque Star Player indique quelles équipes peut les embaucher et combien de pièces d'or leur embauche coûte. Vous trouverez d'autres Star Players dans le PDF de Star Players sur warhammer-community.com

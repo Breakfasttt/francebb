@@ -6,4 +6,4 @@ sourceKind: GW_BOOK
 sourceRef: page 143
 fields: {"roll": "4"}
 ---
-Choisissez 1 joueur de votre équipe qui joue à ce match. Le joueur choisi améliore de 1 sa Caractéristique d'Armure (jusqu'à un maximum de 11+) pour la durée du match.
+Choisissez 1 joueur de votre équipe qui joue à ce match. Le joueur choisi améliore de 1 sa [wiki=profils-de-joueurs-et-tests-de-caracteristiques#t-9-ar-armure]Caractéristique d'Armure[/wiki] (jusqu'à un maximum de 11+) pour la durée du match.

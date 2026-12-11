@@ -5,6 +5,6 @@ sourceKind: GW_BOOK
 sourceRef: page 135
 fields: {"usage": "Passif", "mandatory": true}
 ---
-Un joueur ayant ce Trait ne peut jamais être en possession du ballon. Si ce joueur est censé tenter de Réceptionner ou Ramasser le ballon, il rate automatiquement comme s'il avait obtenu un 1 naturel.
+Un joueur ayant ce Trait ne peut jamais être en possession du ballon. Si ce joueur est censé tenter de [wiki=actions-de-passe#t-receptionner-le-ballon]Réceptionner[/wiki] ou [wiki=actions-de-mouvement#t-ramasser-le-ballon]Ramasser[/wiki] le ballon, il rate automatiquement comme s'il avait obtenu un 1 [wiki=principes-generaux#t-jets-naturels]naturel[/wiki].
 
-Un joueur ayant ce Trait ne peut pas tenter d'Intercepter une Passe.
+Un joueur ayant ce Trait ne peut pas tenter d'[wiki=actions-de-passe#t-interceptions]Intercepter[/wiki] une Passe.

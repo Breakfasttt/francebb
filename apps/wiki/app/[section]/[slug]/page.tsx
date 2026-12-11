@@ -8,15 +8,15 @@
  */
 import type { Metadata } from "next";
 import Link from "next/link";
-import { notFound } from "next/navigation";
-import type { ReactNode } from "react";
+import { notFound, redirect } from "next/navigation";
+import { Fragment, type ReactNode } from "react";
 import { PageHeader, SiteLayout } from "@bbfrance/app-shell";
 import { Button } from "@bbfrance/ui";
 import { entryPath, typeFromSection, typeInfo, type EntryTypeName } from "@/lib/entryTypes";
-import { getEntryPage, getWikiIndex, isGwContentHidden, linksForNames } from "@/lib/entries";
+import { getEntryPage, getExcerpts, getWikiIndex, isGwContentHidden, linksForNames } from "@/lib/entries";
 import type { EntryFieldValues } from "@/lib/entryFields";
 import { getWikiMember } from "@/lib/session";
-import AccessLetters from "../../components/AccessLetters";
+import AccessLetters, { AccessNames } from "../../components/AccessLetters";
 import Breadcrumb from "../../components/Breadcrumb";
 import Infobox from "../../components/Infobox";
 import Navbox, { navboxGroups } from "../../components/Navbox";
@@ -29,6 +29,7 @@ import WikiImage from "../../components/WikiImage";
 import WikiText from "../../components/WikiText";
 import { extractHeadings, hasFaqMarks, mentionsBookFigure, splitLede } from "@/lib/wikiText";
 import { playsForTeam } from "@/lib/playsFor";
+import { inducementAccess } from "@/lib/inducements";
 import { reverseGroups } from "@/lib/reverseLinks";
 
 type Props = { params: Promise<{ section: string; slug: string }> };
@@ -130,6 +131,8 @@ const STAT_NAMES = ["Mouvement", "Force", "Agilité", "Capacité de Passe", "Arm
 export default async function EntryPage({ params }: Props) {
   const entry = await load(params);
   if (!entry || !entry.currentRevision) notFound();
+  // La page d'une rubrique se lit sur la rubrique elle-même (introduction et liste) ; on y va directement
+  if (entry.type === "SECTION") redirect(`/${entry.slug.replace(/^rubrique-/, "")}`);
   const revision = entry.currentRevision;
   const fieldValues = (revision.fields ?? {}) as EntryFieldValues;
   const childSkills = entry.children.flatMap((child) => {
@@ -152,6 +155,26 @@ export default async function EntryPage({ params }: Props) {
   const availableStars = teamAffiliations.length
     ? index.filter((item) => item.type === "STAR_PLAYER" && Array.isArray(item.fields.playsFor) && playsForTeam((item.fields.playsFor as unknown[]).map(String), teamAffiliations))
     : [];
+  // Coups de Pouce qu'une équipe peut acheter (champ « Accessible à » de chaque Coup de Pouce)
+  const availableInducements = type === "TEAM"
+    ? index
+        .filter((item) => item.type === "INDUCEMENT")
+        .map((item) => ({
+          item,
+          access: inducementAccess(typeof item.fields.access === "string" ? item.fields.access : undefined, {
+            specialRules: Array.isArray(fieldValues.specialRules) ? fieldValues.specialRules.map(String) : [],
+            apothecary: fieldValues.apothecary === true,
+          }),
+        }))
+        .filter(({ access }) => access.available)
+        .map(({ item, access }) => {
+          // « 0-3 (0-6 pour les équipes avec …) » : le nombre dans sa colonne, la parenthèse avec les précisions
+          const rawMax = typeof item.fields.max === "string" ? item.fields.max : "";
+          const max = rawMax.replace(/\s*\(.*\)\s*$/, "");
+          const maxNote = rawMax.match(/\((.*)\)\s*$/)?.[1];
+          return { item, access, max, notes: [access.note, maxNote].filter((note): note is string => Boolean(note)) };
+        })
+    : [];
 
   // Page d'une catégorie de compétences : la liste de ses compétences, tirée de la catégorie de chaque fiche
   const skillCategory = type === "RULE" && typeof fieldValues.skillCategory === "string" ? fieldValues.skillCategory : null;
@@ -164,12 +187,21 @@ export default async function EntryPage({ params }: Props) {
   // Intertitres du texte affiché en premier (la traduction s'il y en a une), pour le sommaire
   const officialShown = !(gwHidden && isGw(revision.sourceKind));
   const headings = officialShown ? extractHeadings(revision.translation || revision.officialText) : [];
-  const toc: TocItem[] = [{ id: "texte-officiel", label: "Texte officiel", children: headings }];
+  // Joueur (positionnel) : son profil se lit dans la page (le livre n'a pas de texte à part pour un poste)
+  const isPlayer = type === "POSITIONAL" || type === "STAR_PLAYER";
+  const playerSkills = isPlayer && Array.isArray(fieldValues.skills) ? fieldValues.skills.map(String) : [];
+  const skillSlugs = playerSkills.map((skill) => links.get(skill)?.split("/").pop()).filter((slug): slug is string => Boolean(slug));
+  const skillExcerpts = isPlayer ? await getExcerpts(skillSlugs, gwHidden) : new Map<string, string>();
+  const showOfficial = Boolean(revision.officialText) || !isPlayer;
+  const toc: TocItem[] = [];
+  if (isPlayer) toc.push({ id: "profil", label: "Profil" });
+  if (showOfficial) toc.push({ id: "texte-officiel", label: "Texte officiel", children: headings });
   if (skillCategory) toc.push({ id: "competences-de-la-categorie", label: "Compétences de la catégorie" });
   const autoLists = reverseGroups(entry.slug, index);
   for (const group of autoLists) toc.push({ id: group.id, label: group.title.replace(/ \(\d+\)$/, "") });
   if (entry.children.length) toc.push({ id: "joueurs", label: type === "TEAM" ? "Joueurs" : "Pages liées" });
   if (availableStars.length) toc.push({ id: "star-players-disponibles", label: "Star Players disponibles" });
+  if (availableInducements.length) toc.push({ id: "coups-de-pouce-disponibles", label: "Coups de Pouce disponibles" });
   if (revision.body) toc.push({ id: "notes", label: "Notes et exemples" });
   if (revision.tips) toc.push({ id: "conseils", label: "Conseils de jeu" });
   if (clarifications.length) toc.push({ id: "precisions", label: "Précisions FAQ et NAF" });
@@ -200,16 +232,11 @@ export default async function EntryPage({ params }: Props) {
             action={
               <div className="flex flex-col gap-2">
                 <Button asChild variant="secondary" size="tap">
-                  <Link href={editHref}>Proposer une modification</Link>
+                  <Link href={editHref}>Modifier la page</Link>
                 </Button>
                 <Link href={`${path}/historique`} className="inline-flex min-h-11 items-center text-sm text-bb-text underline decoration-bb-border underline-offset-4 hover:text-bb-accent-text">
                   Historique de la page
                 </Link>
-                {entry._count.revisions > 0 && (
-                  <p className="text-sm text-bb-text-muted">
-                    {entry._count.revisions === 1 ? "1 proposition attend" : `${entry._count.revisions} propositions attendent`} sa relecture.
-                  </p>
-                )}
               </div>
             }
           />
@@ -219,7 +246,8 @@ export default async function EntryPage({ params }: Props) {
         <div className={`flex flex-col gap-6 lg:grid lg:items-start lg:gap-10 ${hasInfo || showToc ? "lg:grid-cols-[minmax(0,1fr)_300px]" : ""}`}>
           {(hasInfo || showToc) && (
             <div className="flex flex-col gap-6 lg:order-2 lg:self-stretch">
-              {hasInfo && <Infobox title={entry.title} type={type} fields={fieldValues} hideGwImages={gwHidden} links={links} parent={parent} source={source} />}
+              {hasInfo && isPlayer && <div className="max-lg:hidden"><Infobox title={entry.title} type={type} fields={fieldValues} hideGwImages={gwHidden} links={links} parent={parent} source={source} /></div>}
+              {hasInfo && !isPlayer && <Infobox title={entry.title} type={type} fields={fieldValues} hideGwImages={gwHidden} links={links} parent={parent} source={source} />}
               {showToc && <SideToc items={toc} />}
             </div>
           )}
@@ -228,6 +256,97 @@ export default async function EntryPage({ params }: Props) {
             {!hasInfo && source}
             {showToc && <MobileTocBar items={toc} />}
 
+            {isPlayer && (
+              <Section id="profil" title="Profil" editHref={editAt("champ-fields")}>
+                <div className="overflow-x-auto rounded-bb-md border border-bb-border">
+                  <table className="w-full border-collapse text-center tabular-nums">
+                    <thead className="bg-bb-surface-2 font-bb-heading text-xs text-bb-text-muted">
+                      <tr>
+                        {typeof fieldValues.qty === "string" && <th scope="col" className="px-2 py-2">Nombre</th>}
+                        {STAT_LABELS.map((label, i) => (
+                          <th key={label} scope="col" className="px-2 py-2"><abbr title={STAT_NAMES[i]} className="no-underline">{label}</abbr></th>
+                        ))}
+                        {typeof fieldValues.cost === "number" && <th scope="col" className="px-2 py-2">Coût</th>}
+                      </tr>
+                    </thead>
+                    <tbody>
+                      <tr>
+                        {typeof fieldValues.qty === "string" && <td className="px-2 py-3 text-bb-text">{fieldValues.qty}</td>}
+                        {STAT_KEYS.map((key) => (
+                          <td key={key} className="px-2 py-3 font-bb-display text-2xl text-bb-text">{String(fieldValues[key] ?? "")}</td>
+                        ))}
+                        {typeof fieldValues.cost === "number" && <td className="px-2 py-3 whitespace-nowrap text-bb-text">{fieldValues.cost.toLocaleString("fr-FR")} po</td>}
+                      </tr>
+                    </tbody>
+                  </table>
+                </div>
+                <p className="text-xs text-bb-text-muted">M Mouvement · F Force · AG Agilité · CP Capacité de Passe · AR Armure</p>
+
+                {playerSkills.length > 0 && (
+                  <div className="flex flex-col gap-2">
+                    <h3 className="font-bb-heading text-sm text-bb-text-muted">Compétences et traits</h3>
+                    <dl className="flex flex-col divide-y divide-bb-border border-y border-bb-border">
+                      {playerSkills.map((skill) => {
+                        const href = links.get(skill);
+                        const slug = href?.split("/").pop();
+                        const excerpt = slug ? skillExcerpts.get(slug) : undefined;
+                        return (
+                          <div key={skill} className="flex flex-col gap-0.5 py-2.5">
+                            <dt className="font-semibold text-bb-text">
+                              {href ? <Link href={href} data-wiki-slug={slug} className="underline decoration-bb-border underline-offset-4 hover:text-bb-accent-text">{skill}</Link> : skill}
+                            </dt>
+                            {excerpt && <dd className="text-sm leading-relaxed text-bb-text-muted">{excerpt}</dd>}
+                          </div>
+                        );
+                      })}
+                    </dl>
+                  </div>
+                )}
+
+                {(typeof fieldValues.primary === "string" || typeof fieldValues.secondary === "string" || parent || Array.isArray(fieldValues.keywords) || Array.isArray(fieldValues.playsFor)) && (
+                  <dl className="grid gap-x-4 gap-y-1 text-sm sm:grid-cols-[10rem_minmax(0,1fr)]">
+                    {parent && (
+                      <>
+                        <dt className="font-bb-heading text-xs text-bb-text-muted sm:pt-0.5">Équipe</dt>
+                        <dd><Link href={parent.href} data-wiki-slug={parent.href.split("/").pop()} className="text-bb-text underline decoration-bb-border underline-offset-4 hover:text-bb-accent-text">{parent.title}</Link></dd>
+                      </>
+                    )}
+                    {(["playsFor", "keywords"] as const).map((key) =>
+                      Array.isArray(fieldValues[key]) && (fieldValues[key] as string[]).length > 0 ? (
+                        <Fragment key={key}>
+                          <dt className="font-bb-heading text-xs text-bb-text-muted sm:pt-0.5">{key === "playsFor" ? "Joue pour" : "Mots-clés"}</dt>
+                          <dd className="text-bb-text">
+                            {(fieldValues[key] as string[]).map((name, i) => {
+                              const href = links.get(name);
+                              return (
+                                <span key={name}>
+                                  {i > 0 && ", "}
+                                  {href ? <Link href={href} data-wiki-slug={href.split("/").pop()} className="underline decoration-bb-border underline-offset-4 hover:text-bb-accent-text">{name}</Link> : name}
+                                </span>
+                              );
+                            })}
+                          </dd>
+                        </Fragment>
+                      ) : null
+                    )}
+                    {typeof fieldValues.primary === "string" && (
+                      <>
+                        <dt className="font-bb-heading text-xs text-bb-text-muted sm:pt-0.5">Accès principal</dt>
+                        <dd className="text-bb-text"><AccessNames value={fieldValues.primary} /></dd>
+                      </>
+                    )}
+                    {typeof fieldValues.secondary === "string" && (
+                      <>
+                        <dt className="font-bb-heading text-xs text-bb-text-muted sm:pt-0.5">Accès secondaire</dt>
+                        <dd className="text-bb-text"><AccessNames value={fieldValues.secondary} /></dd>
+                      </>
+                    )}
+                  </dl>
+                )}
+              </Section>
+            )}
+
+            {showOfficial && (
             <Section id="texte-officiel" title="Texte officiel" editHref={editAt("champ-officialText")}>
               {revision.officialText ? (
                 <>
@@ -248,6 +367,7 @@ export default async function EntryPage({ params }: Props) {
                 </p>
               )}
             </Section>
+            )}
 
             {image && (
               <WikiImage
@@ -405,17 +525,96 @@ export default async function EntryPage({ params }: Props) {
 
             {availableStars.length > 0 && (
               <Section id="star-players-disponibles" title={`Star Players disponibles (${availableStars.length})`}>
-                <ul className="flex flex-wrap gap-x-4 text-sm leading-8">
+                <ul className="flex flex-col divide-y divide-bb-border border-y border-bb-border lg:hidden">
                   {availableStars.map((star) => (
-                    <li key={star.slug} className="whitespace-nowrap">
-                      <Link href={entryPath("STAR_PLAYER", star.slug)} data-wiki-slug={star.slug} className="text-bb-text underline decoration-bb-border underline-offset-4 hover:text-bb-accent-text">{star.title}</Link>
-                      {typeof star.fields.cost === "number" && <span className="ml-1.5 text-bb-text-muted tabular-nums">{star.fields.cost.toLocaleString("fr-FR")} po</span>}
+                    <li key={star.slug} className="flex flex-col gap-1 py-2.5">
+                      <div className="flex items-baseline gap-3">
+                        <Link href={entryPath("STAR_PLAYER", star.slug)} data-wiki-slug={star.slug} className="flex-1 font-semibold text-bb-text hover:text-bb-accent-text">{star.title}</Link>
+                        {typeof star.fields.cost === "number" && <span className="shrink-0 text-sm tabular-nums text-bb-text">{star.fields.cost.toLocaleString("fr-FR")} po</span>}
+                      </div>
+                      <p className="flex flex-wrap gap-x-3 text-sm tabular-nums text-bb-text">
+                        {STAT_KEYS.map((key, i) => (
+                          <span key={key}><abbr title={STAT_NAMES[i]} className="text-xs text-bb-text-muted no-underline">{STAT_LABELS[i]}</abbr> {String(star.fields[key] ?? "")}</span>
+                        ))}
+                      </p>
                     </li>
                   ))}
                 </ul>
+                <div className="overflow-x-auto rounded-bb-md border border-bb-border max-lg:hidden">
+                  <table className="w-full border-collapse text-sm tabular-nums">
+                    <thead className="bg-bb-surface-2 font-bb-heading text-xs text-bb-text-muted">
+                      <tr>
+                        <th scope="col" className="px-3 py-2 text-left">Star Player</th>
+                        {STAT_LABELS.map((label, i) => (
+                          <th key={label} scope="col" className="px-2 py-2 text-center"><abbr title={STAT_NAMES[i]} className="no-underline">{label}</abbr></th>
+                        ))}
+                        <th scope="col" className="px-3 py-2 text-left">Règle spéciale</th>
+                        <th scope="col" className="px-3 py-2 text-right">Coût</th>
+                      </tr>
+                    </thead>
+                    <tbody>
+                      {availableStars.map((star) => (
+                        <tr key={star.slug} className="border-t border-bb-border">
+                          <th scope="row" className="px-3 py-2 text-left font-semibold">
+                            <Link href={entryPath("STAR_PLAYER", star.slug)} data-wiki-slug={star.slug} className="text-bb-text hover:text-bb-accent-text">{star.title}</Link>
+                          </th>
+                          {STAT_KEYS.map((key) => (
+                            <td key={key} className="px-2 py-2 text-center">{String(star.fields[key] ?? "")}</td>
+                          ))}
+                          <td className="px-3 py-2 text-bb-text-muted">{typeof star.fields.specialRule === "string" ? star.fields.specialRule : ""}</td>
+                          <td className="px-3 py-2 text-right whitespace-nowrap">{typeof star.fields.cost === "number" ? `${star.fields.cost.toLocaleString("fr-FR")} po` : ""}</td>
+                        </tr>
+                      ))}
+                    </tbody>
+                  </table>
+                </div>
                 <p className="text-sm text-bb-text-muted">
                   D&apos;après sa ligue et ses règles spéciales{teamAffiliations.length ? ` (${teamAffiliations.join(", ")})` : ""}, Star Players « toute équipe » compris.
                 </p>
+              </Section>
+            )}
+
+            {availableInducements.length > 0 && (
+              <Section id="coups-de-pouce-disponibles" title={`Coups de Pouce disponibles (${availableInducements.length})`}>
+                <ul className="flex flex-col divide-y divide-bb-border border-y border-bb-border lg:hidden">
+                  {availableInducements.map(({ item, max, notes }) => (
+                    <li key={item.slug} className="flex flex-col gap-1 py-2.5">
+                      <div className="flex items-baseline gap-3">
+                        <Link href={entryPath("INDUCEMENT", item.slug)} data-wiki-slug={item.slug} className="flex-1 font-semibold text-bb-text hover:text-bb-accent-text">{item.title}</Link>
+                        {typeof item.fields.cost === "number" && <span className="shrink-0 text-sm tabular-nums text-bb-text">{item.fields.cost.toLocaleString("fr-FR")} po</span>}
+                      </div>
+                      <p className="flex flex-wrap gap-x-3 text-sm text-bb-text">
+                        {max && <span><span className="text-bb-text-muted">Nombre</span> <span className="tabular-nums">{max}</span></span>}
+                        {notes.map((note) => <span key={note} className="text-bb-text-muted">{note}</span>)}
+                      </p>
+                    </li>
+                  ))}
+                </ul>
+                <div className="overflow-x-auto rounded-bb-md border border-bb-border max-lg:hidden">
+                  <table className="w-full border-collapse text-sm">
+                    <thead className="bg-bb-surface-2 font-bb-heading text-xs text-bb-text-muted">
+                      <tr>
+                        <th scope="col" className="px-3 py-2 text-left">Coup de Pouce</th>
+                        <th scope="col" className="px-3 py-2 text-center">Nombre</th>
+                        <th scope="col" className="px-3 py-2 text-right">Coût</th>
+                        <th scope="col" className="px-3 py-2 text-left">Précision</th>
+                      </tr>
+                    </thead>
+                    <tbody>
+                      {availableInducements.map(({ item, max, notes }) => (
+                        <tr key={item.slug} className="border-t border-bb-border">
+                          <th scope="row" className="px-3 py-2 text-left font-semibold">
+                            <Link href={entryPath("INDUCEMENT", item.slug)} data-wiki-slug={item.slug} className="whitespace-nowrap text-bb-text hover:text-bb-accent-text">{item.title}</Link>
+                          </th>
+                          <td className="px-3 py-2 text-center tabular-nums whitespace-nowrap">{max}</td>
+                          <td className="px-3 py-2 text-right tabular-nums whitespace-nowrap">{typeof item.fields.cost === "number" ? `${item.fields.cost.toLocaleString("fr-FR")} po` : <span className="text-bb-text-muted">—</span>}</td>
+                          <td className="px-3 py-2 text-bb-text-muted">{notes.join(" ; ")}</td>
+                        </tr>
+                      ))}
+                    </tbody>
+                  </table>
+                </div>
+                <p className="text-sm text-bb-text-muted">D&apos;après le champ « Accessible à » de chaque Coup de Pouce ; ceux des ligues à thème du Spike! n&apos;y figurent pas.</p>
               </Section>
             )}
 

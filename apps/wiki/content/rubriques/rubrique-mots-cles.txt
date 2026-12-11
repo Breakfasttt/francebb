@@ -1,0 +1,10 @@
+---
+type: SECTION
+title: Mots-clés
+sortKey: 40
+sourceKind: COMMUNITY
+fields: {"group":"Le jeu","homeOrder":40,"homeHidden":true}
+---
+
+=== notes ===
+Les mots-clés des joueurs : leur poste (Blitzeur, Gros Bras…) et leur peuple (Humain, Elfe…).

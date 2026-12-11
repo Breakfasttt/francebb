@@ -6,12 +6,16 @@ sourceRef: page 163
 fields: {"tier": "2", "rerollCost": 60000, "apothecary": true, "specialRules": [], "leagues": ["Classique du Vieux Monde"], "image": "https://assets.warhammer-community.com/bb_bretonnia-oct22-teampic-sduftijre1.jpg", "imageSource": "https://www.warhammer-community.com/en-gb/articles/axbbe1m8/gallantry-and-gleaming-armour-abound-as-the-bretonnians-hit-the-gridiron/"}
 ---
 [b]ÉQUIPES CÉLÈBRES : BRIONNE BARONS, COURONNE LIONS, CARCASSONNE LANCERS[/b]
-La Bretonnie est une terre où la chevalerie, les serments d'honneur et les hauts faits de bravoure sont tenus en bien plus haute estime que n'importe quelle autre forme de reconnaissance, surtout dans le Blood Bowl. Bien que relativement récentes sur les terrains du Vieux Monde, les équipes de Bretonniens ont su rapidement gagner l'amour des fans. Ceci est dû au fait que les Chevaliers qui composent l'équipe font preuve d'un courage à toute épreuve et se dressent volontiers face à des adversaires faisant plusieurs fois leur taille afin de démontrer leur bravoure et de s'attirer les faveurs et bénédictions de la Dame de Bretonnie. Au côté des Chevaliers adoubés se tiennent leurs écuyers ; de jeunes hommes et femmes capables et volontaires qui ont juré de soutenir leur maître contre tout adversaire, aussi terrible soit-il. Bien que certains considèrent la dévotion absolue des équipes de Bretonniens à leurs voeux comme une forme de stupidité, nul ne conteste que ces équipes comptent parmi les plus braves et intrépides du monde du Blood Bowl !
+La Bretonnie est une terre où la chevalerie, les serments d'honneur et les hauts faits de bravoure sont tenus en bien plus haute estime que n'importe quelle autre forme de reconnaissance, surtout dans le Blood Bowl.
 
-[b]LIGUES :[/b] [wiki=classique-du-vieux-monde]Classique du Vieux Monde[/wiki]
+Bien que relativement récentes sur les terrains du Vieux Monde, les équipes de Bretonniens ont su rapidement gagner l'amour des fans. Ceci est dû au fait que les Chevaliers qui composent l'équipe font preuve d'un courage à toute épreuve et se dressent volontiers face à des adversaires faisant plusieurs fois leur taille afin de démontrer leur bravoure et de s'attirer les faveurs et bénédictions de la Dame de Bretonnie.
+
+Au côté des Chevaliers adoubés se tiennent leurs [wiki=bretonniens-ecuyer-bretonnien]écuyers[/wiki] ; de jeunes hommes et femmes capables et volontaires qui ont juré de soutenir leur maître contre tout adversaire, aussi terrible soit-il. Bien que certains considèrent la dévotion absolue des équipes de Bretonniens à leurs voeux comme une forme de stupidité, nul ne conteste que ces équipes comptent parmi les plus braves et intrépides du monde du Blood Bowl !
+
+[box][b]LIGUES :[/b] [wiki=classique-du-vieux-monde]Classique du Vieux Monde[/wiki]
 [b]RÈGLES SPÉCIALES :[/b] Néant
 
-0-8 relances d'équipe : 60 000 pièces d'or chacune. Apothicaire : OUI
+0-8 relances d'équipe : 60 000 pièces d'or chacune. [wiki=armure-et-blessures#t-apothicaires]Apothicaire[/wiki] : OUI[/box]
 
 === notes ===
 Catégorie d'équipe ([wiki=jeu-egal]Jeu Égal[/wiki]) : 2, d'après la liste officielle de Games Workshop ([url=https://assets.warhammer-community.com/eng_20-05_blood_bowl_teamtiers-rhnqpyom8r-4rpfatdubw.pdf]Team Tiers[/url], mai 2026).

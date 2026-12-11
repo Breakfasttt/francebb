@@ -8,7 +8,7 @@ fields: {"nafKind": "Errata", "nafSection": "Compétences", "bookPages": "126, F
 ---
 [b]Brawler[/b] — Page(s): 126, FAQ — Errata
 
-Brawler can only be used once per activation and not on a Blitz Action.
+[box]Brawler can only be used once per activation and not on a Blitz Action.[/box]
 
 === traduction ===
-Bagarreur ne peut être utilisé qu'une fois par activation, et pas lors d'une Action de Blitz.
+[box][wiki=bagarreur]Bagarreur[/wiki] ne peut être utilisé qu'une fois par activation, et pas lors d'une [wiki=actions-de-blitz]Action de Blitz[/wiki].[/box]

@@ -7,9 +7,10 @@ sourceRef: Blood Bowl Designer's Commentary, novembre 2026 — https://assets.wa
 fields: {"faqKind": "Question-réponse", "faqStatus": "Déjà dans la FAQ de mai 2026", "bookPages": "135", "faqDate": "novembre 2026 (publiée le 9 décembre 2026)", "clarifies": ["chaines-et-boulet", "saboteur"]}
 ---
 [b]Q:[/b] Can a player with the Ball & Chain Trait have the [wiki=saboteur]Saboteur[/wiki] Skill? (pg. 135)
-[b]A:[/b] Yes, so long as they also have the Secret Weapon Trait.
+
+[box][b]A:[/b] Yes, so long as they also have the Secret Weapon Trait.[/box]
 
 === traduction ===
-Q : Un joueur avec le Trait Chaîne et Boulet peut-il avoir la Compétence Saboteur ? (p. 135)
+[b]Q :[/b] Un joueur avec le Trait [wiki=chaines-et-boulet]Chaîne et Boulet[/wiki] peut-il avoir la Compétence [wiki=saboteur]Saboteur[/wiki] ? (p. 135)
 
-R : Oui, tant qu'il a aussi le Trait Arme Secrète.
+[box][b]R :[/b] Oui, tant qu'il a aussi le Trait [wiki=arme-secrete]Arme Secrète[/wiki].[/box]

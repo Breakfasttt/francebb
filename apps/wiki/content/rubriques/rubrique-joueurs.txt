@@ -1,0 +1,10 @@
+---
+type: SECTION
+title: Joueurs
+sortKey: 100
+sourceKind: COMMUNITY
+fields: {"group":"Équipes et joueurs","homeOrder":100,"image":"https://assets.warhammer-community.com/articles/155e2439-18ca-445d-92eb-8826b821306b/m1fiwshipx3a8ven.jpg","imageSource":"https://www.warhammer-community.com/en-gb/articles/QDKaW64U/blood-bowl-team-showcase-the-warhammer-design-studio-league/"}
+---
+
+=== notes ===
+Chaque positionnel d'équipe : caractéristiques, coût, compétences.

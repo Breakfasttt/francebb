@@ -6,4 +6,4 @@ sourceKind: GW_BOOK
 sourceRef: page 143
 fields: {"roll": "7"}
 ---
-Désignez au hasard 1 joueur adverse qui joue à ce match. Le joueur désigné réduit de 1 sa Caractéristique de Mouvement (jusqu'à un minimum de 1) pour la durée du match.
+[wiki=principes-generaux#t-designer-au-hasard-un-joueur]Désignez au hasard[/wiki] 1 joueur adverse qui joue à ce match. Le joueur désigné réduit de 1 sa [wiki=profils-de-joueurs-et-tests-de-caracteristiques#t-5-m-mouvement]Caractéristique de Mouvement[/wiki] (jusqu'à un minimum de 1) pour la durée du match.

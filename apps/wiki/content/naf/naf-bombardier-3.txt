@@ -8,7 +8,7 @@ fields: {"nafKind": "Changement depuis BB2020", "nafSection": "Compétences", "b
 ---
 [b][wiki=bombardier]Bombardier[/wiki][/b] — Page(s): 35, 125 — Change
 
-Knocking Down team mates with the explosion causes a Turnover.
+[box]Knocking Down team mates with the explosion causes a [wiki=principes-generaux#t-le-turnover]Turnover[/wiki].[/box]
 
 === traduction ===
-Plaquer des coéquipiers avec l'explosion cause un Turnover.
+[box][wiki=etat-des-joueurs#t-etre-plaque]Plaquer[/wiki] des coéquipiers avec l'explosion cause un [wiki=principes-generaux#t-le-turnover]Turnover[/wiki].[/box]

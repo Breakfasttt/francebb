@@ -8,7 +8,7 @@ fields: {"nafKind": "Changement depuis BB2020", "nafSection": "Règles général
 ---
 [b]Jumping over Players[/b] — Page(s): 56, FAQ — Change
 
-Jumping is not limited to once per activation.
+[box]Jumping is not limited to once per activation.[/box]
 
 === traduction ===
-Sauter n'est pas limité à une fois par activation.
+[box][wiki=actions-de-mouvement#t-bondir-par-dessus-des-joueurs]Sauter[/wiki] n'est pas limité à une fois par activation.[/box]

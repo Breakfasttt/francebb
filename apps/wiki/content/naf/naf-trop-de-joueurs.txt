@@ -6,9 +6,9 @@ sourceKind: NAF
 sourceRef: https://www.thenaf.net/naf-recommendations-and-clarifications-for-bb2025/ — 3. General items
 fields: {"nafKind": "Changement depuis BB2020", "nafSection": "Règles générales", "bookPages": "47", "nafDate": "9 décembre 2026", "clarifies": ["le-debut-d-une-phase"]}
 ---
-[b]Too many players[/b] — Page(s): 47 — Change
+[b][wiki=le-debut-d-une-phase#t-trop-de-joueurs]Too many players[/wiki][/b] — Page(s): 47 — Change
 
-Opponent chooses players (excluding ball carrier or Star) for Reserve.
+[box]Opponent chooses players (excluding ball carrier or Star) for Reserve.[/box]
 
 === traduction ===
-L'adversaire choisit les joueurs (hors porteur du ballon et Star Players) envoyés en Réserve.
+[box]L'adversaire choisit les joueurs (hors porteur du ballon et [wiki=star-players]Star Players[/wiki]) envoyés en Réserve.[/box]

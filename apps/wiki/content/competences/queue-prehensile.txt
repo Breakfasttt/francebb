@@ -5,6 +5,6 @@ sourceKind: GW_BOOK
 sourceRef: page 134
 fields: {"category": "Mutation", "usage": "Active"}
 ---
-Quand un joueur adverse tente d'Esquiver, de Bondir ou de Sauter depuis une case dans la Zone de Tacle de ce joueur, il applique un modificateur de -1 supplémentaire au Test d'Agilité.
+Quand un joueur adverse tente d'[wiki=actions-de-mouvement#t-esquiver]Esquiver[/wiki], de [wiki=actions-de-mouvement#t-bondir-par-dessus-des-joueurs]Bondir[/wiki] ou de [wiki=saut]Sauter[/wiki] depuis une case dans la [wiki=etat-des-joueurs#t-zones-de-tacle]Zone de Tacle[/wiki] de ce joueur, il applique un modificateur de -1 supplémentaire au [wiki=profils-de-joueurs-et-tests-de-caracteristiques#t-7-ag-agilite]Test d'Agilité[/wiki].
 
 Si un joueur tente de quitter la Zone de Tacle de plusieurs joueurs ayant cette Compétence en même temps, un seul de ces joueurs peut utiliser cette Compétence.

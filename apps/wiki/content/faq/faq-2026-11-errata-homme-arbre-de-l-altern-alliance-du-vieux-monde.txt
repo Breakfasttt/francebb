@@ -7,7 +7,10 @@ sourceRef: Blood Bowl Designer's Commentary, novembre 2026 — https://assets.wa
 fields: {"faqKind": "Errata", "faqStatus": "Déjà dans la FAQ de mai 2026", "bookPages": "180", "faqDate": "novembre 2026 (publiée le 9 décembre 2026)", "clarifies": ["alliance-du-vieux-monde"]}
 ---
 [b]Page 180 – Old World Alliance Teams – Altern[/b]
+
 - Add Loner (4+) to the Skills and Traits.
 
 === traduction ===
-Page 180 – Équipes de l'Alliance du Vieux Monde – Homme-arbre de l'Altern. Ajouter Solitaire (4+) à ses Compétences et Traits.
+[b]Page 180 – Équipes de l'[wiki=alliance-du-vieux-monde]Alliance du Vieux Monde[/wiki] – [wiki=alliance-du-vieux-monde-homme-arbre-gros-bras]Homme-arbre de l[/wiki]'Altern.[/b]
+
+Ajouter [wiki=solitaire-x]Solitaire[/wiki] (4+) à ses Compétences et Traits.

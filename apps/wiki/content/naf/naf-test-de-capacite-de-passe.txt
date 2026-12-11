@@ -8,9 +8,9 @@ fields: {"nafKind": "Errata", "nafSection": "Règles générales", "bookPages": 
 ---
 [b]Passing Test[/b] — Page(s): 37, 71, 77, FAQ — Errata
 
-[b]If the Passing Ability Test is lower than a 1 after modifiers, or a natural 1, the Pass is Fumbled.[/b]
+[box][b]If the Passing Ability Test is lower than a 1 after modifiers, or a natural 1, the Pass is Fumbled.[/b][/box]
 
 === traduction ===
-Si le Test de Capacité de Passe donne moins de 1 après modificateurs, ou un 1 naturel, la Passe est une Maladresse.
+[box]Si le Test de [wiki=profils-de-joueurs-et-tests-de-caracteristiques#t-8-cp-capacite-de-passe]Capacité de Passe[/wiki] donne moins de 1 après modificateurs, ou un 1 naturel, la Passe est une [wiki=actions-de-passe#t-maladresse-sur-passe]Maladresse[/wiki].[/box]
 
 [i]En gras sur la page de la NAF : changement depuis la version d'août 2026.[/i]

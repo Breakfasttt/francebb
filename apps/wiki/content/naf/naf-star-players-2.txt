@@ -8,7 +8,7 @@ fields: {"nafKind": "FAQ", "nafSection": "Règles générales", "bookPages": "14
 ---
 [b][wiki=star-players]Star Players[/wiki][/b] — Page(s): 148 — FAQ
 
-Both teams may hire the same Star Player.
+[box]Both teams may hire the same Star Player.[/box]
 
 === traduction ===
-Les deux équipes peuvent engager le même Star Player.
+[box]Les deux équipes peuvent engager le même [wiki=star-players]Star Player[/wiki].[/box]

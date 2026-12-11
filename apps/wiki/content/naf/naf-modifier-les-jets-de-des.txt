@@ -8,7 +8,7 @@ fields: {"nafKind": "Errata", "nafSection": "Règles générales", "bookPages": 
 ---
 [b]Modifying Dice Rolls[/b] — Page(s): 33, FAQ — Errata
 
-Dice may be modified below 1, or above 6.
+[box]Dice may be modified below 1, or above 6.[/box]
 
 === traduction ===
-Les dés peuvent être modifiés en dessous de 1 ou au-dessus de 6.
+[box]Les dés peuvent être [wiki=principes-generaux#t-modifier-un-jet-de-des]modifiés[/wiki] en dessous de 1 ou au-dessus de 6.[/box]

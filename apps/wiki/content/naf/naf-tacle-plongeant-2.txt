@@ -8,7 +8,7 @@ fields: {"nafKind": "Changement depuis BB2020", "nafSection": "Compétences", "b
 ---
 [b]Diving Tackle[/b] — Page(s): 38, 127 — Change
 
-Diving Tackle triggers when a player leaves the Tackle Zone, not square.
+[box]Diving Tackle triggers when a player leaves the Tackle Zone, not square.[/box]
 
 === traduction ===
-Tacle Plongeant se déclenche quand un joueur quitte la Zone de Tacle, pas la case.
+[box][wiki=tacle-plongeant]Tacle Plongeant[/wiki] se déclenche quand un joueur quitte la [wiki=etat-des-joueurs#t-zones-de-tacle]Zone de Tacle[/wiki], pas la case.[/box]

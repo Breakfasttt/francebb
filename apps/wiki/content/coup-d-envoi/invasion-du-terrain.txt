@@ -6,4 +6,4 @@ sourceKind: GW_BOOK
 sourceRef: page 48
 fields: {"roll": "12"}
 ---
-Chaque Coach jette un D6 et y ajoute son Facteur de Popularité. Le Coach au résultat le plus bas, ou les deux en cas d'égalité, désigne au hasard D3 de ses joueurs sur le terrain. Les joueurs choisis sont immédiatement Mis à Terre et deviennent Sonnés.
+Chaque Coach jette un D6 et y ajoute son [wiki=un-match-en-deux-mi-temps#t-facteur-de-popularite]Facteur de Popularité[/wiki]. Le Coach au résultat le plus bas, ou les deux en cas d'égalité, [wiki=principes-generaux#t-designer-au-hasard-un-joueur]désigne au hasard[/wiki] D3 de ses joueurs sur le terrain. Les joueurs choisis sont immédiatement [wiki=etat-des-joueurs#t-mis-a-terre]Mis à Terre[/wiki] et deviennent [wiki=etat-des-joueurs#t-sonne]Sonnés[/wiki].

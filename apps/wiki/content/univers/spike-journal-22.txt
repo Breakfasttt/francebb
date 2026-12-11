@@ -12,7 +12,7 @@ sourceRef: Sommaire d'après Blood Bowl Base (bloodbowlbase.ru/bb2025/spike_jour
 [b]Contenu de jeu :[/b]
 [list]
 [*]Le terrain du Sevens et les fosses
-[*]Recruter une équipe de Sevens : budget, nombre de joueurs, postes, relances, personnel (Coachs Assistants, Cheerleaders, Apothicaire, Fans Dévoués)
+[*]Recruter une équipe de Sevens : budget, nombre de joueurs, postes, relances, personnel (Coachs Assistants, Cheerleaders, [wiki=armure-et-blessures#t-apothicaires]Apothicaire[/wiki], Fans Dévoués)
 [*]Jouer au Sevens : placement, coup d'envoi et tableau d'événements, blessures (tableaux du Sevens et des Minus), arbitres amateurs, remises en jeu, Vétérans
 [*][wiki=jeu-en-ligue]Jeu en Ligue[/wiki] : séquence d'avant-match, Journaliers, [wiki=acheter-des-coups-de-pouce]Coups de Pouce[/wiki]
 [/list]

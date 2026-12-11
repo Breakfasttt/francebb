@@ -7,9 +7,10 @@ sourceRef: Blood Bowl Designer's Commentary, novembre 2026 — https://assets.wa
 fields: {"faqKind": "Question-réponse", "faqStatus": "Déjà dans la FAQ de mai 2026", "bookPages": "124", "faqDate": "novembre 2026 (publiée le 9 décembre 2026)", "clarifies": ["chaines-et-boulet"]}
 ---
 [b]Q:[/b] If my Ball & Chain player is Pushed Into the Crowd and the Stunned result is rolled, are they KO’d like normal? (pg. 124)
-[b]A:[/b] No. This only applies when they are Knocked Down or Placed Prone – in this case, we presume the team’s sideline staff have deployed the Fanatic nets to stop the destruction early!
+
+[box][b]A:[/b] No. This only applies when they are Knocked Down or Placed Prone – in this case, we presume the team’s sideline staff have deployed the Fanatic nets to stop the destruction early![/box]
 
 === traduction ===
-Q : Si mon joueur avec Chaîne et Boulet est Repoussé dans le Public et qu'on obtient le résultat Sonné, est-il K.-O. comme d'habitude ? (p. 124)
+[b]Q :[/b] Si mon joueur avec [wiki=chaines-et-boulet]Chaîne et Boulet[/wiki] est [wiki=actions-de-blocage#t-pousse-dans-le-public]Repoussé dans le Public[/wiki] et qu'on obtient le résultat [wiki=etat-des-joueurs#t-sonne]Sonné[/wiki], est-il K.-O. comme d'habitude ? (p. 124)
 
-R : Non. Cela ne s'applique que s'il est Plaqué ou Mis À Terre – dans ce cas, on suppose que le staff de l'équipe a déployé les filets à Fanatique pour arrêter le carnage plus tôt !
+[box][b]R :[/b] Non. Cela ne s'applique que s'il est [wiki=etat-des-joueurs#t-etre-plaque]Plaqué[/wiki] ou Mis [wiki=etat-des-joueurs#t-a-terre]À Terre[/wiki] – dans ce cas, on suppose que le staff de l'équipe a déployé les filets à Fanatique pour arrêter le carnage plus tôt ![/box]

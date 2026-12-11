@@ -6,7 +6,7 @@ sourceKind: GW_BOOK
 sourceRef: page 152
 ---
 [b]BAGARRE DES TERRES ARIDES[/b]
-Foyer de nombre d'équipes de Peaux-vertes et d'Ogres, la Bagarre des Terres Arides est une affaire violente et brutale où les équipes font la part belle au carnage plutôt qu'aux touchdowns. Personne ne sera surpris d'apprendre que les matchs des Terres Arides sont malhonnêtes et truqués, et c'est d'ailleurs ce qui en fait la popularité !
+Foyer de nombre d'équipes de Peaux-vertes et d'[wiki=ogres]Ogres[/wiki], la Bagarre des Terres Arides est une affaire violente et brutale où les équipes font la part belle au carnage plutôt qu'aux [wiki=touchdown]touchdowns[/wiki]. Personne ne sera surpris d'apprendre que les matchs des [wiki=blood-bowl-a-travers-le-monde#t-terres-arides]Terres Arides[/wiki] sont malhonnêtes et truqués, et c'est d'ailleurs ce qui en fait la popularité !
 
 === notes ===
 

@@ -6,4 +6,4 @@ sourceKind: GW_BOOK
 sourceRef: page 143
 fields: {"roll": "9"}
 ---
-Les joueurs adverses appliquent un modificateur de -1 au jet quand ils tentent de Foncer.
+Les joueurs adverses appliquent un modificateur de -1 au jet quand ils tentent de [wiki=actions-de-mouvement#t-foncer]Foncer[/wiki].

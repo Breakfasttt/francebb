@@ -5,6 +5,6 @@ sourceKind: GW_BOOK
 sourceRef: page 134
 fields: {"usage": "Actif"}
 ---
-Quand on active ce joueur, il peut annoncer une Action Spéciale de Regard Hypnotique ; il n'y a pas de limite au nombre de joueurs qui peuvent annoncer cette Action Spéciale à chaque Tour. Quand un joueur annonce une Action Spéciale de Regard Hypnotique, il a d'abord le droit de faire une [wiki=actions-de-mouvement]Action de Mouvement[/wiki], mais il ne peut pas continuer de se déplacer après avoir tenté l'Action Spéciale de Regard Hypnotique.
+Quand on active ce joueur, il peut annoncer une [wiki=le-tour-d-equipe#t-actions-speciales]Action Spéciale[/wiki] de Regard Hypnotique ; il n'y a pas de limite au nombre de joueurs qui peuvent annoncer cette Action Spéciale à chaque Tour. Quand un joueur annonce une Action Spéciale de Regard Hypnotique, il a d'abord le droit de faire une [wiki=actions-de-mouvement]Action de Mouvement[/wiki], mais il ne peut pas continuer de se déplacer après avoir tenté l'Action Spéciale de Regard Hypnotique.
 
-Quand un joueur effectue une Action Spéciale de Regard Hypnotique, il choisit un joueur adverse Debout adjacent et jette un D6. Sur un 1-2, rien ne se passe et l'activation de ce joueur prend immédiatement fin. Sur 3+, le joueur adverse choisi devient Déconcentré et l'activation de ce joueur prend immédiatement fin.
+Quand un joueur effectue une Action Spéciale de Regard Hypnotique, il choisit un joueur adverse [wiki=etat-des-joueurs#t-joueurs-debout]Debout[/wiki] adjacent et jette un D6. Sur un 1-2, rien ne se passe et l'activation de ce joueur prend immédiatement fin. Sur 3+, le joueur adverse choisi devient [wiki=etat-des-joueurs#t-deconcentre]Déconcentré[/wiki] et l'activation de ce joueur prend immédiatement fin.

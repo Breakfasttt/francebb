@@ -10,4 +10,4 @@ fields: {"qty": "0-2", "ma": "6", "st": "2", "ag": "3+", "pa": "5+", "av": "8+",
 
 
 === notes ===
-Données de la communauté (site Blood Bowl Base), reprises du Spike! Journal 23 : à vérifier avec le magazine. Le Spike! n'étant pas publié en français, le joueur garde son nom anglais.
+Données de la communauté (site Blood Bowl Base), reprises du [wiki=spike-journal-23]Spike! Journal 23[/wiki] : à vérifier avec le magazine. Le Spike! n'étant pas publié en français, le joueur garde son nom anglais.

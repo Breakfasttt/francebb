@@ -8,7 +8,7 @@ fields: {"nafKind": "Errata", "nafSection": "Star Players", "bookPages": "PDF", 
 ---
 [b][wiki=grak]Grak[/wiki] and [wiki=crumbleberry]Crumbleberry[/wiki][/b] — Page(s): PDF — Errata
 
-If Grak goes down while carrying Crumbleberry, or ends his activation with no open square around, Bounce Crumbleberry from Grak’s square (similar to a fumbled TTM).
+[box]If Grak goes down while carrying Crumbleberry, or ends his activation with no open square around, Bounce Crumbleberry from Grak’s square (similar to a fumbled TTM).[/box]
 
 === traduction ===
-Si Grak tombe en portant Crumbleberry, ou finit son activation sans case libre autour de lui, Crumbleberry Rebondit depuis la case de Grak (comme un Lancer de Coéquipier raté).
+[box]Si Grak tombe en portant Crumbleberry, ou finit son activation sans case libre autour de lui, Crumbleberry [wiki=principes-generaux#t-ballons-rebondissants]Rebondit[/wiki] depuis la case de Grak (comme un [wiki=lancer-de-coequipier]Lancer de Coéquipier[/wiki] raté).[/box]

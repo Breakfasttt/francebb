@@ -5,9 +5,9 @@ sourceKind: GW_BOOK
 sourceRef: page 129
 fields: {"usage": "Actif"}
 ---
-Quand on active ce joueur, il peut annoncer une Action Spéciale de Gerbe de Vomi ; il n'y a pas de limite au nombre de joueurs qui peuvent annoncer cette Action Spéciale à chaque Tour.
+Quand on active ce joueur, il peut annoncer une [wiki=le-tour-d-equipe#t-actions-speciales]Action Spéciale[/wiki] de Gerbe de Vomi ; il n'y a pas de limite au nombre de joueurs qui peuvent annoncer cette Action Spéciale à chaque Tour.
 
-Quand ce joueur effectue une Action Spéciale de Gerbe de Vomi, choisissez un joueur adverse Debout adjacent à ce joueur et jetez un D6. Sur 2+, ce joueur vomit sur sa cible; faites un Jet d'Armure pour le joueur choisi. On ne peut pas modifier ce Jet d'Armure. Si l'armure du joueur est pénétrée, faites un Jet de Blessure pour lui, sinon, rien ne se passe.
+Quand ce joueur effectue une Action Spéciale de Gerbe de Vomi, choisissez un joueur adverse [wiki=etat-des-joueurs#t-joueurs-debout]Debout[/wiki] adjacent à ce joueur et jetez un D6. Sur 2+, ce joueur vomit sur sa cible; faites un [wiki=armure-et-blessures]Jet d'Armure[/wiki] pour le joueur choisi. On ne peut pas modifier ce Jet d'Armure. Si l'armure du joueur est pénétrée, faites un [wiki=armure-et-blessures#t-jets-de-blessure]Jet de Blessure[/wiki] pour lui, sinon, rien ne se passe.
 
 Sur un 1, ce joueur se couvre de bile caustique ; faites un Jet d'Armure pour ce joueur. On ne peut pas modifier ce Jet d'Armure. Si l'armure de ce joueur est pénétrée, faites un Jet de Blessure pour lui, sinon, rien ne se passe.
 

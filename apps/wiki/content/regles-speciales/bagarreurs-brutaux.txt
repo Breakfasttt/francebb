@@ -7,4 +7,8 @@ sourceRef: page 154
 ---
 [i]Pour ces équipes, Blood Bowl est synonyme de violence, et ils n'hésitent pas à se jeter dans la mêlée sitôt que le sifflet retentit. Bien souvent, les supporters de ces équipes célébreront un tacle fracassant avec plus d'entrain qu'un touchdown, et à leurs yeux, le carnage infligé prime absolument sur le score ![/i]
 
-En [wiki=jeu-en-ligue]Jeu en Ligue[/wiki], une équipe avec cette règle spéciale gagne des PSP un peu différemment. Les joueurs de cette équipe gagnent 3 PSP au lieu de 2 pour avoir infligé une Élimination. De plus, les joueurs de cette équipe gagnent seulement 2 PSP au lieu de 3 pour avoir marqué un [wiki=touchdown]Touchdown[/wiki].
+En [wiki=jeu-en-ligue]Jeu en Ligue[/wiki], une équipe avec cette règle spéciale gagne des [wiki=jeu-en-ligue#t-gagner-des-points-de-star-player]PSP[/wiki] un peu différemment.
+[list]
+[*]Les joueurs de cette équipe gagnent 3 PSP au lieu de 2 pour avoir infligé une [wiki=jeu-en-ligue#t-elimination]Élimination[/wiki].
+[*]De plus, les joueurs de cette équipe gagnent seulement 2 PSP au lieu de 3 pour avoir marqué un [wiki=touchdown]Touchdown[/wiki].
+[/list]

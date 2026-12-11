@@ -8,7 +8,7 @@ fields: {"nafKind": "FAQ", "nafSection": "Règles générales", "bookPages": "64
 ---
 [b]Special Actions[/b] — Page(s): 64, FAQ — FAQ
 
-Special Actions that replace Block in a Blitz Action still cost movement.
+[box]Special Actions that replace Block in a Blitz Action still cost movement.[/box]
 
 === traduction ===
-Les Actions Spéciales qui remplacent le Blocage d'une Action de Blitz coûtent quand même du mouvement.
+[box]Les [wiki=le-tour-d-equipe#t-actions-speciales]Actions Spéciales[/wiki] qui remplacent le [wiki=actions-de-blocage]Blocage[/wiki] d'une [wiki=actions-de-blitz]Action de Blitz[/wiki] coûtent quand même du mouvement.[/box]

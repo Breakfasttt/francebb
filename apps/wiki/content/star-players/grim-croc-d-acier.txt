@@ -5,10 +5,10 @@ sourceKind: GW_BOOK
 sourceRef: page 201
 fields: {"ma": "5", "st": "4", "ag": "3+", "pa": "6+", "av": "9+", "cost": 190000, "skills": ["Blocage", "Blocage Multiple ou Frénésie", "Crâne Épais", "Haine (Gros Bras)", "Intrépide", "Solitaire (4+)"], "playsFor": ["Super-ligue du Bord du Monde"], "specialRule": "Tueur", "keywords": ["Nain", "Spécial"]}
 ---
-[b]COMPÉTENCES & TRAITS :[/b] [wiki=blocage]Blocage[/wiki], [wiki=blocage-multiple]Blocage Multiple[/wiki] [faq]ou[/faq] [wiki=frenesie]Frénésie[/wiki], [wiki=crane-epais]Crâne Épais[/wiki], [wiki=haine-x]Haine[/wiki] ([b]Gros Bras[/b]), [wiki=intrepide]Intrépide[/wiki], [wiki=solitaire-x]Solitaire[/wiki] (4+)
+[b]COMPÉTENCES & TRAITS :[/b] [wiki=blocage]Blocage[/wiki], [wiki=blocage-multiple]Blocage Multiple[/wiki] [faq]ou[/faq] [wiki=frenesie]Frénésie[/wiki], [wiki=crane-epais]Crâne Épais[/wiki], [wiki=haine-x]Haine[/wiki] ([b][wiki=gros-bras]Gros Bras[/wiki][/b]), [wiki=intrepide]Intrépide[/wiki], [wiki=solitaire-x]Solitaire[/wiki] (4+)
 
 [b]RÈGLE SPÉCIALE[/b]
-[b]Tueur :[/b] Une fois par match, quand un [b]Gros Bras[/b] adverse est Plaqué en résultat d'un Blocage de Grim, vous pouvez appliquer un modificateur additionnel de +1 au jet d'Armure ou de Blessure. Ce modificateur peut être appliqué après que le jet de dés a été effectué.
+[box][b]Tueur :[/b] Une fois par match, quand un [b]Gros Bras[/b] adverse est [wiki=etat-des-joueurs#t-etre-plaque]Plaqué[/wiki] en résultat d'un Blocage de Grim, vous pouvez appliquer un modificateur additionnel de +1 au [wiki=armure-et-blessures]jet d'Armure[/wiki] ou de [wiki=armure-et-blessures#t-jets-de-blessure]Blessure[/wiki]. Ce modificateur peut être appliqué après que le jet de dés a été effectué.[/box]
 
 === historique ===
 [b]FAQ de mai 2026 (intégrée au livre de règles)[/b]

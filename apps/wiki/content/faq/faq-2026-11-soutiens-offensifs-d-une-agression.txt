@@ -7,9 +7,10 @@ sourceRef: Blood Bowl Designer's Commentary, novembre 2026 — https://assets.wa
 fields: {"faqKind": "Question-réponse", "faqStatus": "Déjà dans la FAQ de mai 2026", "bookPages": "136", "faqDate": "novembre 2026 (publiée le 9 décembre 2026)", "clarifies": ["actions-d-agression", "joueur-deloyal"]}
 ---
 [b]Q:[/b] Can I choose not to add Offensive Assists to a Foul’s Armour Roll? This could let me avoid a player with Sneaky Git being sent off if I roll a Double. (pg. 136)
-[b]A:[/b] You may choose not to add Offensive Assists to a Foul’s Armour Roll, as they are a "may apply" but this choice is made as you are making the Armour Roll. You must declare which Assists are applying a +1 modifier before rolling and therefore before you know the result. Note, that Defensive Assists modifiers are not a "may" and so are always applied.
+
+[box][b]A:[/b] You may choose not to add Offensive Assists to a Foul’s Armour Roll, as they are a "may apply" but this choice is made as you are making the Armour Roll. You must declare which Assists are applying a +1 modifier before rolling and therefore before you know the result. Note, that Defensive Assists modifiers are not a "may" and so are always applied.[/box]
 
 === traduction ===
-Q : Puis-je choisir de ne pas ajouter les Soutiens Offensifs au Jet d'Armure d'une Agression ? Cela éviterait l'Expulsion d'un joueur avec Joueur Déloyal sur un double. (p. 136)
+[b]Q :[/b] Puis-je choisir de ne pas ajouter les [wiki=actions-de-blocage#t-soutiens-offensifs]Soutiens Offensifs[/wiki] au [wiki=armure-et-blessures]Jet d'Armure[/wiki] d'une [wiki=actions-d-agression]Agression[/wiki] ? Cela éviterait l'[wiki=actions-d-agression#t-etre-expulse]Expulsion[/wiki] d'un joueur avec [wiki=joueur-deloyal]Joueur Déloyal[/wiki] sur un double. (p. 136)
 
-R : Vous pouvez choisir de ne pas ajouter les Soutiens Offensifs au Jet d'Armure d'une Agression, car ils « peuvent s'appliquer », mais ce choix se fait en faisant le Jet d'Armure : vous devez annoncer quels Soutiens donnent un modificateur de +1 avant de jeter les dés, donc avant de connaître le résultat. Notez que les modificateurs de Soutiens Défensifs ne sont pas facultatifs et s'appliquent toujours.
+[box][b]R :[/b] Vous pouvez choisir de ne pas ajouter les Soutiens Offensifs au Jet d'Armure d'une Agression, car ils « peuvent s'appliquer », mais ce choix se fait en faisant le Jet d'Armure : vous devez annoncer quels Soutiens donnent un modificateur de +1 avant de jeter les dés, donc avant de connaître le résultat. Notez que les modificateurs de [wiki=actions-de-blocage#t-soutiens-defensifs]Soutiens Défensifs[/wiki] ne sont pas facultatifs et s'appliquent toujours.[/box]

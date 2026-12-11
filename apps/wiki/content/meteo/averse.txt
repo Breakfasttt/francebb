@@ -6,4 +6,4 @@ sourceKind: GW_BOOK
 sourceRef: page 46
 fields: {"roll": "11"}
 ---
-Les cieux ont éclaté et, à cause de la pluie torrentielle soudaine, les joueurs sont trempés et le ballon est très glissant ! Chaque fois qu'un joueur tente de ramasser ou de Réceptionner le ballon, ou d'Intercepter une [wiki=actions-de-passe]Action de Passe[/wiki], il subit un modificateur de -1 au jet de dé.
+Les cieux ont éclaté et, à cause de la pluie torrentielle soudaine, les joueurs sont trempés et le ballon est très glissant ! Chaque fois qu'un joueur tente de [wiki=actions-de-mouvement#t-ramasser-le-ballon]ramasser[/wiki] ou de [wiki=actions-de-passe#t-receptionner-le-ballon]Réceptionner[/wiki] le ballon, ou d'[wiki=actions-de-passe#t-interceptions]Intercepter[/wiki] une [wiki=actions-de-passe]Action de Passe[/wiki], il subit un modificateur de -1 au jet de dé.

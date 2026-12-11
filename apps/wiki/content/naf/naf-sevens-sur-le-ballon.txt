@@ -8,7 +8,7 @@ fields: {"nafKind": "Errata", "nafSection": "Sevens", "bookPages": "SJ22 p10; 13
 ---
 [b]On the Ball[/b] — Page(s): SJ22 p10; 132 — Errata
 
-A player using On the Ball during the Start of Drive Sequence may not move into No Man’s Land.
+[box]A player using On the Ball during the Start of Drive Sequence may not move into No Man’s Land.[/box]
 
 === traduction ===
-Un joueur qui utilise Sur le Ballon pendant la séquence de début de phase ne peut pas entrer dans le No Man's Land.
+[box]Un joueur qui utilise [wiki=sur-le-ballon]Sur le Ballon[/wiki] pendant la séquence de début de phase ne peut pas entrer dans le No Man's Land.[/box]

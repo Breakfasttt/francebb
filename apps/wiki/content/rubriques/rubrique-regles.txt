@@ -1,0 +1,10 @@
+---
+type: SECTION
+title: Règles du jeu
+sortKey: 10
+sourceKind: COMMUNITY
+fields: {"group":"Le jeu","homeOrder":10,"image":"https://assets.warhammer-community.com/articles/0-2026/december/wc-04-12/bb_update-dec09-brets-v0vbrvseq5.jpg","imageSource":"https://www.warhammer-community.com/en-gb/articles/0yv5odwz/blood-bowl-december-update-gives-deathrollers-and-dashing-knights-new-life/"}
+---
+
+=== notes ===
+Le déroulement d'un match : tour, actions, blocage, passe, blessures.

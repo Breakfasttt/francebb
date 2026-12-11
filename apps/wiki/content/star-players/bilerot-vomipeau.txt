@@ -6,4 +6,4 @@ sourceRef: page 195
 fields: {"ma": "4", "st": "5", "ag": "4+", "pa": "6+", "av": "10+", "cost": 180000, "skills": ["Agresseur Solitaire", "Instable", "Joueur Déloyal", "Présence Perturbante", "Régénération", "Répulsion", "Solitaire (4+)"], "playsFor": ["Favoris de Nurgle"], "specialRule": "Régurgitation Putride", "keywords": ["Humain", "Bloqueur"], "image": "https://assets.warhammer-community.com/articles/ed31fd23-5373-42c4-9b96-252726774043/pbghtzphc26pgdks.jpg", "imageSource": "https://www.warhammer-community.com/en-gb/articles/gk4ftsif/meet-the-star-player-who-clears-the-pitch-with-fouls-and-foulness-alike/"}
 ---
 [b]RÈGLE SPÉCIALE[/b]
-[b]Régurgitation Putride :[/b] Une fois par mi-temps, Bilerot peut utiliser l'Action Spéciale [wiki=gerbe-de-vomi]Gerbe de Vomi[/wiki]. Elle peut être utilisée même si Bilerot a déjà effectué une [wiki=actions-de-blocage]Action de Blocage[/wiki] à ce Tour.
+[box][b]Régurgitation Putride :[/b] Une fois par mi-temps, Bilerot peut utiliser l'Action Spéciale [wiki=gerbe-de-vomi]Gerbe de Vomi[/wiki]. Elle peut être utilisée même si Bilerot a déjà effectué une [wiki=actions-de-blocage]Action de Blocage[/wiki] à ce Tour.[/box]

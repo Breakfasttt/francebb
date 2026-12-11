@@ -5,4 +5,4 @@ sourceKind: GW_BOOK
 sourceRef: page 137
 fields: {"usage": "Passif"}
 ---
-Si ce joueur a un Mouvement de 2 ou moins et tente de se relever, appliquez un modificateur de +1 au jet pour se relever pour chaque coéquipier Debout Démarqué adjacent à ce joueur. Un jet de 1 naturel échoue quand même normalement.
+Si ce joueur a un [wiki=profils-de-joueurs-et-tests-de-caracteristiques#t-5-m-mouvement]Mouvement[/wiki] de 2 ou moins et tente de [wiki=actions-de-mouvement#t-se-relever]se relever[/wiki], appliquez un modificateur de +1 au jet pour se relever pour chaque coéquipier [wiki=etat-des-joueurs#t-joueurs-debout]Debout[/wiki] [wiki=etat-des-joueurs#t-joueurs-demarques]Démarqué[/wiki] adjacent à ce joueur. Un jet de 1 [wiki=principes-generaux#t-jets-naturels]naturel[/wiki] échoue quand même normalement.

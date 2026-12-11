@@ -8,7 +8,7 @@ fields: {"nafKind": "FAQ", "nafSection": "Compétences", "bookPages": "126", "na
 ---
 [b]Break Tackle[/b] — Page(s): 126 — FAQ
 
-Break Tackle can be used after the Dodge roll, before Diving Tackle.
+[box]Break Tackle can be used after the Dodge roll, before Diving Tackle.[/box]
 
 === traduction ===
-Esquive en Force peut être utilisée après le jet d'Esquive, avant Tacle Plongeant.
+[box][wiki=esquive-en-force]Esquive en Force[/wiki] peut être utilisée après le [wiki=actions-de-mouvement#t-esquiver]jet d[/wiki]'Esquive, avant [wiki=tacle-plongeant]Tacle Plongeant[/wiki].[/box]

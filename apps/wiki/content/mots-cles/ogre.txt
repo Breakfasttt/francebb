@@ -7,4 +7,4 @@ fields: {"keywordKind": "Peuple"}
 ---
 
 === notes ===
-Mot-clé de peuple, inscrit sur le profil des joueurs (voir [wiki=recruter-une-equipe]Recruter une Équipe de Blood Bowl[/wiki]). Certaines règles visent un mot-clé, par exemple le Trait [wiki=haine-x]Haine (X)[/wiki]. Les joueurs et [wiki=star-players]Star Players[/wiki] qui portent ce mot-clé sont listés plus bas, d'après leurs fiches.
+[wiki=principes-generaux#t-mots-cles]Mot-clé[/wiki] de peuple, inscrit sur le profil des joueurs (voir [wiki=recruter-une-equipe]Recruter une Équipe de Blood Bowl[/wiki]). Certaines règles visent un mot-clé, par exemple le Trait [wiki=haine-x]Haine (X)[/wiki]. Les joueurs et [wiki=star-players]Star Players[/wiki] qui portent ce mot-clé sont listés plus bas, d'après leurs fiches.

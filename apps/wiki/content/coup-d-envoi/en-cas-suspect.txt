@@ -6,4 +6,8 @@ sourceKind: GW_BOOK
 sourceRef: page 48
 fields: {"roll": "11"}
 ---
-Chaque Coach jette un D6. Le Coach au résultat le plus bas, ou les deux en cas d'égalité, désigne au hasard 1 de ses joueurs sur le terrain et jette un D6. Sur 2+, l'en-cas d'avant match du joueur n'est pas bien passé, et pour la durée de la Phase, le joueur réduit de 1 ses Caractéristiques de Mouvement et d'Armure. Sur 1, l'en-cas d'avant match du joueur était avarié; placez le joueur dans le Box des Réserves tandis qu'il passe le reste de la Phase enfermé dans les latrines!
+Chaque Coach jette un D6. Le Coach au résultat le plus bas, ou les deux en cas d'égalité, [wiki=principes-generaux#t-designer-au-hasard-un-joueur]désigne au hasard[/wiki] 1 de ses joueurs sur le terrain et jette un D6.
+
+Sur 2+, l'en-cas d'avant match du joueur n'est pas bien passé, et pour la durée de la Phase, le joueur réduit de 1 ses [wiki=profils-de-joueurs-et-tests-de-caracteristiques#t-5-m-mouvement]Caractéristiques de Mouvement[/wiki] et d'Armure.
+
+Sur 1, l'en-cas d'avant match du joueur était avarié; placez le joueur dans le [wiki=le-sol-sacre-de-nuffle#t-fosses]Box des Réserves[/wiki] tandis qu'il passe le reste de la Phase enfermé dans les latrines!

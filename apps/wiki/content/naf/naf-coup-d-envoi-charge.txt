@@ -6,9 +6,9 @@ sourceKind: NAF
 sourceRef: https://www.thenaf.net/naf-recommendations-and-clarifications-for-bb2025/ — 3. General items
 fields: {"nafKind": "Changement depuis BB2020", "nafSection": "Règles générales", "bookPages": "48", "nafDate": "9 décembre 2026", "clarifies": ["charge"]}
 ---
-[b]Kick-off: Charge[/b] — Page(s): 48 — Change
+[b]Kick-off: [wiki=charge]Charge[/wiki][/b] — Page(s): 48 — Change
 
-Team rerolls and skills may be used as in a normal team turn.
+[box]Team rerolls and skills may be used as in a normal team turn.[/box]
 
 === traduction ===
-Les relances d'équipe et les compétences peuvent être utilisées comme lors d'un tour d'équipe normal.
+[box]Les [wiki=principes-generaux#t-relances-d-equipe]relances d[/wiki]'équipe et les compétences peuvent être utilisées comme lors d'un [wiki=le-tour-d-equipe]tour d[/wiki]'équipe normal.[/box]

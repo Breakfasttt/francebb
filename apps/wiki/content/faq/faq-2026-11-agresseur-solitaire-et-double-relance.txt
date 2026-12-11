@@ -7,9 +7,10 @@ sourceRef: Blood Bowl Designer's Commentary, novembre 2026 — https://assets.wa
 fields: {"faqKind": "Question-réponse", "faqStatus": "Déjà dans la FAQ de mai 2026", "bookPages": "130", "faqDate": "novembre 2026 (publiée le 9 décembre 2026)", "clarifies": ["agresseur-solitaire"]}
 ---
 [b]Q:[/b] A player with the Lone Fouler Skill rolls a double for the Armour Roll. If I re-roll this, and the re-roll is not a double, does the player still get sent off? (pg. 130)
-[b]A:[/b] No. The double result has been re-rolled and therefore does not exist for the purposes of the outcome.
+
+[box][b]A:[/b] No. The double result has been re-rolled and therefore does not exist for the purposes of the outcome.[/box]
 
 === traduction ===
-Q : Un joueur avec Agresseur Solitaire obtient un double sur le Jet d'Armure. Si je le relance et que la relance n'est pas un double, le joueur est-il quand même Expulsé ? (p. 130)
+[b]Q :[/b] Un joueur avec [wiki=agresseur-solitaire]Agresseur Solitaire[/wiki] obtient un double sur le [wiki=armure-et-blessures]Jet d'Armure[/wiki]. Si je le relance et que la relance n'est pas un double, le joueur est-il quand même Expulsé ? (p. 130)
 
-R : Non. Le double a été relancé et n'existe donc plus pour déterminer le résultat.
+[box][b]R :[/b] Non. Le double a été relancé et n'existe donc plus pour déterminer le résultat.[/box]

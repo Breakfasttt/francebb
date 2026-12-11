@@ -8,7 +8,7 @@ fields: {"nafKind": "Errata", "nafSection": "Star Players", "bookPages": "PDF", 
 ---
 [b][wiki=deeproot-strongbranch]Deeproot Strongbranch[/wiki][/b] — Page(s): PDF — Errata
 
-When Bouncing into an occupied square, they still crash land.
+[box]When Bouncing into an occupied square, they still crash land.[/box]
 
 === traduction ===
-Quand ils Rebondissent sur une case occupée, ils font quand même un atterrissage raté.
+[box]Quand ils [wiki=principes-generaux#t-ballons-rebondissants]Rebondissent[/wiki] sur une case occupée, ils font quand même un [wiki=actions-de-lancer-de-coequipier#t-atterrir-sur-une-case-occupee]atterrissage raté[/wiki].[/box]

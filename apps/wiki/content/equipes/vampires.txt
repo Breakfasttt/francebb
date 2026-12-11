@@ -6,12 +6,16 @@ sourceRef: page 190
 fields: {"tier": "2", "rerollCost": 60000, "apothecary": true, "specialRules": ["Maîtres de la Non-vie"], "leagues": ["Spot de Sylvanie"], "image": "https://assets.warhammer-community.com/articles/af892e2d-219b-4878-9159-add90781447a/ngsyhk9faltddvv1.jpg", "imageSource": "https://www.warhammer-community.com/en-gb/articles/a3sdN1u0/saturday-pre-orders-new-knights-rule-the-battlefield-and-vampires-dominate-the-gridiron/"}
 ---
 [b]ÉQUIPES CÉLÈBRES : DRAKFANG THIRSTERS, SARTOSAN SHIPWRECKS, VARANHEIM VAMPIRES[/b]
-Cela fait bien longtemps que les Vampires jouent au Blood Bowl ; en fait, ce serait le nom même de ce sport qui aurait attiré ces individus aux longues canines sur les terrains! Grâce à leur vitesse, leur force et leur agilité surnaturelles, les Vampires constituent sans doute les meilleurs joueurs de Blood Bowl qui soient... ce serait du moins le cas si on omettait un léger détail: leur besoin absolu de se nourrir de sang frais quand la faim les tenaille. Cela pose à l'évidence certains problèmes au cours des matchs de Blood Bowl, car les fringales peuvent frapper au pire moment et forcer un Vampire à aller se nourrir au lieu de garder le ballon, de tacler leur cible ou de se souvenir du score. C'est pour cette raison que les équipes de Vampires ne vont jamais sur le terrain sans un certain nombre de Sbires ; ces sacs de sang sur pattes permettent à leurs maîtres Vampires de se sustenter et de rester concentrés sur le jeu.
+Cela fait bien longtemps que les Vampires jouent au Blood Bowl ; en fait, ce serait le nom même de ce sport qui aurait attiré ces individus aux longues canines sur les terrains!
 
-[b]LIGUES :[/b] [wiki=spot-de-sylvanie]Spot de Sylvanie[/wiki]
+Grâce à leur vitesse, leur force et leur agilité surnaturelles, les Vampires constituent sans doute les meilleurs joueurs de Blood Bowl qui soient... ce serait du moins le cas si on omettait un léger détail: leur besoin absolu de se nourrir de sang frais quand la faim les tenaille.
+
+Cela pose à l'évidence certains problèmes au cours des matchs de Blood Bowl, car les fringales peuvent frapper au pire moment et forcer un Vampire à aller se nourrir au lieu de garder le ballon, de tacler leur cible ou de se souvenir du score. C'est pour cette raison que les équipes de Vampires ne vont jamais sur le terrain sans un certain nombre de [wiki=vampires-trois-quart-sbire]Sbires[/wiki] ; ces sacs de sang sur pattes permettent à leurs maîtres Vampires de se sustenter et de rester concentrés sur le jeu.
+
+[box][b]LIGUES :[/b] [wiki=spot-de-sylvanie]Spot de Sylvanie[/wiki]
 [b]RÈGLES SPÉCIALES :[/b] [wiki=maitres-de-la-non-vie]Maîtres de la Non-vie[/wiki]
 
-0-8 relances d'équipe : 60 000 pièces d'or chacune. Apothicaire : OUI
+0-8 relances d'équipe : 60 000 pièces d'or chacune. [wiki=armure-et-blessures#t-apothicaires]Apothicaire[/wiki] : OUI[/box]
 
 === notes ===
 Catégorie d'équipe ([wiki=jeu-egal]Jeu Égal[/wiki]) : 2, d'après la liste officielle de Games Workshop ([url=https://assets.warhammer-community.com/eng_20-05_blood_bowl_teamtiers-rhnqpyom8r-4rpfatdubw.pdf]Team Tiers[/url], mai 2026).

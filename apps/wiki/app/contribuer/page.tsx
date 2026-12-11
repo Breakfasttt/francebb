@@ -1,4 +1,4 @@
-/** Aide pour contribuer : comment proposer une modification, les règles de saisie, la relecture. */
+/** Aide pour contribuer : modifier une page, revenir en arrière dans l'historique, les règles de saisie. */
 import type { Metadata } from "next";
 import Link from "next/link";
 import { PageHeader, SiteLayout } from "@bbfrance/app-shell";
@@ -8,11 +8,12 @@ export const metadata: Metadata = { title: "Contribuer" };
 
 export default function ContributePage() {
   return (
-    <SiteLayout header={<PageHeader title="Contribuer" subtitle="Le wiki est écrit par la communauté, et chaque modification est relue." backHref="/" className="px-0 lg:px-0 xl:px-0" />} aside={<WikiAside />}>
+    <SiteLayout header={<PageHeader title="Contribuer" subtitle="Le wiki est écrit par la communauté : chaque modification est publiée tout de suite, et l'historique permet de revenir en arrière." backHref="/" className="px-0 lg:px-0 xl:px-0" />} aside={<WikiAside />}>
       <article className="flex max-w-3xl flex-col gap-5 text-bb-text">
         <section className="flex flex-col gap-2">
-          <h2 className="border-b border-bb-border pb-1 font-bb-heading text-lg">Proposer une modification</h2>
-          <p>Connecte-toi avec ton compte FranceBB, ouvre une page et choisis « Proposer une modification », ou le lien « Modifier » d&apos;une section. Ta proposition est publiée dès qu&apos;un relecteur l&apos;a validée ; tu suis son état dans « Propositions en attente ».</p>
+          <h2 className="border-b border-bb-border pb-1 font-bb-heading text-lg">Modifier une page</h2>
+          <p>Connecte-toi avec ton compte FranceBB, ouvre une page et choisis « Modifier la page », ou le lien « Modifier » d&apos;une section. Ta modification est publiée dès que tu cliques sur « Publier ».</p>
+          <p>Une erreur, un vandalisme ? Dans l&apos;historique de la page, « Annuler cette modification » remet la version d&apos;avant, et « Revenir à cette version » remet une version plus ancienne. Rien n&apos;est jamais effacé : l&apos;historique garde tout, et chaque retour en arrière s&apos;annule de la même façon.</p>
         </section>
         <section className="flex flex-col gap-2">
           <h2 className="border-b border-bb-border pb-1 font-bb-heading text-lg">Le texte officiel, mot pour mot</h2>

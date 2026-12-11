@@ -6,9 +6,9 @@ sourceKind: NAF
 sourceRef: https://www.thenaf.net/naf-recommendations-and-clarifications-for-bb2025/ — 4. Skills
 fields: {"nafKind": "Errata", "nafSection": "Compétences", "bookPages": "135, 136", "nafDate": "9 décembre 2026", "clarifies": ["liberation-controlee"]}
 ---
-[b]Safe Pair of Hands[/b] — Page(s): 135, 136 — Errata
+[b][wiki=liberation-controlee]Safe Pair of Hands[/wiki][/b] — Page(s): 135, 136 — Errata
 
-Cannot be used when knocked down by a Strip Ball player.
+[box]Cannot be used when knocked down by a Strip Ball player.[/box]
 
 === traduction ===
-Ne peut pas être utilisée quand le joueur est Plaqué par un joueur ayant Arracher le Ballon.
+[box]Ne peut pas être utilisée quand le joueur est [wiki=etat-des-joueurs#t-etre-plaque]Plaqué[/wiki] par un joueur ayant [wiki=arracher-le-ballon]Arracher le Ballon[/wiki].[/box]

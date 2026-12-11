@@ -6,4 +6,4 @@ sourceKind: GW_BOOK
 sourceRef: page 143
 fields: {"roll": "3"}
 ---
-Désignez au hasard 1 joueur de votre équipe qui joue à ce match. Le joueur désigné gagne le Trait [wiki=poignard]Poignard[/wiki] pour la durée du match.
+[wiki=principes-generaux#t-designer-au-hasard-un-joueur]Désignez au hasard[/wiki] 1 joueur de votre équipe qui joue à ce match. Le joueur désigné gagne le Trait [wiki=poignard]Poignard[/wiki] pour la durée du match.

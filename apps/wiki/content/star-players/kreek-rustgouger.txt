@@ -6,6 +6,7 @@ sourceRef: page 204
 fields: {"ma": "4", "st": "7", "ag": "4+", "pa": "-", "av": "10+", "cost": 180000, "skills": ["Arme Secrète", "Chaîne et Boulet", "Châtaigne", "Queue Préhensile", "Sans Ballon", "Solitaire (4+)"], "playsFor": ["Défi des Bas-fonds"], "specialRule": "Je Reviendrai !", "keywords": ["Skaven", "Gros Bras", "Spécial"], "image": "https://assets.warhammer-community.com/articles/4a9953f1-b253-43e3-9214-b188abfda924/ok7dpxqu9srdfvno.jpg", "imageSource": "https://www.warhammer-community.com/en-gb/articles/xlezdbte/how-does-a-blood-bowl-star-earn-a-name-like-the-verminator-try-being-banned-for-life-27-times/"}
 ---
 [b]RÈGLE SPÉCIALE[/b]
-[b]Je Reviendrai ! :[/b] La première fois pendant le match que Kreek est censé être Expulsé en raison du Trait [wiki=arme-secrete]Arme Secrète[/wiki], il n'est pas Expulsé et peut continuer à prendre part au match. Le Coach de Kreek ne peut pas Contester la Décision quand Kreek utilise cette règle spéciale.
+[box][b]Je Reviendrai ! :[/b] La première fois pendant le match que Kreek est censé être [wiki=actions-d-agression#t-etre-expulse]Expulsé[/wiki] en raison du Trait [wiki=arme-secrete]Arme Secrète[/wiki], il n'est pas Expulsé et peut continuer à prendre part au match. Le Coach de Kreek ne peut pas [wiki=actions-d-agression#t-contester-la-decision]Contester la Décision[/wiki] quand Kreek utilise cette règle spéciale.[/box]
+
 === notes ===
 La carte du livre indique une Armure de « 10 », sans le « + » ; la fiche note 10+, comme tous les autres profils.

@@ -5,8 +5,8 @@ sourceKind: GW_BOOK
 sourceRef: page 133
 fields: {"category": "Générale", "usage": "Active"}
 ---
-Pendant l'activation de ce joueur, il peut tenter de relancer un unique dé. Il peut s'agir d'un dé jeté individuellement, dans le cadre d'un jet de plusieurs dés, ou faisant partie d'un groupe de dés. Pour utiliser cette Compétence, le joueur doit jeter un D6: sur 3+, on peut relancer le dé, sur 1-2, on ne peut pas relancer le dé.
+Pendant l'activation de ce joueur, il peut tenter de relancer un unique dé. Il peut s'agir d'un [wiki=principes-generaux#t-jets-d-un-seul-de]dé jeté individuellement[/wiki], dans le cadre d'un [wiki=principes-generaux#t-jets-de-plusieurs-des]jet de plusieurs dés[/wiki], ou faisant partie d'un [wiki=principes-generaux#t-groupes-de-des]groupe de dés[/wiki]. Pour utiliser cette Compétence, le joueur doit jeter un D6: sur 3+, on peut relancer le dé, sur 1-2, on ne peut pas relancer le dé.
 
-On ne peut pas utiliser la Compétence pour relancer un dé dans le cadre d'un Jet d'Armure, Jet de Blessure, Jet d'Élimination, jet fait en dehors de l'activation du joueur, ou jet n'étant pas fait au nom du joueur (comme Contester la Décision, ou une Intervention du Public).
+On ne peut pas utiliser la Compétence pour relancer un dé dans le cadre d'un [wiki=armure-et-blessures]Jet d'Armure[/wiki], [wiki=armure-et-blessures#t-jets-de-blessure]Jet de Blessure[/wiki], [wiki=armure-et-blessures#t-jets-d-elimination]Jet d'Élimination[/wiki], jet fait en dehors de l'activation du joueur, ou jet n'étant pas fait au nom du joueur (comme [wiki=actions-d-agression#t-contester-la-decision]Contester la Décision[/wiki], ou une [wiki=touchdown#t-temporiser]Intervention du Public[/wiki]).
 
 Une fois qu'un joueur a tenté d'utiliser cette Compétence, il ne peut utiliser aucune autre relance quelle qu'en soit la source pour relancer le dé.

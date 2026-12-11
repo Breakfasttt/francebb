@@ -8,7 +8,7 @@ fields: {"nafKind": "Changement depuis BB2020", "nafSection": "Règles général
 ---
 [b]Jumping over Players[/b] — Page(s): 56 — Change
 
-Players fall in the square they Jumped from if they fail a Rush.
+[box]Players fall in the square they Jumped from if they fail a Rush.[/box]
 
 === traduction ===
-Un joueur qui rate un Foncer en sautant tombe dans la case d'où il a Sauté.
+[box]Un joueur qui rate un [wiki=actions-de-mouvement#t-foncer]Foncer[/wiki] en [wiki=actions-de-mouvement#t-bondir-par-dessus-des-joueurs]sautant[/wiki] tombe dans la case d'où il a Sauté.[/box]

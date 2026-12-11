@@ -6,4 +6,4 @@ sourceRef: page 203
 fields: {"ma": "6", "st": "4", "ag": "3+", "pa": "3+", "av": "9+", "cost": 210000, "skills": ["Blocage", "Esquive", "Intrépide", "Rétablissement", "Solitaire (4+)"], "playsFor": ["Super-ligue de Lustrie", "Classique du Vieux Monde"], "specialRule": "Indomptable", "keywords": ["Humain", "Blitzeur"]}
 ---
 [b]RÈGLE SPÉCIALE[/b]
-[b]Indomptable :[/b] Une fois par match, quand Karla réussit son jet pour la Compétence [wiki=intrepide]Intrépide[/wiki], elle peut augmenter sa Caractéristique de Force afin qu'elle soit le double de celle de la cible de l'Action de Blocage.
+[box][b]Indomptable :[/b] Une fois par match, quand Karla réussit son jet pour la Compétence [wiki=intrepide]Intrépide[/wiki], elle peut augmenter sa [wiki=profils-de-joueurs-et-tests-de-caracteristiques#t-6-f-force]Caractéristique de Force[/wiki] afin qu'elle soit le double de celle de la cible de l'[wiki=actions-de-blocage]Action de Blocage[/wiki].[/box]

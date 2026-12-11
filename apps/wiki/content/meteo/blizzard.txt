@@ -6,4 +6,6 @@ sourceKind: GW_BOOK
 sourceRef: page 46
 fields: {"roll": "12"}
 ---
-Le froid et des chutes de neige importantes rendent le sol très glissant et la visibilité très mauvaise. Chaque fois qu'un joueur tente de Foncer, appliquez un modificateur de -1 supplémentaire au jet. De plus, quand un joueur effectue une [wiki=actions-de-passe]Action de Passe[/wiki], il ne peut tenter qu'une Passe Rapide ou une Passe Courte.
+Le froid et des chutes de neige importantes rendent le sol très glissant et la visibilité très mauvaise. Chaque fois qu'un joueur tente de [wiki=actions-de-mouvement#t-foncer]Foncer[/wiki], appliquez un modificateur de -1 supplémentaire au jet.
+
+De plus, quand un joueur effectue une [wiki=actions-de-passe]Action de Passe[/wiki], il ne peut tenter qu'une [wiki=actions-de-passe#t-mesurer-la-portee]Passe Rapide[/wiki] ou une Passe Courte.

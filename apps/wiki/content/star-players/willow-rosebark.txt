@@ -6,4 +6,4 @@ sourceRef: page 210
 fields: {"ma": "6", "st": "4", "ag": "3+", "pa": "5+", "av": "9+", "cost": 160000, "skills": ["Crâne Épais", "Glissade Contrôlée", "Intrépide", "Solitaire (4+)"], "playsFor": ["Ligue Sylvestre"], "specialRule": "Fureur Sylvestre", "keywords": ["Dryade", "Blitzeur"]}
 ---
 [b]RÈGLE SPÉCIALE[/b]
-[b]Fureur Sylvestre :[/b] Une fois par match, quand Willow effectue une [wiki=actions-de-blocage]Action de Blocage[/wiki] ayant pour conséquence qu'elle est Plaquée, elle a le droit de relance un unique Dé de Blocage.
+[box][b]Fureur Sylvestre :[/b] Une fois par match, quand Willow effectue une [wiki=actions-de-blocage]Action de Blocage[/wiki] ayant pour conséquence qu'elle est [wiki=etat-des-joueurs#t-etre-plaque]Plaquée[/wiki], elle a le droit de relance un unique [wiki=actions-de-blocage#t-des-de-blocage]Dé de Blocage[/wiki].[/box]

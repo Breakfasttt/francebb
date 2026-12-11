@@ -33,3 +33,24 @@ export default function AccessLetters({ value }: { value: string }) {
     </>
   );
 }
+
+/** Les mêmes catégories en toutes lettres (« Force, Générales »), pour la partie Profil d'un joueur. */
+export function AccessNames({ value }: { value: string }) {
+  const items = accessCategories(value);
+  return (
+    <>
+      {items.map((item, index) => (
+        <Fragment key={`${item.text}-${index}`}>
+          {index > 0 && ", "}
+          {item.page ? (
+            <Link href={entryPath("RULE", item.page.slug)} data-wiki-slug={item.page.slug} className="text-bb-text underline decoration-bb-border underline-offset-4 hover:text-bb-accent-text">
+              {item.page.title}
+            </Link>
+          ) : (
+            item.text
+          )}
+        </Fragment>
+      ))}
+    </>
+  );
+}

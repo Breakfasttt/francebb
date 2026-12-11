@@ -7,7 +7,10 @@ sourceRef: Blood Bowl Designer's Commentary, novembre 2026 — https://assets.wa
 fields: {"faqKind": "Errata", "faqStatus": "Déjà dans la FAQ de mai 2026", "bookPages": "181", "faqDate": "novembre 2026 (publiée le 9 décembre 2026)", "clarifies": ["orques"]}
 ---
 [b]Page 181 – Orc Teams – Goblin Lineman[/b]
+
 - Change PA 3+ to PA 4+
 
 === traduction ===
-Page 181 – Équipes d'Orques – Trois-quarts Gobelin. CP 3+ devient CP 4+.
+[b]Page 181 – Équipes d'[wiki=orques]Orques[/wiki] – [wiki=orques-trois-quart-gobelin]Trois-quarts Gobelin[/wiki].[/b]
+
+[wiki=profils-de-joueurs-et-tests-de-caracteristiques#t-8-cp-capacite-de-passe]CP[/wiki] 3+ devient CP 4+.

@@ -45,6 +45,7 @@ Voir la fiche [wiki=vase-canope]Vase Canope[/wiki].
 [tr][td]11[/td][td][b]Sandstorm:[/b] No Pass or Throw Team-mate Actions can be performed, and no player may attempt to Rush. In addition, players cannot be Sent-off for committing a Foul, even if they roll a natural double on either the Armour Roll or the Injury Roll.[/td][/tr]
 [tr][td]12[/td][td][b]Scarab Swarm:[/b] Whenever a player's armour is broken, apply a +1 modifier to the Injury Roll.[/td][/tr]
 [/table]
+
 [b]Nehekharan Kick-off Event Table[/b]
 
 [table]
@@ -67,9 +68,9 @@ Les habitants de Nehekhara organisent des ligues de Blood Bowl depuis avant mêm
 
 Ici, au Spike! Journal, nous mettons un point d'honneur à présenter le Blood Bowl que nos lecteurs adorent ; nous avons donc envoyé des reporters dans les déserts de sable de Nehekhara pour s'imprégner de la gloire de leurs ligues et découvrir ce à quoi fans et joueurs peuvent s'attendre.
 
-Des rivages de Zandri aux cratères de Rasetra, les stades de grès de Nehekhara résonnent des plaquages broyeurs d'os du Blood Bowl. Pourtant, les bras cogneurs des adversaires ne sont pas la seule menace ; des jarres de friandises distribuées par les Prêtres-liches au soleil accablant et aux nuées de scarabées mangeurs de chair, l'équilibre d'un match peut basculer à tout instant. Le spectacle au bord du terrain ne manque pas non plus : rien n'est plus divertissant que de voir des Gardiens des Tombes descendre lourdement de la foule pour montrer à tout le monde comment on s'y prend !
+Des rivages de Zandri aux cratères de Rasetra, les stades de grès de Nehekhara résonnent des plaquages broyeurs d'os du Blood Bowl. Pourtant, les bras cogneurs des adversaires ne sont pas la seule menace ; des jarres de friandises distribuées par les Prêtres-liches au soleil accablant et aux nuées de scarabées mangeurs de chair, l'équilibre d'un match peut basculer à tout instant. Le spectacle au bord du terrain ne manque pas non plus : rien n'est plus divertissant que de voir des [wiki=rois-des-tombes-gardien-des-tombes-gros-bras]Gardiens des Tombes[/wiki] descendre lourdement de la foule pour montrer à tout le monde comment on s'y prend !
 
-Il s'agit d'une variante d'une saison de ligue de Blood Bowl standard, telle que décrite dans le livre de règles de Blood Bowl. L'organisation de la ligue elle-même, le nombre d'équipes, le nombre de divisions, le nombre de journées jouées, etc., doivent tous être décidés par le Commissaire de la Ligue en fonction du nombre de coachs qui souhaitent participer et de ce qui convient le mieux à tous les participants. La Khemri Classic Cup diffère cependant d'une saison normale sur quelques points essentiels.
+Il s'agit d'une variante d'une saison de ligue de Blood Bowl standard, telle que décrite dans le livre de règles de Blood Bowl. L'organisation de la ligue elle-même, le nombre d'équipes, le nombre de divisions, le nombre de journées jouées, etc., doivent tous être décidés par le [wiki=organiser-une-ligue]Commissaire de la Ligue[/wiki] en fonction du nombre de coachs qui souhaitent participer et de ce qui convient le mieux à tous les participants. La Khemri Classic Cup diffère cependant d'une saison normale sur quelques points essentiels.
 
 [b]Ouverte à Tous[/b]
 
@@ -83,11 +84,11 @@ Les équipes qui parviennent à remporter une ligue à Nehekhara sont bien réco
 
 [b]Le Trophée :[/b] En plus de son prix en argent, le vainqueur reçoit la prestigieuse Khemri Classic Cup. Façonnée de la main des Nécrotectes et bénie par les Prêtres-liches, on dit que ceux qui font des offrandes à la coupe entrevoient l'immortalité dont rêvait jadis le peuple de Nehekhara. L'équipe qui détient le Trophée gagne la capacité suivante :
 
-Au début de chaque match, désignez au hasard un joueur de votre équipe pouvant jouer ce match. Le joueur désigné gagne le Trait Régénération jusqu'à la fin du match. S'il a déjà ce Trait, les Jets de Régénération de ce joueur réussissent sur 2+ au lieu de 4+.
+Au début de chaque match, désignez au hasard un joueur de votre équipe pouvant jouer ce match. Le joueur désigné gagne le Trait [wiki=regeneration]Régénération[/wiki] jusqu'à la fin du match. S'il a déjà ce Trait, les Jets de Régénération de ce joueur réussissent sur 2+ au lieu de 4+.
 
 [b]Coups de Pouce[/b]
 
-Tous les Coups de Pouce devraient être autorisés dans la Khemri Classic Cup. De plus, si le Commissaire de la Ligue le souhaite, les Coups de Pouce suivants peuvent être ajoutés :
+Tous les [wiki=acheter-des-coups-de-pouce]Coups de Pouce[/wiki] devraient être autorisés dans la Khemri Classic Cup. De plus, si le Commissaire de la Ligue le souhaite, les Coups de Pouce suivants peuvent être ajoutés :
 
 [b]0-1 Vase Canope[/b]
 
@@ -97,26 +98,27 @@ Voir la fiche [wiki=vase-canope]Vase Canope[/wiki].
 
 [table]
 [tr][th]2D6[/th][th]Résultat[/th][/tr]
-[tr][td]2[/td][td][b]Canicule :[/b] À la fin de chaque Phase lors de laquelle cette condition météo fait effet, un des Coachs jette un D3 et chaque Coach désigne au hasard parmi ses joueurs qui étaient sur le terrain à la fin de la Phase autant de joueurs que le résultat. Les joueurs désignés sont placés dans le Box des Réserves et ne peuvent pas être placés sur le terrain à la Phase suivante.[/td][/tr]
-[tr][td]3[/td][td][b]Très Ensoleillé :[/b] Chaque fois qu'un joueur fait un Test de Capacité de Passe, appliquez un modificateur de -1 au jet.[/td][/tr]
-[tr][td]4‑10[/td][td][b]Conditions Idéales :[/b] Il n'y a pas d'effet supplémentaire.[/td][/tr]
-[tr][td]11[/td][td][b]Tempête de Sable :[/b] Aucune Action de Passe ni de Lancer de Coéquipier ne peut être effectuée, et aucun joueur ne peut tenter de Foncer. De plus, les joueurs ne peuvent pas être Expulsés pour avoir commis une Agression, même s'ils obtiennent un double naturel sur le Jet d'Armure ou sur le Jet de Blessure.[/td][/tr]
+[tr][td]2[/td][td][b][wiki=canicule]Canicule[/wiki] :[/b] À la fin de chaque Phase lors de laquelle cette condition météo fait effet, un des Coachs jette un D3 et chaque Coach désigne au hasard parmi ses joueurs qui étaient sur le terrain à la fin de la Phase autant de joueurs que le résultat. Les joueurs désignés sont placés dans le [wiki=le-sol-sacre-de-nuffle#t-fosses]Box des Réserves[/wiki] et ne peuvent pas être placés sur le terrain à la Phase suivante.[/td][/tr]
+[tr][td]3[/td][td][b][wiki=tres-ensoleille]Très Ensoleillé[/wiki] :[/b] Chaque fois qu'un joueur fait un Test de [wiki=profils-de-joueurs-et-tests-de-caracteristiques#t-8-cp-capacite-de-passe]Capacité de Passe[/wiki], appliquez un modificateur de -1 au jet.[/td][/tr]
+[tr][td]4‑10[/td][td][b][wiki=conditions-ideales]Conditions Idéales[/wiki] :[/b] Il n'y a pas d'effet supplémentaire.[/td][/tr]
+[tr][td]11[/td][td][b]Tempête de Sable :[/b] Aucune [wiki=actions-de-passe]Action de Passe[/wiki] ni de [wiki=actions-de-lancer-de-coequipier]Lancer de Coéquipier[/wiki] ne peut être effectuée, et aucun joueur ne peut tenter de [wiki=actions-de-mouvement#t-foncer]Foncer[/wiki]. De plus, les joueurs ne peuvent pas être [wiki=actions-d-agression#t-etre-expulse]Expulsés[/wiki] pour avoir commis une [wiki=actions-d-agression]Agression[/wiki], même s'ils obtiennent un double naturel sur le [wiki=armure-et-blessures]Jet d'Armure[/wiki] ou sur le [wiki=armure-et-blessures#t-jets-de-blessure]Jet de Blessure[/wiki].[/td][/tr]
 [tr][td]12[/td][td][b]Nuée de Scarabées :[/b] Chaque fois que l'armure d'un joueur est pénétrée, appliquez un modificateur de +1 au Jet de Blessure.[/td][/tr]
 [/table]
+
 [b]Tableau des Événements de Coup d'Envoi de Nehekhara[/b]
 
 [table]
 [tr][th]2D6[/th][th]Résultat[/th][/tr]
 [tr][td]2[/td][td][b]Serpent ! :[/b] Les deux Coachs jettent un D6. Le Coach qui a obtenu le résultat le plus bas, ou les deux Coachs en cas d'égalité, désigne au hasard un de ses joueurs sur le terrain. Pour la durée de la Phase, les joueurs désignés réduisent leur F de 1.[/td][/tr]
-[tr][td]3[/td][td][b]Sables Mouvants :[/b] Les deux Coachs jettent un D6. Le Coach qui a le total le plus élevé, ou les deux Coachs en cas d'égalité, désigne au hasard trois de ses joueurs sur le terrain puis jette un D8. Chaque joueur se déplace immédiatement de deux cases dans la direction déterminée par le Gabarit de Direction Aléatoire. S'il devait se déplacer dans la case d'un autre joueur, ce joueur est Repoussé en s'éloignant de la case du joueur qui se déplace, dans une direction choisie par vous. Ce déplacement ignore les Zones de Tacle, peut faire Repousser un joueur dans le Public et peut emmener un joueur dans la moitié de terrain adverse.[/td][/tr]
-[tr][td]4[/td][td][b]Poignée de Sable :[/b] En commençant par l'équipe qui engage, chaque Coach choisit un joueur adverse qui est Marqué par l'un de ses joueurs. Ce joueur choisi devient Déconcentré.[/td][/tr]
-[tr][td]5[/td][td][b]Chandelle :[/b] Appliquez normalement le résultat Chandelle.[/td][/tr]
-[tr][td]6[/td][td][b]Fans en Folie :[/b] Appliquez normalement le résultat Fans en Folie.[/td][/tr]
-[tr][td]7[/td][td][b]Coaching Brillant :[/b] Appliquez normalement le résultat Coaching Brillant.[/td][/tr]
-[tr][td]8[/td][td][b]Météo Capricieuse :[/b] Faites un nouveau jet sur le Tableau de Météo du Désert de Nehekhara et appliquez ce résultat. Si ce jet donne « Conditions Idéales », le ballon Valdingue (3) avant d'atterrir.[/td][/tr]
-[tr][td]9[/td][td][b]Surprise :[/b] Appliquez normalement le résultat Surprise.[/td][/tr]
-[tr][td]10[/td][td][b]Silence de Mort :[/b] Pour la durée du prochain Tour d'Équipe des deux Coachs, les joueurs qui commencent leur activation dans un Couloir Latéral ont le Trait Cerveau Lent jusqu'à la fin de leur activation.[/td][/tr]
-[tr][td]11[/td][td][b]Domaine Maudit :[/b] Pour la durée de la Phase, tous les joueurs gagnent le Trait Décomposition.[/td][/tr]
+[tr][td]3[/td][td][b]Sables Mouvants :[/b] Les deux Coachs jettent un D6. Le Coach qui a le total le plus élevé, ou les deux Coachs en cas d'égalité, désigne au hasard trois de ses joueurs sur le terrain puis jette un D8. Chaque joueur se déplace immédiatement de deux cases dans la direction déterminée par le [wiki=l-equipement-du-sport#t-gabarit-de-direction-aleatoire]Gabarit de Direction Aléatoire[/wiki]. S'il devait se déplacer dans la case d'un autre joueur, ce joueur est [wiki=actions-de-blocage#t-repousse]Repoussé[/wiki] en s'éloignant de la case du joueur qui se déplace, dans une direction choisie par vous. Ce déplacement ignore les [wiki=etat-des-joueurs#t-zones-de-tacle]Zones de Tacle[/wiki], peut faire Repousser un joueur dans le [wiki=actions-de-blocage#t-pousse-dans-le-public]Public[/wiki] et peut emmener un joueur dans la moitié de terrain adverse.[/td][/tr]
+[tr][td]4[/td][td][b]Poignée de Sable :[/b] En commençant par l'équipe qui engage, chaque Coach choisit un joueur adverse qui est [wiki=etat-des-joueurs#t-marquer-et-etre-marque]Marqué[/wiki] par l'un de ses joueurs. Ce joueur choisi devient [wiki=etat-des-joueurs#t-deconcentre]Déconcentré[/wiki].[/td][/tr]
+[tr][td]5[/td][td][b][wiki=chandelle]Chandelle[/wiki] :[/b] Appliquez normalement le résultat Chandelle.[/td][/tr]
+[tr][td]6[/td][td][b][wiki=fans-en-folie]Fans en Folie[/wiki] :[/b] Appliquez normalement le résultat Fans en Folie.[/td][/tr]
+[tr][td]7[/td][td][b][wiki=coaching-brillant]Coaching Brillant[/wiki] :[/b] Appliquez normalement le résultat Coaching Brillant.[/td][/tr]
+[tr][td]8[/td][td][b][wiki=meteo-capricieuse]Météo Capricieuse[/wiki] :[/b] Faites un nouveau jet sur le Tableau de Météo du Désert de Nehekhara et appliquez ce résultat. Si ce jet donne « Conditions Idéales », le ballon [wiki=principes-generaux#t-valdinguer]Valdingue[/wiki] (3) avant d'atterrir.[/td][/tr]
+[tr][td]9[/td][td][b][wiki=surprise]Surprise[/wiki] :[/b] Appliquez normalement le résultat Surprise.[/td][/tr]
+[tr][td]10[/td][td][b]Silence de Mort :[/b] Pour la durée du prochain [wiki=le-tour-d-equipe]Tour d'Équipe[/wiki] des deux Coachs, les joueurs qui commencent leur activation dans un [wiki=le-sol-sacre-de-nuffle#t-le-terrain-de-blood-bowl]Couloir Latéral[/wiki] ont le Trait [wiki=cerveau-lent]Cerveau Lent[/wiki] jusqu'à la fin de leur activation.[/td][/tr]
+[tr][td]11[/td][td][b]Domaine Maudit :[/b] Pour la durée de la Phase, tous les joueurs gagnent le Trait [wiki=decomposition]Décomposition[/wiki].[/td][/tr]
 [tr][td]12[/td][td][b]« Vous Savez Qui Je Suis ?! » :[/b] Les deux Coachs gagnent immédiatement un Gardien des Tombes pour la durée de la Phase. Cela peut signifier que les équipes ont plus de 11 joueurs sur le terrain pour cette Phase. Ces Gardiens des Tombes peuvent être placés n'importe où dans la moitié de terrain de leur équipe, mais pas dans l'un des Couloirs Latéraux. À la fin de la Phase, retirez les Gardiens des Tombes du jeu, car ils s'en vont d'un pas lourd, vexés par le manque d'adoration qu'on leur témoigne.[/td][/tr]
 [/table]
 

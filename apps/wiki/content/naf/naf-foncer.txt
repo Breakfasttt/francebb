@@ -8,7 +8,7 @@ fields: {"nafKind": "Errata", "nafSection": "Règles générales", "bookPages": 
 ---
 [b]Rushing[/b] — Page(s): 58 — Errata
 
-You may Rush only after regular movement.
+[box]You may Rush only after regular movement.[/box]
 
 === traduction ===
-On ne peut Foncer qu'après le mouvement normal.
+[box]On ne peut [wiki=actions-de-mouvement#t-foncer]Foncer[/wiki] qu'après le mouvement normal.[/box]

@@ -5,4 +5,4 @@ sourceKind: GW_BOOK
 sourceRef: page 127
 fields: {"category": "Scélérate", "usage": "Active"}
 ---
-Ce joueur peut fournir un Soutien Offensif quand un coéquipier effectue une [wiki=actions-d-agression]Action d'Agression[/wiki], quel que soit le nombre de joueurs adverses qui Marquent ce joueur.
+Ce joueur peut fournir un [wiki=actions-de-blocage#t-soutiens-offensifs]Soutien Offensif[/wiki] quand un coéquipier effectue une [wiki=actions-d-agression]Action d'Agression[/wiki], quel que soit le nombre de joueurs adverses qui [wiki=etat-des-joueurs#t-marquer-et-etre-marque]Marquent[/wiki] ce joueur.

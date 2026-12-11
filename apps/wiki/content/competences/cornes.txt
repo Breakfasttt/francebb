@@ -5,4 +5,4 @@ sourceKind: GW_BOOK
 sourceRef: page 127
 fields: {"category": "Mutation", "usage": "Active"}
 ---
-Chaque fois que ce joueur annonce une [wiki=actions-de-blitz]Action de Blitz[/wiki], alors il applique un modificateur de +1 à sa Caractéristique de Force pour toutes les [wiki=actions-de-blocage]Actions de Blocage[/wiki] effectuées durant cette Action de Blitz.
+Chaque fois que ce joueur annonce une [wiki=actions-de-blitz]Action de Blitz[/wiki], alors il applique un modificateur de +1 à sa [wiki=profils-de-joueurs-et-tests-de-caracteristiques#t-6-f-force]Caractéristique de Force[/wiki] pour toutes les [wiki=actions-de-blocage]Actions de Blocage[/wiki] effectuées durant cette Action de Blitz.

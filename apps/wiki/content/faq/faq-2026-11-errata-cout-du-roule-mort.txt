@@ -7,7 +7,10 @@ sourceRef: Blood Bowl Designer's Commentary, novembre 2026 — https://assets.wa
 fields: {"faqKind": "Errata", "faqStatus": "Nouveau en novembre 2026", "bookPages": "167", "faqDate": "novembre 2026 (publiée le 9 décembre 2026)", "clarifies": ["nains", "nains-roule-mort-gros-bras"]}
 ---
 [b]Page 167 – Dwarf Teams – Deathroller[/b]
+
 - Change Cost to 120,000
 
 === traduction ===
-Page 167 – Équipes de Nains – Roule-mort. Le coût passe à 120 000.
+[b]Page 167 – Équipes de [wiki=nains]Nains[/wiki] – [wiki=nains-roule-mort-gros-bras]Roule-mort[/wiki].[/b]
+
+Le coût passe à 120 000.

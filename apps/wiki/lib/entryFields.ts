@@ -17,6 +17,10 @@ export interface FieldSpec {
   hint?: string;
   /** Case à cocher affichée seulement quand elle est cochée (« Compétence d'élite ») */
   onlyWhenTrue?: boolean;
+  /** Longueur maximale d'un texte ou d'une ligne de liste (200 sinon) */
+  maxText?: number;
+  /** Nombre maximal de lignes d'une liste (40 sinon) */
+  maxItems?: number;
 }
 
 const STATS: FieldSpec[] = [
@@ -93,6 +97,12 @@ const TYPE_FIELDS: Record<EntryTypeName, FieldSpec[]> = {
   ],
   LORE: [],
   KEYWORD: [{ key: "keywordKind", label: "Sorte", kind: "text", hint: "Poste (Blitzeur, Gros Bras…) ou Peuple (Humain, Elfe…)" }],
+  SECTION: [
+    { key: "group", label: "Groupe sur l'accueil", kind: "text", hint: "ex. Le jeu, Équipes et joueurs, Sources et univers. Un nouveau nom crée un nouveau groupe." },
+    { key: "homeOrder", label: "Place sur l'accueil", kind: "number", hint: "Les rubriques s'affichent de la plus petite à la plus grande, ex. 10, 20, 30" },
+    { key: "homeHidden", label: "Masquer de l'accueil", kind: "flag", onlyWhenTrue: true, hint: "La rubrique reste dans le menu et le panneau" },
+    { key: "subgroups", label: "Sous-groupes", kind: "list", maxText: 3000, maxItems: 30, hint: "Une ligne par sous-groupe : « Titre : page, page, page » (titres ou adresses des pages). Les pages non rangées vont dans « Autres pages »." },
+  ],
 };
 
 /**
@@ -138,7 +148,7 @@ export function cleanFields(type: EntryTypeName, raw: unknown): { ok: true; fiel
           fields[spec.key] = String(value).trim();
           break;
         }
-        if (String(value).trim()) fields[spec.key] = String(value).trim().slice(0, MAX_TEXT);
+        if (String(value).trim()) fields[spec.key] = String(value).trim().slice(0, spec.maxText ?? MAX_TEXT);
         break;
       case "number": {
         const number = typeof value === "number" ? value : Number(String(value).replace(/\s/g, ""));
@@ -148,9 +158,10 @@ export function cleanFields(type: EntryTypeName, raw: unknown): { ok: true; fiel
       }
       case "list": {
         const items = (Array.isArray(value) ? value : String(value).split("\n"))
-          .map((item) => String(item).trim().slice(0, MAX_TEXT))
+          .map((item) => String(item).trim().slice(0, spec.maxText ?? MAX_TEXT))
           .filter(Boolean);
-        if (items.length > MAX_ITEMS) return { ok: false, error: `« ${spec.label} » : ${MAX_ITEMS} lignes au plus.` };
+        const maxItems = spec.maxItems ?? MAX_ITEMS;
+        if (items.length > maxItems) return { ok: false, error: `« ${spec.label} » : ${maxItems} lignes au plus.` };
         if (items.length) fields[spec.key] = items;
         break;
       }

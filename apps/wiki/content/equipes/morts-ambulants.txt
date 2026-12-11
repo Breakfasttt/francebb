@@ -6,12 +6,16 @@ sourceRef: page 175
 fields: {"tier": "2", "rerollCost": 70000, "apothecary": false, "specialRules": ["Maîtres de la Non-vie"], "leagues": ["Spot de Sylvanie"]}
 ---
 [b]ÉQUIPES CÉLÈBRES : CHAMPIONS OF DEATH, HEL-FENN HELIONS, GRIM BAY HACKERS[/b]
-Cela risque d'en surprendre certains, mais les équipes de Morts ambulants sont ultrapopulaires dans les stades de Blood Bowl. Les fans adorent ces joueurs ressurgis de terre qui titubent sur le terrain et semblent se rire de tous les coups, sauf des plus terribles, et même alors, ils se remettent sur pied comme si de rien n'était ! Bien sûr, il existe de nombreux types de morts-vivants différents. Les Zombies fraîchement décédés et les antiques Squelettes forment l'ossature (au propre comme au figuré) de ces équipes, tandis que les féroces Goules font office de coureurs et vont volontiers marquer des touchdowns contre un peu de chair rance. Avec leur vitesse supérieure au squelette moyen, les Revenants font d'excellents blitzers. Les Momies sont quant à elles des bloqueurs idéaux: robustes, puissantes et enragées, elles sont capables d'envoyer les adversaires imprudents à la tombe plus tôt que prévu. Mais ce que les fans aiment par-dessus tout, c'est d'assister en direct au "recrutement" d'un joueur de l'équipe adverse !
+Cela risque d'en surprendre certains, mais les équipes de Morts ambulants sont ultrapopulaires dans les stades de Blood Bowl. Les fans adorent ces joueurs ressurgis de terre qui titubent sur le terrain et semblent se rire de tous les coups, sauf des plus terribles, et même alors, ils se remettent sur pied comme si de rien n'était !
 
-[b]LIGUES :[/b] [wiki=spot-de-sylvanie]Spot de Sylvanie[/wiki]
+Bien sûr, il existe de nombreux types de morts-vivants différents. Les [wiki=morts-ambulants-trois-quart-zombie]Zombies[/wiki] fraîchement décédés et les antiques [wiki=morts-ambulants-trois-quart-squelette]Squelettes[/wiki] forment l'ossature (au propre comme au figuré) de ces équipes, tandis que les féroces [wiki=morts-ambulants-coureur-goule]Goules[/wiki] font office de coureurs et vont volontiers marquer des touchdowns contre un peu de chair rance. Avec leur vitesse supérieure au squelette moyen, les [wiki=morts-ambulants-revenant-blitzer]Revenants[/wiki] font d'excellents blitzers. Les [wiki=morts-ambulants-momie-gros-bras]Momies[/wiki] sont quant à elles des bloqueurs idéaux: robustes, puissantes et enragées, elles sont capables d'envoyer les adversaires imprudents à la tombe plus tôt que prévu.
+
+Mais ce que les fans aiment par-dessus tout, c'est d'assister en direct au "recrutement" d'un joueur de l'équipe adverse !
+
+[box][b]LIGUES :[/b] [wiki=spot-de-sylvanie]Spot de Sylvanie[/wiki]
 [b]RÈGLES SPÉCIALES :[/b] [wiki=maitres-de-la-non-vie]Maîtres de la Non-vie[/wiki]
 
-0-8 relances d'équipe : 70 000 pièces d'or chacune. Apothicaire : NON
+0-8 relances d'équipe : 70 000 pièces d'or chacune. [wiki=armure-et-blessures#t-apothicaires]Apothicaire[/wiki] : NON[/box]
 
 === notes ===
 Catégorie d'équipe ([wiki=jeu-egal]Jeu Égal[/wiki]) : 2, d'après la liste officielle de Games Workshop ([url=https://assets.warhammer-community.com/eng_20-05_blood_bowl_teamtiers-rhnqpyom8r-4rpfatdubw.pdf]Team Tiers[/url], mai 2026).

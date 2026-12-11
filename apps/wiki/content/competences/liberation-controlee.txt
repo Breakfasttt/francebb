@@ -5,4 +5,4 @@ sourceKind: GW_BOOK
 sourceRef: page 130
 fields: {"category": "Agilité", "usage": "Active"}
 ---
-Si ce joueur est Plaqué, Chute ou est Mis À Terre alors qu'il est en possession du ballon, alors avant qu'il soit À Terre, il peut placer le ballon sur n'importe quelle case inoccupée adjacente à celle où il se retrouve À Terre au lieu que le ballon Rebondisse normalement.
+Si ce joueur est [wiki=etat-des-joueurs#t-etre-plaque]Plaqué[/wiki], [wiki=etat-des-joueurs#t-chuter]Chute[/wiki] ou est Mis [wiki=etat-des-joueurs#t-a-terre]À Terre[/wiki] alors qu'il est en possession du ballon, alors avant qu'il soit À Terre, il peut placer le ballon sur n'importe quelle case inoccupée adjacente à celle où il se retrouve À Terre au lieu que le ballon [wiki=principes-generaux#t-ballons-rebondissants]Rebondisse[/wiki] normalement.

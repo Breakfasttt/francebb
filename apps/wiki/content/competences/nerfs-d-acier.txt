@@ -5,4 +5,4 @@ sourceKind: GW_BOOK
 sourceRef: page 131
 fields: {"category": "Passe", "usage": "Active"}
 ---
-Ce joueur peut ignorer certains ou tous les modificateurs pour être Marqué quand il fait un Test d'Agilité pour Réceptionner le ballon, ou quand il fait un Test de Capacité de Passe pour Passer le ballon.
+Ce joueur peut ignorer certains ou tous les modificateurs pour être [wiki=etat-des-joueurs#t-marquer-et-etre-marque]Marqué[/wiki] quand il fait un [wiki=profils-de-joueurs-et-tests-de-caracteristiques#t-7-ag-agilite]Test d'Agilité[/wiki] pour [wiki=actions-de-passe#t-receptionner-le-ballon]Réceptionner[/wiki] le ballon, ou quand il fait un Test de [wiki=profils-de-joueurs-et-tests-de-caracteristiques#t-8-cp-capacite-de-passe]Capacité de Passe[/wiki] pour [wiki=actions-de-passe]Passer[/wiki] le ballon.

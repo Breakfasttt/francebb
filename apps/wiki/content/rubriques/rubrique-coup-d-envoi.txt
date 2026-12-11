@@ -1,0 +1,10 @@
+---
+type: SECTION
+title: Coup d'envoi
+sortKey: 60
+sourceKind: COMMUNITY
+fields: {"group":"Le jeu","homeOrder":60,"image":"https://assets.warhammer-community.com/articles/0-2026/august/wc03-08/bb_sevens-aug04-terrain2-dvbgvjzxkp.jpg","imageSource":"https://www.warhammer-community.com/en-gb/articles/f0owm2ar/designers-notes-on-blood-bowl-sevens/"}
+---
+
+=== notes ===
+Le tableau des événements du coup d'envoi.

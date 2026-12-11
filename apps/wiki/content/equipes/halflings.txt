@@ -6,12 +6,16 @@ sourceRef: page 169
 fields: {"tier": "4", "rerollCost": 60000, "apothecary": true, "specialRules": [], "leagues": ["Coupe Dé à Coudre Halfling", "Ligue Sylvestre"], "image": "https://assets.warhammer-community.com/articles/2daf2913-72b1-438d-b8dc-7a4c81a8e43b/gqls2kdz3kmhawa5.jpg", "imageSource": "https://www.warhammer-community.com/en-gb/articles/nZgcnwLI/touchline-tactics-how-to-play-halflings-in-blood-bowl/"}
 ---
 [b]ÉQUIPES CÉLÈBRES : GREENFIELD GRASSHUGGERS, BLUEBAY CRAMMERS, MOOT MIGHTIES[/b]
-C'est un euphémisme de dire que les Halflings ne sont pas faits pour le Blood Bowl. Ils n'ont ni la rapidité ou l'agilité des Elfes, ni la robustesse des [wiki=nains]Nains[/wiki]. Ils sont trop petits pour lancer ou attraper décemment la balle, et leurs courtes jambes couronnées par de larges bedaines les empêchent de courir bien vite. Mais ce que les équipes de Halflings perdent en qualité de jeu, elles le compensent en quantité, et alignent généralement bien plus de joueurs que les autres, surtout quand il y a un grand buffet à la clé, auquel cas c'est la moitié du Moot qui s'engage! Ce qui sauve les équipes de Halflings, c'est que nombre d'entre elles ont noué une alliance avec les Hommes-arbres qui vivent dans les forêts du Moot. Si une équipe parvient à apporter deux de ces béhémoths boisés sur le terrain, sa masse de petites jambes poilues et de ventres replets débordant du maillot ne paraît soudainement plus si pathétique !
+C'est un euphémisme de dire que les Halflings ne sont pas faits pour le Blood Bowl. Ils n'ont ni la rapidité ou l'agilité des Elfes, ni la robustesse des [wiki=nains]Nains[/wiki]. Ils sont trop petits pour lancer ou attraper décemment la balle, et leurs courtes jambes couronnées par de larges bedaines les empêchent de courir bien vite.
 
-[b]LIGUES :[/b] [wiki=coupe-de-a-coudre-halfling]Coupe Dé à Coudre Halfling[/wiki] ou [wiki=ligue-sylvestre]Ligue Sylvestre[/wiki]
+Mais ce que les équipes de Halflings perdent en qualité de jeu, elles le compensent en quantité, et alignent généralement bien plus de joueurs que les autres, surtout quand il y a un grand buffet à la clé, auquel cas c'est la moitié du Moot qui s'engage!
+
+Ce qui sauve les équipes de Halflings, c'est que nombre d'entre elles ont noué une alliance avec les [wiki=halflings-homme-arbre-gros-bras]Hommes-arbres[/wiki] qui vivent dans les forêts du Moot. Si une équipe parvient à apporter deux de ces béhémoths boisés sur le terrain, sa masse de petites jambes poilues et de ventres replets débordant du maillot ne paraît soudainement plus si pathétique !
+
+[box][b]LIGUES :[/b] [wiki=coupe-de-a-coudre-halfling]Coupe Dé à Coudre Halfling[/wiki] ou [wiki=ligue-sylvestre]Ligue Sylvestre[/wiki]
 [b]RÈGLES SPÉCIALES :[/b] Néant
 
-0-8 relances d'équipe : 60 000 pièces d'or chacune. Apothicaire : OUI
+0-8 relances d'équipe : 60 000 pièces d'or chacune. [wiki=armure-et-blessures#t-apothicaires]Apothicaire[/wiki] : OUI[/box]
 
 === notes ===
 Catégorie d'équipe ([wiki=jeu-egal]Jeu Égal[/wiki]) : 4, d'après la liste officielle de Games Workshop ([url=https://assets.warhammer-community.com/eng_20-05_blood_bowl_teamtiers-rhnqpyom8r-4rpfatdubw.pdf]Team Tiers[/url], mai 2026).

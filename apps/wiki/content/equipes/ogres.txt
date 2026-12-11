@@ -6,12 +6,16 @@ sourceRef: page 181
 fields: {"tier": "4", "rerollCost": 70000, "apothecary": true, "specialRules": ["Bagarreurs Brutaux", "Trois-quarts à Vil Prix"], "leagues": ["Bagarre des Terres Arides", "Super-ligue du Bord du Monde"]}
 ---
 [b]ÉQUIPES CÉLÈBRES : FIRE MOUNTAIN GUT-BUSTERS, OLDHEIM OGRES, TUSK PEAK TYRANTS[/b]
-Sur le papier, une équipe complète d'Ogres colossaux et brutaux a de quoi souiller les chausses de la plupart des joueurs. Heureusement, la réalité est tout autre. Tout d'abord, les Ogres ne sont pas des prodiges intellectuels, car leurs crânes épais n'abritent que peu de cervelle. Ensuite, en raison de leur nature, les équipes d'Ogres ne peuvent pas se permettre de n'aligner que des Ogres, car ceux-ci perdraient vite toute notion du match et se mettraient à compter les nuages ou à frapper tout ce qui leur passe à proximité. Les équipes d'Ogres sont donc "renforcées" d'une masse de Gnoblars dont l'objectif principal est de pousser les Ogres à ne frapper que sur l'ennemi. Naturellement, leurs résultats sont très mitigés : tout dépend de si les Ogres choisissent d'écouter leurs alliés microscopiques et de répandre le carnage chez l'ennemi, ou s'ils restent stupidement sur place pendant que leurs adversaires courent autour d'eux !
+Sur le papier, une équipe complète d'Ogres colossaux et brutaux a de quoi souiller les chausses de la plupart des joueurs. Heureusement, la réalité est tout autre.
 
-[b]LIGUES :[/b] [wiki=bagarre-des-terres-arides]Bagarre des Terres Arides[/wiki] ou Super-ligue du Bord du Monde
+Tout d'abord, les Ogres ne sont pas des prodiges intellectuels, car leurs crânes épais n'abritent que peu de cervelle. Ensuite, en raison de leur nature, les équipes d'Ogres ne peuvent pas se permettre de n'aligner que des Ogres, car ceux-ci perdraient vite toute notion du match et se mettraient à compter les nuages ou à frapper tout ce qui leur passe à proximité.
+
+Les équipes d'Ogres sont donc "renforcées" d'une masse de [wiki=ogres-trois-quart-gnoblar]Gnoblars[/wiki] dont l'objectif principal est de pousser les Ogres à ne frapper que sur l'ennemi. Naturellement, leurs résultats sont très mitigés : tout dépend de si les Ogres choisissent d'écouter leurs alliés microscopiques et de répandre le carnage chez l'ennemi, ou s'ils restent stupidement sur place pendant que leurs adversaires courent autour d'eux !
+
+[box][b]LIGUES :[/b] [wiki=bagarre-des-terres-arides]Bagarre des Terres Arides[/wiki] ou [wiki=super-ligue-du-bord-du-monde]Super-ligue du Bord du Monde[/wiki]
 [b]RÈGLES SPÉCIALES :[/b] [wiki=bagarreurs-brutaux]Bagarreurs Brutaux[/wiki], [wiki=trois-quarts-a-vil-prix]Trois-quarts à Vil Prix[/wiki]
 
-0-8 relances d'équipe : 70 000 pièces d'or chacune. Apothicaire : OUI
+0-8 relances d'équipe : 70 000 pièces d'or chacune. [wiki=armure-et-blessures#t-apothicaires]Apothicaire[/wiki] : OUI[/box]
 
 === notes ===
 Catégorie d'équipe ([wiki=jeu-egal]Jeu Égal[/wiki]) : 4, d'après la liste officielle de Games Workshop ([url=https://assets.warhammer-community.com/eng_20-05_blood_bowl_teamtiers-rhnqpyom8r-4rpfatdubw.pdf]Team Tiers[/url], mai 2026).

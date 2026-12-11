@@ -8,7 +8,7 @@ fields: {"nafKind": "Errata", "nafSection": "Règles générales", "bookPages": 
 ---
 [b]Pass hitting ground[/b] — Page(s): 35, 71 — Errata
 
-A passed ball hitting the ground is only a Turnover if no player of the active team ends up in possession of the ball.
+[box]A passed ball hitting the ground is only a [wiki=principes-generaux#t-le-turnover]Turnover[/wiki] if no player of the active team ends up in possession of the ball.[/box]
 
 === traduction ===
-Un ballon passé qui touche le sol ne cause un Turnover que si aucun joueur de l'équipe active ne finit en possession du ballon.
+[box]Un ballon passé qui touche le sol ne cause un [wiki=principes-generaux#t-le-turnover]Turnover[/wiki] que si aucun joueur de l'équipe active ne finit en possession du ballon.[/box]

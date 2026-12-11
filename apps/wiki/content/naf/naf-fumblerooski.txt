@@ -8,7 +8,7 @@ fields: {"nafKind": "Errata", "nafSection": "Compétences", "bookPages": "128", 
 ---
 [b][wiki=fumblerooski]Fumblerooski[/wiki][/b] — Page(s): 128 — Errata
 
-The skill can only be used in the moment the square is vacated.
+[box]The skill can only be used in the moment the square is vacated.[/box]
 
 === traduction ===
-La compétence ne peut être utilisée qu'au moment où la case est libérée.
+[box]La compétence ne peut être utilisée qu'au moment où la case est libérée.[/box]

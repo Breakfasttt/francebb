@@ -5,12 +5,13 @@ sourceKind: GW_BOOK
 sourceRef: pages 124-125
 fields: {"usage": "Passif"}
 ---
-Quand on active ce joueur, il peut annoncer une Action Spéciale de Botter de Coéquipier ; un seul joueur par Tour peut annoncer cette Action Spéciale.
+Quand on active ce joueur, il peut annoncer une [wiki=le-tour-d-equipe#t-actions-speciales]Action Spéciale[/wiki] de Botter de Coéquipier ; un seul joueur par Tour peut annoncer cette Action Spéciale.
 
 Une Action Spéciale de Botter de Coéquipier fonctionne exactement comme une [wiki=actions-de-lancer-de-coequipier]Action de Lancer de Coéquipier[/wiki], avec les exceptions suivantes:
 
-Effectuer une Action Spéciale de Botter de Coéquipier ne compte pas comme l'Action [wiki=lancer-de-coequipier]Lancer de Coéquipier[/wiki] d'une équipe pour le Tour, donc une équipe peut effectuer à la fois une Action Spéciale de Botter de Coéquipier et une Action de Lancer de Coéquipier pendant le même Tour si elle le souhaite.
+[list]
+[*]Effectuer une Action Spéciale de Botter de Coéquipier ne compte pas comme l'Action [wiki=lancer-de-coequipier]Lancer de Coéquipier[/wiki] d'une équipe pour le Tour, donc une équipe peut effectuer à la fois une Action Spéciale de Botter de Coéquipier et une Action de Lancer de Coéquipier pendant le même Tour si elle le souhaite.
+[*]Toutefois, si une Action Spéciale de Botter de Coéquipier résulte en une [wiki=actions-de-lancer-de-coequipier#t-maladresse-sur-lancer]Maladresse sur Lancer[/wiki], faites immédiatement un [wiki=armure-et-blessures#t-jets-de-blessure]Jet de Blessure[/wiki] pour le coéquipier botté, en traitant tout résultat de [wiki=etat-des-joueurs#t-sonne]Sonné[/wiki] comme K.-O. Si le joueur botté était en possession du ballon, celui-ci [wiki=principes-generaux#t-ballons-rebondissants]Rebondit[/wiki] depuis la case où il se trouve.
+[/list]
 
-Toutefois, si une Action Spéciale de Botter de Coéquipier résulte en une Maladresse sur Lancer, faites immédiatement un Jet de Blessure pour le coéquipier botté, en traitant tout résultat de Sonné comme K.-O. Si le joueur botté était en possession du ballon, celui-ci Rebondit depuis la case où il se trouve.
-
-Toute Compétence ou Trait entrant en jeu quand un joueur effectue une Action de Lancer de Coéquipier s'appliquera aussi à une Action Spéciale de Botter de Coéquipier. Ce joueur gagne aussi des Points de Star Player de la même manière qu'une Action de Lancer de Coéquipier.
+Toute Compétence ou Trait entrant en jeu quand un joueur effectue une Action de Lancer de Coéquipier s'appliquera aussi à une Action Spéciale de Botter de Coéquipier. Ce joueur gagne aussi des [wiki=jeu-en-ligue#t-gagner-des-points-de-star-player]Points de Star Player[/wiki] de la même manière qu'une Action de Lancer de Coéquipier.

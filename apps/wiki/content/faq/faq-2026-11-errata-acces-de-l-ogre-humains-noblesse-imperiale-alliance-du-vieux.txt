@@ -7,7 +7,10 @@ sourceRef: Blood Bowl Designer's Commentary, novembre 2026 — https://assets.wa
 fields: {"faqKind": "Errata", "faqStatus": "Déjà dans la FAQ de mai 2026", "bookPages": "172, 173 & 180", "faqDate": "novembre 2026 (publiée le 9 décembre 2026)", "clarifies": ["humains-ogre-gros-bras", "noblesse-imperiale-ogre-gros-bras", "alliance-du-vieux-monde-ogre-gros-bras"]}
 ---
 [b]Pages 172, 173 & 180 – Human Teams, Imperial Nobility[/b]
+
 - Remove Mutation (M) from their Secondary Skills.
 
 === traduction ===
-Pages 172, 173 et 180 – Équipes d'Humains, de la Noblesse Impériale et de l'Alliance du Vieux Monde – Ogre. Retirer Mutation (M) de ses Compétences Secondaires.
+[b]Pages 172, 173 et 180 – Équipes d'[wiki=humains]Humains[/wiki], de la [wiki=noblesse-imperiale]Noblesse Impériale[/wiki] et de l'[wiki=alliance-du-vieux-monde]Alliance du Vieux Monde[/wiki] – Ogre.[/b]
+
+Retirer [wiki=competences-de-mutation]Mutation[/wiki] (M) de ses [wiki=profils-de-joueurs-et-tests-de-caracteristiques#t-11-principale-secondaire]Compétences Secondaires[/wiki].

@@ -6,4 +6,4 @@ sourceKind: GW_BOOK
 sourceRef: page 46
 fields: {"roll": "3"}
 ---
-Très belle journée, mais le soleil aveuglant gêne les passes ! Chaque fois qu'un joueur fait un Test de Capacité de Passe, appliquez un modificateur de -1 au jet.
+Très belle journée, mais le soleil aveuglant gêne les passes ! Chaque fois qu'un joueur fait un Test de [wiki=profils-de-joueurs-et-tests-de-caracteristiques#t-8-cp-capacite-de-passe]Capacité de Passe[/wiki], appliquez un modificateur de -1 au jet.

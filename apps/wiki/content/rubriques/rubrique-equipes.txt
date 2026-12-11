@@ -1,0 +1,10 @@
+---
+type: SECTION
+title: Équipes
+sortKey: 90
+sourceKind: COMMUNITY
+fields: {"group":"Équipes et joueurs","homeOrder":90,"image":"https://assets.warhammer-community.com/bb_bretonnia-oct22-teampic-sduftijre1.jpg","imageSource":"https://www.warhammer-community.com/en-gb/articles/axbbe1m8/gallantry-and-gleaming-armour-abound-as-the-bretonnians-hit-the-gridiron/"}
+---
+
+=== notes ===
+Les équipes, leurs joueurs, relances et règles spéciales.

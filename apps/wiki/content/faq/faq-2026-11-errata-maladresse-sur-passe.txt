@@ -7,8 +7,14 @@ sourceRef: Blood Bowl Designer's Commentary, novembre 2026 — https://assets.wa
 fields: {"faqKind": "Errata", "faqStatus": "Nouveau en novembre 2026", "bookPages": "71", "faqDate": "novembre 2026 (publiée le 9 décembre 2026)", "clarifies": ["actions-de-passe"]}
 ---
 [b]Page 71 – Fumbled Pass[/b]
+
 - Change the paragraph to the following:
-"If the Passing Ability Test is less than 1 after modifiers, or the roll is a natural 1, then it will be a Fumbled Pass. The ball is dropped and will Bounce from the throwing player’s square and a Turnover will be caused."
+
+[box]"If the Passing Ability Test is less than 1 after modifiers, or the roll is a natural 1, then it will be a Fumbled Pass. The ball is dropped and will Bounce from the throwing player’s square and a [wiki=principes-generaux#t-le-turnover]Turnover[/wiki] will be caused."[/box]
 
 === traduction ===
-Page 71 – Maladresse sur Passe. Remplacer le paragraphe par : « Si le Test de Capacité de Passe donne moins de 1 après modificateurs, ou si le jet est un 1 naturel, c'est une Maladresse sur Passe. Le ballon tombe et Rebondit depuis la case du lanceur, et un Turnover s'ensuit. »
+[b]Page 71 – [wiki=actions-de-passe#t-maladresse-sur-passe]Maladresse sur Passe[/wiki].[/b]
+
+Remplacer le paragraphe par :
+
+[box]« Si le Test de [wiki=profils-de-joueurs-et-tests-de-caracteristiques#t-8-cp-capacite-de-passe]Capacité de Passe[/wiki] donne moins de 1 après modificateurs, ou si le jet est un 1 naturel, c'est une Maladresse sur Passe. Le ballon tombe et [wiki=principes-generaux#t-ballons-rebondissants]Rebondit[/wiki] depuis la case du lanceur, et un Turnover s'ensuit. »[/box]

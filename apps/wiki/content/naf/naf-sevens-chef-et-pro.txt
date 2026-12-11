@@ -8,7 +8,7 @@ fields: {"nafKind": "FAQ", "nafSection": "Sevens", "bookPages": "SJ22 p16", "naf
 ---
 [b]Leader & Pro[/b] — Page(s): SJ22 p16 — FAQ
 
-Leader and Pro may be purchased with Skill Points in Matched Play.
+[box]Leader and Pro may be purchased with Skill Points in Matched Play.[/box]
 
 === traduction ===
-Chef et Pro peuvent être achetés avec des Points de Compétence en Jeu Égal.
+[box][wiki=chef]Chef[/wiki] et [wiki=pro]Pro[/wiki] peuvent être achetés avec des [wiki=jeu-egal#t-points-de-competence]Points de Compétence[/wiki] en [wiki=jeu-egal]Jeu Égal[/wiki].[/box]

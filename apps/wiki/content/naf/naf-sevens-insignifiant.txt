@@ -8,7 +8,7 @@ fields: {"nafKind": "Décision NAF", "nafSection": "Sevens", "bookPages": "129",
 ---
 [b]Insignificant[/b] — Page(s): 129 — NAF Ruling
 
-The Insignificant Trait is ignored when drafting a Sevens Team Draft List.
+[box]The Insignificant Trait is ignored when drafting a Sevens Team Draft List.[/box]
 
 === traduction ===
-Le Trait Insignifiant est ignoré pour établir la liste de draft d'une équipe de Sevens.
+[box]Le Trait [wiki=insignifiant]Insignifiant[/wiki] est ignoré pour établir la liste de draft d'une équipe de Sevens.[/box]

@@ -13,7 +13,7 @@ Quel que soit le stade en question, que le terrain soit temporaire ou jouisse de
 Un terrain de Blood Bowl se compose de plusieurs sections, qui méritent de plus amples explications avant que vous vous lanciez, car certaines indiquent où vous pourrez placer vos joueurs. Chacune est numérotée sur le schéma ci-dessous afin que vous puissiez les localiser.
 
 [list=1]
-[*][b]ONES D'EN-BUT :[/b] Ce sont les zones le long des bords courts du terrain, où les joueurs doivent amener le ballon pour marquer un [wiki=touchdown]Touchdown[/wiki].
+[*][b]ZONES D'EN-BUT :[/b] Ce sont les zones le long des bords courts du terrain, où les joueurs doivent amener le ballon pour marquer un [wiki=touchdown]Touchdown[/wiki].
 [*][b]COULOIRS LATÉRAUX :[/b] Ce sont les zones de part et d'autre du terrain, courant d'une Zone d'En-but à l'autre. Elles font quatre cases de large.
 [*][b]LIGNES DE TOUCHE :[/b] Elles courent d'une Zone d'En-but à l'autre et délimitent le bord du terrain.
 [*][b]CHAMP CENTRE :[/b] C'est la zone au milieu du terrain entre les deux Couloirs Latéraux, qui court d'une Zone d'En-but à l'autre.
@@ -22,16 +22,16 @@ Un terrain de Blood Bowl se compose de plusieurs sections, qui méritent de plus
 [/list]
 
 [b]FOSSES[/b]
-À côté du terrain, chaque équipe aura sa propre Fosse. C'est ici que seront placés les joueurs qui ne jouent pas actuellement (qu'ils l'aient voulu ou non!), et qu'on suivra les informations importantes en jeu, comme le numéro du Tour en cours, combien de Relances d'Équipe il reste à l'équipe et, bien plus important, combien de Touchdowns l'équipe a marqués. La Fosse dispose de plusieurs sections, chacune expliquée ici :
+À côté du terrain, chaque équipe aura sa propre Fosse. C'est ici que seront placés les joueurs qui ne jouent pas actuellement (qu'ils l'aient voulu ou non!), et qu'on suivra les informations importantes en jeu, comme le numéro du [wiki=le-tour-d-equipe#t-tours]Tour[/wiki] en cours, combien de [wiki=principes-generaux#t-relances-d-equipe]Relances d'Équipe[/wiki] il reste à l'équipe et, bien plus important, combien de Touchdowns l'équipe a marqués. La Fosse dispose de plusieurs sections, chacune expliquée ici :
 
 [list=1]
-[*][b]BOX DES RÉSERVES :[/b] C'est ici où les joueurs en bonne santé se tiennent prêts à jouer au prochain Coup d'Envoi.
-[*][b]BOX DES JOUEURS K.-O. :[/b] C'est ici qu'on place les joueurs K.-O. dans l'attente qu'ils se rétablissent pour reprendre le match.
+[*][b]BOX DES RÉSERVES :[/b] C'est ici où les joueurs en bonne santé se tiennent prêts à jouer au prochain [wiki=le-debut-d-une-phase#t-le-coup-d-envoi]Coup d'Envoi[/wiki].
+[*][b]BOX DES JOUEURS K.-O. :[/b] C'est ici qu'on place les joueurs [wiki=la-fin-d-une-phase#t-retablissement-des-joueurs-k-o]K.-O.[/wiki] dans l'attente qu'ils se rétablissent pour reprendre le match.
 [*][b]BOX DES JOUEURS ÉLIMINÉS :[/b] Ici se trouvent les joueurs qui ne peuvent plus prendre part au match, que ce soit à cause d'une blessure grave, ou pire...
-[*][b]PISTE DE TOURS :[/b] C'est ici qu'une équipe placera son Marqueur de Tour. Celui-ci est crucial pour tenir le compte des Tours et indiquer combien de Tours il reste à l'équipe avant la fin de la mi-temps.
-[*][b]PISTE DE RELANCES D'ÉQUIPE :[/b] C'est ici qu'une équipe place son Marqueur de Relance d'Équipe, qui sert à tenir le compte du nombre de Relances d'Équipe restant à une équipe pour la mi-temps.
+[*][b]PISTE DE TOURS :[/b] C'est ici qu'une équipe placera son [wiki=l-equipement-du-sport#t-marqueur-de-tour]Marqueur de Tour[/wiki]. Celui-ci est crucial pour tenir le compte des Tours et indiquer combien de Tours il reste à l'équipe avant la fin de la mi-temps.
+[*][b]PISTE DE RELANCES D'ÉQUIPE :[/b] C'est ici qu'une équipe place son [wiki=l-equipement-du-sport#t-marqueur-de-relance-d-equipe]Marqueur de Relance d'Équipe[/wiki], qui sert à tenir le compte du nombre de Relances d'Équipe restant à une équipe pour la mi-temps.
 [*][b]PISTE DE SCORE :[/b] Un élément des plus importants ! Chaque fois qu'une équipe marque un Touchdown, elle le consignera ici.
 [/list]
 
 === notes ===
-Le livre écrit « ONES D'EN-BUT » (pour Zones d'En-but), recopié tel quel. Le schéma du livre montre le terrain et deux Fosses numérotés de 1 à 6 selon les listes ci-dessus.
+Le schéma du livre montre le terrain et deux Fosses numérotés de 1 à 6 selon les listes ci-dessus.

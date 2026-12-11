@@ -8,4 +8,6 @@ fields: {"cost": 300000, "max": "0-1", "access": "Toute équipe (100 000 pièces
 ---
 [i]Certaines équipes voyagent avec des chefs émérites venus du Moot, qui leur préparent des mets exquis à toute heure. L'odeur de la nourriture fraîchement préparée qui dérive sur le terrain est tout aussi prompte à déconcentrer l'adversaire qu'à revigorer vos propres joueurs.[/i]
 
-Au début de chaque mi-temps, avant le Coup d'Envoi, une équipe qui a acheté un Chef Cuistot Halfling peut jeter trois D6. Pour chaque 4+, l'équipe gagne une Relance d'Équipe supplémentaire pour la mi-temps et l'adversaire perd une Relance d'Équipe pour la mi-temps. On ne peut pas perdre ainsi les relances conférées par les Compétences, Traits et autres règles spéciales.
+Au début de chaque mi-temps, avant le [wiki=le-debut-d-une-phase#t-le-coup-d-envoi]Coup d'Envoi[/wiki], une équipe qui a acheté un Chef Cuistot Halfling peut jeter trois D6. Pour chaque 4+, l'équipe gagne une [wiki=principes-generaux#t-relances-d-equipe]Relance d'Équipe[/wiki] supplémentaire pour la mi-temps et l'adversaire perd une Relance d'Équipe pour la mi-temps.
+
+On ne peut pas perdre ainsi les relances conférées par les [wiki=competences]Compétences[/wiki], [wiki=traits]Traits[/wiki] et autres règles spéciales.

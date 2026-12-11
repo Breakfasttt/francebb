@@ -8,7 +8,7 @@ fields: {"nafKind": "Errata", "nafSection": "Star Players", "bookPages": "PDF", 
 ---
 [b][wiki=grak]Grak[/wiki] and [wiki=crumbleberry]Crumbleberry[/wiki][/b] — Page(s): PDF — Errata
 
-Picking up Crumbleberry carrying the ball is not a Turnover.
+[box]Picking up Crumbleberry carrying the ball is not a [wiki=principes-generaux#t-le-turnover]Turnover[/wiki].[/box]
 
 === traduction ===
-Ramasser Crumbleberry quand il porte le ballon n'est pas un Turnover.
+[box]Ramasser Crumbleberry quand il porte le ballon n'est pas un [wiki=principes-generaux#t-le-turnover]Turnover[/wiki].[/box]

@@ -5,16 +5,16 @@ sourceKind: COMMUNITY
 sourceRef: Carte de Star Player, d'après Blood Bowl Base (bloodbowlbase.ru/bb2025/starplayers/Da_Red_Gobbos_Squigmobile)
 fields: {"ma": "5", "st": "6", "ag": "5+", "pa": "-", "av": "10+", "cost": 200000, "skills": ["Arme Secrète", "Bombardier", "Châtaigne", "Esquive en Force", "Haine (Nain)", "Joueur Déloyal", "Juggernaut", "Passe Désespérée", "Sans Ballon", "Solitaire (4+)", "Stabilité"], "playsFor": ["Toute équipe sauf les équipes de Nains"], "specialRule": "Have a Present, Ya Git", "keywords": ["Gros Bras", "Gobelin", "Spécial"], "image": "https://assets.warhammer-community.com/articles/0-2026/october/wc12-10/redgobbo-oct16-gobbo-xeagkhkltm.jpg", "imageSource": "https://www.warhammer-community.com/en-gb/articles/8prrlmvd/da-red-gobbo-returns-with-a-new-festive-miniature/"}
 ---
-[b]Have a Present, Ya Git[/b]
-A team with the Red Gobbo gains an additional Bribe for each half. If the Bribe is not used in a half, it is lost.
+[box][b]Have a Present, Ya Git[/b]
+A team with the Red Gobbo gains an additional Bribe for each half. If the Bribe is not used in a half, it is lost.[/box]
 
-[b]Exhibition Play Only[/b]
-If both coaches agree, Da Red Gobbo's Squigmobile can be hired as a Star Player during Exhibition Play. He cannot be used in either League Play or Matched Play.
+[box][b]Exhibition Play Only[/b]
+If both coaches agree, Da Red Gobbo's Squigmobile can be hired as a Star Player during Exhibition Play. He cannot be used in either League Play or Matched Play.[/box]
 
 === traduction ===
-[b]Have a Present, Ya Git[/b] : une équipe qui a le Red Gobbo gagne un Pot-de-vin supplémentaire à chaque mi-temps. Un Pot-de-vin non utilisé pendant la mi-temps est perdu.
+[box][b]Have a Present, Ya Git[/b] : une équipe qui a le Red Gobbo gagne un [wiki=pot-de-vin]Pot-de-vin[/wiki] supplémentaire à chaque mi-temps. Un Pot-de-vin non utilisé pendant la mi-temps est perdu.[/box]
 
-Jeu Hors-concours seulement : si les deux Coachs sont d'accord, Da Red Gobbo's Squigmobile peut être engagée comme Star Player en Jeu Hors-concours. Elle ne peut pas être utilisée en Jeu en Ligue ni en Jeu Égal.
+[box][b]Jeu Hors-concours seulement :[/b] si les deux Coachs sont d'accord, Da Red Gobbo's Squigmobile peut être engagée comme [wiki=les-star-players]Star Player[/wiki] en [wiki=jeu-hors-concours]Jeu Hors-concours[/wiki]. Elle ne peut pas être utilisée en [wiki=jeu-en-ligue]Jeu en Ligue[/wiki] ni en [wiki=jeu-egal]Jeu Égal[/wiki].[/box]
 
 === notes ===
-Réservé au [wiki=jeu-hors-concours]Jeu Hors-concours[/wiki]. Données de la communauté (site Blood Bowl Base), reprises d'une carte de Games Workshop : à vérifier avec le magazine. Les noms français sont des traductions provisoires, le Spike! n'étant pas publié en français.
+Réservé au Jeu Hors-concours. Données de la communauté (site Blood Bowl Base), reprises d'une carte de Games Workshop : à vérifier avec le magazine. Les noms français sont des traductions provisoires, le Spike! n'étant pas publié en français.

@@ -5,4 +5,4 @@ sourceKind: GW_BOOK
 sourceRef: page 132
 fields: {"category": "Mutation", "usage": "Passive"}
 ---
-Les joueurs adverses ne peuvent appliquer aucun modificateur quand ils font un Jet d'Armure contre ce joueur. De plus, on ne peut pas utiliser la Compétence [wiki=griffes]Griffes[/wiki] contre ce joueur.
+Les joueurs adverses ne peuvent appliquer aucun modificateur quand ils font un [wiki=armure-et-blessures]Jet d'Armure[/wiki] contre ce joueur. De plus, on ne peut pas utiliser la Compétence [wiki=griffes]Griffes[/wiki] contre ce joueur.

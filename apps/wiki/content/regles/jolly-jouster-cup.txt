@@ -48,8 +48,9 @@ The following table is used to represent the effects playing in the various Duke
 [tr][td]5[/td][td][b]Mousillon:[/b] For the duration of the game, all players gain the Regeneration Skill if they do not already have it.[/td][/tr]
 [tr][td]6[/td][td][b]Bordeleaux:[/b] For the duration of the game each team receives two Bordeleaux Caskets - for rules purposes, these function in the same way as Blitzer's Best Kegs. Neither team may purchase additional Blitzer's Best Kegs.[/td][/tr]
 [tr][td]7[/td][td][b]Quenelles:[/b] Each Coach selects one player on their team; for the duration of the game the selected player gains the Trickster skill. At the end of a Drive in which that player takes part, even if they are not on the pitch at the end of the Drive, that player is placed in the Knocked-out box of the Dugout as the magic of the Elves sends them into a confused stupor![/td][/tr]
-[tr][td]8[/td][td][b]Aquitaine:[/b] When a player trips and Falls Over due to Rushing, no Injury roll is made. The player is placed Prone and a Turnover occurs as normal.[/td][/tr]
+[tr][td]8[/td][td][b]Aquitaine:[/b] When a player trips and Falls Over due to Rushing, no Injury roll is made. The player is placed Prone and a [wiki=principes-generaux#t-le-turnover]Turnover[/wiki] occurs as normal.[/td][/tr]
 [/table]
+
 [b]Bretonnia Weather Table[/b]
 
 [table]
@@ -60,6 +61,7 @@ The following table is used to represent the effects playing in the various Duke
 [tr][td]11[/td][td][b]Pouring Rain:[/b] Whenever a player attempts to pick up or Catch the ball, or Intercept a Pass Action, they suffer a -1 modifier to the roll.[/td][/tr]
 [tr][td]12[/td][td][b]A Bit Nippy:[/b] Apply a -1 modifier when rolling to see if a player recovers from being Knocked-out.[/td][/tr]
 [/table]
+
 [b]Bretonnia Kick-off Event Table[/b]
 
 [table]
@@ -78,11 +80,11 @@ The following table is used to represent the effects playing in the various Duke
 [/table]
 
 === traduction ===
-Il s'agit d'une variante d'une saison de ligue de Blood Bowl standard, telle que décrite dans le livre de règles de Blood Bowl. L'organisation de la ligue elle-même, le nombre d'équipes, le nombre de divisions, le nombre de journées jouées, etc., doivent tous être décidés par le Commissaire de la Ligue en fonction du nombre de coachs qui souhaitent participer et de ce qui convient le mieux à tous les participants. La Jolly Jouster Cup (Coupe du Joyeux Jouteur) diffère cependant d'une saison normale sur quelques points essentiels.
+Il s'agit d'une variante d'une saison de ligue de Blood Bowl standard, telle que décrite dans le livre de règles de Blood Bowl. L'organisation de la ligue elle-même, le nombre d'équipes, le nombre de divisions, le nombre de journées jouées, etc., doivent tous être décidés par le [wiki=organiser-une-ligue]Commissaire de la Ligue[/wiki] en fonction du nombre de coachs qui souhaitent participer et de ce qui convient le mieux à tous les participants. La Jolly Jouster Cup (Coupe du Joyeux Jouteur) diffère cependant d'une saison normale sur quelques points essentiels.
 
 [b]Ouverte aux Gens d'Honneur[/b]
 
-La Jolly Jouster Cup se déroule en Bretonnie, où l'honneur et la chevalerie passent avant tout. En conséquence, les équipes ayant la règle spéciale Chantage et Corruption doivent acheter leur premier Coup de Pouce Pot-de-vin au prix normal de 100 000 pièces d'or : aucun arbitre Chevalier ne laisserait souiller son honneur en acceptant d'abord un pot-de-vin moins cher ! Les pots-de-vin supplémentaires coûtent 50 000 comme d'habitude ; quand on a donné un sou, on peut bien donner une pièce d'or !
+La Jolly Jouster Cup se déroule en Bretonnie, où l'honneur et la chevalerie passent avant tout. En conséquence, les équipes ayant la règle spéciale [wiki=chantage-et-corruption]Chantage et Corruption[/wiki] doivent acheter leur premier [wiki=acheter-des-coups-de-pouce]Coup de Pouce[/wiki] [wiki=pot-de-vin]Pot-de-vin[/wiki] au prix normal de 100 000 pièces d'or : aucun arbitre Chevalier ne laisserait souiller son honneur en acceptant d'abord un pot-de-vin moins cher ! Les pots-de-vin supplémentaires coûtent 50 000 comme d'habitude ; quand on a donné un sou, on peut bien donner une pièce d'or !
 
 Les coachs participants peuvent utiliser l'équipe de leur choix et disposent du budget habituel de 1 000 000 pièces d'or pour recruter leur équipe pour la saison à venir.
 
@@ -106,7 +108,7 @@ Les équipes qui parviennent à remporter une ligue en Bretonnie sont bien réco
 
 [b]Le Trophée du Jouster's Chalice :[/b] En plus de son prix en argent, le vainqueur reçoit le Trophée béni du Jouster's Chalice (Calice du Jouteur). Façonné d'après la représentation du Graal par un artiste, on dit qu'il bénit les joueurs les plus audacieux de sursauts de force ! L'équipe qui détient le Trophée du Jouster's Chalice gagne la capacité suivante :
 
-Au début de chaque match, désignez six joueurs de votre équipe et attribuez-leur un nombre entre 1 et 6. Jetez un D6 ; le joueur dont le nombre attribué correspond au résultat gagne la Compétence Intrépide pour la durée du match.
+Au début de chaque match, désignez six joueurs de votre équipe et attribuez-leur un nombre entre 1 et 6. Jetez un D6 ; le joueur dont le nombre attribué correspond au résultat gagne la Compétence [wiki=intrepide]Intrépide[/wiki] pour la durée du match.
 
 [b]Les Duchés de Bretonnie[/b]
 
@@ -114,39 +116,41 @@ Le tableau suivant sert à représenter les effets que jouer dans les différent
 
 [table]
 [tr][th]D8[/th][th]Résultat[/th][/tr]
-[tr][td]1[/td][td][b]Brionne :[/b] Pour la durée du match, chaque équipe gagne un Coup de Pouce Mascotte d'Équipe.[/td][/tr]
-[tr][td]2[/td][td][b]Couronne :[/b] Pour la durée du match, tous les joueurs doivent appliquer un modificateur de -1 au jet chaque fois qu'ils tentent de Foncer.[/td][/tr]
+[tr][td]1[/td][td][b]Brionne :[/b] Pour la durée du match, chaque équipe gagne un Coup de Pouce [wiki=mascotte-d-equipe]Mascotte d'Équipe[/wiki].[/td][/tr]
+[tr][td]2[/td][td][b]Couronne :[/b] Pour la durée du match, tous les joueurs doivent appliquer un modificateur de -1 au jet chaque fois qu'ils tentent de [wiki=actions-de-mouvement#t-foncer]Foncer[/wiki].[/td][/tr]
 [tr][td]3[/td][td][b]Bastonne :[/b] Pour la durée du match, chaque équipe gagne un Coup de Pouce Damoiselle Bretonnienne.[/td][/tr]
-[tr][td]4[/td][td][b]Parravon :[/b] Au début de chaque Phase, les deux Coachs désignent au hasard un de leurs joueurs sur le terrain. Jusqu'à la fin de cette Phase, ces joueurs ont les Compétences Répulsion et Présence Perturbante.[/td][/tr]
-[tr][td]5[/td][td][b]Mousillon :[/b] Pour la durée du match, tous les joueurs gagnent la Compétence Régénération s'ils ne l'ont pas déjà.[/td][/tr]
-[tr][td]6[/td][td][b]Bordeleaux :[/b] Pour la durée du match, chaque équipe reçoit deux Tonnelets de Bordeleaux ; en termes de règles, ils fonctionnent de la même manière que les Fûts de Blitz Premium. Aucune équipe ne peut acheter de Fûts de Blitz Premium supplémentaires.[/td][/tr]
-[tr][td]7[/td][td][b]Quenelles :[/b] Chaque Coach choisit un joueur de son équipe ; pour la durée du match, le joueur choisi gagne la compétence Farceur. À la fin d'une Phase à laquelle ce joueur prend part, même s'il n'est pas sur le terrain à la fin de la Phase, ce joueur est placé dans le Box des Joueurs K.-O. de la Fosse, car la magie des Elfes le plonge dans une torpeur confuse ![/td][/tr]
-[tr][td]8[/td][td][b]Aquitaine :[/b] Quand un joueur trébuche et Chute en Fonçant, aucun Jet de Blessure n'est effectué. Le joueur est placé À Terre et un Turnover se produit normalement.[/td][/tr]
+[tr][td]4[/td][td][b]Parravon :[/b] Au début de chaque Phase, les deux Coachs désignent au hasard un de leurs joueurs sur le terrain. Jusqu'à la fin de cette Phase, ces joueurs ont les Compétences [wiki=repulsion]Répulsion[/wiki] et [wiki=presence-perturbante]Présence Perturbante[/wiki].[/td][/tr]
+[tr][td]5[/td][td][b]Mousillon :[/b] Pour la durée du match, tous les joueurs gagnent la Compétence [wiki=regeneration]Régénération[/wiki] s'ils ne l'ont pas déjà.[/td][/tr]
+[tr][td]6[/td][td][b]Bordeleaux :[/b] Pour la durée du match, chaque équipe reçoit deux Tonnelets de Bordeleaux ; en termes de règles, ils fonctionnent de la même manière que les [wiki=futs-de-blitz-premium]Fûts de Blitz Premium[/wiki]. Aucune équipe ne peut acheter de Fûts de Blitz Premium supplémentaires.[/td][/tr]
+[tr][td]7[/td][td][b]Quenelles :[/b] Chaque Coach choisit un joueur de son équipe ; pour la durée du match, le joueur choisi gagne la compétence [wiki=farceur]Farceur[/wiki]. À la fin d'une Phase à laquelle ce joueur prend part, même s'il n'est pas sur le terrain à la fin de la Phase, ce joueur est placé dans le Box des Joueurs K.-O. de la Fosse, car la magie des Elfes le plonge dans une torpeur confuse ![/td][/tr]
+[tr][td]8[/td][td][b]Aquitaine :[/b] Quand un joueur trébuche et [wiki=etat-des-joueurs#t-chuter]Chute[/wiki] en Fonçant, aucun [wiki=armure-et-blessures#t-jets-de-blessure]Jet de Blessure[/wiki] n'est effectué. Le joueur est placé [wiki=etat-des-joueurs#t-a-terre]À Terre[/wiki] et un [wiki=principes-generaux#t-le-turnover]Turnover[/wiki] se produit normalement.[/td][/tr]
 [/table]
+
 [b]Tableau de Météo de Bretonnie[/b]
 
 [table]
 [tr][th]2D6[/th][th]Résultat[/th][/tr]
-[tr][td]2[/td][td][b]Champs de Fleurs Sauvages :[/b] À la fin du Tour d'un Coach, celui-ci désigne au hasard un de ses joueurs qui se trouve sur le terrain. Ce joueur devient Déconcentré.[/td][/tr]
-[tr][td]3[/td][td][b]Brume Enchantée :[/b] Quand un joueur effectue une Action de Passe, il ne peut tenter qu'une Passe Rapide ou une Passe Courte. De plus, tous les joueurs appliquent un modificateur de -1 au test chaque fois qu'ils tentent de Foncer.[/td][/tr]
-[tr][td]4‑10[/td][td][b]Conditions Idéales :[/b] Il n'y a pas d'effet supplémentaire.[/td][/tr]
-[tr][td]11[/td][td][b]Averse :[/b] Chaque fois qu'un joueur tente de ramasser ou de Réceptionner le ballon, ou d'Intercepter une Action de Passe, il subit un modificateur de -1 au jet.[/td][/tr]
+[tr][td]2[/td][td][b]Champs de Fleurs Sauvages :[/b] À la fin du Tour d'un Coach, celui-ci désigne au hasard un de ses joueurs qui se trouve sur le terrain. Ce joueur devient [wiki=etat-des-joueurs#t-deconcentre]Déconcentré[/wiki].[/td][/tr]
+[tr][td]3[/td][td][b]Brume Enchantée :[/b] Quand un joueur effectue une [wiki=actions-de-passe]Action de Passe[/wiki], il ne peut tenter qu'une [wiki=actions-de-passe#t-mesurer-la-portee]Passe Rapide ou une Passe Courte[/wiki]. De plus, tous les joueurs appliquent un modificateur de -1 au test chaque fois qu'ils tentent de Foncer.[/td][/tr]
+[tr][td]4‑10[/td][td][b][wiki=conditions-ideales]Conditions Idéales[/wiki] :[/b] Il n'y a pas d'effet supplémentaire.[/td][/tr]
+[tr][td]11[/td][td][b][wiki=averse]Averse[/wiki] :[/b] Chaque fois qu'un joueur tente de ramasser ou de Réceptionner le ballon, ou d'[wiki=actions-de-passe#t-interceptions]Intercepter[/wiki] une Action de Passe, il subit un modificateur de -1 au jet.[/td][/tr]
 [tr][td]12[/td][td][b]Un Peu Frisquet :[/b] Appliquez un modificateur de -1 au jet pour voir si un joueur se rétablit d'un K.-O.[/td][/tr]
 [/table]
+
 [b]Tableau des Événements de Coup d'Envoi de Bretonnie[/b]
 
 [table]
 [tr][th]2D6[/th][th]Résultat[/th][/tr]
-[tr][td]2[/td][td][b]Ce Paysan Est Révoltant :[/b] Les deux Coachs désignent au hasard un de leurs joueurs sur le terrain, puis jettent un D6 et ajoutent au résultat la valeur de M de ce joueur. Le Coach qui a le total le plus élevé gagne immédiatement une Relance d'Équipe gratuite pour la durée de la Phase, tandis que le joueur désigné par le Coach perdant est immédiatement Mis À Terre et devient Sonné. En cas d'égalité, les joueurs désignés des deux Coachs sont immédiatement Mis À Terre et deviennent Sonnés.[/td][/tr]
-[tr][td]3[/td][td][b]Spécialités Locales :[/b] Les deux Coachs désignent au hasard un de leurs joueurs n'ayant pas le Trait Solitaire (X+). Ces joueurs gagnent le Trait Gerbe de Vomi jusqu'à la fin de la Phase.[/td][/tr]
-[tr][td]4[/td][td][b]Moment de Gloire :[/b] Le Coach de l'équipe qui engage désigne au hasard un de ses joueurs qui Marque un joueur adverse. Le joueur choisi doit immédiatement effectuer une Action de Blocage contre un joueur adverse ; le joueur gagne la Compétence Intrépide pendant qu'il effectue cette action. Cela ne provoque pas de Turnover.[/td][/tr]
-[tr][td]5[/td][td][b]Chandelle :[/b] Appliquez normalement le résultat Chandelle.[/td][/tr]
-[tr][td]6[/td][td][b]Fans en Folie :[/b] Appliquez normalement le résultat Fans en Folie.[/td][/tr]
-[tr][td]7[/td][td][b]Coaching Brillant :[/b] Appliquez normalement le résultat Coaching Brillant.[/td][/tr]
-[tr][td]8[/td][td][b]Météo Capricieuse :[/b] Faites un nouveau jet sur le Tableau de Météo de Bretonnie et appliquez ce résultat. Si le résultat est « Conditions Idéales », le ballon Valdingue (3) avant d'atterrir.[/td][/tr]
-[tr][td]9[/td][td][b]Surprise :[/b] Appliquez normalement le résultat Surprise.[/td][/tr]
-[tr][td]10[/td][td][b]Charge ! :[/b] Appliquez normalement le résultat Charge !.[/td][/tr]
-[tr][td]11[/td][td][b]Joute ! :[/b] Les deux Coachs désignent au hasard un de leurs joueurs sur le terrain et jettent un D6. Sur 2+, le joueur est renversé par le cheval : il est immédiatement Mis À Terre et devient Sonné. Sur 1, le joueur est embroché par la lance du Chevalier ; placez le joueur dans le Box des Joueurs K.-O.[/td][/tr]
+[tr][td]2[/td][td][b]Ce Paysan Est Révoltant :[/b] Les deux Coachs désignent au hasard un de leurs joueurs sur le terrain, puis jettent un D6 et ajoutent au résultat la valeur de M de ce joueur. Le Coach qui a le total le plus élevé gagne immédiatement une [wiki=principes-generaux#t-relances-d-equipe]Relance d'Équipe[/wiki] gratuite pour la durée de la Phase, tandis que le joueur désigné par le Coach perdant est immédiatement [wiki=etat-des-joueurs#t-mis-a-terre]Mis À Terre[/wiki] et devient [wiki=etat-des-joueurs#t-sonne]Sonné[/wiki]. En cas d'égalité, les joueurs désignés des deux Coachs sont immédiatement Mis À Terre et deviennent Sonnés.[/td][/tr]
+[tr][td]3[/td][td][b]Spécialités Locales :[/b] Les deux Coachs désignent au hasard un de leurs joueurs n'ayant pas le Trait [wiki=solitaire-x]Solitaire[/wiki] (X+). Ces joueurs gagnent le Trait [wiki=gerbe-de-vomi]Gerbe de Vomi[/wiki] jusqu'à la fin de la Phase.[/td][/tr]
+[tr][td]4[/td][td][b]Moment de Gloire :[/b] Le Coach de l'équipe qui engage désigne au hasard un de ses joueurs qui Marque un joueur adverse. Le joueur choisi doit immédiatement effectuer une [wiki=actions-de-blocage]Action de Blocage[/wiki] contre un joueur adverse ; le joueur gagne la Compétence Intrépide pendant qu'il effectue cette action. Cela ne provoque pas de Turnover.[/td][/tr]
+[tr][td]5[/td][td][b][wiki=chandelle]Chandelle[/wiki] :[/b] Appliquez normalement le résultat Chandelle.[/td][/tr]
+[tr][td]6[/td][td][b][wiki=fans-en-folie]Fans en Folie[/wiki] :[/b] Appliquez normalement le résultat Fans en Folie.[/td][/tr]
+[tr][td]7[/td][td][b][wiki=coaching-brillant]Coaching Brillant[/wiki] :[/b] Appliquez normalement le résultat Coaching Brillant.[/td][/tr]
+[tr][td]8[/td][td][b][wiki=meteo-capricieuse]Météo Capricieuse[/wiki] :[/b] Faites un nouveau jet sur le Tableau de Météo de Bretonnie et appliquez ce résultat. Si le résultat est « Conditions Idéales », le ballon [wiki=principes-generaux#t-valdinguer]Valdingue[/wiki] (3) avant d'atterrir.[/td][/tr]
+[tr][td]9[/td][td][b][wiki=surprise]Surprise[/wiki] :[/b] Appliquez normalement le résultat Surprise.[/td][/tr]
+[tr][td]10[/td][td][b][wiki=charge]Charge ![/wiki] :[/b] Appliquez normalement le résultat Charge !.[/td][/tr]
+[tr][td]11[/td][td][b]Joute ! :[/b] Les deux Coachs désignent au hasard un de leurs joueurs sur le terrain et jettent un D6. Sur 2+, le joueur est renversé par le cheval : il est immédiatement Mis À Terre et devient Sonné. Sur 1, le joueur est embroché par la lance du Chevalier ; placez le joueur dans le [wiki=le-sol-sacre-de-nuffle#t-fosses]Box des Joueurs K.-O.[/wiki][/td][/tr]
 [tr][td]12[/td][td][b]La Chasse Sauvage :[/b] Le Coach de l'équipe qui engage jette un D3. Les deux Coachs désignent ensuite au hasard autant de joueurs sur le terrain. Les joueurs désignés sont immédiatement Mis À Terre et deviennent Sonnés.[/td][/tr]
 [/table]
 

@@ -13,14 +13,18 @@ Le coût des Arbitres Partiaux varie. Nous vous fournissons ici les règles et l
 Il est possible pour les deux équipes d'embaucher le même Arbitre Partial nommé.
 
 [b]ARBITRE PARTIAL : REPRÉSENTANT DE LIGUE LOUCHE[/b]
-[b]120 000 pièces d'or (80 000 pièces d'or pour les équipes avec la règle spéciale Chantage et Corruption)[/b]
+[b]120 000 pièces d'or (80 000 pièces d'or pour les équipes avec la règle spéciale [wiki=chantage-et-corruption]Chantage et Corruption[/wiki])[/b]
 [b]Accessible à toute équipe[/b]
-[i]Si on ne compte pas les arbitres ravis d'accepter les pots-de-vin au cas par cas, y compris de la part des deux camps, certains décident d'offrir leurs services à une équipe spécifique pour la durée du match ![/i]
+[i]Si on ne compte pas les arbitres ravis d'accepter les [wiki=pot-de-vin]pots-de-vin[/wiki] au cas par cas, y compris de la part des deux camps, certains décident d'offrir leurs services à une équipe spécifique pour la durée du match ![/i]
 
 Une équipe qui a embauché un Représentant de Ligue Louche gagne les bénéfices suivants :
 
 [b]ŒIL ATTENTIF[/b]
-Immédiatement après qu'un joueur adverse a effectué une [wiki=actions-d-agression]Action d'Agression[/wiki], s'il n'a pas été Expulsé, jetez un D6. Sur 1-4, rien ne se passe. Sur 5+, le joueur adverse est immédiatement Expulsé.
+Immédiatement après qu'un joueur adverse a effectué une [wiki=actions-d-agression]Action d'Agression[/wiki], s'il n'a pas été [wiki=actions-d-agression#t-etre-expulse]Expulsé[/wiki], jetez un D6.
+[list]
+[*]Sur 1-4, rien ne se passe.
+[*]Sur 5+, le joueur adverse est immédiatement Expulsé.
+[/list]
 
 [b]"MOI JE N'AI RIEN VU !"[/b]
-Chaque fois que vous tentez de Contester la Décision, appliquez un modificateur de +1 au jet. Un jet de 1 naturel compte quand même comme "Dégagez !".
+Chaque fois que vous tentez de [wiki=actions-d-agression#t-contester-la-decision]Contester la Décision[/wiki], appliquez un modificateur de +1 au jet. Un jet de 1 naturel compte quand même comme "Dégagez !".

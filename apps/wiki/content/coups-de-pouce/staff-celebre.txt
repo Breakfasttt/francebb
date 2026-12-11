@@ -8,17 +8,19 @@ fields: {"max": "0-1", "access": "Prix variable"}
 ---
 [i]Nombre de membres de staff sont devenus aussi célèbres que les joueurs qu'ils encadrent. La plupart d'entre eux sont si réputés qu'ils voyagent aux quatre coins du monde pour offrir leur expertise aux équipes en difficulté.[/i]
 
-Le coût du Staff Célèbre dépend de son fonctionnement. Vous trouverez ici les règles et le coût de [wiki=josef-bugman]Josef Bugman[/wiki], mais d'autres membres de Staff Célèbre nommés peuvent apparaître dans d'autres publications dédiées à Blood Bowl. Ces autres membres de Staff Célèbre ont leur propre entrée, qui liste leur coût, les équipes qui peuvent les embaucher et leurs règles spéciales. Il est possible pour les deux équipes d'embaucher le même membre de Staff Célèbre.
+Le coût du Staff Célèbre dépend de son fonctionnement. Vous trouverez ici les règles et le coût de [wiki=josef-bugman]Josef Bugman[/wiki], mais d'autres membres de Staff Célèbre nommés peuvent apparaître dans d'autres publications dédiées à Blood Bowl. Ces autres membres de Staff Célèbre ont leur propre entrée, qui liste leur coût, les équipes qui peuvent les embaucher et leurs règles spéciales.
+
+Il est possible pour les deux équipes d'embaucher le même membre de Staff Célèbre.
 
 [b]STAFF CÉLÈBRE : JOSEF BUGMAN[/b]
 [b]100 000 pièces d'or[/b]
 [b]Accessible à toute équipe[/b]
 [i]Le nom de Bugman est synonyme de deux choses : Bière et Blood Bowl. Pour ce dernier, Josef Bugman est réputé pour encadrer les équipes qui ont signé un contrat de sponsoring lucratif avec la Bugman's XXXXXX, et il ne vient jamais les mains vides ![/i]
 
-Une équipe qui a embauché Josef Bugman gagne les bénéfices suivants. De plus, elle ne peut pas recruter Josef Bugman en tant que Star Player :
+Une équipe qui a embauché Josef Bugman gagne les bénéfices suivants. De plus, elle ne peut pas recruter Josef Bugman en tant que [wiki=star-players]Star Player[/wiki] :
 
 [b]BUGMAN'S XXXXXX[/b]
-Pour la durée du match, appliquez un modificateur de +1 au jet chaque fois que vous faites un jet pour le rétablissement d'un joueur K.-O.
+Pour la durée du match, appliquez un modificateur de +1 au jet chaque fois que vous faites un jet pour le [wiki=la-fin-d-une-phase#t-retablissement-des-joueurs-k-o]rétablissement d'un joueur K.-O.[/wiki]
 
 [b]SAGESSE DES NAINS[/b]
-Une fois par match, après que les équipes ont été placées mais avant le Coup d'Envoi, une équipe qui a embauché Josef Bugman peut retirer D3 de ses joueurs sur le terrain et les placer à nouveau selon toutes les restrictions habituelles.
+Une fois par match, après que les équipes ont été placées mais avant le [wiki=le-debut-d-une-phase#t-le-coup-d-envoi]Coup d'Envoi[/wiki], une équipe qui a embauché Josef Bugman peut retirer D3 de ses joueurs sur le terrain et les placer à nouveau selon toutes les restrictions habituelles.

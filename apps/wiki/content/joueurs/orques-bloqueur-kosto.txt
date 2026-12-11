@@ -10,7 +10,7 @@ fields: {"qty": "0-2", "ma": "5", "st": "4", "ag": "4+", "pa": "6+", "av": "10+"
 
 
 === notes ===
-Errata de la FAQ de novembre 2026 appliqué à cette fiche : Générales (G) passe des Compétences Principales aux Secondaires. Voir [wiki=faq-2026-11-errata-bloqueur-kosto-orques]la fiche de l'errata[/wiki].
+Errata de la FAQ de novembre 2026 appliqué à cette fiche : [wiki=competences-generales]Générales[/wiki] (G) passe des [wiki=profils-de-joueurs-et-tests-de-caracteristiques#t-11-principale-secondaire]Compétences Principales aux Secondaires[/wiki]. Voir [wiki=faq-2026-11-errata-bloqueur-kosto-orques]la fiche de l'errata[/wiki].
 
 === historique ===
 [b]FAQ de novembre 2026 (Designer's Commentary publié le 9 décembre 2026, en anglais seulement)[/b]

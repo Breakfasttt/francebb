@@ -8,7 +8,7 @@ fields: {"nafKind": "FAQ", "nafSection": "Sevens", "bookPages": "SJ22 p14, p18",
 ---
 [b]Journeymen[/b] — Page(s): SJ22 p14, p18 — FAQ
 
-Journeymen have Loner (5+) in Matched Play as in League Play.
+[box]Journeymen have Loner (5+) in Matched Play as in League Play.[/box]
 
 === traduction ===
-Les Journaliers ont Solitaire (5+) en Jeu Égal comme en Jeu en Ligue.
+[box]Les [wiki=jeu-en-ligue#t-prendre-des-journaliers]Journaliers[/wiki] ont [wiki=solitaire-x]Solitaire[/wiki] (5+) en [wiki=jeu-egal]Jeu Égal[/wiki] comme en [wiki=jeu-en-ligue]Jeu en Ligue[/wiki].[/box]

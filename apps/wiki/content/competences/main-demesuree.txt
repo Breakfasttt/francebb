@@ -5,4 +5,4 @@ sourceKind: GW_BOOK
 sourceRef: page 130
 fields: {"category": "Mutation", "usage": "Active"}
 ---
-Ce joueur ignore tous les modificateurs négatifs quand il tente de ramasser le ballon.
+Ce joueur ignore tous les modificateurs négatifs quand il tente de [wiki=actions-de-mouvement#t-ramasser-le-ballon]ramasser le ballon[/wiki].

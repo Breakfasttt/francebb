@@ -23,21 +23,21 @@ Here we present an updated tier list for Blood Bowl Sevens, a variant of Blood B
 [/table]
 
 === traduction ===
-Voici une liste des Catégories mise à jour pour le Blood Bowl Sevens, une variante de Blood Bowl. Si un événement organisé par Games Workshop utilise les Catégories dans son pack de règles, alors il utilisera les Catégories listées ici. Quand une équipe a changé de Catégorie depuis la mise à jour précédente, elle est mise en évidence en [b]magenta[/b].
+Voici une liste des [wiki=sevens-jeu-egal]Catégories[/wiki] mise à jour pour le Blood Bowl Sevens, une variante de Blood Bowl. Si un événement organisé par Games Workshop utilise les Catégories dans son pack de règles, alors il utilisera les Catégories listées ici. Quand une équipe a changé de Catégorie depuis la mise à jour précédente, elle est mise en évidence en [b]magenta[/b].
 
 [table]
 [tr][th]Catégorie 1[/th][th]Catégorie 2[/th][th]Catégorie 3[/th][th]Catégorie 4[/th][/tr]
-[tr][td]Amazones[/td][td]Bretonniens[/td][td]Orques Noirs[/td][td]Gnomes[/td][/tr]
-[tr][td]Nains du Chaos[/td][td]Nains[/td][td]Élus du Chaos[/td][td]Gobelins[/td][/tr]
-[tr][td]Elfes Noirs[/td][td]Noblesse Impériale[/td][td]Renégats du Chaos[/td][td]Ogres[/td][/tr]
-[tr][td]Union Elfique[/td][td]Hommes-lézards[/td][td]Halflings[/td][td]Snotlings[/td][/tr]
-[tr][td]Humains[/td][td]Nurgle[/td][td]Khorne[/td][/tr]
-[tr][td]Hauts Elfes[/td][td]Orques[/td][td]Bas-fonds[/td][/tr]
-[tr][td]Horreurs Nécromantiques[/td][td]Morts Ambulants[/td][/tr]
-[tr][td]Nordiques[/td][td]Rois des Tombes[/td][/tr]
-[tr][td]Alliance du Vieux Monde[/td][td]Vampires[/td][/tr]
-[tr][td]Skavens[/td][/tr]
-[tr][td]Elfes Sylvains[/td][/tr]
+[tr][td][wiki=amazones]Amazones[/wiki][/td][td][wiki=bretonniens]Bretonniens[/wiki][/td][td][wiki=orques-noirs]Orques Noirs[/wiki][/td][td][wiki=gnomes]Gnomes[/wiki][/td][/tr]
+[tr][td][wiki=nains-du-chaos]Nains du Chaos[/wiki][/td][td][wiki=nains]Nains[/wiki][/td][td][wiki=elus-du-chaos]Élus du Chaos[/wiki][/td][td][wiki=gobelins]Gobelins[/wiki][/td][/tr]
+[tr][td][wiki=elfes-noirs]Elfes Noirs[/wiki][/td][td][wiki=noblesse-imperiale]Noblesse Impériale[/wiki][/td][td][wiki=renegats-du-chaos]Renégats du Chaos[/wiki][/td][td][wiki=ogres]Ogres[/wiki][/td][/tr]
+[tr][td][wiki=union-elfique]Union Elfique[/wiki][/td][td][wiki=hommes-lezards]Hommes-lézards[/wiki][/td][td][wiki=halflings]Halflings[/wiki][/td][td][wiki=snotlings]Snotlings[/wiki][/td][/tr]
+[tr][td][wiki=humains]Humains[/wiki][/td][td][wiki=nurgle]Nurgle[/wiki][/td][td][wiki=khorne]Khorne[/wiki][/td][/tr]
+[tr][td][wiki=hauts-elfes]Hauts Elfes[/wiki][/td][td][wiki=orques]Orques[/wiki][/td][td][wiki=defi-des-bas-fonds]Bas-fonds[/wiki][/td][/tr]
+[tr][td][wiki=horreurs-necromantiques]Horreurs Nécromantiques[/wiki][/td][td][wiki=morts-ambulants]Morts Ambulants[/wiki][/td][/tr]
+[tr][td][wiki=nordiques]Nordiques[/wiki][/td][td][wiki=rois-des-tombes]Rois des Tombes[/wiki][/td][/tr]
+[tr][td][wiki=alliance-du-vieux-monde]Alliance du Vieux Monde[/wiki][/td][td][wiki=vampires]Vampires[/wiki][/td][/tr]
+[tr][td][wiki=skavens]Skavens[/wiki][/td][/tr]
+[tr][td][wiki=elfes-sylvains]Elfes Sylvains[/wiki][/td][/tr]
 [/table]
 
 === notes ===

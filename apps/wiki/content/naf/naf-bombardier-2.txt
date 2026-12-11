@@ -8,7 +8,7 @@ fields: {"nafKind": "Errata", "nafSection": "Compétences", "bookPages": "125, F
 ---
 [b][wiki=bombardier]Bombardier[/wiki][/b] — Page(s): 125, FAQ — Errata
 
-Bombs immediately explode when hitting the ground, a prone or stunned player, or land in the crowd. They never bounce.
+[box]Bombs immediately explode when hitting the ground, a prone or stunned player, or land in the crowd. They never bounce.[/box]
 
 === traduction ===
-Les bombes explosent dès qu'elles touchent le sol, un joueur À Terre ou Sonné, ou qu'elles atterrissent dans le public. Elles ne rebondissent jamais.
+[box]Les bombes explosent dès qu'elles touchent le sol, un joueur [wiki=etat-des-joueurs#t-a-terre]À Terre[/wiki] ou [wiki=etat-des-joueurs#t-sonne]Sonné[/wiki], ou qu'elles atterrissent dans le public. Elles ne rebondissent jamais.[/box]

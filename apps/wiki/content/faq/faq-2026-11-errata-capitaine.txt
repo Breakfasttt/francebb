@@ -7,8 +7,14 @@ sourceRef: Blood Bowl Designer's Commentary, novembre 2026 — https://assets.wa
 fields: {"faqKind": "Errata", "faqStatus": "Nouveau en novembre 2026", "bookPages": "155", "faqDate": "novembre 2026 (publiée le 9 décembre 2026)", "clarifies": ["capitaine"]}
 ---
 [b]Page 155 – Special Rules – Team Captain[/b]
+
 - Change the second paragraph to the following:
-"When drafting a Team Draft Roster for a team with this special rule, you may nominate any player on your starting roster (with the exception of a Big Guy) to be your Team Captain. A Team Captain immediately gains the Pro Skill without increasing their cost. However, should a Team Captain ever be removed from your roster then you may appoint a new Team Captain during the Pre-game Sequence of your next League Fixture."
+
+[box]"When drafting a Team Draft Roster for a team with this special rule, you may nominate any player on your starting roster (with the exception of a Big Guy) to be your Team Captain. A Team Captain immediately gains the Pro Skill without increasing their cost. However, should a Team Captain ever be removed from your roster then you may appoint a new Team Captain during the Pre-game Sequence of your next League Fixture."[/box]
 
 === traduction ===
-Page 155 – Règles spéciales – Capitaine. Remplacer le deuxième paragraphe par : « Quand vous établissez la Liste d'Équipe de départ d'une équipe ayant cette règle spéciale, vous pouvez désigner n'importe quel joueur de votre liste de départ (sauf un Gros Bras) comme Capitaine. Le Capitaine gagne aussitôt la Compétence Pro sans augmenter son coût. Si le Capitaine quitte un jour votre Liste d'Équipe, vous pouvez en désigner un nouveau pendant la Séquence d'Avant-match de votre prochaine Rencontre de Ligue. »
+[b]Page 155 – Règles spéciales – [wiki=capitaine]Capitaine[/wiki].[/b]
+
+Remplacer le deuxième paragraphe par :
+
+[box]« Quand vous établissez la [wiki=recruter-une-equipe#t-listes-d-equipe]Liste d[/wiki]'Équipe de départ d'une équipe ayant cette règle spéciale, vous pouvez désigner n'importe quel joueur de votre liste de départ (sauf un [wiki=gros-bras]Gros Bras[/wiki]) comme Capitaine. Le Capitaine gagne aussitôt la Compétence [wiki=pro]Pro[/wiki] sans augmenter son coût. Si le Capitaine quitte un jour votre Liste d'Équipe, vous pouvez en désigner un nouveau pendant la [wiki=jeu-en-ligue#t-sequence-d-avant-match]Séquence d[/wiki]'Avant-match de votre prochaine [wiki=organiser-une-ligue#t-rencontres-de-ligue]Rencontre de Ligue[/wiki]. »[/box]

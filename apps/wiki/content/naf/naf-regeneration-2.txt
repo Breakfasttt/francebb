@@ -8,7 +8,7 @@ fields: {"nafKind": "Changement depuis BB2020", "nafSection": "Compétences", "b
 ---
 [b]Regeneration[/b] — Page(s): 33, 135 — Change
 
-Team rerolls may be used for Regeneration in your own turn.
+[box]Team rerolls may be used for Regeneration in your own turn.[/box]
 
 === traduction ===
-Les relances d'équipe peuvent être utilisées pour la Régénération pendant votre propre tour.
+[box]Les [wiki=principes-generaux#t-relances-d-equipe]relances d[/wiki]'équipe peuvent être utilisées pour la [wiki=regeneration]Régénération[/wiki] pendant votre propre tour.[/box]

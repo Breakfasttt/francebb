@@ -49,13 +49,17 @@ interface Props {
   cancelHref: string;
   /** Nouvelle page : la rubrique part avec le formulaire */
   isNew?: boolean;
-  submit: (form: FormData) => Promise<ActionResult<{ revisionId: string }>>;
+  /** Version de départ : si la page change pendant la saisie, la publication est refusée au lieu de l'écraser */
+  baseRevisionId?: string | null;
+  submit: (form: FormData) => Promise<ActionResult<{ path: string }>>;
 }
 
-export default function RevisionForm({ type: initialType, defaults, submitLabel, cancelHref, submit, isNew = false }: Props) {
+export default function RevisionForm({ type: initialType, defaults, submitLabel, cancelHref, submit, isNew = false, baseRevisionId = null }: Props) {
   const router = useRouter();
   const [type, setType] = useState<EntryTypeName>(initialType ?? "RULE");
   const [pending, startTransition] = useTransition();
+  // Page d'une rubrique (carte 230) : nom, réglages de l'accueil, introduction et sous-groupes ; pas de texte officiel
+  const isSection = type === "SECTION";
 
   const onSubmit = (event: React.FormEvent<HTMLFormElement>) => {
     event.preventDefault();
@@ -67,13 +71,15 @@ export default function RevisionForm({ type: initialType, defaults, submitLabel,
         toast.error(result.error, { duration: 7000 });
         return;
       }
-      toast.success("Proposition envoyée : elle sera publiée après relecture.");
-      router.push(`/relecture/${result.data?.revisionId}`);
+      toast.success("Modification publiée.");
+      router.push(result.data?.path ?? cancelHref);
+      router.refresh();
     });
   };
 
   return (
     <form onSubmit={onSubmit} className="flex max-w-3xl flex-col gap-6">
+      {baseRevisionId && <input type="hidden" name="baseRevisionId" value={baseRevisionId} />}
       {initialType === null && (
         <Field label="Rubrique" htmlFor="rev-type">
           <Select id="rev-type" value={type} onChange={(e) => setType(e.target.value as EntryTypeName)}>
@@ -83,13 +89,13 @@ export default function RevisionForm({ type: initialType, defaults, submitLabel,
           </Select>
         </Field>
       )}
-      <Field label="Titre" htmlFor="rev-title">
+      <Field label={isSection ? "Nom de la rubrique" : "Titre"} htmlFor="rev-title">
         <Input id="rev-title" name="title" required maxLength={120} defaultValue={defaults.title} />
       </Field>
 
       {ENTRY_FIELDS[type].length > 0 && (
-        <fieldset className="grid gap-4 sm:grid-cols-2">
-          <legend className="mb-2 font-bb-heading text-bb-text">Fiche</legend>
+        <fieldset id="champ-fields" className="grid scroll-mt-20 gap-4 sm:grid-cols-2">
+          <legend className="mb-2 font-bb-heading text-bb-text">{isSection ? "Rubrique" : "Fiche"}</legend>
           {ENTRY_FIELDS[type].map((spec) => {
             const id = `field-${spec.key}`;
             const value = defaults.fields[spec.key];
@@ -106,7 +112,7 @@ export default function RevisionForm({ type: initialType, defaults, submitLabel,
                 {spec.kind === "image" ? (
                   <ImageFieldInput id={id} name={`field.${spec.key}`} defaultValue={typeof value === "string" ? value : ""} />
                 ) : spec.kind === "list" ? (
-                  <Textarea id={id} name={`field.${spec.key}`} rows={3} defaultValue={Array.isArray(value) ? value.join("\n") : ""} />
+                  <Textarea id={id} name={`field.${spec.key}`} rows={spec.key === "subgroups" ? 8 : 3} defaultValue={Array.isArray(value) ? value.join("\n") : ""} />
                 ) : (
                   <Input id={id} name={`field.${spec.key}`} inputMode={spec.kind === "number" ? "numeric" : undefined} defaultValue={value === undefined ? "" : spec.kind === "number" ? String(value) : formatFieldValue(spec, value)} />
                 )}
@@ -116,6 +122,8 @@ export default function RevisionForm({ type: initialType, defaults, submitLabel,
         </fieldset>
       )}
 
+      {isSection && <input type="hidden" name="sourceKind" value="COMMUNITY" />}
+      {!isSection && (
       <fieldset id="champ-officialText" className="flex scroll-mt-20 flex-col gap-4">
         <legend className="mb-2 font-bb-heading text-bb-text">Texte officiel</legend>
         <p className="text-sm text-bb-text-muted">Recopie le texte mot pour mot, sans le reformuler. Un mot illisible s&apos;écrit [?]. Ce qui vient de la FAQ s&apos;entoure de [faq]…[/faq] (commentaire de conception, en rose dans le livre) ou [errata]…[/errata] (règle corrigée, en italique).</p>
@@ -137,13 +145,20 @@ export default function RevisionForm({ type: initialType, defaults, submitLabel,
           <BBCodeEditor name="translation" defaultValue={defaults.translation} rows={6} ariaLabel="Traduction non officielle" services={EDITOR_SERVICES} />
         </details>
       </fieldset>
+      )}
 
       <fieldset id="champ-body" className="flex scroll-mt-20 flex-col gap-2">
-        <legend className="mb-2 font-bb-heading text-bb-text">Notes et exemples</legend>
-        <p className="text-sm text-bb-text-muted">Explications de la communauté, exemples de jeu, schémas. Lien vers une autre page : [wiki=esquive]Esquive[/wiki].</p>
-        <BBCodeEditor name="body" defaultValue={defaults.body} rows={8} ariaLabel="Notes et exemples" services={EDITOR_SERVICES} />
+        <legend className="mb-2 font-bb-heading text-bb-text">{isSection ? "Texte d'introduction" : "Notes et exemples"}</legend>
+        <p className="text-sm text-bb-text-muted">
+          {isSection
+            ? "Affiché en tête de la rubrique, au-dessus de la liste : à quoi elle sert, par où commencer. Lien vers une page : [wiki=esquive]Esquive[/wiki]."
+            : "Explications de la communauté, exemples de jeu, schémas. Lien vers une autre page : [wiki=esquive]Esquive[/wiki]."}
+        </p>
+        <BBCodeEditor name="body" defaultValue={defaults.body} rows={8} ariaLabel={isSection ? "Texte d'introduction" : "Notes et exemples"} services={EDITOR_SERVICES} />
       </fieldset>
 
+      {!isSection && (
+      <>
       <fieldset id="champ-tips" className="flex scroll-mt-20 flex-col gap-2">
         <legend className="mb-2 font-bb-heading text-bb-text">Conseils de jeu</legend>
         <p className="text-sm text-bb-text-muted">Quand s&apos;en servir, avec quoi la combiner, comment la contrer.</p>
@@ -155,13 +170,15 @@ export default function RevisionForm({ type: initialType, defaults, submitLabel,
         <p className="text-sm text-bb-text-muted">Ce qui a changé d&apos;une édition à l&apos;autre (Saison 2, Saison 3, FAQ…).</p>
         <BBCodeEditor name="history" defaultValue={defaults.history} rows={5} ariaLabel="Historique des règles" services={EDITOR_SERVICES} />
       </fieldset>
+      </>
+      )}
 
-      <Field label="Résumé de ta modification" htmlFor="rev-summary" hint="Ce que tu as changé et pourquoi, pour le relecteur.">
+      <Field label="Résumé de ta modification" htmlFor="rev-summary" hint="Ce que tu as changé et pourquoi : il apparaît dans l'historique de la page.">
         <Input id="rev-summary" name="summary" maxLength={300} />
       </Field>
 
       <div className="flex flex-wrap gap-3 max-lg:sticky max-lg:bottom-0 max-lg:border-t max-lg:border-bb-border max-lg:bg-bb-bg max-lg:py-3">
-        <Button type="submit" variant="primary" size="tap" disabled={pending}>{pending ? "Envoi…" : submitLabel}</Button>
+        <Button type="submit" variant="primary" size="tap" disabled={pending}>{pending ? "Publication…" : submitLabel}</Button>
         <Button type="button" variant="secondary" size="tap" onClick={() => router.push(cancelHref)}>Annuler</Button>
       </div>
     </form>

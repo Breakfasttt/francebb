@@ -10,7 +10,7 @@
  */
 import { SLUG_PATTERN } from "./entryTypes";
 
-const WIKI_TAG = /\[wiki(?:=([a-z0-9-]{1,80}))?\]([\s\S]*?)\[\/wiki\]/gi;
+const WIKI_TAG = /\[wiki(?:=([a-z0-9-]{1,80})(?:#[a-z0-9-]{1,60})?)?\]([\s\S]*?)\[\/wiki\]/gi;
 
 /** Adresses des pages citées par un texte, sans doublon. */
 export function extractWikiSlugs(text: string): string[] {

@@ -5,4 +5,4 @@ sourceKind: GW_BOOK
 sourceRef: page 136
 fields: {"category": "Scélérate", "usage": "Active"}
 ---
-Ce joueur n'est pas Expulsé quand il effectue une [wiki=actions-d-agression]Action d'Agression[/wiki] s'il obtient un double naturel pour le Jet d'Armure, tant que l'Armure du joueur cible n'est pas pénétrée. Si l'armure du joueur est pénétrée, ce joueur sera quand même expulsé normalement.
+Ce joueur n'est pas [wiki=actions-d-agression#t-etre-expulse]Expulsé[/wiki] quand il effectue une [wiki=actions-d-agression]Action d'Agression[/wiki] s'il obtient un double [wiki=principes-generaux#t-jets-naturels]naturel[/wiki] pour le [wiki=armure-et-blessures]Jet d'Armure[/wiki], tant que l'Armure du joueur cible n'est pas pénétrée. Si l'armure du joueur est pénétrée, ce joueur sera quand même expulsé normalement.

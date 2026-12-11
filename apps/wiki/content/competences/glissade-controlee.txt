@@ -5,4 +5,4 @@ sourceKind: GW_BOOK
 sourceRef: page 129
 fields: {"category": "Agilité", "usage": "Active"}
 ---
-Chaque fois que ce joueur est Repoussé, quelle qu'en soit la raison, alors au lieu que ce soit au Coach adverse de choisir où ce joueur est Repoussé, le Coach de ce joueur peut choisir n'importe quelle case adjacente inoccupée pour y Repousser ce joueur. S'il n'y a pas de case adjacente inoccupée, alors on ne peut pas utiliser cette Compétence.
+Chaque fois que ce joueur est [wiki=actions-de-blocage#t-repousse]Repoussé[/wiki], quelle qu'en soit la raison, alors au lieu que ce soit au Coach adverse de choisir où ce joueur est Repoussé, le Coach de ce joueur peut choisir n'importe quelle case adjacente inoccupée pour y Repousser ce joueur. S'il n'y a pas de case adjacente inoccupée, alors on ne peut pas utiliser cette Compétence.

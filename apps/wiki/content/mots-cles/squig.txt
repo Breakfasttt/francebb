@@ -8,4 +8,4 @@ fields: {"keywordKind": "Peuple"}
 
 
 === notes ===
-Mot-clé de peuple des Squigs de l'équipe des [wiki=gobelins-de-la-nuit]Gobelins de la Nuit[/wiki] (Spike! Journal 23). Les joueurs qui le portent sont listés plus bas, d'après leurs fiches.
+Mot-clé de peuple des Squigs de l'équipe des [wiki=gobelins-de-la-nuit]Gobelins de la Nuit[/wiki] ([wiki=spike-journal-23]Spike! Journal 23[/wiki]). Les joueurs qui le portent sont listés plus bas, d'après leurs fiches.

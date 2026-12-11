@@ -8,10 +8,10 @@ fields: {"nafKind": "FAQ", "nafSection": "Règles générales", "bookPages": "14
 ---
 [b]Mascot[/b] — Page(s): 144, 155, FAQ — FAQ
 
-If a Mascot reroll is free (independent of success) due to Team Captain, the 4+ roll has to be repeated next time the Mascot reroll is used.
+[box]If a Mascot reroll is free (independent of success) due to Team Captain, the 4+ roll has to be repeated next time the Mascot reroll is used.[/box]
 
 === traduction ===
-Si une relance de Mascotte est gratuite (quel que soit le résultat) grâce au Capitaine, le jet de 4+ doit être refait la prochaine fois que la relance de Mascotte est utilisée.
+[box]Si une relance de [wiki=mascotte-d-equipe]Mascotte[/wiki] est gratuite (quel que soit le résultat) grâce au [wiki=capitaine]Capitaine[/wiki], le jet de 4+ doit être refait la prochaine fois que la relance de Mascotte est utilisée.[/box]
 
 === notes ===
-Depuis l'errata de la FAQ de novembre 2026 ([wiki=faq-2026-11-errata-capitaine]Capitaine[/wiki]), le [wiki=capitaine]Capitaine[/wiki] ne donne plus de relance gratuite sur un 6 au D6 : cette recommandation de la NAF, écrite avant, porte sur une règle qui n'existe plus.
+Depuis l'errata de la FAQ de novembre 2026 ([wiki=faq-2026-11-errata-capitaine]Capitaine[/wiki]), le Capitaine ne donne plus de relance gratuite sur un 6 au D6 : cette recommandation de la NAF, écrite avant, porte sur une règle qui n'existe plus.

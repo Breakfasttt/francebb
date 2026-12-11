@@ -6,7 +6,7 @@ sourceRef: page 202
 fields: {"ma": "6", "st": "6", "ag": "4+", "pa": "6+", "av": "10+", "cost": 300000, "skills": ["Blocage", "Crâne Épais", "Défenseur", "Équilibre", "Esquive en Force", "Instable", "Juggernaut", "Solitaire (4+)", "Sprint"], "playsFor": ["Bagarre des Terres Arides", "Favoris de Hashut"], "specialRule": "Élan Implacable", "keywords": ["Nain", "Blitzeur"], "megaStar": true, "image": "https://assets.warhammer-community.com/pcbwsws5j8gm0y1c.jpg", "imageSource": "https://www.warhammer-community.com/en-gb/articles/Gc9lDoGr/the-new-chao-dwarfs-star-player-is-four-hooves-of-unmitigated-destruction/"}
 ---
 [b]RÈGLE SPÉCIALE[/b]
-[b]Élan Implacable :[/b] Chaque fois que H'Thark effectue une [wiki=actions-de-blocage]Action de Blocage[/wiki] dans le cadre d'une [wiki=actions-de-blitz]Action de Blitz[/wiki], il peut relancer un unique Dé de Blocage.
+[box][b]Élan Implacable :[/b] Chaque fois que H'Thark effectue une [wiki=actions-de-blocage]Action de Blocage[/wiki] dans le cadre d'une [wiki=actions-de-blitz]Action de Blitz[/wiki], il peut relancer un unique [wiki=actions-de-blocage#t-des-de-blocage]Dé de Blocage[/wiki].[/box]
 
 === notes ===
 [wiki=les-star-players]Méga-star[/wiki] en Jeu Égal (4 Points de Compétence au lieu de 2, une seule par équipe ; voir [wiki=jeu-egal]Jeu Égal[/wiki]), d'après la liste de Games Workshop ([url=https://assets.warhammer-community.com/eng_20-05_blood_bowl_teamtiers-rhnqpyom8r-4rpfatdubw.pdf]Team Tiers et Méga-stars[/url], mai 2026).

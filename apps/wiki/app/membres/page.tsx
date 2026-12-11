@@ -19,7 +19,7 @@ export default async function MembersPage() {
   ]);
   return (
     <SiteLayout
-      header={<PageHeader title="Membres du wiki" subtitle="Les relecteurs valident les propositions des autres membres." backHref="/relecture" className="px-0 lg:px-0 xl:px-0" />}
+      header={<PageHeader title="Membres du wiki" subtitle="Les admins règlent le wiki : rôles, pages masquées, contenu de Games Workshop." backHref="/" className="px-0 lg:px-0 xl:px-0" />}
       aside={
         <div className="flex flex-col gap-2">
           <GwContentToggle hidden={gwHidden} />
@@ -32,7 +32,7 @@ export default async function MembersPage() {
           <li key={m.id} className="flex min-h-14 items-center gap-3 px-1 py-2">
             <span className="min-w-0 flex-1">
               <span className="block truncate font-semibold text-bb-text">{m.name}</span>
-              <span className="block text-sm text-bb-text-muted tabular-nums">{m._count.revisions} proposition{m._count.revisions > 1 ? "s" : ""}</span>
+              <span className="block text-sm text-bb-text-muted tabular-nums">{m._count.revisions} modification{m._count.revisions > 1 ? "s" : ""}</span>
             </span>
             <div className="w-40">
               <RoleSelect memberId={m.id} name={m.name} role={m.role} disabled={m.id === member!.id} />

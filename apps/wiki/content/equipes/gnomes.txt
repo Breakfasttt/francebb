@@ -6,12 +6,16 @@ sourceRef: page 167
 fields: {"tier": "4", "rerollCost": 50000, "apothecary": true, "specialRules": [], "leagues": ["Coupe Dé à Coudre Halfling", "Ligue Sylvestre"], "image": "https://assets.warhammer-community.com/articles/cef4451e-6f55-41b3-bb0f-197460d12a0a/89v1cerzuuaximkn.jpg", "imageSource": "https://www.warhammer-community.com/en-gb/articles/boGbeA3B/sunday-preview-nightmares-pyres-and-gnomes/"}
 ---
 [b]ÉQUIPES CÉLÈBRES : GLIMDWARROW GROUNDHOGS, MIRROR MOOR MARAUDERS, DEEP FOREST TRICKSTERS[/b]
-Les Gnomes sont une véritable énigme dans le monde du Blood Bowl. De nombreux fans et commentateurs ont longtemps nié leur existence, prétendant qu'il s'agissait simplement de vieux [wiki=halflings]Halflings[/wiki] babos aux longues barbes ! Mais bien qu'ils partagent certaines caractéristiques avec les résidents du Moot, les Gnomes ont une approche très différente du Blood Bowl. Ce sont de petits êtres astucieux et sournois incroyablement difficiles à coincer, capables de se remettre immédiatement sur pieds avant de s'esquiver en courant. Certains d'entre eux emploient la magie de l'illusion pour tromper et perturber leurs adversaires, tandis que d'autres se sont liés d'amitié avec diverses créatures sylvestres qui les protègent des tacles malencontreux. Car les Gnomes ne sont pas seuls sur le terrain; étant donné qu'ils vivent dans la forêt, il n'est pas étonnant qu'ils soient accompagnés d'un ou deux Hommes-arbres pour protéger leur ligne. Ce qui est plus surprenant pour l'équipe adverse, ce sont les Renards qui les accompagnent, surtout quand l'un d'entre eux s'empare du ballon avant de se carapater vers l'en-but adverse pour marquer !
+Les Gnomes sont une véritable énigme dans le monde du Blood Bowl. De nombreux fans et commentateurs ont longtemps nié leur existence, prétendant qu'il s'agissait simplement de vieux [wiki=halflings]Halflings[/wiki] babos aux longues barbes !
 
-[b]LIGUES :[/b] [wiki=coupe-de-a-coudre-halfling]Coupe Dé à Coudre Halfling[/wiki] ou [wiki=ligue-sylvestre]Ligue Sylvestre[/wiki]
+Mais bien qu'ils partagent certaines caractéristiques avec les résidents du Moot, les Gnomes ont une approche très différente du Blood Bowl. Ce sont de petits êtres astucieux et sournois incroyablement difficiles à coincer, capables de se remettre immédiatement sur pieds avant de s'esquiver en courant. Certains d'entre eux emploient la magie de l'illusion pour tromper et perturber leurs adversaires, tandis que d'autres se sont liés d'amitié avec diverses créatures sylvestres qui les protègent des tacles malencontreux.
+
+Car les Gnomes ne sont pas seuls sur le terrain; étant donné qu'ils vivent dans la forêt, il n'est pas étonnant qu'ils soient accompagnés d'un ou deux [wiki=gnomes-homme-arbre-gros-bras]Hommes-arbres[/wiki] pour protéger leur ligne. Ce qui est plus surprenant pour l'équipe adverse, ce sont les [wiki=gnomes-renard-sylvestre]Renards[/wiki] qui les accompagnent, surtout quand l'un d'entre eux s'empare du ballon avant de se carapater vers l'en-but adverse pour marquer !
+
+[box][b]LIGUES :[/b] [wiki=coupe-de-a-coudre-halfling]Coupe Dé à Coudre Halfling[/wiki] ou [wiki=ligue-sylvestre]Ligue Sylvestre[/wiki]
 [b]RÈGLES SPÉCIALES :[/b] Néant
 
-0-8 relances d'équipe : 50 000 pièces d'or chacune. Apothicaire : OUI
+0-8 relances d'équipe : 50 000 pièces d'or chacune. [wiki=armure-et-blessures#t-apothicaires]Apothicaire[/wiki] : OUI[/box]
 
 === notes ===
 Catégorie d'équipe ([wiki=jeu-egal]Jeu Égal[/wiki]) : 4, d'après la liste officielle de Games Workshop ([url=https://assets.warhammer-community.com/eng_20-05_blood_bowl_teamtiers-rhnqpyom8r-4rpfatdubw.pdf]Team Tiers[/url], mai 2026).

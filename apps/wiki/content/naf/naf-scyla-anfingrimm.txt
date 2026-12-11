@@ -8,7 +8,7 @@ fields: {"nafKind": "FAQ", "nafSection": "Star Players", "bookPages": "PDF", "na
 ---
 [b]Scylla Anfingrim[/b] — Page(s): PDF — FAQ
 
-When triggered, Scylla gets 4 Blocks in total (twice Frenzy).
+[box]When triggered, Scylla gets 4 Blocks in total (twice Frenzy).[/box]
 
 === traduction ===
-Quand cela se déclenche, Scyla fait 4 Blocages au total (deux fois Frénésie).
+[box]Quand cela se déclenche, [wiki=scyla-anfingrimm]Scyla[/wiki] fait 4 [wiki=actions-de-blocage]Blocages[/wiki] au total (deux fois [wiki=frenesie]Frénésie[/wiki]).[/box]

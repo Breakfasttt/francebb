@@ -7,9 +7,10 @@ sourceRef: Blood Bowl Designer's Commentary, novembre 2026 — https://assets.wa
 fields: {"faqKind": "Question-réponse", "faqStatus": "Déjà dans la FAQ de mai 2026", "bookPages": "144", "faqDate": "novembre 2026 (publiée le 9 décembre 2026)", "clarifies": ["pot-de-vin"]}
 ---
 [b]Q:[/b] If I can’t Argue the Call, can I still use Bribes? (pg. 144)
-[b]A:[/b] Yes. If you can’t Argue the Call, you skip that step and go directly to using Bribes.
+
+[box][b]A:[/b] Yes. If you can’t Argue the Call, you skip that step and go directly to using Bribes.[/box]
 
 === traduction ===
-Q : Si je ne peux pas Contester la Décision, puis-je quand même utiliser des Pots-de-vin ? (p. 144)
+[b]Q :[/b] Si je ne peux pas [wiki=actions-d-agression#t-contester-la-decision]Contester la Décision[/wiki], puis-je quand même utiliser des [wiki=pot-de-vin]Pots-de-vin[/wiki] ? (p. 144)
 
-R : Oui. Si vous ne pouvez pas Contester la Décision, vous sautez cette étape et passez directement aux Pots-de-vin.
+[box][b]R :[/b] Oui. Si vous ne pouvez pas Contester la Décision, vous sautez cette étape et passez directement aux Pots-de-vin.[/box]

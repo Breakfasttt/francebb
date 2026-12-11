@@ -6,9 +6,9 @@ sourceKind: NAF
 sourceRef: https://www.thenaf.net/naf-recommendations-and-clarifications-for-bb2025/ — 4. Skills
 fields: {"nafKind": "FAQ", "nafSection": "Compétences", "bookPages": "71, 134", "nafDate": "9 décembre 2026", "clarifies": ["degagement"]}
 ---
-[b]Punt[/b] — Page(s): 71, 134 — FAQ
+[b][wiki=degagement]Punt[/wiki][/b] — Page(s): 71, 134 — FAQ
 
-Not a Pass Action, so no Interception and use of related skills.
+[box]Not a Pass Action, so no [wiki=actions-de-passe#t-interceptions]Interception[/wiki] and use of related skills.[/box]
 
 === traduction ===
-Ce n'est pas une Action de Passe : pas d'Interception, ni d'usage des compétences qui s'y rapportent.
+[box]Ce n'est pas une [wiki=actions-de-passe]Action de Passe[/wiki] : pas d'[wiki=actions-de-passe#t-interceptions]Interception[/wiki], ni d'usage des compétences qui s'y rapportent.[/box]

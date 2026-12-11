@@ -3,7 +3,11 @@
  * la citent. Une page masquée ou sans version validée n'est jamais montrée au public.
  */
 import { prisma } from "@/lib/prisma";
-import { entryPath, linkSlugCandidates, type EntryTypeName } from "@/lib/entryTypes";
+import { entryPath, linkSlugCandidates, sectionEntrySlug, typeInfo, type EntryTypeName } from "@/lib/entryTypes";
+import { SECTION_GROUPS } from "@/lib/sectionGroups";
+import { SECTION_IMAGES } from "@/lib/sectionImages";
+import type { SectionSettings } from "@/lib/sections";
+import { plainExcerpt } from "@/lib/preview";
 import { BBCODE_TAG_PATTERN, HEADLINE_OPTIONS } from "@bbfrance/search";
 
 /** Réglage : tout le texte de Games Workshop est-il masqué (demande de retrait) ? */
@@ -176,8 +180,64 @@ export async function getRandomEntry() {
 export async function getPreviewEntry(slug: string) {
   const entry = await prisma.entry.findFirst({
     where: { slug, ...PUBLISHED },
-    select: { slug: true, title: true, type: true, currentRevision: { select: { fields: true } } },
+    select: { slug: true, title: true, type: true, currentRevision: { select: { fields: true, officialText: true, translation: true, body: true, sourceKind: true } } },
   });
   if (!entry) return null;
-  return { slug: entry.slug, title: entry.title, type: entry.type as EntryTypeName, fields: (entry.currentRevision?.fields ?? {}) as Record<string, string | number | boolean | string[]> };
+  const revision = entry.currentRevision;
+  // Texte montré dans l'aperçu : la traduction (affichée en premier sur la page), sinon le texte officiel, sinon les notes
+  const text = revision?.translation || revision?.officialText || revision?.body || "";
+  const gwText = Boolean(revision && !revision.translation && revision.officialText && (revision.sourceKind === "GW_BOOK" || revision.sourceKind === "GW_FAQ"));
+  return { slug: entry.slug, title: entry.title, type: entry.type as EntryTypeName, fields: (revision?.fields ?? {}) as Record<string, string | number | boolean | string[]>, text, gwText };
+}
+
+/**
+ * Réglages de chaque rubrique (carte 230) : lus dans sa page `SECTION` (adresse `rubrique-<rubrique>`), avec les
+ * valeurs du code par défaut (nom de lib/entryTypes.ts, groupe de lib/sectionGroups.ts, image de lib/sectionImages.ts).
+ */
+export async function getSectionSettings(): Promise<SectionSettings[]> {
+  const pages = await prisma.entry.findMany({
+    where: { type: "SECTION", ...PUBLISHED },
+    select: { slug: true, currentRevision: { select: { title: true, body: true, fields: true } } },
+  });
+  const bySlug = new Map(pages.map((page) => [page.slug, page.currentRevision]));
+  let order = 0;
+  return SECTION_GROUPS.flatMap((group) =>
+    group.types.map((type) => {
+      order += 10;
+      const page = bySlug.get(sectionEntrySlug(type));
+      const fields = (page?.fields ?? {}) as Record<string, unknown>;
+      const fallbackImage = SECTION_IMAGES[type];
+      const text = (key: string) => (typeof fields[key] === "string" && (fields[key] as string).trim() ? (fields[key] as string).trim() : null);
+      return {
+        type,
+        name: page?.title?.trim() || typeInfo(type).label,
+        group: text("group") ?? group.label,
+        homeOrder: typeof fields.homeOrder === "number" ? fields.homeOrder : order,
+        homeHidden: page ? fields.homeHidden === true : type === "KEYWORD",
+        image: page ? text("image") : (fallbackImage?.src ?? null),
+        imageSource: page ? text("imageSource") : (fallbackImage?.source ?? null),
+        intro: page?.body ?? "",
+        subgroups: Array.isArray(fields.subgroups) ? fields.subgroups.map(String) : [],
+      };
+    })
+  );
+}
+
+/** Début du texte de plusieurs pages (compétences d'un joueur…), en texte simple, par adresse. */
+export async function getExcerpts(slugs: string[], gwHidden = false): Promise<Map<string, string>> {
+  if (slugs.length === 0) return new Map();
+  const entries = await prisma.entry.findMany({
+    where: { slug: { in: [...new Set(slugs)] }, ...PUBLISHED },
+    select: { slug: true, currentRevision: { select: { officialText: true, translation: true, body: true, sourceKind: true } } },
+  });
+  const excerpts = new Map<string, string>();
+  for (const entry of entries) {
+    const revision = entry.currentRevision;
+    if (!revision) continue;
+    const gwText = !revision.translation && revision.officialText && (revision.sourceKind === "GW_BOOK" || revision.sourceKind === "GW_FAQ");
+    if (gwHidden && gwText) continue;
+    const excerpt = plainExcerpt(revision.translation || revision.officialText || revision.body, 220);
+    if (excerpt) excerpts.set(entry.slug, excerpt);
+  }
+  return excerpts;
 }

@@ -6,4 +6,4 @@ sourceKind: GW_BOOK
 sourceRef: page 143
 fields: {"roll": "12"}
 ---
-Si un joueur adverse subit une Élimination en conséquence du fait d'avoir été Poussé dans le Public, le joueur qui l'a poussé dans le public gagne 2 PSP.
+Si un joueur adverse subit une [wiki=jeu-en-ligue#t-elimination]Élimination[/wiki] en conséquence du fait d'avoir été [wiki=actions-de-blocage#t-pousse-dans-le-public]Poussé dans le Public[/wiki], le joueur qui l'a poussé dans le public gagne 2 [wiki=jeu-en-ligue#t-gagner-des-points-de-star-player]PSP[/wiki].

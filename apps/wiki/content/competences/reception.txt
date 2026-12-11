@@ -5,4 +5,4 @@ sourceKind: GW_BOOK
 sourceRef: page 134
 fields: {"category": "Agilité", "usage": "Active"}
 ---
-Ce joueur peut relancer tout Test d'Agilité raté quand il tente de Réceptionner le ballon.
+Ce joueur peut relancer tout [wiki=profils-de-joueurs-et-tests-de-caracteristiques#t-7-ag-agilite]Test d'Agilité[/wiki] raté quand il tente de [wiki=actions-de-passe#t-receptionner-le-ballon]Réceptionner[/wiki] le ballon.

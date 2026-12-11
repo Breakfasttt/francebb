@@ -6,9 +6,9 @@ sourceKind: NAF
 sourceRef: https://www.thenaf.net/naf-recommendations-and-clarifications-for-bb2025/ — 4. Skills
 fields: {"nafKind": "Changement depuis BB2020", "nafSection": "Compétences", "bookPages": "137", "nafDate": "9 décembre 2026", "clarifies": ["prendre-racine"]}
 ---
-[b]Take Root[/b] — Page(s): 137 — Change
+[b][wiki=prendre-racine]Take Root[/wiki][/b] — Page(s): 137 — Change
 
-The roll is only required if the player is Standing.
+[box]The roll is only required if the player is Standing.[/box]
 
 === traduction ===
-Le jet n'est requis que si le joueur est Debout.
+[box]Le jet n'est requis que si le joueur est [wiki=etat-des-joueurs#t-joueurs-debout]Debout[/wiki].[/box]

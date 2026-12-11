@@ -8,7 +8,7 @@ fields: {"nafKind": "Errata", "nafSection": "Compétences", "bookPages": "39, 62
 ---
 [b]Dodge[/b] — Page(s): 39, 62, 127, FAQ — Errata
 
-Distracted players cannot use Dodge against Stumble.
+[box]Distracted players cannot use Dodge against Stumble.[/box]
 
 === traduction ===
-Les joueurs Déconcentrés ne peuvent pas utiliser Esquive contre le résultat Trébuche.
+[box]Les joueurs [wiki=etat-des-joueurs#t-deconcentre]Déconcentrés[/wiki] ne peuvent pas utiliser [wiki=esquive]Esquive[/wiki] contre le résultat Trébuche.[/box]

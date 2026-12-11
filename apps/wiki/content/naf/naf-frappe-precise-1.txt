@@ -6,9 +6,9 @@ sourceKind: NAF
 sourceRef: https://www.thenaf.net/naf-recommendations-and-clarifications-for-bb2025/ — 4. Skills
 fields: {"nafKind": "Changement depuis BB2020", "nafSection": "Compétences", "bookPages": "47, 130", "nafDate": "9 décembre 2026", "clarifies": ["frappe-precise"]}
 ---
-[b]Kick[/b] — Page(s): 47, 130 — Change
+[b][wiki=frappe-precise]Kick[/wiki][/b] — Page(s): 47, 130 — Change
 
-The kicking player may be on the LoS with fewer than 4 players.
+[box]The kicking player may be on the LoS with fewer than 4 players.[/box]
 
 === traduction ===
-Le joueur qui engage peut être sur la Ligne d'Engagement avec moins de 4 joueurs.
+[box]Le [wiki=le-debut-d-une-phase#t-designer-le-joueur-qui-engage]joueur qui engage[/wiki] peut être sur la [wiki=le-sol-sacre-de-nuffle#t-le-terrain-de-blood-bowl]Ligne d[/wiki]'Engagement avec moins de 4 joueurs.[/box]

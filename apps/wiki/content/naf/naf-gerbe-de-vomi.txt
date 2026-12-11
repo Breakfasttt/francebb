@@ -6,9 +6,9 @@ sourceKind: NAF
 sourceRef: https://www.thenaf.net/naf-recommendations-and-clarifications-for-bb2025/ — 4. Skills
 fields: {"nafKind": "Errata", "nafSection": "Compétences", "bookPages": "133", "nafDate": "9 décembre 2026", "clarifies": ["gerbe-de-vomi"]}
 ---
-[b]Projectile Vomit[/b] — Page(s): 133 — Errata
+[b][wiki=gerbe-de-vomi]Projectile Vomit[/wiki][/b] — Page(s): 133 — Errata
 
-Breaking own armor only causes a Turnover when carrying the ball.
+[box]Breaking own armor only causes a [wiki=principes-generaux#t-le-turnover]Turnover[/wiki] when carrying the ball.[/box]
 
 === traduction ===
-Briser sa propre armure ne cause un Turnover que si le joueur porte le ballon.
+[box]Briser sa propre armure ne cause un [wiki=principes-generaux#t-le-turnover]Turnover[/wiki] que si le joueur porte le ballon.[/box]

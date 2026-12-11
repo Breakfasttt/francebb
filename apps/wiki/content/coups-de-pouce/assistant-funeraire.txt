@@ -8,4 +8,4 @@ fields: {"cost": 100000, "max": "0-1", "access": "Toute équipe avec la règle s
 ---
 [i]Les nécromanciens ne refusent jamais un peu d'aide dans leur métier macabre. Fort heureusement, une foule d'assistants funéraires locaux se tiennent prêts à tendre une main secourable pour relever les morts-vivants.[/i]
 
-Une fois par match, une équipe qui a acheté un Assistant Funéraire peut l'utiliser pour relancer un Jet de Régénération raté pour l'un de ses joueurs.
+Une fois par match, une équipe qui a acheté un Assistant Funéraire peut l'utiliser pour relancer un [wiki=regeneration]Jet de Régénération[/wiki] raté pour l'un de ses joueurs.

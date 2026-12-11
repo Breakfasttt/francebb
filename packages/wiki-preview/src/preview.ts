@@ -25,6 +25,8 @@ export interface WikiPreview {
   /** Caractéristiques d'un joueur (M, F, AG, CP, AR), dans l'ordre */
   stats: WikiPreviewFact[];
   facts: WikiPreviewFact[];
+  /** Début du texte de la page (la règle elle-même), en texte simple, pour lire la règle sans ouvrir la page */
+  excerpt?: string;
 }
 
 /** Adresse d'une page du wiki valide : minuscules, chiffres et tirets. */
@@ -32,7 +34,7 @@ export const WIKI_SLUG_PATTERN = /^[a-z0-9](?:[a-z0-9-]{0,78}[a-z0-9])?$/;
 
 /** Vrai si la page a une petite carte ; sinon l'aperçu montre seulement son titre et sa rubrique. */
 export function hasCard(preview: WikiPreview): boolean {
-  return Boolean(preview.image) || preview.stats.length > 0 || preview.facts.length > 0;
+  return Boolean(preview.image) || preview.stats.length > 0 || preview.facts.length > 0 || Boolean(preview.excerpt);
 }
 
 const MAX_TEXT = 300;
@@ -71,6 +73,7 @@ export function readWikiPreview(data: unknown): WikiPreview | null {
     imageCaption: text(raw.imageCaption) ?? undefined,
     stats: facts(raw.stats, 5),
     facts: facts(raw.facts, 8),
+    excerpt: text(raw.excerpt) ?? undefined,
   };
 }
 

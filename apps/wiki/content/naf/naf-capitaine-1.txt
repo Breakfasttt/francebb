@@ -8,7 +8,7 @@ fields: {"nafKind": "FAQ", "nafSection": "Règles générales", "bookPages": "11
 ---
 [b]Team Captain[/b] — Page(s): 112, 155 — FAQ
 
-[wiki=star-players]Star Players[/wiki] cannot be nominated as Team Captain.
+[box][wiki=star-players]Star Players[/wiki] cannot be nominated as Team Captain.[/box]
 
 === traduction ===
-Les Star Players ne peuvent pas être désignés comme Capitaine.
+[box]Les [wiki=star-players]Star Players[/wiki] ne peuvent pas être désignés comme [wiki=capitaine]Capitaine[/wiki].[/box]

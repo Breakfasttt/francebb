@@ -6,12 +6,18 @@ sourceRef: page 179
 fields: {"tier": "1", "rerollCost": 60000, "apothecary": true, "specialRules": ["Favoris de Khorne (si Clash du Chaos)"], "leagues": ["Clash du Chaos", "Classique du Vieux Monde"], "image": "https://assets.warhammer-community.com/bb_norse-jul29-players-qg8rh0wyqs.jpg", "imageSource": "https://www.warhammer-community.com/en-gb/articles/izw68lgb/touchline-tactics-how-to-play-norse-in-blood-bowl/"}
 ---
 [b]ÉQUIPES CÉLÈBRES : NORSCA RAMPAGERS, SKJÄRLSBERG ICICLES, NEW FJORD JÖTNAR[/b]
-Au nord de l'Empire s'étend la Norsca ; un paysage de plaines désolées couvertes de neige et de glace. Les Nordiques qui y vivent sont des êtres robustes qui bravent quotidiennement les éléments pour survivre, ce qui les rend plus qu'adaptés à la nature violente du Blood Bowl ! Leur style de jeu repose essentiellement sur les blocages, car les Nordiques aiment autant la castagne qu'une bonne pinte, et leurs joueurs sont plus souvent recrutés pour leurs exploits dans les bastons de tavernes plus que pour leurs compétences sur le terrain ! Les équipes de Nordiques sont principalement composées de Pillards, mais elles recrutent aussi des Berserkers brutaux, des adorateurs frénétiques du Dieu Loup que sont les Ulfwereners, de nobles Valkyries pour garder l'équipe sous contrôle, et certaines parviennent même à apprivoiser un Yéti, bien que nul ne sache comment ils s'y prennent. Et bien entendu, aucune équipe de Nordiques ne s'aventurerait sur le terrain sans quelques Sangliers de Secours, pour assurer l'hydratation des joueurs avec leur bière de prédilection !
+Au nord de l'Empire s'étend la Norsca ; un paysage de plaines désolées couvertes de neige et de glace. Les Nordiques qui y vivent sont des êtres robustes qui bravent quotidiennement les éléments pour survivre, ce qui les rend plus qu'adaptés à la nature violente du Blood Bowl !
 
-[b]LIGUES :[/b] [wiki=clash-du-chaos]Clash du Chaos[/wiki] ou [wiki=classique-du-vieux-monde]Classique du Vieux Monde[/wiki]
+Leur style de jeu repose essentiellement sur les blocages, car les Nordiques aiment autant la castagne qu'une bonne pinte, et leurs joueurs sont plus souvent recrutés pour leurs exploits dans les bastons de tavernes plus que pour leurs compétences sur le terrain !
+
+Les équipes de Nordiques sont principalement composées de [wiki=nordiques-pillard-nordique]Pillards[/wiki], mais elles recrutent aussi des [wiki=nordiques-berserker-nordique]Berserkers[/wiki] brutaux, des adorateurs frénétiques du Dieu Loup que sont les [wiki=nordiques-ulfwerener]Ulfwereners[/wiki], de nobles [wiki=nordiques-valkyrie]Valkyries[/wiki] pour garder l'équipe sous contrôle, et certaines parviennent même à apprivoiser un [wiki=nordiques-yeti-gros-bras]Yéti[/wiki], bien que nul ne sache comment ils s'y prennent.
+
+Et bien entendu, aucune équipe de Nordiques ne s'aventurerait sur le terrain sans quelques [wiki=nordiques-sanglier-de-secours]Sangliers de Secours[/wiki], pour assurer l'hydratation des joueurs avec leur bière de prédilection !
+
+[box][b]LIGUES :[/b] [wiki=clash-du-chaos]Clash du Chaos[/wiki] ou [wiki=classique-du-vieux-monde]Classique du Vieux Monde[/wiki]
 [b]RÈGLES SPÉCIALES :[/b] Si Clash du Chaos est choisi, l'équipe gagne [wiki=favori-de]Favoris de[/wiki] Khorne
 
-0-8 relances d'équipe : 60 000 pièces d'or chacune. Apothicaire : OUI
+0-8 relances d'équipe : 60 000 pièces d'or chacune. [wiki=armure-et-blessures#t-apothicaires]Apothicaire[/wiki] : OUI[/box]
 
 === notes ===
 Catégorie d'équipe ([wiki=jeu-egal]Jeu Égal[/wiki]) : 1, d'après la liste officielle de Games Workshop ([url=https://assets.warhammer-community.com/eng_20-05_blood_bowl_teamtiers-rhnqpyom8r-4rpfatdubw.pdf]Team Tiers[/url], mai 2026).

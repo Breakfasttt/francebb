@@ -7,12 +7,22 @@ sourceRef: Blood Bowl Designer's Commentary, novembre 2026 — https://assets.wa
 fields: {"faqKind": "Errata", "faqStatus": "Nouveau en novembre 2026", "bookPages": "126", "faqDate": "novembre 2026 (publiée le 9 décembre 2026)", "clarifies": ["dans-le-mille"]}
 ---
 [b]Page 126 – Skills and Traits – Bullseye[/b]
+
 - Change the first paragraph to the following:
-"Whenever this player performs a Throw Team-mate Action, they may re-roll up to one Scatter. In addition, if the result of the throw is a Superb Throw then the thrown player will Scatter (2) instead of (3)."
+
+[box]"Whenever this player performs a Throw Team-mate Action, they may re-roll up to one Scatter. In addition, if the result of the throw is a Superb Throw then the thrown player will Scatter (2) instead of (3)."[/box]
+
 - Change the second paragraph to the following:
-"A player without the Throw Team-mate Trait or the Kick Team- mate Trait cannot have this Skill."
+
+[box]"A player without the Throw Team-mate Trait or the Kick Team- mate Trait cannot have this Skill."[/box]
 
 === traduction ===
-Page 126 – Compétences et Traits – Dans le Mille. Remplacer le premier paragraphe par : « Quand ce joueur effectue une Action de Lancer de Coéquipier, il peut relancer jusqu'à une Déviation. De plus, si le lancer est un Lancer Superbe, le joueur lancé Dévie (2) au lieu de (3). »
+[b]Page 126 – Compétences et Traits – [wiki=dans-le-mille]Dans le Mille[/wiki].[/b]
 
-Remplacer le deuxième paragraphe par : « Un joueur qui n'a ni le Trait Lancer de Coéquipier ni le Trait Botter de Coéquipier ne peut pas avoir cette Compétence. »
+Remplacer le premier paragraphe par :
+
+[box]« Quand ce joueur effectue une [wiki=actions-de-lancer-de-coequipier]Action de Lancer de Coéquipier[/wiki], il peut relancer jusqu'à une Déviation. De plus, si le lancer est un [wiki=actions-de-lancer-de-coequipier#t-lancer-superbe]Lancer Superbe[/wiki], le joueur lancé [wiki=principes-generaux#t-devier]Dévie[/wiki] (2) au lieu de (3). »[/box]
+
+Remplacer le deuxième paragraphe par :
+
+[box]« Un joueur qui n'a ni le Trait [wiki=lancer-de-coequipier]Lancer de Coéquipier[/wiki] ni le Trait [wiki=botter-de-coequipier]Botter de Coéquipier[/wiki] ne peut pas avoir cette Compétence. »[/box]

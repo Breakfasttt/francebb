@@ -6,9 +6,9 @@ sourceKind: NAF
 sourceRef: https://www.thenaf.net/naf-recommendations-and-clarifications-for-bb2025/ — 4. Skills
 fields: {"nafKind": "Changement depuis BB2020", "nafSection": "Compétences", "bookPages": "128, FAQ", "nafDate": "9 décembre 2026", "clarifies": ["delestage"]}
 ---
-[b]Dump Off[/b] — Page(s): 128, FAQ — Change
+[b][wiki=delestage]Dump Off[/wiki][/b] — Page(s): 128, FAQ — Change
 
-Takes effect when performing a Block, not when declaring it.
+[box]Takes effect when performing a Block, not when declaring it.[/box]
 
 === traduction ===
-Prend effet quand le Blocage est effectué, pas quand il est annoncé.
+[box]Prend effet quand le [wiki=actions-de-blocage]Blocage[/wiki] est effectué, pas quand il est annoncé.[/box]

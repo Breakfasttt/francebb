@@ -8,4 +8,4 @@ fields: {"cost": 50000, "max": "0-2", "access": "Toute équipe"}
 ---
 [i]Rien n'incite plus un joueur à remettre le pied à l'étrier que la promesse d'une bonne pinte de Blitz Premium bien fraîche tout juste tirée du fût ! Certains joueurs font même mine d'être blessés seulement pour s'en jeter un petit coup derrière la cravate avant de retourner sur le terrain.[/i]
 
-Pour la durée du match, pour chaque Fût de Blitz Premium acheté, appliquez un modificateur de +1 au jet chaque fois que vous faites un jet pour le rétablissement d'un joueur K.-O.
+Pour la durée du match, pour chaque Fût de Blitz Premium acheté, appliquez un modificateur de +1 au jet chaque fois que vous faites un jet pour le [wiki=la-fin-d-une-phase#t-retablissement-des-joueurs-k-o]rétablissement d'un joueur K.-O.[/wiki]

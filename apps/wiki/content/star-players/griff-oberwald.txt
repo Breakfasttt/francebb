@@ -6,7 +6,7 @@ sourceRef: page 200
 fields: {"ma": "7", "st": "4", "ag": "2+", "pa": "3+", "av": "9+", "cost": 300000, "skills": ["Blocage", "Équilibre", "Esquive", "Parade", "Solitaire (3+)", "Sprint"], "playsFor": ["Classique du Vieux Monde"], "specialRule": "Grand Professionnel", "keywords": ["Humain", "Blitzeur"], "megaStar": true, "image": "https://assets.warhammer-community.com/gallery/all/ydno0uf8sfxxobzu.jpg", "imageSource": "https://www.warhammer-community.com/en-gb/articles/c96KzhAg/more-than-just-good-looks/"}
 ---
 [b]RÈGLE SPÉCIALE[/b]
-[b]Grand Professionnel :[/b] Une fois par match, Griff peut appliquer un modificateur de +1 à un jet d'Agilité qu'il a effectué. Ce modificateur peut être appliqué après que le jet ait été effectué.
+[box][b]Grand Professionnel :[/b] Une fois par match, Griff peut appliquer un modificateur de +1 à un jet d'Agilité qu'il a effectué. Ce modificateur peut être appliqué après que le jet ait été effectué.[/box]
 
 === notes ===
 [wiki=les-star-players]Méga-star[/wiki] en Jeu Égal (4 Points de Compétence au lieu de 2, une seule par équipe ; voir [wiki=jeu-egal]Jeu Égal[/wiki]), d'après la liste de Games Workshop ([url=https://assets.warhammer-community.com/eng_20-05_blood_bowl_teamtiers-rhnqpyom8r-4rpfatdubw.pdf]Team Tiers et Méga-stars[/url], mai 2026).

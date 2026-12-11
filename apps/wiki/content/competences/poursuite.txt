@@ -5,8 +5,8 @@ sourceKind: GW_BOOK
 sourceRef: page 133
 fields: {"category": "Scélérate", "usage": "Active"}
 ---
-Chaque fois qu'un joueur adverse tente d'Esquiver hors d'une case dans la Zone de Tacle de ce joueur, ce joueur peut utiliser cette Compétence.
+Chaque fois qu'un joueur adverse tente d'[wiki=actions-de-mouvement#t-esquiver]Esquiver[/wiki] hors d'une case dans la [wiki=etat-des-joueurs#t-zones-de-tacle]Zone de Tacle[/wiki] de ce joueur, ce joueur peut utiliser cette Compétence.
 
-Quand ce joueur utilise cette Compétence, jetez un D6. Sur un 1-3, rien ne se passe. Sur 4+, ce joueur est immédiatement placé sur la case que le joueur adverse a libérée. Ce joueur peut utiliser cette Compétence autant de fois par Tour que la valeur de son Mouvement.
+Quand ce joueur utilise cette Compétence, jetez un D6. Sur un 1-3, rien ne se passe. Sur 4+, ce joueur est immédiatement placé sur la case que le joueur adverse a libérée. Ce joueur peut utiliser cette Compétence autant de fois par Tour que la valeur de son [wiki=profils-de-joueurs-et-tests-de-caracteristiques#t-5-m-mouvement]Mouvement[/wiki].
 
 Si un joueur essaie de quitter la Zone de Tacle de plusieurs joueurs ayant cette Compétence en même temps, un seul de ces joueurs peut utiliser cette Compétence.

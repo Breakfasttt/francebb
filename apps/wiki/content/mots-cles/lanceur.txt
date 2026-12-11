@@ -9,4 +9,4 @@ fields: {"keywordKind": "Poste"}
 [b]LANCEUR :[/b] Le [b]Lanceur[/b] fait souvent office de capitaine pour l'équipe, il annonce les manoeuvres sur le terrain et dirige le flux du match. Il est aussi chargé des passes de précision pour ses coéquipiers.
 
 === notes ===
-Mot-clé de poste : il dit le rôle du joueur sur le terrain (voir [wiki=recruter-une-equipe]Recruter une Équipe de Blood Bowl[/wiki]). Un poste ne peut pas être choisi pour le Trait [wiki=haine-x]Haine (X)[/wiki] gagné après une Élimination. Les joueurs et [wiki=star-players]Star Players[/wiki] qui portent ce mot-clé sont listés plus bas, d'après leurs fiches.
+[wiki=principes-generaux#t-mots-cles]Mot-clé[/wiki] de poste : il dit le rôle du joueur sur le terrain (voir [wiki=recruter-une-equipe]Recruter une Équipe de Blood Bowl[/wiki]). Un poste ne peut pas être choisi pour le Trait [wiki=haine-x]Haine (X)[/wiki] gagné après une Élimination. Les joueurs et [wiki=star-players]Star Players[/wiki] qui portent ce mot-clé sont listés plus bas, d'après leurs fiches.

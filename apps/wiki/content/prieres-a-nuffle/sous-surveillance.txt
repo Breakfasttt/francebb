@@ -6,4 +6,4 @@ sourceKind: GW_BOOK
 sourceRef: page 143
 fields: {"roll": "15"}
 ---
-Tout joueur adverse qui effectue une [wiki=actions-d-agression]Action d'Agression[/wiki] est automatiquement Expulsé s'il pénètre l'armure, qu'un double naturel ait été obtenu ou non.
+Tout joueur adverse qui effectue une [wiki=actions-d-agression]Action d'Agression[/wiki] est automatiquement [wiki=actions-d-agression#t-etre-expulse]Expulsé[/wiki] s'il pénètre l'armure, qu'un [wiki=principes-generaux#t-jets-naturels]double naturel[/wiki] ait été obtenu ou non.

@@ -1,0 +1,10 @@
+---
+type: SECTION
+title: Star Players
+sortKey: 110
+sourceKind: COMMUNITY
+fields: {"group":"Équipes et joueurs","homeOrder":110,"image":"https://assets.warhammer-community.com/bb_starplayers-oct30-cards-tjnscbpzfy.jpg","imageSource":"https://www.warhammer-community.com/en-gb/articles/toadzzpx/download-star-player-rules-in-preparation-for-the-new-edition-of-blood-bowl/"}
+---
+
+=== notes ===
+Les Star Players, leurs équipes et leur règle spéciale.

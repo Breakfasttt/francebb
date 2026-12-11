@@ -5,4 +5,4 @@ sourceKind: GW_BOOK
 sourceRef: page 126
 fields: {"category": "Force", "usage": "Active", "elite": true}
 ---
-Chaque fois que ce joueur Plaque un joueur adverse lors d'une [wiki=actions-de-blocage]Action de Blocage[/wiki], même si ce joueur est aussi Plaqué, il peut appliquer un modificateur de +1 soit au Jet d'Armure, soit au Jet de Blessure. On peut appliquer ce modificateur après avoir fait le jet.
+Chaque fois que ce joueur Plaque un joueur adverse lors d'une [wiki=actions-de-blocage]Action de Blocage[/wiki], même si ce joueur est aussi [wiki=etat-des-joueurs#t-etre-plaque]Plaqué[/wiki], il peut appliquer un modificateur de +1 soit au [wiki=armure-et-blessures]Jet d'Armure[/wiki], soit au [wiki=armure-et-blessures#t-jets-de-blessure]Jet de Blessure[/wiki]. On peut appliquer ce modificateur après avoir fait le jet.

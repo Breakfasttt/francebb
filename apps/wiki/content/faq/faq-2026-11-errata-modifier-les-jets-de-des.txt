@@ -7,11 +7,18 @@ sourceRef: Blood Bowl Designer's Commentary, novembre 2026 — https://assets.wa
 fields: {"faqKind": "Errata", "faqStatus": "Déjà dans la FAQ de mai 2026", "bookPages": "33", "faqDate": "novembre 2026 (publiée le 9 décembre 2026)", "clarifies": ["principes-generaux"]}
 ---
 [b]Page 33 – Modifying Dice Rolls[/b]
+
 - Change the second paragraph to the following:
-"The score on a D6 can never be modified to above 6, regardless of modifiers."
-Designers’ Note: The above change allows a result to be modified below 1 – for example, rolling a 2 for an Agility Test as part of a Dodge into four Tackle Zones would have a -4 modifier, leading to a final result of -2.
+
+[box]"The score on a D6 can never be modified to above 6, regardless of modifiers."[/box]
+
+[b]Designers’ Note:[/b] The above change allows a result to be modified below 1 – for example, rolling a 2 for an Agility Test as part of a Dodge into four Tackle Zones would have a -4 modifier, leading to a final result of -2.
 
 === traduction ===
-Page 33 – Modifier les jets de dés. Remplacer le deuxième paragraphe par : « Le résultat d'un D6 ne peut jamais être modifié au-dessus de 6, quels que soient les modificateurs. »
+[b]Page 33 – [wiki=principes-generaux#t-modifier-un-jet-de-des]Modifier les jets de dés[/wiki].[/b]
 
-Note des concepteurs : ce changement permet de modifier un résultat en dessous de 1 – par exemple, obtenir un 2 sur un Test d'Agilité pour une Esquive vers quatre Zones de Tacle, avec un modificateur de -4, donne un résultat final de -2.
+Remplacer le deuxième paragraphe par :
+
+[box]« Le résultat d'un D6 ne peut jamais être modifié au-dessus de 6, quels que soient les modificateurs. »[/box]
+
+[b]Note des concepteurs :[/b] ce changement permet de modifier un résultat en dessous de 1 – par exemple, obtenir un 2 sur un [wiki=profils-de-joueurs-et-tests-de-caracteristiques#t-7-ag-agilite]Test d'Agilité[/wiki] pour une [wiki=esquive]Esquive[/wiki] vers quatre [wiki=etat-des-joueurs#t-zones-de-tacle]Zones de Tacle[/wiki], avec un modificateur de -4, donne un résultat final de -2.

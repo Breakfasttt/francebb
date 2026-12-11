@@ -8,7 +8,7 @@ fields: {"nafKind": "FAQ", "nafSection": "Règles générales", "bookPages": "48
 ---
 [b]Standing Up[/b] — Page(s): 48, 54, 58 — FAQ
 
-Modifiers (e.g. from Dodgy Snack) are ignored to determine if a player with MA 2 or less needs to roll a 4+ to stand up.
+[box]Modifiers (e.g. from Dodgy Snack) are ignored to determine if a player with MA 2 or less needs to roll a 4+ to stand up.[/box]
 
 === traduction ===
-Les modificateurs (ex. de l'En-cas suspect) sont ignorés pour savoir si un joueur de M 2 ou moins doit obtenir 4+ pour se relever.
+[box]Les modificateurs (ex. de l'[wiki=en-cas-suspect]En-cas suspect[/wiki]) sont ignorés pour savoir si un joueur de [wiki=profils-de-joueurs-et-tests-de-caracteristiques#t-5-m-mouvement]M[/wiki] 2 ou moins doit obtenir 4+ pour [wiki=actions-de-mouvement#t-se-relever]se relever[/wiki].[/box]

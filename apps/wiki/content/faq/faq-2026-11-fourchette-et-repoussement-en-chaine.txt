@@ -7,9 +7,10 @@ sourceRef: Blood Bowl Designer's Commentary, novembre 2026 — https://assets.wa
 fields: {"faqKind": "Question-réponse", "faqStatus": "Déjà dans la FAQ de mai 2026", "bookPages": "128", "faqDate": "novembre 2026 (publiée le 9 décembre 2026)", "clarifies": ["fourchette"]}
 ---
 [b]Q:[/b] If a Block results in a Chain Push, and the player performing the Block has the Eye Gouge Skill, does every player that was Pushed Back gain the Eye Gouge condition? (pg. 128)
-[b]A:[/b] No. Only the target of the Block gains the Eye Gouge condition.
+
+[box][b]A:[/b] No. Only the target of the Block gains the Eye Gouge condition.[/box]
 
 === traduction ===
-Q : Si un Blocage provoque un Repoussement en chaîne et que le joueur qui bloque a la Compétence Fourchette, chaque joueur Repoussé gagne-t-il l'état Fourchette ? (p. 128)
+[b]Q :[/b] Si un [wiki=actions-de-blocage]Blocage[/wiki] provoque un [wiki=actions-de-blocage#t-poussees-a-la-chaine]Repoussement en chaîne[/wiki] et que le joueur qui bloque a la Compétence [wiki=fourchette]Fourchette[/wiki], chaque joueur [wiki=actions-de-blocage#t-repousse]Repoussé[/wiki] gagne-t-il l'état Fourchette ? (p. 128)
 
-R : Non. Seule la cible du Blocage gagne l'état Fourchette.
+[box][b]R :[/b] Non. Seule la cible du Blocage gagne l'état Fourchette.[/box]

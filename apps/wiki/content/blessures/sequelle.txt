@@ -20,8 +20,8 @@ Le joueur voit une de ses Caractéristiques réduite de 1. Pour déterminer quel
 [tr][td]6[/td][td]Cou Brisé[/td][td]-1 F[/td][/tr]
 [/table]
 
-Dans le cas du Mouvement et de la Force, réduisez simplement de 1 la valeur.
+Dans le cas du [wiki=profils-de-joueurs-et-tests-de-caracteristiques#t-5-m-mouvement]Mouvement[/wiki] et de la [wiki=profils-de-joueurs-et-tests-de-caracteristiques#t-6-f-force]Force[/wiki], réduisez simplement de 1 la valeur.
 
-Les Caractéristiques représentées par un résultat requis sont affectées un peu différemment. Pour la Capacité de Passe et l'Agilité, augmentez de 1 le nombre devant le symbole +, pour rendre le test concerné plus difficile à réussir. Pour l'Armure, réduisez de 1 le nombre devant le +, pour rendre un Jet d'Armure contre le joueur affecté plus facile pour le Coach adverse.
+Les Caractéristiques représentées par un résultat requis sont affectées un peu différemment. Pour la [wiki=profils-de-joueurs-et-tests-de-caracteristiques#t-8-cp-capacite-de-passe]Capacité de Passe[/wiki] et l'[wiki=profils-de-joueurs-et-tests-de-caracteristiques#t-7-ag-agilite]Agilité[/wiki], augmentez de 1 le nombre devant le symbole +, pour rendre le test concerné plus difficile à réussir. Pour l'[wiki=profils-de-joueurs-et-tests-de-caracteristiques#t-9-ar-armure]Armure[/wiki], réduisez de 1 le nombre devant le +, pour rendre un [wiki=armure-et-blessures]Jet d'Armure[/wiki] contre le joueur affecté plus facile pour le Coach adverse.
 
-Si on ne peut pas appliquer la réduction de Caractéristique obtenue, par exemple si la Caractéristique ne peut pas être plus mauvaise qu'elle ne l'est, alors n'appliquez pas la réduction de Caractéristique et traitez le résultat comme Rate le Prochain Match à la place: Nuffle estime manifestement que ce joueur a assez souffert !
+Si on ne peut pas appliquer la réduction de Caractéristique obtenue, par exemple si la Caractéristique ne peut pas être plus mauvaise qu'elle ne l'est, alors n'appliquez pas la réduction de Caractéristique et traitez le résultat comme [wiki=amoche#t-rate-le-prochain-match]Rate le Prochain Match[/wiki] à la place: Nuffle estime manifestement que ce joueur a assez souffert !

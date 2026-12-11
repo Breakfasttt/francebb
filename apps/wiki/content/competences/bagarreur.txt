@@ -5,7 +5,7 @@ sourceKind: GW_BOOK
 sourceRef: page 123
 fields: {"category": "Force", "usage": "Active"}
 ---
-[faq]Une fois par activation,[/faq] quand ce joueur annonce une [wiki=actions-de-blocage]Action de Blocage[/wiki], il peut relancer un résultat Les Deux Plaqués.
+[faq]Une fois par activation,[/faq] quand ce joueur annonce une [wiki=actions-de-blocage]Action de Blocage[/wiki], il peut relancer un résultat [wiki=actions-de-blocage#t-les-deux-plaques]Les Deux Plaqués[/wiki].
 
 [faq=novembre 2026]Cette Compétence ne peut pas être utilisée durant une [wiki=actions-de-blitz]Action de Blitz[/wiki] : elle prend effet à l'annonce d'une Action de Blocage, alors que lors d'un Blitz on annonce une Action de Blitz et on effectue une Action de Blocage dans son cadre.[/faq]
 

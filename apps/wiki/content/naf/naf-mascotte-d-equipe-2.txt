@@ -8,7 +8,7 @@ fields: {"nafKind": "FAQ", "nafSection": "Règles générales", "bookPages": "14
 ---
 [b]Mascot[/b] — Page(s): 144 — FAQ
 
-The Mascot is not affected by the Halfling Master Chef.
+[box]The Mascot is not affected by the Halfling Master Chef.[/box]
 
 === traduction ===
-La Mascotte n'est pas affectée par le Chef Cuistot Halfling.
+[box]La [wiki=mascotte-d-equipe]Mascotte[/wiki] n'est pas affectée par le [wiki=chef-cuistot-halfling]Chef Cuistot Halfling[/wiki].[/box]

@@ -6,4 +6,4 @@ sourceKind: GW_BOOK
 sourceRef: page 143
 fields: {"roll": "16"}
 ---
-Désignez au hasard 1 joueur de votre équipe qui joue à ce match. Le joueur désigné gagne une unique Compétence Principale de votre choix pour la durée du match.
+[wiki=principes-generaux#t-designer-au-hasard-un-joueur]Désignez au hasard[/wiki] 1 joueur de votre équipe qui joue à ce match. Le joueur désigné gagne une unique [wiki=profils-de-joueurs-et-tests-de-caracteristiques#t-11-principale-secondaire]Compétence Principale[/wiki] de votre choix pour la durée du match.

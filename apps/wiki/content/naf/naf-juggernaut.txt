@@ -8,7 +8,7 @@ fields: {"nafKind": "Errata", "nafSection": "Compétences", "bookPages": "63, 12
 ---
 [b][wiki=juggernaut]Juggernaut[/wiki][/b] — Page(s): 63, 129 — Errata
 
-A Chain Pushed opponent cannot use Stand Firm.
+[box]A Chain Pushed opponent cannot use Stand Firm.[/box]
 
 === traduction ===
-Un adversaire Repoussé en chaîne ne peut pas utiliser Stabilité.
+[box]Un adversaire [wiki=actions-de-blocage#t-poussees-a-la-chaine]Repoussé en chaîne[/wiki] ne peut pas utiliser [wiki=stabilite]Stabilité[/wiki].[/box]

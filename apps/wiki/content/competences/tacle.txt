@@ -5,6 +5,6 @@ sourceKind: GW_BOOK
 sourceRef: page 137
 fields: {"category": "Générale", "usage": "Active"}
 ---
-Quand un joueur adverse tente d'Esquiver depuis une case dans la Zone de Tacle de ce joueur, il ne peut pas utiliser la Compétence [wiki=esquive]Esquive[/wiki].
+Quand un joueur adverse tente d'[wiki=actions-de-mouvement#t-esquiver]Esquiver[/wiki] depuis une case dans la [wiki=etat-des-joueurs#t-zones-de-tacle]Zone de Tacle[/wiki] de ce joueur, il ne peut pas utiliser la Compétence [wiki=esquive]Esquive[/wiki].
 
-De plus, quand ce joueur effectue une [wiki=actions-de-blocage]Action de Blocage[/wiki] contre un joueur adverse, le joueur adverse ne compte pas comme ayant la Compétence Esquive si on choisit un résultat Bousculé.
+De plus, quand ce joueur effectue une [wiki=actions-de-blocage]Action de Blocage[/wiki] contre un joueur adverse, le joueur adverse ne compte pas comme ayant la Compétence Esquive si on choisit un résultat [wiki=actions-de-blocage#t-bouscule]Bousculé[/wiki].

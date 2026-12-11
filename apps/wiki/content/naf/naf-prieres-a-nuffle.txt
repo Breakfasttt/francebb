@@ -8,7 +8,7 @@ fields: {"nafKind": "Errata", "nafSection": "Règles générales", "bookPages": 
 ---
 [b]Prayers to Nuffle[/b] — Page(s): 143 — Errata
 
-If a Prayer would give a random player a skill they already have (e.g. Mighty Blow or Loner) or can’t use (e.g. no primary access), nothing happens and no other player is selected.
+[box]If a Prayer would give a random player a skill they already have (e.g. Mighty Blow or Loner) or can’t use (e.g. no primary access), nothing happens and no other player is selected.[/box]
 
 === traduction ===
-Si une Prière donnerait à un joueur tiré au hasard une compétence qu'il a déjà (ex. Châtaigne ou Solitaire) ou qu'il ne peut pas utiliser (ex. pas d'accès principal), il ne se passe rien et aucun autre joueur n'est choisi.
+[box]Si une [wiki=prieres-a-nuffle]Prière[/wiki] donnerait à un joueur tiré au hasard une compétence qu'il a déjà (ex. [wiki=chataigne]Châtaigne[/wiki] ou [wiki=solitaire-x]Solitaire[/wiki]) ou qu'il ne peut pas utiliser (ex. pas d'accès principal), il ne se passe rien et aucun autre joueur n'est choisi.[/box]

@@ -7,9 +7,10 @@ sourceRef: Blood Bowl Designer's Commentary, novembre 2026 — https://assets.wa
 fields: {"faqKind": "Question-réponse", "faqStatus": "Déjà dans la FAQ de mai 2026", "bookPages": "128", "faqDate": "novembre 2026 (publiée le 9 décembre 2026)", "clarifies": ["projection", "glissade-controlee"]}
 ---
 [b]Q:[/b] If a player with Grab performs a Block that results in a Chain Push, does Grab prevent all players in the Chain Push from using Sidestep? (pg. 128)
-[b]A:[/b] No, only the target of the Block.
+
+[box][b]A:[/b] No, only the target of the Block.[/box]
 
 === traduction ===
-Q : Si un joueur avec Projection fait un Blocage qui provoque un Repoussement en chaîne, Projection empêche-t-elle tous les joueurs repoussés d'utiliser Glissade Contrôlée ? (p. 128)
+[b]Q :[/b] Si un joueur avec [wiki=projection]Projection[/wiki] fait un [wiki=actions-de-blocage]Blocage[/wiki] qui provoque un [wiki=actions-de-blocage#t-poussees-a-la-chaine]Repoussement en chaîne[/wiki], Projection empêche-t-elle tous les joueurs repoussés d'utiliser [wiki=glissade-controlee]Glissade Contrôlée[/wiki] ? (p. 128)
 
-R : Non, seulement la cible du Blocage.
+[box][b]R :[/b] Non, seulement la cible du Blocage.[/box]

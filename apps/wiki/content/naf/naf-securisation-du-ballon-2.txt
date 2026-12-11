@@ -6,9 +6,9 @@ sourceKind: NAF
 sourceRef: https://www.thenaf.net/naf-recommendations-and-clarifications-for-bb2025/ — 3. General items
 fields: {"nafKind": "FAQ", "nafSection": "Règles générales", "bookPages": "59, FAQ", "nafDate": "9 décembre 2026", "clarifies": ["actions-de-securisation-du-ballon"]}
 ---
-[b]Secure the Ball[/b] — Page(s): 59, FAQ — FAQ
+[b][wiki=actions-de-securisation-du-ballon]Secure the Ball[/wiki][/b] — Page(s): 59, FAQ — FAQ
 
-Standing opponents are considered at the time of declaring the Action.
+[box]Standing opponents are considered at the time of declaring the Action.[/box]
 
 === traduction ===
-Les adversaires Debout sont pris en compte au moment où l'Action est annoncée.
+[box]Les adversaires [wiki=etat-des-joueurs#t-joueurs-debout]Debout[/wiki] sont pris en compte au moment où l'Action est [wiki=le-tour-d-equipe#t-annoncer-et-effectuer]annoncée[/wiki].[/box]

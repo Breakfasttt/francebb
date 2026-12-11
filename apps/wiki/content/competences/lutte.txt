@@ -5,4 +5,4 @@ sourceKind: GW_BOOK
 sourceRef: page 130
 fields: {"category": "Générale", "usage": "Active"}
 ---
-Quand ce joueur effectue une [wiki=actions-de-blocage]Action de Blocage[/wiki], ou quand il est la cible d'une Action de Blocage, si on choisit le résultat Les Deux Plaqués, alors ce joueur peut choisir d'utiliser cette Compétence. En ce cas, les deux joueurs de l'Action de Blocage sont Mis À Terre, quelles que soient les Compétences qu'ils possèdent.
+Quand ce joueur effectue une [wiki=actions-de-blocage]Action de Blocage[/wiki], ou quand il est la cible d'une Action de Blocage, si on choisit le résultat [wiki=actions-de-blocage#t-les-deux-plaques]Les Deux Plaqués[/wiki], alors ce joueur peut choisir d'utiliser cette Compétence. En ce cas, les deux joueurs de l'Action de Blocage sont Mis [wiki=etat-des-joueurs#t-a-terre]À Terre[/wiki], quelles que soient les Compétences qu'ils possèdent.

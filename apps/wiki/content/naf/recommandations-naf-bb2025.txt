@@ -20,10 +20,10 @@ Last updated December 9th 2026; 15:00 CET.
 [b]2. Legend[/b]
 
 [list]
-[*]FAQ – A clarification of a commonly asked rule.
-[*]Errata – A correction or clarification where the rule is ambiguous or produces an unintended result.
-[*]NAF Ruling – The rule is clear as written, but the NAF recommends a different handling.
-[*]Change – A rule that is different from BB2020 and potentially misplayed by experienced coaches.
+[*][b]FAQ[/b] – A clarification of a commonly asked rule.
+[*][b]Errata[/b] – A correction or clarification where the rule is ambiguous or produces an unintended result.
+[*][b]NAF Ruling[/b] – The rule is clear as written, but the NAF recommends a different handling.
+[*][b]Change[/b] – A rule that is different from BB2020 and potentially misplayed by experienced coaches.
 [/list]
 
 === traduction ===
@@ -40,10 +40,10 @@ Dernière mise à jour : 9 décembre 2026, 15 h (heure de Paris).
 [b]2. Légende[/b]
 
 [list]
-[*]FAQ – Précision sur une règle souvent demandée.
-[*]Errata – Correction ou précision quand la règle est ambiguë ou produit un résultat involontaire.
-[*]Décision NAF – La règle est claire telle qu'écrite, mais la NAF recommande de la jouer autrement.
-[*]Changement – Règle différente de BB2020, que des coachs expérimentés risquent de mal jouer.
+[*][b]FAQ[/b] – Précision sur une règle souvent demandée.
+[*][b]Errata[/b] – Correction ou précision quand la règle est ambiguë ou produit un résultat involontaire.
+[*][b]Décision NAF[/b] – La règle est claire telle qu'écrite, mais la NAF recommande de la jouer autrement.
+[*][b]Changement[/b] – Règle différente de BB2020, que des coachs expérimentés risquent de mal jouer.
 [/list]
 
 === notes ===

@@ -6,9 +6,9 @@
 import { uploadToImgbb } from "@bbfrance/image-upload/server";
 import type { ImageUploadResult } from "@bbfrance/image-upload";
 import { getWikiMember } from "@/lib/session";
-import { canPropose } from "@/lib/wikiRoles";
+import { canEdit } from "@/lib/wikiRoles";
 
 export async function uploadWikiImage(formData: FormData): Promise<ImageUploadResult> {
-  if (!canPropose(await getWikiMember())) return { success: false, error: "Connecte-toi pour envoyer une image." };
+  if (!canEdit(await getWikiMember())) return { success: false, error: "Connecte-toi pour envoyer une image." };
   return uploadToImgbb(formData, process.env.IMGBB_API_KEY);
 }

@@ -5,6 +5,6 @@ sourceKind: GW_BOOK
 sourceRef: page 138
 fields: {"category": "Mutation", "usage": "Actif"}
 ---
-Ce joueur peut appliquer un modificateur de +1 au Test d'Agilité chaque fois qu'il tente de Sauter ou Bondir, et il peut appliquer un modificateur de +2 au Test d'Agilité chaque fois qu'il tente d'Intercepter le ballon.
+Ce joueur peut appliquer un modificateur de +1 au [wiki=profils-de-joueurs-et-tests-de-caracteristiques#t-7-ag-agilite]Test d'Agilité[/wiki] chaque fois qu'il tente de [wiki=saut]Sauter[/wiki] ou [wiki=actions-de-mouvement#t-bondir-par-dessus-des-joueurs]Bondir[/wiki], et il peut appliquer un modificateur de +2 au Test d'Agilité chaque fois qu'il tente d'[wiki=actions-de-passe#t-interceptions]Intercepter[/wiki] le ballon.
 
 De plus, ce joueur ignore la Compétence [wiki=perce-nuages]Perce-nuages[/wiki].

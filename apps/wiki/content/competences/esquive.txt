@@ -5,4 +5,4 @@ sourceKind: GW_BOOK
 sourceRef: page 128
 fields: {"category": "Agilité", "usage": "Active", "elite": true}
 ---
-Une fois par Tour, ce joueur peut relancer un unique Test d'Agilité quand il tente d'Esquiver. De plus, cette Compétence affecte le résultat Bousculé quand un joueur adverse effectue une [wiki=actions-de-blocage]Action de Blocage[/wiki] contre ce joueur, comme décrit en page 62.
+Une fois par Tour, ce joueur peut relancer un unique [wiki=profils-de-joueurs-et-tests-de-caracteristiques#t-7-ag-agilite]Test d'Agilité[/wiki] quand il tente d'[wiki=actions-de-mouvement#t-esquiver]Esquiver[/wiki]. De plus, cette Compétence affecte le résultat [wiki=actions-de-blocage#t-bouscule]Bousculé[/wiki] quand un joueur adverse effectue une [wiki=actions-de-blocage]Action de Blocage[/wiki] contre ce joueur, comme décrit en [wiki=actions-de-blocage]page 62[/wiki].

@@ -11,8 +11,10 @@ import { notFound } from "next/navigation";
 import { PageHeader, SiteLayout } from "@bbfrance/app-shell";
 import { Button, EmptyState } from "@bbfrance/ui";
 import { Fragment, Suspense, type ReactNode } from "react";
-import { entryPath, linkSlugCandidates, slugify, typeFromSection, type EntryTypeName } from "@/lib/entryTypes";
-import { getWikiIndex, type IndexEntry } from "@/lib/entries";
+import { SKILL_CATEGORIES, entryPath, linkSlugCandidates, sectionEntrySlug, slugify, typeFromSection, type EntryTypeName } from "@/lib/entryTypes";
+import { getSectionSettings, getWikiIndex, type IndexEntry } from "@/lib/entries";
+import { groupBySubgroups } from "@/lib/sections";
+import WikiText from "../components/WikiText";
 import { getWikiMember } from "@/lib/session";
 import WikiAside from "../components/WikiAside";
 import Breadcrumb from "../components/Breadcrumb";
@@ -128,12 +130,16 @@ const STAT_LEGEND = "M Mouvement · F Force · AG Agilité · CP Capacité de Pa
 const plain = (value: string) => value.normalize("NFD").replace(/[\u0300-\u036f]/g, "").toLowerCase();
 const sortId = (label: string) => slugify(label);
 
+/** Titre et page de chaque catégorie de compétences (« Compétences de Force » : /regles/competences-de-force). */
+const SKILL_CATEGORY_TITLES: Record<string, string> = { Générale: "Générales", Agilité: "d'Agilité", Force: "de Force", Passe: "de Passe", Mutation: "de Mutation", Scélérate: "Scélérates" };
+const SKILL_CATEGORY_PAGES: Record<string, string> = { Générale: "competences-generales", Agilité: "competences-d-agilite", Force: "competences-de-force", Passe: "competences-de-passe", Mutation: "competences-de-mutation", Scélérate: "competences-scelerates" };
+
 const alignClass = (align?: "center" | "right") => (align === "center" ? "text-center" : align === "right" ? "text-right" : "text-left");
 
 export default async function SectionPage({ params, searchParams }: Props) {
   const info = typeFromSection((await params).section);
   if (!info) notFound();
-  const [index, member, query] = await Promise.all([getWikiIndex(), getWikiMember(), searchParams]);
+  const [index, member, query, sections] = await Promise.all([getWikiIndex(), getWikiMember(), searchParams, getSectionSettings()]);
   const allEntries = index.filter((entry) => entry.type === info.type);
   const filters = filtersFor(info.type, allEntries, index);
   const name = plain(one(query.nom).trim()).slice(0, 60);
@@ -160,23 +166,50 @@ export default async function SectionPage({ params, searchParams }: Props) {
     return `/${info.section}?${next.toString()}`;
   };
   const hasStats = columns.some((column) => STAT_LABELS.has(column.label));
+  // Sous-groupes réglés dans la page de la rubrique ; une liste filtrée ou triée reste d'un seul tenant
+  const settings = sections.find((section) => section.type === info.type);
+  const narrowed = Boolean(name || sortColumn || filters.some((filter) => one(query[filter.param])));
+  // Compétences : un tableau par catégorie (dans l'ordre du livre), titre menant à la page de la catégorie, sauf si la
+  // rubrique a ses propres sous-groupes ou si la liste est filtrée ou triée
+  const bySkillCategory = info.type === "SKILL" && !narrowed && !(settings?.subgroups.length);
+  const groups: { title: string; href?: string; items: IndexEntry[] }[] = bySkillCategory
+    ? [...SKILL_CATEGORIES.map((category) => ({
+        title: `Compétences ${SKILL_CATEGORY_TITLES[category] ?? category}`,
+        href: SKILL_CATEGORY_PAGES[category] ? entryPath("RULE", SKILL_CATEGORY_PAGES[category]) : undefined,
+        items: entries.filter((entry) => entry.fields.category === category),
+      })), { title: "Autres compétences", href: undefined, items: entries.filter((entry) => !SKILL_CATEGORIES.includes(String(entry.fields.category))) }].filter((group) => group.items.length > 0)
+    : groupBySubgroups(narrowed ? [] : (settings?.subgroups ?? []), entries);
+  // La colonne « Catégorie » répéterait le titre de chaque tableau
+  if (bySkillCategory) columns.splice(0, columns.length, ...columns.filter((column) => column.label !== "Catégorie"));
+  const sectionPage = info.type === "SECTION" ? null : `/rubriques/${sectionEntrySlug(info.type)}`;
   const newHref = `/nouvelle-page?type=${info.type}`;
   return (
     <>
       <Breadcrumb items={[{ label: "Règles", href: "/" }]} />
       <SiteLayout
-        header={<PageHeader title={info.label} subtitle={`${allEntries.length} page${allEntries.length > 1 ? "s" : ""} · ${info.description}`} backHref={null} className="px-0 lg:px-0 lg:pt-2 xl:px-0" />}
+        header={<PageHeader title={settings?.name ?? info.label} subtitle={`${allEntries.length} page${allEntries.length > 1 ? "s" : ""}`} backHref={null} className="px-0 lg:px-0 lg:pt-2 xl:px-0" />}
         aside={
           <WikiAside
             active={info.type}
             action={
               <Button asChild variant="secondary" size="tap">
-                <Link href={member ? newHref : `/connexion?callbackUrl=${encodeURIComponent(newHref)}`}>Proposer une page</Link>
+                <Link href={member ? newHref : `/connexion?callbackUrl=${encodeURIComponent(newHref)}`}>Créer une page</Link>
               </Button>
             }
           />
         }
       >
+        {(settings?.intro || sectionPage) && (
+          <div className="flex flex-col gap-2">
+            {settings?.intro ? <WikiText text={settings.intro} /> : <p className="text-bb-text-muted">{info.description}</p>}
+            {sectionPage && (
+              <p className="flex flex-wrap gap-x-4 text-sm">
+                <Link href={member ? `${sectionPage}/modifier` : `/connexion?callbackUrl=${encodeURIComponent(`${sectionPage}/modifier`)}`} className="inline-flex min-h-11 items-center text-bb-text underline decoration-bb-border underline-offset-4 hover:text-bb-accent-text">Modifier la rubrique</Link>
+                <Link href={`${sectionPage}/historique`} className="inline-flex min-h-11 items-center text-bb-text-muted underline decoration-bb-border underline-offset-4 hover:text-bb-accent-text">Historique de la rubrique</Link>
+              </p>
+            )}
+          </div>
+        )}
         {allEntries.length > 8 && (
           <Suspense>
             <ListFilters
@@ -194,9 +227,18 @@ export default async function SectionPage({ params, searchParams }: Props) {
         ) : entries.length === 0 ? (
           <EmptyState title="Aucune page avec ces filtres">Change un filtre ou affiche tout.</EmptyState>
         ) : (
-          <>
+          <div className="flex flex-col gap-8">
+          {groups.map((group) => (
+          <section key={group.title || "liste"} aria-label={group.title || undefined} className="flex flex-col gap-3">
+          {group.title && (
+            <h2 className="flex flex-wrap items-baseline gap-x-3 border-b border-bb-border pb-1 font-bb-heading text-lg text-bb-text">
+              <span className="flex-1">{group.title}</span>
+              <span className="font-bb-sans text-sm font-normal normal-case tracking-normal text-bb-text-muted tabular-nums">{group.items.length}</span>
+              {"href" in group && group.href && <Link href={group.href} className="font-bb-sans text-sm font-normal normal-case tracking-normal text-bb-text underline decoration-bb-border underline-offset-4 hover:text-bb-accent-text">La catégorie</Link>}
+            </h2>
+          )}
           <ul className="flex flex-col divide-y divide-bb-border border-y border-bb-border lg:hidden">
-            {entries.map((entry) => {
+            {group.items.map((entry) => {
               // Seul le coût se lit sans étiquette à droite du nom ; une relance ou un nombre garde son libellé
               const side = columns.find((column) => column.label === "Coût");
               const rest = columns.filter((column) => column !== side);
@@ -264,7 +306,7 @@ export default async function SectionPage({ params, searchParams }: Props) {
                 </tr>
               </thead>
               <tbody>
-                {entries.map((entry) => (
+                {group.items.map((entry) => (
                   <tr key={entry.slug} className="border-t border-bb-border hover:bg-bb-surface-2">
                     <th scope="row" className="px-3 py-2 text-left font-semibold">
                       <Link href={entryPath(entry.type, entry.slug)} data-wiki-slug={entry.slug} className="inline-flex min-h-7 items-center text-bb-text hover:text-bb-accent-text">{entry.title}</Link>
@@ -277,7 +319,9 @@ export default async function SectionPage({ params, searchParams }: Props) {
               </tbody>
             </table>
           </div>
-          </>
+          </section>
+          ))}
+          </div>
         )}
       </SiteLayout>
     </>

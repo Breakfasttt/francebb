@@ -66,3 +66,13 @@ test("une image de Games Workshop est acceptée avec son crédit, et retirée si
   assert.equal(buildPreview({ slug: "x", title: "X", type: "TEAM", fields }, true).image, undefined);
   assert.equal(buildPreview({ slug: "x", title: "X", type: "TEAM", fields: { image: "https://evil.example/a.jpg" } }).image, undefined);
 });
+
+test("extrait de l'aperçu : texte simple, sans ambiance ni balises, coupé sur un mot", async () => {
+  const { plainExcerpt } = await import("../../lib/preview.ts");
+  assert.equal(plainExcerpt("Une fois par Tour, ce joueur peut [wiki=esquive]Esquiver[/wiki] [faq]encore[/faq]."), "Une fois par Tour, ce joueur peut Esquiver encore.");
+  const lede = `[b]${"x".repeat(170)}[/b]\nLa règle.`;
+  assert.equal(plainExcerpt(lede), "La règle.");
+  const long = plainExcerpt("mot ".repeat(200));
+  assert.ok(long.endsWith("…") && long.length <= 281);
+  assert.equal(plainExcerpt("[list][/list]"), undefined);
+});

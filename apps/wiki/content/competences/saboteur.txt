@@ -5,6 +5,6 @@ sourceKind: GW_BOOK
 sourceRef: page 135
 fields: {"category": "Scélérate", "usage": "Active"}
 ---
-Quand ce joueur est Plaqué suite à l'Action de Blocage d'un joueur adverse, avant de faire le Jet d'Armure, il peut jeter un D6. Sur un 1-3, rien ne se passe et on fait le Jet d'Armure normalement. Sur 4+, l'arme sabotée de ce joueur explose et le joueur adverse est aussi Plaqué, mais ceci ne provoque pas de Turnover, sauf si le joueur adverse était en possession du ballon. Si l'arme sabotée de ce joueur explose, alors il est automatiquement K.-O. et on ne fait pas de Jet d'Armure pour lui.
+Quand ce joueur est [wiki=etat-des-joueurs#t-etre-plaque]Plaqué[/wiki] suite à l'[wiki=actions-de-blocage]Action de Blocage[/wiki] d'un joueur adverse, avant de faire le [wiki=armure-et-blessures]Jet d'Armure[/wiki], il peut jeter un D6. Sur un 1-3, rien ne se passe et on fait le Jet d'Armure normalement. Sur 4+, l'arme sabotée de ce joueur explose et le joueur adverse est aussi Plaqué, mais ceci ne provoque pas de [wiki=principes-generaux#t-le-turnover]Turnover[/wiki], sauf si le joueur adverse était en possession du ballon. Si l'arme sabotée de ce joueur explose, alors il est automatiquement K.-O. et on ne fait pas de Jet d'Armure pour lui.
 
 Un joueur sans le Trait [wiki=arme-secrete]Arme Secrète[/wiki] ne peut pas avoir cette Compétence.

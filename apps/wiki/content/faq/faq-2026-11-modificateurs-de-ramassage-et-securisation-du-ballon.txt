@@ -7,9 +7,10 @@ sourceRef: Blood Bowl Designer's Commentary, novembre 2026 — https://assets.wa
 fields: {"faqKind": "Question-réponse", "faqStatus": "Déjà dans la FAQ de mai 2026", "bookPages": "59", "faqDate": "novembre 2026 (publiée le 9 décembre 2026)", "clarifies": ["actions-de-securisation-du-ballon", "averse"]}
 ---
 [b]Q:[/b] Do modifiers that apply to picking up a ball, such as Pouring Rain, apply to a Secure the Ball Action? (pg. 59)
-[b]A:[/b] Yes. The roll is to pick up a ball and so relevant modifiers apply. The -1 to the pick up roll due to Pouring Rain will apply to the Secure the Ball roll. Any modifiers to Agility Tests will not apply, as the pick up is not an Agility Test.
+
+[box][b]A:[/b] Yes. The roll is to pick up a ball and so relevant modifiers apply. The -1 to the pick up roll due to Pouring Rain will apply to the Secure the Ball roll. Any modifiers to Agility Tests will not apply, as the pick up is not an Agility Test.[/box]
 
 === traduction ===
-Q : Les modificateurs qui s'appliquent au ramassage du ballon, comme l'Averse, s'appliquent-ils à une Action de Sécurisation du Ballon ? (p. 59)
+[b]Q :[/b] Les modificateurs qui s'appliquent au [wiki=actions-de-mouvement#t-ramasser-le-ballon]ramassage du ballon[/wiki], comme l'[wiki=averse]Averse[/wiki], s'appliquent-ils à une [wiki=actions-de-securisation-du-ballon]Action de Sécurisation du Ballon[/wiki] ? (p. 59)
 
-R : Oui. Le jet sert à ramasser un ballon, les modificateurs correspondants s'appliquent donc. Le -1 au ramassage dû à l'Averse s'applique au jet de Sécurisation du Ballon. Les modificateurs aux Tests d'Agilité ne s'appliquent pas, car le ramassage n'est pas un Test d'Agilité.
+[box][b]R :[/b] Oui. Le jet sert à ramasser un ballon, les modificateurs correspondants s'appliquent donc. Le -1 au ramassage dû à l'Averse s'applique au jet de Sécurisation du Ballon. Les modificateurs aux [wiki=profils-de-joueurs-et-tests-de-caracteristiques#t-7-ag-agilite]Tests d'Agilité[/wiki] ne s'appliquent pas, car le ramassage n'est pas un Test d'Agilité.[/box]

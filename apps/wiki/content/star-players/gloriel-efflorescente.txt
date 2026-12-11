@@ -6,4 +6,4 @@ sourceRef: page 199
 fields: {"ma": "7", "st": "2", "ag": "2+", "pa": "2+", "av": "8+", "cost": 150000, "skills": ["Esquive", "Glissade Contrôlée", "Passe", "Précision", "Prise Sûre", "Solitaire (3+)"], "playsFor": ["Ligue des Royaumes Elfiques"], "specialRule": "Tout ou Rien", "keywords": ["Elfe", "Lanceur"]}
 ---
 [b]RÈGLE SPÉCIALE[/b]
-[b]Tout ou Rien :[/b] Une fois par match, quand Gloriel est activée, elle peut utiliser cette règle spéciale. En ce cas, Gloriel gagne la Compétence [wiki=passe-desesperee]Passe Désespérée[/wiki] jusqu'à la fin de son activation.
+[box][b]Tout ou Rien :[/b] Une fois par match, quand Gloriel est activée, elle peut utiliser cette règle spéciale. En ce cas, Gloriel gagne la Compétence [wiki=passe-desesperee]Passe Désespérée[/wiki] jusqu'à la fin de son activation.[/box]

@@ -6,4 +6,4 @@ sourceRef: page 208
 fields: {"ma": "9", "st": "2", "ag": "2+", "pa": "4+", "av": "8+", "cost": 170000, "skills": ["Esquive", "Solitaire (4+)", "Poignard", "Poursuite", "Queue Préhensile"], "playsFor": ["Défi des Bas-fonds"], "keywords": ["Skaven", "Coureur"], "specialRule": "Maître Assassin", "image": "https://assets.warhammer-community.com/articles/f655940a-6f9b-4a08-a13d-5a163c1855f3/qnpsi7d0i4wggbea.jpg", "imageSource": "https://www.warhammer-community.com/en-gb/articles/sazyorqv/sneak-stab-and-score-with-a-newly-returned-skaven-star-player/"}
 ---
 [b]RÈGLE SPÉCIALE[/b]
-[b]Maître Assassin :[/b] Une fois par match, quand Skitter effectue une Action Spéciale de Poignard, il peut choisir de relancer le Jet d'Armure.
+[box][b]Maître Assassin :[/b] Une fois par match, quand Skitter effectue une [wiki=le-tour-d-equipe#t-actions-speciales]Action Spéciale[/wiki] de [wiki=poignard]Poignard[/wiki], il peut choisir de relancer le [wiki=armure-et-blessures]Jet d'Armure[/wiki].[/box]

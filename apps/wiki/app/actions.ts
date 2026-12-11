@@ -1,13 +1,14 @@
 "use server";
 /**
- * Actions serveur du wiki (carte 229). Chacune commence par getWikiMember() (membre connecté, non banni, rôle relu en
- * base) et vérifie ses droits avec lib/wikiRoles.ts. Rien n'est jamais supprimé : une proposition se retire ou se
- * refuse, une page se masque.
+ * Actions serveur du wiki (cartes 229 et 230). Chacune commence par getWikiMember() (membre connecté, non banni, rôle
+ * relu en base) et vérifie ses droits avec lib/wikiRoles.ts. Depuis la carte 230, une modification est publiée tout
+ * de suite (plus de relecture) ; l'historique permet de revenir à une version précédente, ce qui crée une nouvelle
+ * version. Rien n'est jamais supprimé : une page se masque, une version reste dans l'historique.
  */
 import { revalidatePath } from "next/cache";
 import { prisma } from "@/lib/prisma";
 import { getWikiMember } from "@/lib/session";
-import { MAX_PENDING_PER_MEMBER, canPropose, canReviewRevision, isAdmin, type WikiRoleName } from "@/lib/wikiRoles";
+import { MAX_EDITS_PER_HOUR, canEdit, isAdmin, overEditLimit, type WikiRoleName } from "@/lib/wikiRoles";
 import { cleanFields, fieldsFromForm } from "@/lib/entryFields";
 import { ENTRY_TYPES, SLUG_PATTERN, entryPath, slugify, type EntryTypeName } from "@/lib/entryTypes";
 import { publishRevision } from "@/lib/review";
@@ -22,7 +23,7 @@ function text(form: FormData, key: keyof typeof LIMITS): string {
   return typeof value === "string" ? value.replace(/\r\n/g, "\n").trim() : "";
 }
 
-/** Lit et vérifie le contenu d'une proposition. */
+/** Lit et vérifie le contenu d'une modification. */
 function readRevisionForm(type: EntryTypeName, form: FormData) {
   const values = {
     title: text(form, "title"),
@@ -38,7 +39,7 @@ function readRevisionForm(type: EntryTypeName, form: FormData) {
     if (value.length > LIMITS[key as keyof typeof LIMITS]) return { ok: false as const, error: "Un des textes est trop long." };
   }
   if (!values.title) return { ok: false as const, error: "Donne un titre à la page." };
-  if (!values.officialText && !values.body && !values.tips && !values.history) return { ok: false as const, error: "La page est vide : ajoute le texte officiel ou des notes." };
+  if (type !== "SECTION" && !values.officialText && !values.body && !values.tips && !values.history) return { ok: false as const, error: "La page est vide : ajoute le texte officiel ou des notes." };
   const sourceKind = String(form.get("sourceKind") ?? "GW_BOOK") as SourceKindName;
   if (!SOURCE_KINDS.includes(sourceKind)) return { ok: false as const, error: "Source inconnue." };
   const fields = cleanFields(type, fieldsFromForm(type, form));
@@ -46,83 +47,103 @@ function readRevisionForm(type: EntryTypeName, form: FormData) {
   return { ok: true as const, data: { ...values, sourceKind, fields: fields.fields } };
 }
 
-async function tooManyPending(memberId: string): Promise<boolean> {
-  return (await prisma.revision.count({ where: { authorId: memberId, status: "PENDING" } })) >= MAX_PENDING_PER_MEMBER;
+/** Le membre a-t-il atteint la limite de modifications sur la dernière heure ? */
+async function tooManyEdits(memberId: string): Promise<boolean> {
+  const since = new Date(Date.now() - 60 * 60 * 1000);
+  return overEditLimit(await prisma.revision.count({ where: { authorId: memberId, createdAt: { gte: since } } }));
 }
+const LIMIT_ERROR = `Tu as fait ${MAX_EDITS_PER_HOUR} modifications en une heure : attends un peu avant la suivante.`;
 
-/** Propose une nouvelle version d'une page existante. */
-export async function proposeEdit(entryId: string, form: FormData): Promise<ActionResult<{ revisionId: string }>> {
+/** Publie une nouvelle version d'une page existante. */
+export async function publishEdit(entryId: string, form: FormData): Promise<ActionResult<{ path: string }>> {
   const member = await getWikiMember();
-  if (!canPropose(member)) return { success: false, error: "Connecte-toi pour proposer une modification." };
-  const entry = await prisma.entry.findFirst({ where: { id: entryId, hidden: false }, select: { id: true, type: true, currentRevisionId: true } });
+  if (!canEdit(member)) return { success: false, error: "Connecte-toi pour modifier la page." };
+  const entry = await prisma.entry.findFirst({ where: { id: entryId, hidden: false }, select: { id: true, type: true, slug: true, currentRevisionId: true } });
   if (!entry) return { success: false, error: "Cette page n'existe pas." };
-  if (await tooManyPending(member!.id)) return { success: false, error: `Tu as déjà ${MAX_PENDING_PER_MEMBER} propositions en attente : attends leur relecture.` };
+  // Quelqu'un a publié pendant la saisie : on ne l'écrase pas sans le dire
+  const base = form.get("baseRevisionId");
+  if (typeof base === "string" && base && base !== entry.currentRevisionId) {
+    return { success: false, error: "La page a été modifiée pendant que tu l'éditais. Recharge-la pour repartir de la nouvelle version." };
+  }
+  if (await tooManyEdits(member!.id)) return { success: false, error: LIMIT_ERROR };
   const parsed = readRevisionForm(entry.type as EntryTypeName, form);
   if (!parsed.ok) return { success: false, error: parsed.error };
-  const revision = await prisma.revision.create({
-    data: { ...parsed.data, entryId: entry.id, authorId: member!.id, baseRevisionId: entry.currentRevisionId },
-    select: { id: true },
+  await prisma.$transaction(async (tx) => {
+    const revision = await tx.revision.create({ data: { ...parsed.data, entryId: entry.id, authorId: member!.id, baseRevisionId: entry.currentRevisionId }, select: { id: true } });
+    await publishRevision(tx, revision.id, null, null);
   });
-  revalidatePath("/relecture");
-  return { success: true, data: { revisionId: revision.id } };
+  const path = entryPath(entry.type as EntryTypeName, entry.slug);
+  revalidatePath("/", "layout");
+  return { success: true, data: { path } };
 }
 
-/** Propose une nouvelle page ; elle n'est publiée qu'à la validation de sa première version. */
-export async function proposeNewEntry(form: FormData): Promise<ActionResult<{ revisionId: string }>> {
+/** Crée une page, publiée tout de suite. */
+export async function publishNewEntry(form: FormData): Promise<ActionResult<{ path: string }>> {
   const member = await getWikiMember();
-  if (!canPropose(member)) return { success: false, error: "Connecte-toi pour proposer une page." };
+  if (!canEdit(member)) return { success: false, error: "Connecte-toi pour créer une page." };
   const type = String(form.get("type") ?? "") as EntryTypeName;
   if (!ENTRY_TYPES.some((info) => info.type === type)) return { success: false, error: "Choisis la rubrique de la page." };
-  if (await tooManyPending(member!.id)) return { success: false, error: `Tu as déjà ${MAX_PENDING_PER_MEMBER} propositions en attente : attends leur relecture.` };
+  if (await tooManyEdits(member!.id)) return { success: false, error: LIMIT_ERROR };
   const parsed = readRevisionForm(type, form);
   if (!parsed.ok) return { success: false, error: parsed.error };
   const slug = slugify(String(form.get("slug") || parsed.data.title));
   if (!SLUG_PATTERN.test(slug)) return { success: false, error: "Adresse de page invalide." };
   if (await prisma.entry.findUnique({ where: { slug }, select: { id: true } })) {
-    return { success: false, error: `Une page « ${slug} » existe déjà : propose plutôt une modification.` };
+    return { success: false, error: `Une page « ${slug} » existe déjà : modifie-la plutôt.` };
   }
-  const revision = await prisma.$transaction(async (tx) => {
-    const entry = await tx.entry.create({ data: { type, slug, title: parsed.data.title }, select: { id: true } });
-    return tx.revision.create({ data: { ...parsed.data, entryId: entry.id, authorId: member!.id }, select: { id: true } });
-  });
-  revalidatePath("/relecture");
-  return { success: true, data: { revisionId: revision.id } };
-}
-
-/** L'auteur retire sa proposition encore en attente. */
-export async function withdrawRevision(revisionId: string): Promise<ActionResult> {
-  const member = await getWikiMember();
-  if (!canPropose(member)) return { success: false, error: "Connecte-toi." };
-  const result = await prisma.revision.updateMany({ where: { id: revisionId, authorId: member!.id, status: "PENDING" }, data: { status: "WITHDRAWN" } });
-  if (result.count === 0) return { success: false, error: "Cette proposition n'est plus en attente." };
-  revalidatePath("/relecture");
-  return { success: true };
-}
-
-/** Un relecteur valide ou refuse une proposition. */
-export async function reviewRevision(revisionId: string, decision: "approve" | "reject", note: string): Promise<ActionResult<{ path: string }>> {
-  const member = await getWikiMember();
-  const revision = await prisma.revision.findUnique({
-    where: { id: revisionId },
-    select: { id: true, status: true, authorId: true, entry: { select: { id: true, type: true, slug: true } } },
-  });
-  if (!revision || revision.status !== "PENDING") return { success: false, error: "Cette proposition n'est plus en attente." };
-  if (!canReviewRevision(member, revision.authorId)) return { success: false, error: "Tu ne peux pas relire cette proposition." };
-  const cleanNote = note.trim().slice(0, LIMITS.note) || null;
-  if (decision === "reject" && !cleanNote) return { success: false, error: "Explique en une phrase pourquoi tu refuses." };
-
   await prisma.$transaction(async (tx) => {
-    // Une autre relecture a pu passer entre-temps : on ne traite que si la proposition est encore en attente
-    const still = await tx.revision.updateMany({ where: { id: revisionId, status: "PENDING" }, data: { reviewerId: member!.id } });
-    if (still.count === 0) throw new Error("déjà relue");
-    if (decision === "approve") await publishRevision(tx, revisionId, member!.id, cleanNote);
-    else await tx.revision.update({ where: { id: revisionId }, data: { status: "REJECTED", reviewNote: cleanNote, reviewedAt: new Date() } });
-    await tx.reviewLog.create({ data: { actorId: member!.id, action: decision === "approve" ? "REVISION_APPROVED" : "REVISION_REJECTED", targetId: revisionId, note: cleanNote } });
-  }).catch(() => null);
+    const entry = await tx.entry.create({ data: { type, slug, title: parsed.data.title }, select: { id: true } });
+    const revision = await tx.revision.create({ data: { ...parsed.data, entryId: entry.id, authorId: member!.id }, select: { id: true } });
+    await publishRevision(tx, revision.id, null, null);
+  });
+  revalidatePath("/", "layout");
+  return { success: true, data: { path: entryPath(type, slug) } };
+}
 
-  const path = entryPath(revision.entry.type as EntryTypeName, revision.entry.slug);
-  revalidatePath("/relecture");
-  revalidatePath(path);
+/**
+ * Revient à une version précédente d'une page : une nouvelle version recopie celle choisie (rien n'est effacé, ce
+ * retour s'annule lui-même de la même façon). « Annuler une modification » = revenir à la version d'avant.
+ */
+export async function restoreRevision(revisionId: string): Promise<ActionResult<{ path: string }>> {
+  const member = await getWikiMember();
+  if (!canEdit(member)) return { success: false, error: "Connecte-toi pour annuler une modification." };
+  const target = await prisma.revision.findFirst({
+    where: { id: revisionId, status: "APPROVED", entry: { hidden: false } },
+    select: {
+      id: true, title: true, officialText: true, sourceKind: true, sourceRef: true, translation: true, body: true, tips: true, history: true, fields: true,
+      reviewedAt: true, createdAt: true, author: { select: { name: true } },
+      entry: { select: { id: true, type: true, slug: true, currentRevisionId: true } },
+    },
+  });
+  if (!target) return { success: false, error: "Cette version n'existe pas." };
+  if (target.entry.currentRevisionId === target.id) return { success: false, error: "C'est déjà la version affichée." };
+  if (await tooManyEdits(member!.id)) return { success: false, error: LIMIT_ERROR };
+  const date = (target.reviewedAt ?? target.createdAt).toLocaleDateString("fr-FR", { day: "numeric", month: "long", year: "numeric" });
+  const summary = `Retour à la version du ${date} (${target.author?.name ?? "saisie du livre"})`;
+  await prisma.$transaction(async (tx) => {
+    const revision = await tx.revision.create({
+      data: {
+        entryId: target.entry.id,
+        authorId: member!.id,
+        baseRevisionId: target.entry.currentRevisionId,
+        title: target.title,
+        officialText: target.officialText,
+        sourceKind: target.sourceKind,
+        sourceRef: target.sourceRef,
+        translation: target.translation,
+        body: target.body,
+        tips: target.tips,
+        history: target.history,
+        fields: target.fields ?? {},
+        summary,
+      },
+      select: { id: true },
+    });
+    await publishRevision(tx, revision.id, null, null);
+    await tx.reviewLog.create({ data: { actorId: member!.id, action: "REVISION_RESTORED", targetId: target.id } });
+  });
+  const path = entryPath(target.entry.type as EntryTypeName, target.entry.slug);
+  revalidatePath("/", "layout");
   return { success: true, data: { path } };
 }
 

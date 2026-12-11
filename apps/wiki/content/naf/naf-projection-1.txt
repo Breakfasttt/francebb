@@ -6,9 +6,9 @@ sourceKind: NAF
 sourceRef: https://www.thenaf.net/naf-recommendations-and-clarifications-for-bb2025/ — 4. Skills
 fields: {"nafKind": "Errata", "nafSection": "Compétences", "bookPages": "63, 128, FAQ", "nafDate": "9 décembre 2026", "clarifies": ["projection"]}
 ---
-[b]Grab[/b] — Page(s): 63, 128, FAQ — Errata
+[b][wiki=projection]Grab[/wiki][/b] — Page(s): 63, 128, FAQ — Errata
 
-Only the immediate Block target cannot use Sidestep.
+[box]Only the immediate Block target cannot use Sidestep.[/box]
 
 === traduction ===
-Seule la cible directe du Blocage ne peut pas utiliser Glissade Contrôlée.
+[box]Seule la cible directe du [wiki=actions-de-blocage]Blocage[/wiki] ne peut pas utiliser [wiki=glissade-controlee]Glissade Contrôlée[/wiki].[/box]

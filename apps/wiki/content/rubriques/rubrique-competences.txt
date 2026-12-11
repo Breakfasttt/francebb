@@ -1,0 +1,10 @@
+---
+type: SECTION
+title: Compétences
+sortKey: 20
+sourceKind: COMMUNITY
+fields: {"group":"Le jeu","homeOrder":20,"image":"https://assets.warhammer-community.com/articles/de15feb4-fee3-4cff-bf9e-d7231f006f22/hiod0m7wxyznu5ca.jpg","imageSource":"https://www.warhammer-community.com/en-gb/articles/Xi8BPyKJ/making-an-exhibition-its-a-blood-bowl-grandstand-on-warhammer/"}
+---
+
+=== notes ===
+Une page par compétence, avec sa catégorie.

@@ -8,7 +8,7 @@ fields: {"nafKind": "Errata", "nafSection": "Star Players", "bookPages": "PDF", 
 ---
 [b][wiki=dribl]Dribl[/wiki] and [wiki=drull]Drull[/wiki][/b] — Page(s): PDF — Errata
 
-The +1 modifier is applied to the Injury roll.
+[box]The +1 modifier is applied to the Injury roll.[/box]
 
 === traduction ===
-Le modificateur de +1 s'applique au jet de Blessure.
+[box]Le modificateur de +1 s'applique au [wiki=armure-et-blessures#t-jets-de-blessure]jet de Blessure[/wiki].[/box]

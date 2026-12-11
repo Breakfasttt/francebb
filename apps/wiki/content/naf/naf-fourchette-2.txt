@@ -8,7 +8,7 @@ fields: {"nafKind": "FAQ", "nafSection": "Compétences", "bookPages": "128, FAQ"
 ---
 [b]Eye Gouge[/b] — Page(s): 128, FAQ — FAQ
 
-Foul assists are also affected by Eye Gouge.
+[box]Foul assists are also affected by Eye Gouge.[/box]
 
 === traduction ===
-Les soutiens d'une Agression sont aussi affectés par Fourchette.
+[box]Les soutiens d'une [wiki=actions-d-agression]Agression[/wiki] sont aussi affectés par [wiki=fourchette]Fourchette[/wiki].[/box]

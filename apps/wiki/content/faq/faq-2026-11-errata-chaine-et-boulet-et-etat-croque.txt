@@ -7,7 +7,14 @@ sourceRef: Blood Bowl Designer's Commentary, novembre 2026 — https://assets.wa
 fields: {"faqKind": "Errata", "faqStatus": "Déjà dans la FAQ de mai 2026", "bookPages": "124", "faqDate": "novembre 2026 (publiée le 9 décembre 2026)", "clarifies": ["chaines-et-boulet"]}
 ---
 [b]Page 124 – Ball & Chain – Third Paragraph[/b]
-- Add the following sentence to the end of the third paragraph "A player performing a Ball & Chain Action cannot be prevented from moving by the Chomped condition."
+
+- Add the following sentence to the end of the third paragraph
+
+[box]"A player performing a Ball & Chain Action cannot be prevented from moving by the Chomped condition."[/box]
 
 === traduction ===
-Page 124 – Chaîne et Boulet, troisième paragraphe. Ajouter à la fin : « Un joueur qui effectue une Action de Chaîne et Boulet ne peut pas être empêché de bouger par l'état Croqué. »
+[b]Page 124 – [wiki=chaines-et-boulet]Chaîne et Boulet[/wiki], troisième paragraphe.[/b]
+
+Ajouter à la fin :
+
+[box]« Un joueur qui effectue une Action de Chaîne et Boulet ne peut pas être empêché de bouger par l'état [wiki=grande-gueule]Croqué[/wiki]. »[/box]

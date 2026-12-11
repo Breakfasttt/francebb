@@ -52,3 +52,31 @@
 [data-theme="naf"] .wiki-cutout {
   mix-blend-mode: multiply;
 }
+
+/* Texte des fiches (carte 231) : lecture confortable, listes aérées, mots-clés de tête en voix « titre » condensée.
+   Seulement dans le wiki (classe wiki-prose de WikiText) : le rendu du forum ne change pas. */
+.wiki-prose .bbcode-content-wrapper {
+  line-height: 1.7;
+}
+.wiki-prose li + li {
+  margin-top: 0.5rem;
+}
+.wiki-prose ol > li::marker {
+  font-weight: 700;
+  color: var(--bb-text-muted);
+}
+.wiki-prose li > strong:first-child,
+.wiki-prose .bb-box > strong:first-child {
+  font-stretch: 75%;
+  letter-spacing: 0.03em;
+}
+.wiki-prose table {
+  width: 100%;
+  margin: 0.75rem 0;
+  border-collapse: collapse;
+}
+/* Le BBCode partagé colore les en-têtes de tableau en rouge par un style en ligne : dans le wiki, un en-tête neutre */
+.wiki-prose th {
+  background: var(--bb-surface-2) !important;
+  color: var(--bb-text) !important;
+}

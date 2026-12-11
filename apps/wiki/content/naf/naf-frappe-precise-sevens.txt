@@ -8,7 +8,7 @@ fields: {"nafKind": "FAQ", "nafSection": "Sevens", "bookPages": "SJ22 p10; 26, 1
 ---
 [b]Kick[/b] — Page(s): SJ22 p10; 26, 130 — FAQ
 
-A player with Kick rolls 2D6, taking the lower and then decides to interpret the die as either a D6 or D3.
+[box]A player with Kick rolls 2D6, taking the lower and then decides to interpret the die as either a D6 or D3.[/box]
 
 === traduction ===
-Un joueur avec Frappe Précise jette 2D6, garde le plus faible, puis décide de l'interpréter comme un D6 ou un D3.
+[box]Un joueur avec [wiki=frappe-precise]Frappe Précise[/wiki] jette 2D6, garde le plus faible, puis décide de l'interpréter comme un D6 ou un D3.[/box]

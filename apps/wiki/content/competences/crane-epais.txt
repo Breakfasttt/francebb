@@ -5,4 +5,4 @@ sourceKind: GW_BOOK
 sourceRef: page 127
 fields: {"category": "Force", "usage": "Passive"}
 ---
-Quand on fait un Jet de Blessure pour ce joueur, il n'est K.-O. que sur un jet de 9 ; un jet de 8 est traité comme un résultat Sonné. Si ce joueur a aussi le Trait [wiki=minus]Minus[/wiki], alors il n'est K.-O. que sur un jet de 8 ; un jet de 7 sera traité comme un résultat Sonné.
+Quand on fait un [wiki=armure-et-blessures#t-jets-de-blessure]Jet de Blessure[/wiki] pour ce joueur, il n'est K.-O. que sur un jet de 9 ; un jet de 8 est traité comme un résultat [wiki=etat-des-joueurs#t-sonne]Sonné[/wiki]. Si ce joueur a aussi le Trait [wiki=minus]Minus[/wiki], alors il n'est K.-O. que sur un jet de 8 ; un jet de 7 sera traité comme un résultat Sonné.

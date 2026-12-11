@@ -5,4 +5,4 @@ sourceKind: GW_BOOK
 sourceRef: page 131
 fields: {"category": "Passe", "usage": "Active"}
 ---
-Ce joueur peut relancer tout Test de Capacité de Passe lorsqu'il effectue une [wiki=actions-de-passe]Action de Passe[/wiki].
+Ce joueur peut relancer tout Test de [wiki=profils-de-joueurs-et-tests-de-caracteristiques#t-8-cp-capacite-de-passe]Capacité de Passe[/wiki] lorsqu'il effectue une [wiki=actions-de-passe]Action de Passe[/wiki].

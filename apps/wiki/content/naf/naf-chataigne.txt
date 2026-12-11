@@ -8,7 +8,7 @@ fields: {"nafKind": "Changement depuis BB2020", "nafSection": "Compétences", "b
 ---
 [b]Mighty Blow[/b] — Page(s): 62, 131 — Change
 
-Mighty Blow may be used in the opponent’s turn.
+[box]Mighty Blow may be used in the opponent’s turn.[/box]
 
 === traduction ===
-Châtaigne peut être utilisée pendant le tour de l'adversaire.
+[box][wiki=chataigne]Châtaigne[/wiki] peut être utilisée pendant le tour de l'adversaire.[/box]

@@ -7,9 +7,10 @@ sourceRef: Blood Bowl Designer's Commentary, novembre 2026 — https://assets.wa
 fields: {"faqKind": "Question-réponse", "faqStatus": "Déjà dans la FAQ de mai 2026", "bookPages": "64", "faqDate": "novembre 2026 (publiée le 9 décembre 2026)", "clarifies": ["actions-de-blitz"]}
 ---
 [b]Q:[/b] If a player declares a Blitz Action and replaces the Block part of it with a Special Action such as Stab or Chainsaw Attack, does the Special Action cost a point of Move Allowance like the Block would? (pg. 64)
-[b]A:[/b] Yes. To perform the action will cost the player a point of Move Allowance as normal.
+
+[box][b]A:[/b] Yes. To perform the action will cost the player a point of Move Allowance as normal.[/box]
 
 === traduction ===
-Q : Si un joueur annonce une Action de Blitz et remplace le Blocage par une Action Spéciale comme Poignard ou Attaque à la Tronçonneuse, l'Action Spéciale coûte-t-elle un point de Mouvement comme le Blocage ? (p. 64)
+[b]Q :[/b] Si un joueur annonce une [wiki=actions-de-blitz]Action de Blitz[/wiki] et remplace le [wiki=actions-de-blocage]Blocage[/wiki] par une [wiki=le-tour-d-equipe#t-actions-speciales]Action Spéciale[/wiki] comme [wiki=poignard]Poignard[/wiki] ou Attaque à la [wiki=tronconneuse]Tronçonneuse[/wiki], l'Action Spéciale coûte-t-elle un point de [wiki=profils-de-joueurs-et-tests-de-caracteristiques#t-5-m-mouvement]Mouvement[/wiki] comme le Blocage ? (p. 64)
 
-R : Oui. Effectuer l'action coûte au joueur un point de Mouvement, comme d'habitude.
+[box][b]R :[/b] Oui. Effectuer l'action coûte au joueur un point de Mouvement, comme d'habitude.[/box]

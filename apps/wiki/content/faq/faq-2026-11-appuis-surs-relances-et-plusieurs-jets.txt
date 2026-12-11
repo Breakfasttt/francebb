@@ -7,9 +7,10 @@ sourceRef: Blood Bowl Designer's Commentary, novembre 2026 — https://assets.wa
 fields: {"faqKind": "Question-réponse", "faqStatus": "Déjà dans la FAQ de mai 2026", "bookPages": "136", "faqDate": "novembre 2026 (publiée le 9 décembre 2026)", "clarifies": ["appuis-surs"]}
 ---
 [b]Q:[/b] Can I use Team Re-rolls on the Steady Footing roll? Can I roll for Steady Footing multiple times in a turn? (pg. 136)
-[b]A:[/b] Yes to both.
+
+[box][b]A:[/b] Yes to both.[/box]
 
 === traduction ===
-Q : Puis-je utiliser des Relances d'Équipe sur le jet d'Appuis Sûrs ? Puis-je jeter Appuis Sûrs plusieurs fois dans un tour ? (p. 136)
+[b]Q :[/b] Puis-je utiliser des [wiki=principes-generaux#t-relances-d-equipe]Relances d'Équipe[/wiki] sur le jet d'[wiki=appuis-surs]Appuis Sûrs[/wiki] ? Puis-je jeter Appuis Sûrs plusieurs fois dans un tour ? (p. 136)
 
-R : Oui aux deux.
+[box][b]R :[/b] Oui aux deux.[/box]

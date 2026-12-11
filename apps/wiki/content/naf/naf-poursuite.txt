@@ -6,9 +6,9 @@ sourceKind: NAF
 sourceRef: https://www.thenaf.net/naf-recommendations-and-clarifications-for-bb2025/ — 4. Skills
 fields: {"nafKind": "Errata", "nafSection": "Compétences", "bookPages": "135", "nafDate": "9 décembre 2026", "clarifies": ["poursuite"]}
 ---
-[b]Shadowing[/b] — Page(s): 135 — Errata
+[b][wiki=poursuite]Shadowing[/wiki][/b] — Page(s): 135 — Errata
 
-Takes place immediately after resolving a Dodge roll.
+[box]Takes place immediately after resolving a Dodge roll.[/box]
 
 === traduction ===
-A lieu immédiatement après la résolution d'un jet d'Esquive.
+[box]A lieu immédiatement après la résolution d'un [wiki=actions-de-mouvement#t-esquiver]jet d[/wiki]'Esquive.[/box]

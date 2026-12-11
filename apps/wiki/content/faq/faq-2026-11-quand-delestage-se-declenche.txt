@@ -7,9 +7,10 @@ sourceRef: Blood Bowl Designer's Commentary, novembre 2026 — https://assets.wa
 fields: {"faqKind": "Question-réponse", "faqStatus": "Déjà dans la FAQ de mai 2026", "bookPages": "128", "faqDate": "novembre 2026 (publiée le 9 décembre 2026)", "clarifies": ["delestage"]}
 ---
 [b]Q:[/b] When does Dump-off trigger? (pg. 128)
-[b]A:[/b] Right before the Block Action or targeted Special Action is resolved. Dump-off specifies that it may be used when an opposition player performs certain actions. So if a player declares a Blitz against the player with Dump-off, the blitzing player will Move as normal then, when the Block is about to be rolled, the target player may use Dump-off.
+
+[box][b]A:[/b] Right before the Block Action or targeted Special Action is resolved. Dump-off specifies that it may be used when an opposition player performs certain actions. So if a player declares a Blitz against the player with Dump-off, the blitzing player will Move as normal then, when the Block is about to be rolled, the target player may use Dump-off.[/box]
 
 === traduction ===
-Q : Quand Délestage se déclenche-t-il ? (p. 128)
+[b]Q :[/b] Quand [wiki=delestage]Délestage[/wiki] se déclenche-t-il ? (p. 128)
 
-R : Juste avant la résolution de l'Action de Blocage ou de l'Action Spéciale ciblée. Délestage précise qu'il peut être utilisé quand un joueur adverse effectue certaines actions. Si un joueur annonce un Blitz contre le joueur ayant Délestage, le joueur qui blitze se Déplace normalement puis, au moment de jeter le Blocage, la cible peut utiliser Délestage.
+[box][b]R :[/b] Juste avant la résolution de l'[wiki=actions-de-blocage]Action de Blocage[/wiki] ou de l'[wiki=le-tour-d-equipe#t-actions-speciales]Action Spéciale[/wiki] ciblée. Délestage précise qu'il peut être utilisé quand un joueur adverse effectue certaines actions. Si un joueur annonce un [wiki=actions-de-blitz]Blitz[/wiki] contre le joueur ayant Délestage, le joueur qui blitze se Déplace normalement puis, au moment de jeter le Blocage, la cible peut utiliser Délestage.[/box]

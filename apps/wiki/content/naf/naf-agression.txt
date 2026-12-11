@@ -6,9 +6,9 @@ sourceKind: NAF
 sourceRef: https://www.thenaf.net/naf-recommendations-and-clarifications-for-bb2025/ — 3. General items
 fields: {"nafKind": "Errata", "nafSection": "Règles générales", "bookPages": "69, FAQ", "nafDate": "9 décembre 2026", "clarifies": ["actions-d-agression"]}
 ---
-[b]Fouling[/b] — Page(s): 69, FAQ — Errata
+[b][wiki=actions-d-agression]Fouling[/wiki][/b] — Page(s): 69, FAQ — Errata
 
-Defensive assists are not optional. Any offensive assists not applied must be declared before rolling.
+[box]Defensive assists are not optional. Any offensive assists not applied must be declared before rolling.[/box]
 
 === traduction ===
-Les soutiens défensifs ne sont pas facultatifs. Tout soutien offensif non utilisé doit être annoncé avant le jet.
+[box]Les [wiki=actions-de-blocage#t-soutiens-defensifs]soutiens défensifs[/wiki] ne sont pas facultatifs. Tout [wiki=actions-de-blocage#t-soutiens-offensifs]soutien offensif[/wiki] non utilisé doit être annoncé avant le jet.[/box]

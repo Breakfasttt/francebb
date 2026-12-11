@@ -9,7 +9,7 @@ fields: {"usage": "Passif", "mandatory": true}
 Team-mates within 3 squares of a Standing player with this Trait do not roll for their Squig Rage Trait at the start of their activation and may activate as normal.
 
 === traduction ===
-Les coéquipiers situés à 3 cases ou moins d'un joueur Debout ayant ce Trait ne jettent pas le dé de leur Trait Rage de Squig au début de leur activation et peuvent s'activer normalement.
+Les coéquipiers situés à 3 cases ou moins d'un joueur [wiki=etat-des-joueurs#t-joueurs-debout]Debout[/wiki] ayant ce Trait ne jettent pas le dé de leur Trait [wiki=rage-de-squig]Rage de Squig[/wiki] au début de leur activation et peuvent s'activer normalement.
 
 === notes ===
 Nom anglais : Squig Restraint. Trait des [wiki=gobelins-de-la-nuit]Gobelins de la Nuit[/wiki]. Données de la communauté (site Blood Bowl Base), reprises du Spike! Journal 23 : à vérifier avec le magazine. Les noms français sont des traductions provisoires, le Spike! n'étant pas publié en français.

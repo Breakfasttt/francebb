@@ -6,4 +6,4 @@ sourceRef: page 201
 fields: {"ma": "5", "st": "3", "ag": "3+", "pa": "4+", "av": "10+", "cost": 170000, "skills": ["Blocage", "Châtaigne", "Crâne Épais", "Équilibre", "Esquive en Force", "Intrépide", "Solitaire (4+)", "Stabilité"], "playsFor": ["Coupe Dé à Coudre Halfling", "Classique du Vieux Monde", "Super-ligue du Bord du Monde"], "specialRule": "Sagesse du Nain Blanc", "keywords": ["Nain", "Bloqueur"]}
 ---
 [b]RÈGLE SPÉCIALE[/b]
-[b]Sagesse du Nain Blanc :[/b] Une fois par match, quand Grombrindal est activé, il peut choisir un coéquipier à 2 cases ou moins. Ce coéquipier gagne une des Compétences suivantes jusqu'à la fin du tour : [wiki=chataigne]Châtaigne[/wiki], [wiki=equilibre]Équilibre[/wiki], [wiki=esquive-en-force]Esquive en Force[/wiki], [wiki=intrepide]Intrépide[/wiki].
+[box][b]Sagesse du Nain Blanc :[/b] Une fois par match, quand Grombrindal est activé, il peut choisir un coéquipier à 2 cases ou moins. Ce coéquipier gagne une des Compétences suivantes jusqu'à la fin du tour : [wiki=chataigne]Châtaigne[/wiki], [wiki=equilibre]Équilibre[/wiki], [wiki=esquive-en-force]Esquive en Force[/wiki], [wiki=intrepide]Intrépide[/wiki].[/box]

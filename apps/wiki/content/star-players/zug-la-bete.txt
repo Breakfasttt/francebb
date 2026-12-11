@@ -6,4 +6,4 @@ sourceRef: page 211
 fields: {"ma": "5", "st": "5", "ag": "4+", "pa": "6+", "av": "10+", "cost": 220000, "skills": ["Blocage", "Châtaigne", "Instable", "Solitaire (4+)"], "playsFor": ["Classique du Vieux Monde", "Super-ligue du Bord du Monde"], "specialRule": "Coup Destructeur", "keywords": ["Humain", "Bloqueur"]}
 ---
 [b]RÈGLE SPÉCIALE[/b]
-[b]Coup Destructeur :[/b] Une fois par match, quand un joueur adverse est Plaqué suite à une [wiki=actions-de-blocage]Action de Blocage[/wiki] effectuée par Zug, vous pouvez appliquer un modificateur supplémentaire de +1 au Jet d'Armure. Ce modificateur peut être appliqué après avoir fait le jet.
+[box][b]Coup Destructeur :[/b] Une fois par match, quand un joueur adverse est [wiki=etat-des-joueurs#t-etre-plaque]Plaqué[/wiki] suite à une [wiki=actions-de-blocage]Action de Blocage[/wiki] effectuée par Zug, vous pouvez appliquer un modificateur supplémentaire de +1 au [wiki=armure-et-blessures]Jet d'Armure[/wiki]. Ce modificateur peut être appliqué après avoir fait le jet.[/box]

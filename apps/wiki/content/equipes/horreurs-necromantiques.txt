@@ -6,12 +6,16 @@ sourceRef: page 172
 fields: {"tier": "2", "rerollCost": 70000, "apothecary": true, "specialRules": ["Maîtres de la Non-vie"], "leagues": ["Spot de Sylvanie"], "image": "https://assets.warhammer-community.com/articles/9412b01c-e820-4135-98a5-8e6aee94c52b/i4qw5kyexkyosv9a.jpg", "imageSource": "https://www.warhammer-community.com/en-gb/articles/NpTbCuCY/touchline-tactics-how-to-play-necromantic-horror-in-blood-bowl/"}
 ---
 [b]ÉQUIPES CÉLÈBRES : WOLFENBURG CRYPT-STEALERS, BRUENDAR GRIMJACKS, PUMPKIN-PATCH PETRIFIERS[/b]
-La mort n'est pas toujours synonyme de fin de carrière, et de nombreux joueurs prometteurs partis trop tôt se sont vus ressuscités aux côtés de toutes sortes de créatures de la nuit au sein des équipes d'Horreurs Nécromatiques. Même si les Zombies constituent le gros de ces équipes, ces êtres titubants et décérébrés ne sont pas les meilleurs joueurs de Blood Bowl qui soient! Par conséquent, les nécromanciens qui re-composent ces équipes y ajoutent d'autres types de morts-vivants pour accomplir les tâches plus spécialisées. Les sinistres Goules constituent des coureurs idéaux, les Spectres excellent dans les blocages et les Golems de Chair sommairement rapiécés fournissent un peu de muscle. Mais les vraies stars de ces équipes sont indubitablement les Loups-garous, des joueurs canins à l'incroyable vigueur. Quand vous jouez contre une équipe d'Horreurs Nécromantiques, ce n'est pas seulement des ténèbres que vous devez avoir peur, mais de tout ce qui y rôde !
+La mort n'est pas toujours synonyme de fin de carrière, et de nombreux joueurs prometteurs partis trop tôt se sont vus ressuscités aux côtés de toutes sortes de créatures de la nuit au sein des équipes d'Horreurs Nécromatiques.
 
-[b]LIGUES :[/b] [wiki=spot-de-sylvanie]Spot de Sylvanie[/wiki]
+Même si les [wiki=horreurs-necromantiques-trois-quart-zombie]Zombies[/wiki] constituent le gros de ces équipes, ces êtres titubants et décérébrés ne sont pas les meilleurs joueurs de Blood Bowl qui soient! Par conséquent, les nécromanciens qui re-composent ces équipes y ajoutent d'autres types de morts-vivants pour accomplir les tâches plus spécialisées. Les sinistres [wiki=horreurs-necromantiques-coureur-goule]Goules[/wiki] constituent des coureurs idéaux, les [wiki=horreurs-necromantiques-spectre]Spectres[/wiki] excellent dans les blocages et les [wiki=horreurs-necromantiques-golem-de-chair]Golems de Chair[/wiki] sommairement rapiécés fournissent un peu de muscle.
+
+Mais les vraies stars de ces équipes sont indubitablement les [wiki=horreurs-necromantiques-loup-garou]Loups-garous[/wiki], des joueurs canins à l'incroyable vigueur. Quand vous jouez contre une équipe d'Horreurs Nécromantiques, ce n'est pas seulement des ténèbres que vous devez avoir peur, mais de tout ce qui y rôde !
+
+[box][b]LIGUES :[/b] [wiki=spot-de-sylvanie]Spot de Sylvanie[/wiki]
 [b]RÈGLES SPÉCIALES :[/b] [wiki=maitres-de-la-non-vie]Maîtres de la Non-vie[/wiki]
 
-0-8 relances d'équipe : 70 000 pièces d'or chacune. Apothicaire : OUI
+0-8 relances d'équipe : 70 000 pièces d'or chacune. [wiki=armure-et-blessures#t-apothicaires]Apothicaire[/wiki] : OUI[/box]
 
 === notes ===
 Catégorie d'équipe ([wiki=jeu-egal]Jeu Égal[/wiki]) : 2, d'après la liste officielle de Games Workshop ([url=https://assets.warhammer-community.com/eng_20-05_blood_bowl_teamtiers-rhnqpyom8r-4rpfatdubw.pdf]Team Tiers[/url], mai 2026).

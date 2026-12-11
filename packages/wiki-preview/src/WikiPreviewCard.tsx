@@ -68,6 +68,7 @@ export function WikiPreviewCard({ preview, fallbackTitle, href, loading = false 
                 ))}
               </dl>
             )}
+            {preview.excerpt && <p className="text-sm leading-relaxed text-bb-text">{preview.excerpt}</p>}
           </div>
         </>
       )}

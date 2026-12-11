@@ -7,8 +7,14 @@ sourceRef: Blood Bowl Designer's Commentary, novembre 2026 — https://assets.wa
 fields: {"faqKind": "Errata", "faqStatus": "Déjà dans la FAQ de mai 2026", "bookPages": "35", "faqDate": "novembre 2026 (publiée le 9 décembre 2026)", "clarifies": ["principes-generaux"]}
 ---
 [b]Page 35 – The Turnover[/b]
+
 - Change the eighth bullet point to the following:
-"A player on the inactive team ends up in possession of the ball following an attempted Pass Action or Hand-off Action, or by successfully Intercepting the ball."
+
+[box]"A player on the inactive team ends up in possession of the ball following an attempted Pass Action or Hand-off Action, or by successfully Intercepting the ball."[/box]
 
 === traduction ===
-Page 35 – Le Turnover. Remplacer le huitième point par : « Un joueur de l'équipe inactive finit en possession du ballon après une Action de Passe ou de Transmission tentée, ou en Interceptant le ballon avec succès. »
+[b]Page 35 – Le [wiki=principes-generaux#t-le-turnover]Turnover[/wiki].[/b]
+
+Remplacer le huitième point par :
+
+[box]« Un joueur de l'équipe inactive finit en possession du ballon après une [wiki=actions-de-passe]Action de Passe[/wiki] ou de [wiki=actions-de-transmission]Transmission[/wiki] tentée, ou en [wiki=actions-de-passe#t-interceptions]Interceptant[/wiki] le ballon avec succès. »[/box]

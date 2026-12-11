@@ -5,6 +5,6 @@ sourceKind: GW_BOOK
 sourceRef: pages 130-131
 fields: {"usage": "Passif", "mandatory": true}
 ---
-Un joueur ayant ce Trait peut appliquer un modificateur de +1 au Test d'Agilité quand il tente d'Esquiver.
+Un joueur ayant ce Trait peut appliquer un modificateur de +1 au [wiki=profils-de-joueurs-et-tests-de-caracteristiques#t-7-ag-agilite]Test d'Agilité[/wiki] quand il tente d'[wiki=actions-de-mouvement#t-esquiver]Esquiver[/wiki].
 
-Toutefois, quand un joueur adverse tente d'Esquiver sur une case dans la Zone de Tacle de ce joueur, ce joueur n'applique pas un modificateur de -1 au Test d'Agilité du joueur adverse pour Marquer le joueur adverse.
+Toutefois, quand un joueur adverse tente d'Esquiver sur une case dans la [wiki=etat-des-joueurs#t-zones-de-tacle]Zone de Tacle[/wiki] de ce joueur, ce joueur n'applique pas un modificateur de -1 au Test d'Agilité du joueur adverse pour [wiki=etat-des-joueurs#t-marquer-et-etre-marque]Marquer[/wiki] le joueur adverse.

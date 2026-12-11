@@ -6,7 +6,7 @@ sourceKind: GW_BOOK
 sourceRef: page 152
 ---
 [b]COUPE DÉ À COUDRE HALFLING[/b]
-La Coupe Dé à Coudre Halfling est un pilier du calendrier du Blood Bowl, et plusieurs équipes de [wiki=halflings]Halflings[/wiki] et de gnomes s'affrontent non seulement lors de matchs du jeu divin de Nuffle, mais aussi lors de nombreux défis culinaires en marge du terrain !
+La Coupe Dé à Coudre Halfling est un pilier du calendrier du Blood Bowl, et plusieurs équipes de [wiki=halflings]Halflings[/wiki] et de [wiki=gnomes]gnomes[/wiki] s'affrontent non seulement lors de matchs du jeu divin de Nuffle, mais aussi lors de nombreux défis culinaires en marge du terrain !
 
 === notes ===
 

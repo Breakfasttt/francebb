@@ -8,7 +8,7 @@ fields: {"nafKind": "Errata", "nafSection": "Compétences", "bookPages": "63, 12
 ---
 [b]Eye Gouge[/b] — Page(s): 63, 128, FAQ — Errata
 
-When Chain Pushing a player B with the Eye Gouge skill into a third player C, Eye Gouge is not applied to player C.
+[box]When Chain Pushing a player B with the Eye Gouge skill into a third player C, Eye Gouge is not applied to player C.[/box]
 
 === traduction ===
-Quand on Repousse en chaîne un joueur B ayant Fourchette sur un troisième joueur C, Fourchette ne s'applique pas au joueur C.
+[box]Quand on [wiki=actions-de-blocage#t-poussees-a-la-chaine]Repousse en chaîne[/wiki] un joueur B ayant [wiki=fourchette]Fourchette[/wiki] sur un troisième joueur C, Fourchette ne s'applique pas au joueur C.[/box]

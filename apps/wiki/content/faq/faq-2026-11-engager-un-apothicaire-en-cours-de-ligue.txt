@@ -7,9 +7,10 @@ sourceRef: Blood Bowl Designer's Commentary, novembre 2026 — https://assets.wa
 fields: {"faqKind": "Question-réponse", "faqStatus": "Déjà dans la FAQ de mai 2026", "bookPages": "90", "faqDate": "novembre 2026 (publiée le 9 décembre 2026)", "clarifies": ["recruter-une-equipe"]}
 ---
 [b]Q:[/b] If I don’t hire an Apothecary at the start of a league, can I hire one later on? (pg. 90)
-[b]A:[/b] Yes.
+
+[box][b]A:[/b] Yes.[/box]
 
 === traduction ===
-Q : Si je n'engage pas d'Apothicaire au début d'une ligue, puis-je en engager un plus tard ? (p. 90)
+[b]Q :[/b] Si je n'engage pas d'[wiki=recruter-une-equipe#t-apothicaires]Apothicaire[/wiki] au début d'une [wiki=jeu-en-ligue]ligue[/wiki], puis-je en engager un plus tard ? (p. 90)
 
-R : Oui.
+[box][b]R :[/b] Oui.[/box]

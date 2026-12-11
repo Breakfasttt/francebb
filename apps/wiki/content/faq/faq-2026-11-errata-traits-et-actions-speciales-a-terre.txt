@@ -7,10 +7,18 @@ sourceRef: Blood Bowl Designer's Commentary, novembre 2026 — https://assets.wa
 fields: {"faqKind": "Errata", "faqStatus": "Déjà dans la FAQ de mai 2026", "bookPages": "", "faqDate": "novembre 2026 (publiée le 9 décembre 2026)", "clarifies": ["traits"]}
 ---
 [b]Page 122 – Traits![/b]
-- Add the following sentence to the end of the second paragraph "If an Active Trait allows a player to declare a Special Action, then they may still declare the Special Action whilst Prone, so long as the Special Action allows them to first make a free Move Action to use the Special Action."
-Designers’ Note: The above change clarifies that Prone players can use Special Actions such as Punt or Hypnotic Gaze.
+
+- Add the following sentence to the end of the second paragraph
+
+[box]"If an Active Trait allows a player to declare a Special Action, then they may still declare the Special Action whilst Prone, so long as the Special Action allows them to first make a free Move Action to use the Special Action."[/box]
+
+[b]Designers’ Note:[/b] The above change clarifies that Prone players can use Special Actions such as Punt or Hypnotic Gaze.
 
 === traduction ===
-Page 122 – Traits ! Ajouter à la fin du deuxième paragraphe : « Si un Trait Actif permet à un joueur d'annoncer une Action Spéciale, il peut l'annoncer même À Terre, à condition que l'Action Spéciale lui permette d'abord de faire une Action de Mouvement gratuite pour l'utiliser. »
+[b]Page 122 – [wiki=traits]Traits[/wiki] ![/b]
 
-Note des concepteurs : ce changement précise que des joueurs À Terre peuvent utiliser des Actions Spéciales comme Dégagement ou Regard Hypnotique.
+Ajouter à la fin du deuxième paragraphe :
+
+[box]« Si un [wiki=competences#t-emploi-des-competences]Trait Actif[/wiki] permet à un joueur d'annoncer une [wiki=le-tour-d-equipe#t-actions-speciales]Action Spéciale[/wiki], il peut l'annoncer même [wiki=etat-des-joueurs#t-a-terre]À Terre[/wiki], à condition que l'Action Spéciale lui permette d'abord de faire une [wiki=actions-de-mouvement]Action de Mouvement[/wiki] gratuite pour l'utiliser. »[/box]
+
+[b]Note des concepteurs :[/b] ce changement précise que des joueurs À Terre peuvent utiliser des Actions Spéciales comme [wiki=degagement]Dégagement[/wiki] ou [wiki=regard-hypnotique]Regard Hypnotique[/wiki].

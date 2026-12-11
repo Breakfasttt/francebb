@@ -7,9 +7,10 @@ sourceRef: Blood Bowl Designer's Commentary, novembre 2026 — https://assets.wa
 fields: {"faqKind": "Question-réponse", "faqStatus": "Déjà dans la FAQ de mai 2026", "bookPages": "128", "faqDate": "novembre 2026 (publiée le 9 décembre 2026)", "clarifies": ["fourchette", "actions-d-agression"]}
 ---
 [b]Q:[/b] Can a player with the Eye Gouge condition provide Offensive or Defensive Assists for a Foul? (pg. 128)
-[b]A:[/b] No.
+
+[box][b]A:[/b] No.[/box]
 
 === traduction ===
-Q : Un joueur sous l'état Fourchette peut-il fournir des Soutiens Offensifs ou Défensifs pour une Agression ? (p. 128)
+[b]Q :[/b] Un joueur sous l'état [wiki=fourchette]Fourchette[/wiki] peut-il fournir des [wiki=actions-de-blocage#t-soutiens-offensifs]Soutiens Offensifs[/wiki] ou Défensifs pour une [wiki=actions-d-agression]Agression[/wiki] ? (p. 128)
 
-R : Non.
+[box][b]R :[/b] Non.[/box]

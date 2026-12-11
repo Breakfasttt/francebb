@@ -6,9 +6,9 @@ sourceKind: NAF
 sourceRef: https://www.thenaf.net/naf-recommendations-and-clarifications-for-bb2025/ — 3. General items
 fields: {"nafKind": "FAQ", "nafSection": "Règles générales", "bookPages": "48", "nafDate": "9 décembre 2026", "clarifies": ["en-cas-suspect"]}
 ---
-[b]Kick-off: Dodgy Snack[/b] — Page(s): 48 — FAQ
+[b]Kick-off: [wiki=en-cas-suspect]Dodgy Snack[/wiki][/b] — Page(s): 48 — FAQ
 
-Players with Secret Weapons that are removed from the pitch are considered to not have taken part in the Drive.
+[box]Players with Secret Weapons that are removed from the pitch are considered to not have taken part in the Drive.[/box]
 
 === traduction ===
-Les joueurs avec une Arme Secrète qui sont retirés du terrain sont considérés comme n'ayant pas pris part à la phase.
+[box]Les joueurs avec une [wiki=arme-secrete]Arme Secrète[/wiki] qui sont retirés du terrain sont considérés comme n'ayant pas pris part à la phase.[/box]

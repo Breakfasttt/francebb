@@ -6,9 +6,9 @@ sourceKind: NAF
 sourceRef: https://www.thenaf.net/naf-recommendations-and-clarifications-for-bb2025/ — 4. Skills
 fields: {"nafKind": "Errata", "nafSection": "Compétences", "bookPages": "124, 136, FAQ", "nafDate": "9 décembre 2026", "clarifies": ["chaines-et-boulet"]}
 ---
-[b]Ball & Chain[/b] — Page(s): 124, 136, FAQ — Errata
+[b][wiki=chaines-et-boulet]Ball & Chain[/wiki][/b] — Page(s): 124, 136, FAQ — Errata
 
-Follow-up only if target is Pushed Back (cancelled by Stand Firm).
+[box]Follow-up only if target is Pushed Back (cancelled by Stand Firm).[/box]
 
 === traduction ===
-Le joueur ne Suit que si la cible est Repoussée (annulé par Stabilité).
+[box]Le joueur ne [wiki=actions-de-blocage#t-poursuivre]Suit[/wiki] que si la cible est [wiki=actions-de-blocage#t-repousse]Repoussée[/wiki] (annulé par [wiki=stabilite]Stabilité[/wiki]).[/box]

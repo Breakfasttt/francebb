@@ -6,4 +6,4 @@ sourceRef: page 210
 fields: {"ma": "8", "st": "4", "ag": "3+", "pa": "4+", "av": "9+", "cost": 220000, "skills": ["Frénésie", "Griffes", "Lutte", "Réception", "Régénération", "Solitaire (4+)"], "playsFor": ["Spot de Sylvanie"], "specialRule": "Mutilation Sauvage", "keywords": ["Loup-garou", "Mort-vivant", "Blitzeur"], "image": "https://assets.warhammer-community.com/articles/3b1a82f2-30a2-45a6-a5ef-0afa5bcc89b2/46wjxf4v3orpgw8e.jpg", "imageSource": "https://www.warhammer-community.com/en-gb/articles/fzqthipm/meet-wilhelm-chaney-the-goodest-boy-to-ever-play-blood-bowl/"}
 ---
 [b]RÈGLE SPÉCIALE[/b]
-[b]Mutilation Sauvage :[/b] Une fois par match, quand Wilhelm fait un Jet de Blessure contre un joueur adverse, il a le droit de relancer le résultat.
+[box][b]Mutilation Sauvage :[/b] Une fois par match, quand Wilhelm fait un [wiki=armure-et-blessures#t-jets-de-blessure]Jet de Blessure[/wiki] contre un joueur adverse, il a le droit de relancer le résultat.[/box]

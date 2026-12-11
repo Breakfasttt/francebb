@@ -6,9 +6,9 @@ sourceKind: NAF
 sourceRef: https://www.thenaf.net/naf-recommendations-and-clarifications-for-bb2025/ — 3. General items
 fields: {"nafKind": "Changement depuis BB2020", "nafSection": "Règles générales", "bookPages": "73", "nafDate": "9 décembre 2026", "clarifies": ["actions-de-passe"]}
 ---
-[b]Throw-ins[/b] — Page(s): 73 — Change
+[b][wiki=actions-de-passe#t-renvois]Throw-ins[/wiki][/b] — Page(s): 73 — Change
 
-The square the ball was in last is counted as square 1.
+[box]The square the ball was in last is counted as square 1.[/box]
 
 === traduction ===
-La case où se trouvait le ballon en dernier compte comme la case 1.
+[box]La case où se trouvait le ballon en dernier compte comme la case 1.[/box]

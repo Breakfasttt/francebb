@@ -1,0 +1,10 @@
+---
+type: SECTION
+title: Météo
+sortKey: 70
+sourceKind: COMMUNITY
+fields: {"group":"Le jeu","homeOrder":70,"image":"https://assets.warhammer-community.com/bb_faq-may20-terrain3-gnshkvkqgm.jpg","imageSource":"https://www.warhammer-community.com/en-gb/articles/wqewdcvv/blood-bowl-faqs-games-designers-notes/"}
+---
+
+=== notes ===
+Le tableau de la météo.

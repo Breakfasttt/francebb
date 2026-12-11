@@ -6,4 +6,4 @@ sourceKind: GW_BOOK
 sourceRef: page 48
 fields: {"roll": "8"}
 ---
-Faites immédiatement un nouveau jet sur le Tableau de Météo. Si le nouveau résultat est Conditions Idéales, le ballon Valdingue (3) dans les airs avant d'atterrir.
+Faites immédiatement un nouveau jet sur le [wiki=un-match-en-deux-mi-temps#t-tableau-de-meteo]Tableau de Météo[/wiki]. Si le nouveau résultat est [wiki=conditions-ideales]Conditions Idéales[/wiki], le ballon [wiki=principes-generaux#t-valdinguer]Valdingue[/wiki] (3) dans les airs avant d'atterrir.

@@ -6,11 +6,11 @@ sourceKind: GW_FAQ
 sourceRef: Blood Bowl Designer's Commentary, novembre 2026 — https://assets.warhammer-community.com/eng_09-12_blood_bowl_faq_errata_designers_commentary_nov26-98nwzpmdtj-rdvqbkuvbg.pdf
 fields: {"faqKind": "Question-réponse", "faqStatus": "Réponse modifiée en novembre 2026", "bookPages": "126", "faqDate": "novembre 2026 (publiée le 9 décembre 2026)", "clarifies": ["bagarreur", "actions-de-blitz"]}
 ---
-[b]Q:[/b] Can I use Brawler during a Blitz?
-(pg. 126)
-[b]A:[/b] No. Brawler comes into effect upon declaring a Block Action. For a Blitz you declare a Blitz Action and perform a Block Action as part of it.
+[b]Q:[/b] Can I use Brawler during a Blitz? (pg. 126)
+
+[box][b]A:[/b] No. Brawler comes into effect upon declaring a Block Action. For a Blitz you declare a Blitz Action and perform a Block Action as part of it.[/box]
 
 === traduction ===
-Q : Puis-je utiliser Bagarreur pendant un Blitz ? (p. 126)
+[b]Q :[/b] Puis-je utiliser [wiki=bagarreur]Bagarreur[/wiki] pendant un Blitz ? (p. 126)
 
-R : Non. Bagarreur prend effet à l'annonce d'une Action de Blocage. Pour un Blitz, on annonce une Action de Blitz et on effectue une Action de Blocage dans le cadre de celle-ci.
+[box][b]R :[/b] Non. Bagarreur prend effet à l'annonce d'une [wiki=actions-de-blocage]Action de Blocage[/wiki]. Pour un Blitz, on annonce une [wiki=actions-de-blitz]Action de Blitz[/wiki] et on effectue une Action de Blocage dans le cadre de celle-ci.[/box]

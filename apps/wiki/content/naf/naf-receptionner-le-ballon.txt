@@ -8,7 +8,7 @@ fields: {"nafKind": "Changement depuis BB2020", "nafSection": "Règles général
 ---
 [b]Catching the Ball[/b] — Page(s): 49, 72 — Change
 
-No -1 modifier applies when catching the kick or an inaccurate pass.
+[box]No -1 modifier applies when catching the kick or an inaccurate pass.[/box]
 
 === traduction ===
-Aucun modificateur de -1 ne s'applique quand on réceptionne le coup d'envoi ou une passe imprécise.
+[box]Aucun modificateur de -1 ne s'applique quand on [wiki=actions-de-passe#t-receptionner-le-ballon]réceptionne[/wiki] le [wiki=le-debut-d-une-phase#t-le-coup-d-envoi]coup d[/wiki]'envoi ou une [wiki=actions-de-passe#t-passe-imprecise]passe imprécise[/wiki].[/box]

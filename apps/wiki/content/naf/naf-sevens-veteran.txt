@@ -8,7 +8,11 @@ fields: {"nafKind": "FAQ", "nafSection": "Sevens", "bookPages": "SJ22 p13; 33, 1
 ---
 [b]Veteran[/b] — Page(s): SJ22 p13; 33, 126, 133, 137 — FAQ
 
-Veteran re-rolls the entire dice pool (e.g. all Block dice), not a single die. The re-roll may be triggered by selecting a Block result that would Knock the Veteran Down, even if another result is available.
+[box]Veteran re-rolls the entire dice pool (e.g. all Block dice), not a single die.
+
+The re-roll may be triggered by selecting a Block result that would Knock the Veteran Down, even if another result is available.[/box]
 
 === traduction ===
-Vétéran relance tout le lot de dés (ex. tous les dés de Blocage), pas un seul dé. La relance peut être déclenchée en choisissant un résultat de Blocage qui Plaquerait le Vétéran, même si un autre résultat est disponible.
+[box][wiki=sevens-jouer-un-match]Vétéran[/wiki] relance tout le lot de dés (ex. tous les [wiki=actions-de-blocage#t-des-de-blocage]dés de Blocage[/wiki]), pas un seul dé.
+
+La relance peut être déclenchée en choisissant un résultat de Blocage qui [wiki=etat-des-joueurs#t-etre-plaque]Plaquerait[/wiki] le Vétéran, même si un autre résultat est disponible.[/box]

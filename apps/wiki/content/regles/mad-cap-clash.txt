@@ -13,9 +13,10 @@ Coaches participating may use any team they wish and will have the usual budget 
 
 [b]Many Glorious Prizes![/b]
 
-[b]Glittering Prizes:[/b] As usual, the teams that finish 1st, 2nd and 3rd receive gold pieces as described in the Blood Bowl Rulebook.
-
-[b]The Trophy:[/b] In addition to their cash prize, the winner will receive the Mad Cap Cap. At the beginning of each Drive, the team that holds the Trophy may choose a player on their team. That player gains the Frenzy Skill and the Pogo Trait until the end of that Drive.
+[list]
+[*][b]Glittering Prizes:[/b] As usual, the teams that finish 1st, 2nd and 3rd receive gold pieces as described in the Blood Bowl Rulebook.
+[*][b]The Trophy:[/b] In addition to their cash prize, the winner will receive the Mad Cap Cap. At the beginning of each Drive, the team that holds the Trophy may choose a player on their team. That player gains the Frenzy Skill and the Pogo Trait until the end of that Drive.
+[/list]
 
 [b]Special Rules[/b]
 
@@ -37,7 +38,7 @@ At the start of each Coach's Turn, they may choose a player on the pitch. That p
 
 [b]3, 1 - Purple Wot-knot[/b]
 
-At the start of each Drive, each Coach randomly selects a player from their team to be Infused until the end of the Drive. Whenever an Infused player is activated, roll a D6. On a 5+, the player may immediately be removed from the pitch and placed in any other unoccupied square adjacent to the square they were in. If the roll is a natural 1, the player is immediately Knocked Down. A Turnover is only caused if the Infused player was carrying the ball.
+At the start of each Drive, each Coach randomly selects a player from their team to be Infused until the end of the Drive. Whenever an Infused player is activated, roll a D6. On a 5+, the player may immediately be removed from the pitch and placed in any other unoccupied square adjacent to the square they were in. If the roll is a natural 1, the player is immediately Knocked Down. A [wiki=principes-generaux#t-le-turnover]Turnover[/wiki] is only caused if the Infused player was carrying the ball.
 
 [b]1, 2 - Blood Sprouter[/b]
 
@@ -72,9 +73,10 @@ Les coachs participants peuvent utiliser l'équipe de leur choix et disposent du
 
 [b]De Nombreux Prix Glorieux ![/b]
 
-[b]Prix Étincelants :[/b] Comme d'habitude, les équipes qui terminent 1re, 2e et 3e reçoivent des pièces d'or comme décrit dans le livre de règles de Blood Bowl.
-
-[b]Le Trophée :[/b] En plus de son prix en argent, le vainqueur reçoit le Mad Cap Cap (Bonnet du Mad Cap). Au début de chaque Phase, l'équipe qui détient le Trophée peut choisir un joueur de son équipe. Ce joueur gagne la Compétence Frénésie et le Trait Monté sur Ressort jusqu'à la fin de cette Phase.
+[list]
+[*][b]Prix Étincelants :[/b] Comme d'habitude, les équipes qui terminent 1re, 2e et 3e reçoivent des pièces d'or comme décrit dans le livre de règles de Blood Bowl.
+[*][b]Le Trophée :[/b] En plus de son prix en argent, le vainqueur reçoit le Mad Cap Cap (Bonnet du Mad Cap). Au début de chaque [wiki=le-debut-d-une-phase]Phase[/wiki], l'équipe qui détient le Trophée peut choisir un joueur de son équipe. Ce joueur gagne la Compétence [wiki=frenesie]Frénésie[/wiki] et le Trait [wiki=monte-sur-ressort]Monté sur Ressort[/wiki] jusqu'à la fin de cette Phase.
+[/list]
 
 [b]Règles Spéciales[/b]
 
@@ -82,45 +84,45 @@ Le Mad Cap Clash suit les règles standard des ligues de Blood Bowl, à l'except
 
 [b]La Mixture[/b]
 
-Pendant la Séquence d'Avant-match, après avoir déterminé l'équipe qui engage, le Coach de l'équipe qui réceptionne jette un D3, suivi du Coach de l'équipe qui engage. Le résultat de l'équipe qui réceptionne est le premier nombre et celui de l'équipe qui engage est le second.
+Pendant la [wiki=un-match-en-deux-mi-temps#t-sequence-d-avant-match]Séquence d'Avant-match[/wiki], après avoir déterminé l'équipe qui engage, le Coach de l'équipe qui réceptionne jette un [wiki=principes-generaux#t-jets-d-un-seul-de]D3[/wiki], suivi du Coach de l'équipe qui engage. Le résultat de l'équipe qui réceptionne est le premier nombre et celui de l'équipe qui engage est le second.
 
 Chaque Mixture applique une règle spéciale au match. Sauf indication contraire, la règle s'applique pendant tout le match.
 
 [b]1, 1 - Breuvage Brun et Grumeleux[/b]
 
-Au début de chaque Phase, le Coach de l'équipe qui engage jette un D3. Chaque Coach désigne au hasard autant de joueurs de son équipe. Les joueurs choisis gagnent le Trait Monté sur Ressort jusqu'à la fin du match. Si un joueur choisi a déjà le Trait Monté sur Ressort, ou ne peut pas gagner le Trait Monté sur Ressort (par ex. parce qu'il a Saut), alors il ne se passe rien pour ce joueur.
+Au début de chaque Phase, le Coach de l'équipe qui engage jette un D3. Chaque Coach désigne au hasard autant de joueurs de son équipe. Les joueurs choisis gagnent le Trait Monté sur Ressort jusqu'à la fin du match. Si un joueur choisi a déjà le Trait Monté sur Ressort, ou ne peut pas gagner le Trait Monté sur Ressort (par ex. parce qu'il a [wiki=saut]Saut[/wiki]), alors il ne se passe rien pour ce joueur.
 
 [b]2, 1 - Gnôle du Fouille-sol[/b]
 
-Au début du Tour de chaque Coach, celui-ci peut choisir un joueur sur le terrain. Ce joueur devient Déconcentré.
+Au début du Tour de chaque Coach, celui-ci peut choisir un joueur sur le terrain. Ce joueur devient [wiki=etat-des-joueurs#t-deconcentre]Déconcentré[/wiki].
 
 [b]3, 1 - Nœud-Machin Violet[/b]
 
-Au début de chaque Phase, chaque Coach désigne au hasard un joueur de son équipe, qui est Imprégné jusqu'à la fin de la Phase. Chaque fois qu'un joueur Imprégné est activé, jetez un D6. Sur 5+, le joueur peut immédiatement être retiré du terrain et placé dans n'importe quelle autre case inoccupée adjacente à la case où il se trouvait. Si le jet est un 1 naturel, le joueur est immédiatement Plaqué. Un Turnover ne se produit que si le joueur Imprégné portait le ballon.
+Au début de chaque Phase, chaque Coach désigne au hasard un joueur de son équipe, qui est Imprégné jusqu'à la fin de la Phase. Chaque fois qu'un joueur Imprégné est activé, jetez un D6. Sur 5+, le joueur peut immédiatement être retiré du terrain et placé dans n'importe quelle autre case inoccupée adjacente à la case où il se trouvait. Si le jet est un 1 naturel, le joueur est immédiatement [wiki=etat-des-joueurs#t-etre-plaque]Plaqué[/wiki]. Un Turnover ne se produit que si le joueur Imprégné portait le ballon.
 
 [b]1, 2 - Germe de Sang[/b]
 
-Jusqu'à la fin du match, tous les joueurs Trois-quarts gagnent le mot-clé Sbire. Au début de chaque Phase, le Coach de l'équipe qui engage jette un D3 et ajoute 1 au résultat. En commençant par l'équipe qui engage, chaque Coach choisit jusqu'à autant de joueurs de l'équipe adverse. Les joueurs choisis gagnent le Trait Soif de Sang (2+), ou Soif de Sang (3+) s'ils ont aussi la Compétence Frénésie, et perdent ceux des Traits suivants qu'ils possèdent : Cerveau Lent, Gros Débile, Sauvagerie Animale, Prendre Racine et Fureur Débridée. Les joueurs perdent le Trait Soif de Sang et récupèrent les Traits perdus à la fin de la Phase.
+Jusqu'à la fin du match, tous les joueurs [wiki=trois-quarts]Trois-quarts[/wiki] gagnent le mot-clé [wiki=sbire]Sbire[/wiki]. Au début de chaque Phase, le Coach de l'équipe qui engage jette un D3 et ajoute 1 au résultat. En commençant par l'équipe qui engage, chaque Coach choisit jusqu'à autant de joueurs de l'équipe adverse. Les joueurs choisis gagnent le Trait [wiki=soif-de-sang-x]Soif de Sang[/wiki] (2+), ou Soif de Sang (3+) s'ils ont aussi la Compétence Frénésie, et perdent ceux des Traits suivants qu'ils possèdent : [wiki=cerveau-lent]Cerveau Lent[/wiki], [wiki=gros-debile]Gros Débile[/wiki], [wiki=sauvagerie-animale]Sauvagerie Animale[/wiki], [wiki=prendre-racine]Prendre Racine[/wiki] et [wiki=fureur-debridee]Fureur Débridée[/wiki]. Les joueurs perdent le Trait Soif de Sang et récupèrent les Traits perdus à la fin de la Phase.
 
 [b]2, 2 - Spéciale Mad Cap[/b]
 
-Au début de chaque Phase, chaque Coach choisit un joueur de son équipe, puis chaque Coach choisit un joueur de l'équipe adverse. Les joueurs choisis gagnent le Trait Chaîne et Boulet et réduisent leur Mouvement de 2, jusqu'à un minimum de 3. Si le M du joueur est déjà inférieur à 3, il passe à 3 à la place. Les joueurs choisis perdent toutes les Compétences ou tous les Traits qu'un joueur ayant Chaîne et Boulet ne peut normalement pas avoir (par ex. Frénésie). Les deux effets durent jusqu'à la fin de la Phase.
+Au début de chaque Phase, chaque Coach choisit un joueur de son équipe, puis chaque Coach choisit un joueur de l'équipe adverse. Les joueurs choisis gagnent le Trait [wiki=chaines-et-boulet]Chaîne et Boulet[/wiki] et réduisent leur [wiki=profils-de-joueurs-et-tests-de-caracteristiques#t-5-m-mouvement]Mouvement[/wiki] de 2, jusqu'à un minimum de 3. Si le M du joueur est déjà inférieur à 3, il passe à 3 à la place. Les joueurs choisis perdent toutes les Compétences ou tous les Traits qu'un joueur ayant Chaîne et Boulet ne peut normalement pas avoir (par ex. Frénésie). Les deux effets durent jusqu'à la fin de la Phase.
 
 [b]3, 2 - Breuvage du Gros[/b]
 
-Au début de chaque Phase, chaque Coach choisit un joueur de son équipe. Ce joueur gagne la règle spéciale Châtaigne. À la fin de la Phase, le joueur choisi est immédiatement placé dans le Box des Joueurs K.-O. de sa Fosse.
+Au début de chaque Phase, chaque Coach choisit un joueur de son équipe. Ce joueur gagne la règle spéciale [wiki=chataigne]Châtaigne[/wiki]. À la fin de la Phase, le joueur choisi est immédiatement placé dans le Box des Joueurs K.-O. de sa [wiki=le-sol-sacre-de-nuffle#t-fosses]Fosse[/wiki].
 
 [b]1, 3 - Spéciale Super Boing[/b]
 
-Tous les joueurs gagnent la Compétence Sprint jusqu'à la fin du match. Les joueurs appliquent un modificateur de -1 au test la première fois qu'ils tentent de Foncer à chaque Tour.
+Tous les joueurs gagnent la Compétence [wiki=sprint]Sprint[/wiki] jusqu'à la fin du match. Les joueurs appliquent un modificateur de -1 au test la première fois qu'ils tentent de [wiki=actions-de-mouvement#t-foncer]Foncer[/wiki] à chaque Tour.
 
 [b]2, 3 - Le Cracheur de Sang[/b]
 
-Au début de chaque Phase, les deux Coachs choisissent un joueur Trois-quarts qui gagne le Trait Gerbe de Vomi. Chaque fois qu'un joueur utilise l'Action Spéciale de Gerbe de Vomi, la cible qu'il a choisie gagne le Trait Gerbe de Vomi après la résolution de l'Action. Tout joueur qui gagne le Trait Gerbe de Vomi grâce à cette règle spéciale le perd à la fin de la Phase.
+Au début de chaque Phase, les deux Coachs choisissent un joueur Trois-quarts qui gagne le Trait [wiki=gerbe-de-vomi]Gerbe de Vomi[/wiki]. Chaque fois qu'un joueur utilise l'Action Spéciale de Gerbe de Vomi, la cible qu'il a choisie gagne le Trait Gerbe de Vomi après la résolution de l'Action. Tout joueur qui gagne le Trait Gerbe de Vomi grâce à cette règle spéciale le perd à la fin de la Phase.
 
 [b]3, 3 - Le Tonique du Rat des Tunnels[/b]
 
-Une fois par Tour, un joueur de l'équipe active peut effectuer une Action Spéciale Creuser. Faites un Test d'Agilité pour ce joueur. S'il est réussi, retirez le joueur du terrain et placez-le dans une case inoccupée située à 3 cases ou moins. S'il est raté, faites un Jet de Blessure pour le joueur, car son tunnel s'effondre sur lui.
+Une fois par Tour, un joueur de l'équipe active peut effectuer une [wiki=le-tour-d-equipe#t-actions-speciales]Action Spéciale[/wiki] Creuser. Faites un [wiki=profils-de-joueurs-et-tests-de-caracteristiques#t-7-ag-agilite]Test d'Agilité[/wiki] pour ce joueur. S'il est réussi, retirez le joueur du terrain et placez-le dans une case inoccupée située à 3 cases ou moins. S'il est raté, faites un [wiki=armure-et-blessures#t-jets-de-blessure]Jet de Blessure[/wiki] pour le joueur, car son tunnel s'effondre sur lui.
 
 === notes ===
 Contenu du [wiki=spike-journal-23]Spike! Journal 23[/wiki] ([wiki=gobelins-de-la-nuit]Gobelins de la Nuit[/wiki]), en anglais seulement ; texte repris du site communautaire Blood Bowl Base, à vérifier avec le magazine.

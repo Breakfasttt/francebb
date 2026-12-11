@@ -5,4 +5,4 @@ sourceKind: GW_BOOK
 sourceRef: page 130
 fields: {"usage": "Passif", "mandatory": true}
 ---
-Ce joueur applique un modificateur de -1 au test chaque fois qu'il tente de Foncer.
+Ce joueur applique un modificateur de -1 au test chaque fois qu'il tente de [wiki=actions-de-mouvement#t-foncer]Foncer[/wiki].

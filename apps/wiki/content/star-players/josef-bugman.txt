@@ -6,4 +6,4 @@ sourceRef: page 203
 fields: {"ma": "5", "st": "3", "ag": "3+", "pa": "4+", "av": "9+", "cost": 180000, "skills": ["Blocage", "Crâne Épais", "Ivrogne", "Parade", "Provocation", "Solitaire (3+)", "Tacle"], "playsFor": ["Classique du Vieux Monde", "Super-ligue du Bord du Monde"], "specialRule": "Détermination Naine", "keywords": ["Nain", "Bloqueur"]}
 ---
 [b]RÈGLE SPÉCIALE[/b]
-[b]Détermination Naine :[/b] Une fois par match, quand l'Armure de Josef est passée, vous pouvez faire relancer le Jet d'Armure.
+[box][b]Détermination Naine :[/b] Une fois par match, quand l'Armure de Josef est passée, vous pouvez faire relancer le [wiki=armure-et-blessures]Jet d'Armure[/wiki].[/box]

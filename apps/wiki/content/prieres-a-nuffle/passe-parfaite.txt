@@ -6,4 +6,4 @@ sourceKind: GW_BOOK
 sourceRef: page 143
 fields: {"roll": "10"}
 ---
-Tout joueur de votre équipe qui accomplit une Réussite gagne 2PSP au lieu de 1PSP.
+Tout joueur de votre équipe qui accomplit une [wiki=jeu-en-ligue#t-reussites]Réussite[/wiki] gagne 2[wiki=jeu-en-ligue#t-gagner-des-points-de-star-player]PSP[/wiki] au lieu de 1PSP.

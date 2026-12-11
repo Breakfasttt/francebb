@@ -1,0 +1,10 @@
+---
+type: SECTION
+title: Prières à Nuffle
+sortKey: 50
+sourceKind: COMMUNITY
+fields: {"group":"Le jeu","homeOrder":50,"image":"https://assets.warhammer-community.com/articles/18476a0d-9c7c-4258-9ad4-c116599b33f8/9embsgd2qozc8s7x.jpg","imageSource":"https://www.warhammer-community.com/en-gb/articles/IxL2kGBV/download-free-rules-for-some-of-blood-bowls-most-dangerous-star-players/"}
+---
+
+=== notes ===
+Les résultats du tableau des Prières à Nuffle.

@@ -5,7 +5,7 @@ sourceKind: GW_BOOK
 sourceRef: page 129
 fields: {"usage": "Passif", "mandatory": true}
 ---
-Chaque fois que ce joueur effectue une [wiki=actions-de-blocage]Action de Blocage[/wiki] contre un joueur ayant le même Mot-clé que celui entre parenthèses, ce joueur peut relancer un résultat Attaquant Plaqué.
+Chaque fois que ce joueur effectue une [wiki=actions-de-blocage]Action de Blocage[/wiki] contre un joueur ayant le même [wiki=principes-generaux#t-mots-cles]Mot-clé[/wiki] que celui entre parenthèses, ce joueur peut relancer un résultat [wiki=actions-de-blocage#t-attaquant-plaque]Attaquant Plaqué[/wiki].
 
 === notes ===
 X est un mot-clé de joueur : la liste des mots-clés et des joueurs qui les portent est dans la rubrique Mots-clés.

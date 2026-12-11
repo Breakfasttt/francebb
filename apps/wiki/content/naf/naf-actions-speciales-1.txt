@@ -8,7 +8,7 @@ fields: {"nafKind": "Errata", "nafSection": "Règles générales", "bookPages": 
 ---
 [b]Special Actions[/b] — Page(s): 122, FAQ — Errata
 
-Prone players may Declare Special Actions allowed by Traits (e.g. Chainsaw, Throw Team-Mate, Hypnotic Gaze) as by Skills.
+[box]Prone players may Declare Special Actions allowed by Traits (e.g. Chainsaw, Throw Team-Mate, Hypnotic Gaze) as by Skills.[/box]
 
 === traduction ===
-Les joueurs À Terre peuvent annoncer les Actions Spéciales permises par des Traits (ex. Tronçonneuse, Lancer de Coéquipier, Regard Hypnotique) comme par des Compétences.
+[box]Les joueurs [wiki=etat-des-joueurs#t-a-terre]À Terre[/wiki] peuvent annoncer les [wiki=le-tour-d-equipe#t-actions-speciales]Actions Spéciales[/wiki] permises par des Traits (ex. [wiki=tronconneuse]Tronçonneuse[/wiki], [wiki=lancer-de-coequipier]Lancer de Coéquipier[/wiki], [wiki=regard-hypnotique]Regard Hypnotique[/wiki]) comme par des Compétences.[/box]

@@ -2,7 +2,7 @@
 
 Le wiki des règles de Blood Bowl de FranceBB : **une page par élément de règle** (une compétence, un trait, un joueur d'équipe, un Star Player, une Prière à Nuffle, un Coup de Pouce, une étape du tour…). Chaque page reprend **mot pour mot** le texte officiel (livre de règles 2025, FAQ de Games Workshop, recommandations de la NAF) avec sa source, puis les notes et exemples de la communauté.
 
-Les membres se connectent avec leur compte FranceBB (le hub, voir [apps/hub](../hub/README.md)). Ils **proposent** des modifications ; un **relecteur** les valide ou les refuse. Chaque page garde son historique. Rien n'est jamais supprimé : une page se masque.
+Les membres se connectent avec leur compte FranceBB (le hub, voir [apps/hub](../hub/README.md)). Toute personne connectée **publie directement** ses modifications, sans relecture (carte 230, [ADR-0010](../../docs/adr/0010-wiki-publication-directe.md)). L'historique de chaque page sert de filet de sécurité : n'importe qui de connecté peut **annuler une modification** ou revenir à une version plus ancienne, ce qui crée une nouvelle version. Rien n'est jamais supprimé : une page se masque. Les rubriques (nom, introduction, image, sous-groupes, place sur l'accueil) se modifient de la même façon, dans leur page `SECTION` (`/rubriques/rubrique-<rubrique>/modifier`).
 
 Techniquement : Next.js, sa propre base Postgres, la connexion par le hub (OIDC, voir le [glossaire](../../docs/GLOSSAIRE.md)), et des paquets partagés avec le site : `@bbfrance/ui`, `@bbfrance/app-shell` (mise en page), `@bbfrance/bbcode` (éditeur et affichage), `@bbfrance/hub-client` (connexion), `@bbfrance/search` (recherche), `@bbfrance/wiki-preview` (aperçu d'une page au survol d'un lien, servi par `/api/apercu/<page>`, aussi utilisé par le site). Fiche détaillée : [docs/features/wiki/](../../docs/features/wiki/README.md). Décision : [ADR-0010](../../docs/adr/0010-wiki-des-regles.md).
 
@@ -32,7 +32,7 @@ Depuis ce dossier (`apps/wiki`) :
 | Commande | Ce qu'elle vérifie |
 |---|---|
 | `corepack pnpm check` (à la racine) | Types, ESLint (cliquet) et tests unitaires du wiki : droits, champs des pages, liens entre pages, comparaison de versions, format des fiches |
-| `node scripts/wiki-parcours.mjs` (dans `apps/site`, wiki lancé sur 4201 avec `WIKI_DEV_LOGIN=1` et `WIKI_ADMIN_SUBS=dev:admin`) | Le parcours dans un navigateur : connexion, proposition, relecture, publication, historique, recherche. Adresse réglable par `WIKI_URL` |
+| `node scripts/wiki-parcours.mjs` (dans `apps/site`, wiki lancé sur 4201 avec `WIKI_DEV_LOGIN=1` et `WIKI_ADMIN_SUBS=dev:admin`) | Le parcours dans un navigateur : connexion, modification publiée, historique, annulation, recherche. Adresse réglable par `WIKI_URL` |
 
 ---
 

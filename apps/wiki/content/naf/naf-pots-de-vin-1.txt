@@ -8,7 +8,7 @@ fields: {"nafKind": "Errata", "nafSection": "Règles générales", "bookPages": 
 ---
 [b]Bribes[/b] — Page(s): 144 — Errata
 
-Multiple Bribes may be used for a single Sent-off.
+[box]Multiple Bribes may be used for a single Sent-off.[/box]
 
 === traduction ===
-Plusieurs Pots-de-vin peuvent être utilisés pour une même Expulsion.
+[box]Plusieurs [wiki=pot-de-vin]Pots-de-vin[/wiki] peuvent être utilisés pour une même [wiki=actions-d-agression#t-etre-expulse]Expulsion[/wiki].[/box]

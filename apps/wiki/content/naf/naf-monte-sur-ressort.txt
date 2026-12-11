@@ -8,7 +8,7 @@ fields: {"nafKind": "FAQ", "nafSection": "Compétences", "bookPages": "56, 133",
 ---
 [b]Pogo[/b] — Page(s): 56, 133 — FAQ
 
-Pogo is not limited to once per activation.
+[box]Pogo is not limited to once per activation.[/box]
 
 === traduction ===
-Monté sur Ressort n'est pas limité à une fois par activation.
+[box][wiki=monte-sur-ressort]Monté sur Ressort[/wiki] n'est pas limité à une fois par activation.[/box]

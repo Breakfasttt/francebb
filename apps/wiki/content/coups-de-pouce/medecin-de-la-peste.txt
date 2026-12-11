@@ -8,4 +8,6 @@ fields: {"cost": 100000, "max": "0-1", "access": "Toute équipe avec la règle s
 ---
 [i]On aperçoit souvent des Médecins de la Peste sur le banc de touche des équipes vouées à Nurgle. Ces experts médicaux sont coutumiers des souches virulentes qui affectent leurs joueurs, et bien placés pour s'en occuper le cas échéant.[/i]
 
-Une fois par match, une équipe qui a acheté un Médecin de la Peste peut l'utiliser pour relancer un Jet de Régénération raté pour l'un de ses joueurs. Alternativement, une équipe qui a acheté un Médecin de la Peste peut l'utiliser de la même façon qu'un Apothicaire.
+Une fois par match, une équipe qui a acheté un Médecin de la Peste peut l'utiliser pour relancer un [wiki=regeneration]Jet de Régénération[/wiki] raté pour l'un de ses joueurs.
+
+Alternativement, une équipe qui a acheté un Médecin de la Peste peut l'utiliser de la même façon qu'un [wiki=armure-et-blessures#t-apothicaires]Apothicaire[/wiki].

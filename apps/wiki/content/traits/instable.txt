@@ -5,4 +5,4 @@ sourceKind: GW_BOOK
 sourceRef: page 130
 fields: {"usage": "Passif", "mandatory": true}
 ---
-Ce joueur ne peut pas déclarer d'Action de Sécurisation du Ballon.
+Ce joueur ne peut pas déclarer d'[wiki=actions-de-securisation-du-ballon]Action de Sécurisation du Ballon[/wiki].

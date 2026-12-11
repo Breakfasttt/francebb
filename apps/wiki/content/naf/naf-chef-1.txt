@@ -8,7 +8,7 @@ fields: {"nafKind": "Changement depuis BB2020", "nafSection": "Compétences", "b
 ---
 [b]Leader[/b] — Page(s): 48, 130 — Change
 
-Gain re-roll only if a Leader is fielded at the start of a half.
+[box]Gain re-roll only if a Leader is fielded at the start of a half.[/box]
 
 === traduction ===
-On ne gagne la relance que si un joueur avec Chef est aligné au début d'une mi-temps.
+[box]On ne gagne la relance que si un joueur avec [wiki=chef]Chef[/wiki] est aligné au début d'une mi-temps.[/box]

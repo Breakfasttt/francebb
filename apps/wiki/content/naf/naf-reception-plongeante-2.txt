@@ -8,7 +8,7 @@ fields: {"nafKind": "FAQ", "nafSection": "Compétences", "bookPages": "70, 127",
 ---
 [b]Diving Catch[/b] — Page(s): 70, 127 — FAQ
 
-If multiple players could catch the ball, with or without Diving Catch, the active coach has first choice among their eligible players; if none attempts the catch, the opposing coach chooses among theirs. A failed catch bounces from that player’s square.
+[box]If multiple players could catch the ball, with or without Diving Catch, the active coach has first choice among their eligible players; if none attempts the catch, the opposing coach chooses among theirs. A failed catch bounces from that player’s square.[/box]
 
 === traduction ===
-Si plusieurs joueurs peuvent réceptionner le ballon, avec ou sans Réception Plongeante, le Coach actif choisit en premier parmi ses joueurs éligibles ; si aucun ne tente la réception, le Coach adverse choisit parmi les siens. Une réception ratée rebondit depuis la case de ce joueur.
+[box]Si plusieurs joueurs peuvent réceptionner le ballon, avec ou sans [wiki=reception-plongeante]Réception Plongeante[/wiki], le Coach actif choisit en premier parmi ses joueurs éligibles ; si aucun ne tente la réception, le Coach adverse choisit parmi les siens. Une réception ratée [wiki=principes-generaux#t-ballons-rebondissants]rebondit[/wiki] depuis la case de ce joueur.[/box]

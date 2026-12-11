@@ -5,4 +5,4 @@ sourceKind: GW_BOOK
 sourceRef: page 129
 fields: {"category": "Force", "usage": "Active", "elite": true}
 ---
-Ce joueur peut fournir un Soutien Offensif et Défensif quand un joueur effectue une [wiki=actions-de-blocage]Action de Blocage[/wiki], quel que soit le nombre de joueurs adverses qui Marquent le joueur ayant cette Compétence.
+Ce joueur peut fournir un [wiki=actions-de-blocage#t-soutiens-offensifs]Soutien Offensif[/wiki] et [wiki=actions-de-blocage#t-soutiens-defensifs]Défensif[/wiki] quand un joueur effectue une [wiki=actions-de-blocage]Action de Blocage[/wiki], quel que soit le nombre de joueurs adverses qui [wiki=etat-des-joueurs#t-marquer-et-etre-marque]Marquent[/wiki] le joueur ayant cette Compétence.

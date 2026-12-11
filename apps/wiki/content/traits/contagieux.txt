@@ -5,8 +5,8 @@ sourceKind: GW_BOOK
 sourceRef: pages 126-127
 fields: {"usage": "Passif"}
 ---
-Une fois par match, quand un joueur ayant ce Trait inflige une Élimination à un joueur adverse suite à une [wiki=actions-de-blocage]Action de Blocage[/wiki], et que le joueur subit un résultat Mort sur son Jet d'Élimination, s'il n'est pas sauvé par un Apothicaire, vous pouvez immédiatement ajouter 1 nouveau joueur [b]Trois-quarts[/b] de votre [wiki=fiches-d-equipe]Fiche d'Équipe[/wiki] à votre Box des Réserves. Ceci peut amener votre équipe à compter plus de 16 joueurs pour le restant du match.
+Une fois par match, quand un joueur ayant ce Trait inflige une Élimination à un joueur adverse suite à une [wiki=actions-de-blocage]Action de Blocage[/wiki], et que le joueur subit un résultat [wiki=mort]Mort[/wiki] sur son [wiki=armure-et-blessures#t-jets-d-elimination]Jet d'Élimination[/wiki], s'il n'est pas sauvé par un [wiki=armure-et-blessures#t-apothicaires]Apothicaire[/wiki], vous pouvez immédiatement ajouter 1 nouveau joueur [b][wiki=trois-quarts]Trois-quarts[/wiki][/b] de votre [wiki=fiches-d-equipe]Fiche d'Équipe[/wiki] à votre Box des Réserves. Ceci peut amener votre équipe à compter plus de 16 joueurs pour le restant du match.
 
-Pendant la Séquence d'Après Match, vous pouvez embaucher ce joueur de la même manière que les joueurs Journaliers.
+Pendant la [wiki=jeu-en-ligue#t-sequence-d-apres-match]Séquence d'Après Match[/wiki], vous pouvez embaucher ce joueur de la même manière que les joueurs [wiki=jeu-en-ligue#t-prendre-des-journaliers]Journaliers[/wiki].
 
-On ne peut pas utiliser ce Trait contre des joueurs [b]Gros Bras[/b], ni un joueur ayant les Traits [wiki=decomposition]Décomposition[/wiki], [wiki=regeneration]Régénération[/wiki] ou Minus.
+On ne peut pas utiliser ce Trait contre des joueurs [b][wiki=gros-bras]Gros Bras[/wiki][/b], ni un joueur ayant les Traits [wiki=decomposition]Décomposition[/wiki], [wiki=regeneration]Régénération[/wiki] ou [wiki=minus]Minus[/wiki].

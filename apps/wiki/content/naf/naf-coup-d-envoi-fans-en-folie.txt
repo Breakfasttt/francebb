@@ -6,9 +6,9 @@ sourceKind: NAF
 sourceRef: https://www.thenaf.net/naf-recommendations-and-clarifications-for-bb2025/ — 3. General items
 fields: {"nafKind": "FAQ", "nafSection": "Règles générales", "bookPages": "48", "nafDate": "9 décembre 2026", "clarifies": ["fans-en-folie"]}
 ---
-[b]Kick-off: Cheering fans[/b] — Page(s): 48 — FAQ
+[b]Kick-off: [wiki=fans-en-folie]Cheering fans[/wiki][/b] — Page(s): 48 — FAQ
 
-Bonus potentially transfers to next drive for receiving coach.
+[box]Bonus potentially transfers to next drive for receiving coach.[/box]
 
 === traduction ===
-Le bonus peut passer à la phase suivante pour le Coach qui reçoit.
+[box]Le bonus peut passer à la phase suivante pour le Coach qui reçoit.[/box]

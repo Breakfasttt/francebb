@@ -6,7 +6,7 @@ sourceRef: page 205
 fields: {"ma": "6", "st": "6", "ag": "3+", "pa": "4+", "av": "11+", "cost": 340000, "skills": ["Blocage", "Châtaigne", "Crâne Épais", "Dans le Mille", "Haine (Mort-vivant)", "Lancer de Coéquipier", "Solitaire (4+)"], "playsFor": ["Toute équipe sauf Spot de Sylvanie"], "specialRule": "La Baliste", "keywords": ["Ogre", "Gros Bras"], "megaStar": true, "image": "https://assets.warhammer-community.com/articles/0-2026/august/wc03-08/bb_mtretrospec-aug06-newmini-szwzqxsrek.jpg", "imageSource": "https://www.warhammer-community.com/en-gb/articles/8k8p2xrd/morg-n-thorg-a-blood-bowl-retrospective/"}
 ---
 [b]RÈGLE SPÉCIALE[/b]
-[b]La Baliste :[/b] Une fois par match, quand Morg effectue une [wiki=actions-de-lancer-de-coequipier]Action de Lancer de Coéquipier[/wiki], il peut relancer le Jet de Passe.
+[box][b]La Baliste :[/b] Une fois par match, quand Morg effectue une [wiki=actions-de-lancer-de-coequipier]Action de Lancer de Coéquipier[/wiki], il peut relancer le Jet de Passe.[/box]
 
 === notes ===
 [wiki=les-star-players]Méga-star[/wiki] en Jeu Égal (4 Points de Compétence au lieu de 2, une seule par équipe ; voir [wiki=jeu-egal]Jeu Égal[/wiki]), d'après la liste de Games Workshop ([url=https://assets.warhammer-community.com/eng_20-05_blood_bowl_teamtiers-rhnqpyom8r-4rpfatdubw.pdf]Team Tiers et Méga-stars[/url], mai 2026).

@@ -6,4 +6,4 @@ sourceRef: page 198
 fields: {"ma": "4", "st": "7", "ag": "3+", "pa": "-", "av": "8+", "cost": 80000, "skills": ["Arme Secrète", "Chaîne et Boulet", "Châtaigne", "Minus", "Sans Ballon", "Solitaire (4+)"], "playsFor": ["Bagarre des Terres Arides", "Défi des Bas-fonds"], "specialRule": "Derviche Tourbillonnant", "keywords": ["Gobelin", "Spécial"], "image": "https://assets.warhammer-community.com/articles/0-2026/october/wc12-10/image2-mc2ktfmvee.jpg", "imageSource": "https://www.warhammer-community.com/en-gb/articles/ptpqgwlf/revealed-ripper-bolgrot-and-fungus-take-to-the-gridiron/"}
 ---
 [b]RÈGLE SPÉCIALE[/b]
-[b]Derviche Tourbillonnant :[/b] Une fois par Activation, Fungus peut relancer le D6 quand il détermine dans quelle direction il se déplace.
+[box][b]Derviche Tourbillonnant :[/b] Une fois par Activation, Fungus peut relancer le D6 quand il détermine dans quelle direction il se déplace.[/box]

@@ -6,9 +6,9 @@ sourceKind: NAF
 sourceRef: https://www.thenaf.net/naf-recommendations-and-clarifications-for-bb2025/ — 4. Skills
 fields: {"nafKind": "Errata", "nafSection": "Compétences", "bookPages": "123", "nafDate": "9 décembre 2026", "clarifies": ["toujours-affame"]}
 ---
-[b]Always Hungry[/b] — Page(s): 123 — Errata
+[b][wiki=toujours-affame]Always Hungry[/wiki][/b] — Page(s): 123 — Errata
 
-It is only a Turnover when the eaten player carried the ball.
+[box]It is only a [wiki=principes-generaux#t-le-turnover]Turnover[/wiki] when the eaten player carried the ball.[/box]
 
 === traduction ===
-Ce n'est un Turnover que si le joueur mangé portait le ballon.
+[box]Ce n'est un [wiki=principes-generaux#t-le-turnover]Turnover[/wiki] que si le joueur mangé portait le ballon.[/box]

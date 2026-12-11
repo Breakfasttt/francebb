@@ -6,4 +6,4 @@ sourceKind: GW_BOOK
 sourceRef: page 143
 fields: {"roll": "1"}
 ---
-Chaque fois qu'un joueur d'une des deux équipes entre sur une case contenant une Trappe, quelle qu'en soit la raison, jetez un D6. Sur 1, la Trappe s'ouvre et le joueur y tombe. Faites un Jet de Blessure pour le joueur exactement comme s'il avait été Poussé dans le Public. Si le joueur était en possession du ballon, celui-ci Rebondit depuis la case de la Trappe.
+Chaque fois qu'un joueur d'une des deux équipes entre sur une case contenant une [wiki=le-sol-sacre-de-nuffle#t-le-terrain-de-blood-bowl]Trappe[/wiki], quelle qu'en soit la raison, jetez un D6. Sur 1, la Trappe s'ouvre et le joueur y tombe. Faites un [wiki=armure-et-blessures#t-jets-de-blessure]Jet de Blessure[/wiki] pour le joueur exactement comme s'il avait été [wiki=actions-de-blocage#t-pousse-dans-le-public]Poussé dans le Public[/wiki]. Si le joueur était en possession du ballon, celui-ci [wiki=principes-generaux#t-ballons-rebondissants]Rebondit[/wiki] depuis la case de la Trappe.

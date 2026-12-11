@@ -8,7 +8,7 @@ fields: {"nafKind": "Errata", "nafSection": "Compétences", "bookPages": "124, 1
 ---
 [b]Ball & Chain[/b] — Page(s): 124, 131, FAQ — Errata
 
-Chomped does not stop Ball & Chain player from moving.
+[box]Chomped does not stop Ball & Chain player from moving.[/box]
 
 === traduction ===
-L'état Croqué n'empêche pas le joueur avec Chaîne et Boulet de se déplacer.
+[box]L'état [wiki=grande-gueule]Croqué[/wiki] n'empêche pas le joueur avec [wiki=chaines-et-boulet]Chaîne et Boulet[/wiki] de se déplacer.[/box]

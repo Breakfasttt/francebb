@@ -8,7 +8,7 @@ fields: {"nafKind": "Errata", "nafSection": "Star Players", "bookPages": "195", 
 ---
 [b][wiki=puggy-baconbreath]Puggy Baconbreath[/wiki][/b] — Page(s): 195 — Errata
 
-This can only be applied to his personal dice rolls, not globally.
+[box]This can only be applied to his personal dice rolls, not globally.[/box]
 
 === traduction ===
-Ceci ne s'applique qu'à ses propres jets de dés, pas à tous les jets.
+[box]Ceci ne s'applique qu'à ses propres jets de dés, pas à tous les jets.[/box]

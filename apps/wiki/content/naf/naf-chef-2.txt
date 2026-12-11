@@ -8,7 +8,7 @@ fields: {"nafKind": "Errata", "nafSection": "Compétences", "bookPages": "130", 
 ---
 [b]Leader[/b] — Page(s): 130 — Errata
 
-The re-roll is usable whenever a Leader is on the pitch (also returning from KO or after successful apothecary or regeneration).
+[box]The re-roll is usable whenever a Leader is on the pitch (also returning from KO or after successful apothecary or regeneration).[/box]
 
 === traduction ===
-La relance est utilisable dès qu'un joueur avec Chef est sur le terrain (y compris de retour de K.-O. ou après un Apothicaire ou une Régénération réussis).
+[box]La relance est utilisable dès qu'un joueur avec [wiki=chef]Chef[/wiki] est sur le terrain (y compris de retour de K.-O. ou après un [wiki=armure-et-blessures#t-apothicaires]Apothicaire[/wiki] ou une [wiki=regeneration]Régénération[/wiki] réussis).[/box]

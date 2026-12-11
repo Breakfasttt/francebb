@@ -5,6 +5,6 @@ sourceKind: GW_BOOK
 sourceRef: page 137
 fields: {"category": "Agilité", "usage": "Active"}
 ---
-Quand un joueur adverse tente de quitter la Zone de Tacle de ce joueur suite à une [wiki=esquive]Esquive[/wiki], un Saut ou un Bond, après avoir fait le Test d'Agilité et appliqué les modificateurs et relances éventuelles, ce joueur peut utiliser cette Compétence. Appliquez immédiatement un modificateur de -2 au Test d'Agilité du joueur adverse et placez ce joueur À Terre sur la case que le joueur adverse a quitté.
+Quand un joueur adverse tente de quitter la [wiki=etat-des-joueurs#t-zones-de-tacle]Zone de Tacle[/wiki] de ce joueur suite à une [wiki=actions-de-mouvement#t-esquiver]Esquive[/wiki], un [wiki=saut]Saut[/wiki] ou un [wiki=actions-de-mouvement#t-bondir-par-dessus-des-joueurs]Bond[/wiki], après avoir fait le [wiki=profils-de-joueurs-et-tests-de-caracteristiques#t-7-ag-agilite]Test d'Agilité[/wiki] et appliqué les modificateurs et relances éventuelles, ce joueur peut utiliser cette Compétence. Appliquez immédiatement un modificateur de -2 au Test d'Agilité du joueur adverse et placez ce joueur [wiki=etat-des-joueurs#t-a-terre]À Terre[/wiki] sur la case que le joueur adverse a quitté.
 
 Si un joueur tente de quitter la Zone de Tacle de plusieurs joueurs ayant cette Compétence en même temps, un seul de ces joueurs peut utiliser cette Compétence.

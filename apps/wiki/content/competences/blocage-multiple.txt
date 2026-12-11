@@ -5,11 +5,11 @@ sourceKind: GW_BOOK
 sourceRef: page 124
 fields: {"category": "Force", "usage": "Active"}
 ---
-Quand ce joueur annonce une [wiki=actions-de-blocage]Action de Blocage[/wiki], il peut effectuer deux Actions de Blocage, chacune ciblant un joueur adverse différent qu'il Marque. En ce cas, ce joueur réduit de 2 sa Caractéristique de Force pour la durée des Actions de Blocage. Ces Actions de Blocage se déroulent simultanément, mais mieux vaut séquencer les jets pour plus de clarté. Ceci signifie que les deux Actions de Blocage sont résolues entièrement, même si l'une provoque un Turnover. Ce joueur ne peut pas Poursuivre après ni l'une ni l'autre de ces Actions de Blocage.
+Quand ce joueur annonce une [wiki=actions-de-blocage]Action de Blocage[/wiki], il peut effectuer deux Actions de Blocage, chacune ciblant un joueur adverse différent qu'il [wiki=etat-des-joueurs#t-marquer-et-etre-marque]Marque[/wiki]. En ce cas, ce joueur réduit de 2 sa [wiki=profils-de-joueurs-et-tests-de-caracteristiques#t-6-f-force]Caractéristique de Force[/wiki] pour la durée des Actions de Blocage. Ces Actions de Blocage se déroulent simultanément, mais mieux vaut séquencer les jets pour plus de clarté. Ceci signifie que les deux Actions de Blocage sont résolues entièrement, même si l'une provoque un [wiki=principes-generaux#t-le-turnover]Turnover[/wiki]. Ce joueur ne peut pas [wiki=actions-de-blocage#t-poursuivre]Poursuivre[/wiki] après ni l'une ni l'autre de ces Actions de Blocage.
 
-[faq]Un joueur ciblé par une Action de Blocage d'un joueur utilisant Blocage Multiple peut toujours apporter des Soutiens Défensifs.[/faq]
+[faq]Un joueur ciblé par une Action de Blocage d'un joueur utilisant Blocage Multiple peut toujours apporter des [wiki=actions-de-blocage#t-soutiens-defensifs]Soutiens Défensifs[/wiki].[/faq]
 
-[faq]L'Action de Blocage ne peut pas être remplacée par une Action Spéciale de Poignard ou de Tronçonneuse.[/faq]
+[faq]L'Action de Blocage ne peut pas être remplacée par une [wiki=le-tour-d-equipe#t-actions-speciales]Action Spéciale[/wiki] de [wiki=poignard]Poignard[/wiki] ou de [wiki=tronconneuse]Tronçonneuse[/wiki].[/faq]
 
 [faq]Cette compétence ne peut pas être utilisée durant une [wiki=actions-de-blitz]Action de Blitz[/wiki].[/faq]
 

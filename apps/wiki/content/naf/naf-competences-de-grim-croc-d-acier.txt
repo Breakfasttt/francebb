@@ -8,7 +8,7 @@ fields: {"nafKind": "Errata", "nafSection": "Star Players", "bookPages": "194", 
 ---
 [b][wiki=grim-croc-d-acier]Grim Ironjaw[/wiki]’s Skills[/b] — Page(s): 194 — Errata
 
-Grim can only use either Multiple Block or Frenzy in one Block.
+[box]Grim can only use either Multiple Block or Frenzy in one Block.[/box]
 
 === traduction ===
-Grim ne peut utiliser que Blocage Multiple ou Frénésie lors d'un même Blocage.
+[box]Grim ne peut utiliser que [wiki=blocage-multiple]Blocage Multiple[/wiki] ou [wiki=frenesie]Frénésie[/wiki] lors d'un même [wiki=actions-de-blocage]Blocage[/wiki].[/box]

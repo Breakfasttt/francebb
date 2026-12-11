@@ -6,4 +6,4 @@ sourceRef: page 198
 fields: {"ma": "8", "st": "3", "ag": "2+", "pa": "3+", "av": "8+", "cost": 220000, "skills": ["Esquive", "Nerfs d'Acier", "Réception", "Regard Hypnotique", "Solitaire (4+)", "Sur le Ballon"], "playsFor": ["Ligue des Royaumes Elfiques"], "specialRule": "Danse Hypnotisante", "keywords": ["Elfe", "Receveur"]}
 ---
 [b]RÈGLE SPÉCIALE[/b]
-[b]Danse Hypnotisante :[/b] Une fois par mi-temps, Eldril peut relancer le dé quand il effectue une Action Spéciale de Regard Hypnotique.
+[box][b]Danse Hypnotisante :[/b] Une fois par mi-temps, Eldril peut relancer le dé quand il effectue une [wiki=le-tour-d-equipe#t-actions-speciales]Action Spéciale[/wiki] de [wiki=regard-hypnotique]Regard Hypnotique[/wiki].[/box]

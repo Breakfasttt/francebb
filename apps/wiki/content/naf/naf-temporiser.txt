@@ -8,7 +8,7 @@ fields: {"nafKind": "FAQ", "nafSection": "Règles générales", "bookPages": "33
 ---
 [b]Stalling[/b] — Page(s): 33, 81 — FAQ
 
-The Crowd Takes Action roll may not be rerolled.
+[box]The Crowd Takes Action roll may not be rerolled.[/box]
 
 === traduction ===
-Le jet d'Intervention du Public ne peut pas être relancé.
+[box]Le jet d'[wiki=touchdown#t-temporiser]Intervention du Public[/wiki] ne peut pas être relancé.[/box]

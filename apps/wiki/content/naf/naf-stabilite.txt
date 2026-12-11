@@ -8,7 +8,7 @@ fields: {"nafKind": "Changement depuis BB2020", "nafSection": "Compétences", "b
 ---
 [b]Stand Firm[/b] — Page(s): 128, 136, FAQ — Change
 
-Stand Firm prevents the use of Eye Gouge and Strip Ball.
+[box]Stand Firm prevents the use of Eye Gouge and Strip Ball.[/box]
 
 === traduction ===
-Stabilité empêche l'utilisation de Fourchette et d'Arracher le Ballon.
+[box][wiki=stabilite]Stabilité[/wiki] empêche l'utilisation de [wiki=fourchette]Fourchette[/wiki] et d'[wiki=arracher-le-ballon]Arracher le Ballon[/wiki].[/box]

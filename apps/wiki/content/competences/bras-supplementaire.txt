@@ -5,4 +5,4 @@ sourceKind: GW_BOOK
 sourceRef: page 125
 fields: {"category": "Mutation", "usage": "Active"}
 ---
-Ce joueur applique un modificateur de +1 au Test d'Agilité chaque fois qu'il tente de Réceptionner, Ramasser ou Intercepter le ballon.
+Ce joueur applique un modificateur de +1 au [wiki=profils-de-joueurs-et-tests-de-caracteristiques#t-7-ag-agilite]Test d'Agilité[/wiki] chaque fois qu'il tente de [wiki=actions-de-passe#t-receptionner-le-ballon]Réceptionner[/wiki], [wiki=actions-de-mouvement#t-ramasser-le-ballon]Ramasser[/wiki] ou [wiki=actions-de-passe#t-interceptions]Intercepter[/wiki] le ballon.

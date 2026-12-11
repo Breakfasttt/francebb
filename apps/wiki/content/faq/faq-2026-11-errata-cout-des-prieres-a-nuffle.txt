@@ -7,7 +7,10 @@ sourceRef: Blood Bowl Designer's Commentary, novembre 2026 — https://assets.wa
 fields: {"faqKind": "Errata", "faqStatus": "Nouveau en novembre 2026", "bookPages": "142", "faqDate": "novembre 2026 (publiée le 9 décembre 2026)", "clarifies": ["prieres-a-nuffle", "acheter-des-coups-de-pouce"]}
 ---
 [b]Page 142 – Purchasing Inducements – 0-3 Prayers[/b]
+
 - Change the gold pieces cost to 25,000 gold pieces.
 
 === traduction ===
-Page 142 – Acheter des Coups de Pouce – 0-3 Prières à Nuffle. Le coût passe à 25 000 pièces d'or.
+[b]Page 142 – Acheter des [wiki=acheter-des-coups-de-pouce]Coups de Pouce[/wiki] – 0-3 [wiki=prieres-a-nuffle]Prières à Nuffle[/wiki].[/b]
+
+Le coût passe à 25 000 pièces d'or.

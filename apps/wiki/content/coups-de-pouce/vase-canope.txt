@@ -31,16 +31,16 @@ Once per game, at the start of their team turn, a team that has purchased a Cano
 
 Les Prêtres-liches utilisent des vases canopes pour tout ranger, des fléaux en bouteille à leur collection personnelle de scarabées. Malheureusement, toutes les étiquettes se sont effacées au fil des millénaires !
 
-Une fois par match, au début de son tour d'équipe, une équipe qui a acheté un Vase Canope peut l'ouvrir. Jetez un D6 et consultez le tableau de la page suivante.
+Une fois par match, au début de son [wiki=le-tour-d-equipe]tour d'équipe[/wiki], une équipe qui a acheté un Vase Canope peut l'ouvrir. Jetez un D6 et consultez le tableau de la page suivante.
 
 [table]
 [tr][th]D6[/th][th]Résultat[/th][/tr]
 [tr][td]1[/td][td][b]Malédiction Impie :[/b] Désignez au hasard deux de vos joueurs sur le terrain. Pour la durée de la Phase, ces joueurs réduisent leur M et leur AR de 1.[/td][/tr]
-[tr][td]2[/td][td][b]Bénédiction de Ptra :[/b] Désignez au hasard deux de vos joueurs sur le terrain. Pour la durée de la Phase, ces joueurs gagnent la Compétence Présence Perturbante.[/td][/tr]
-[tr][td]3[/td][td][b]Bénédiction de Basth :[/b] Choisissez un de vos joueurs sur le terrain. Une fois pendant la Phase, quand ce joueur rate un Jet d'Esquive, vous pouvez choisir de le réussir à la place.[/td][/tr]
-[tr][td]4[/td][td][b]Bénédiction de Qu'aph :[/b] Désignez au hasard un de vos joueurs sur le terrain. Pour la durée de la Phase, ce joueur gagne le Trait Farceur.[/td][/tr]
-[tr][td]5[/td][td][b]Bénédiction de Gehep :[/b] Désignez au hasard un de vos joueurs sur le terrain. Pour la durée de la Phase, ces joueurs augmentent leur AR de 1 et gagnent la Compétence Châtaigne.[/td][/tr]
-[tr][td]6[/td][td][b]Bénédictions de Khsar :[/b] Jusqu'à la fin du tour d'équipe, tous les joueurs de votre équipe augmentent leur M de 1. Cependant, à la fin de la Phase, désignez au hasard un joueur qui était sur le terrain à la fin de la Phase. Le joueur désigné est placé dans le Box des Réserves et ne peut pas être placé sur le terrain à la Phase suivante.[/td][/tr]
+[tr][td]2[/td][td][b]Bénédiction de Ptra :[/b] Désignez au hasard deux de vos joueurs sur le terrain. Pour la durée de la Phase, ces joueurs gagnent la Compétence [wiki=presence-perturbante]Présence Perturbante[/wiki].[/td][/tr]
+[tr][td]3[/td][td][b]Bénédiction de Basth :[/b] Choisissez un de vos joueurs sur le terrain. Une fois pendant la Phase, quand ce joueur rate un [wiki=actions-de-mouvement#t-esquiver]Jet d'Esquive[/wiki], vous pouvez choisir de le réussir à la place.[/td][/tr]
+[tr][td]4[/td][td][b]Bénédiction de Qu'aph :[/b] Désignez au hasard un de vos joueurs sur le terrain. Pour la durée de la Phase, ce joueur gagne le Trait [wiki=farceur]Farceur[/wiki].[/td][/tr]
+[tr][td]5[/td][td][b]Bénédiction de Gehep :[/b] Désignez au hasard un de vos joueurs sur le terrain. Pour la durée de la Phase, ces joueurs augmentent leur AR de 1 et gagnent la Compétence [wiki=chataigne]Châtaigne[/wiki].[/td][/tr]
+[tr][td]6[/td][td][b]Bénédictions de Khsar :[/b] Jusqu'à la fin du tour d'équipe, tous les joueurs de votre équipe augmentent leur M de 1. Cependant, à la fin de la Phase, désignez au hasard un joueur qui était sur le terrain à la fin de la Phase. Le joueur désigné est placé dans le [wiki=le-sol-sacre-de-nuffle#t-fosses]Box des Réserves[/wiki] et ne peut pas être placé sur le terrain à la Phase suivante.[/td][/tr]
 [/table]
 
 === notes ===

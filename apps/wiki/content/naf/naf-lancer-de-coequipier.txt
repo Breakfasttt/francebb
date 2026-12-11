@@ -8,7 +8,7 @@ fields: {"nafKind": "Changement depuis BB2020", "nafSection": "Règles général
 ---
 [b]Throw Team-mate[/b] — Page(s): 51, 76 — Change
 
-You may perform a Pass and Throw Team-Mate action in the same turn.
+[box]You may perform a Pass and Throw Team-Mate action in the same turn.[/box]
 
 === traduction ===
-On peut faire une Action de Passe et une Action de Lancer de Coéquipier pendant le même tour.
+[box]On peut faire une [wiki=actions-de-passe]Action de Passe[/wiki] et une [wiki=actions-de-lancer-de-coequipier]Action de Lancer de Coéquipier[/wiki] pendant le même tour.[/box]

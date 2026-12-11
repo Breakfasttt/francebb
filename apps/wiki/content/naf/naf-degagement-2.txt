@@ -6,9 +6,9 @@ sourceKind: NAF
 sourceRef: https://www.thenaf.net/naf-recommendations-and-clarifications-for-bb2025/ — 4. Skills
 fields: {"nafKind": "FAQ", "nafSection": "Compétences", "bookPages": "33, 134", "nafDate": "9 décembre 2026", "clarifies": ["degagement"]}
 ---
-[b]Punt[/b] — Page(s): 33, 134 — FAQ
+[b][wiki=degagement]Punt[/wiki][/b] — Page(s): 33, 134 — FAQ
 
-Team rerolls may be used to reroll direction or distance.
+[box]Team rerolls may be used to reroll direction or distance.[/box]
 
 === traduction ===
-Les relances d'équipe peuvent être utilisées pour relancer la direction ou la distance.
+[box]Les [wiki=principes-generaux#t-relances-d-equipe]relances d[/wiki]'équipe peuvent être utilisées pour relancer la direction ou la distance.[/box]

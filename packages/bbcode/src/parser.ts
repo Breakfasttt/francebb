@@ -134,21 +134,23 @@ export interface BBCodeOptions {
   wikiBaseUrl?: string;
 }
 
-const WIKI_TAG = /\[wiki(?:=([a-z0-9-]{1,80}))?\]([\s\S]*?)\[\/wiki\]/gi;
+const WIKI_TAG = /\[wiki(?:=([a-z0-9-]{1,80})(?:#([a-z0-9-]{1,60}))?)?\]([\s\S]*?)\[\/wiki\]/gi;
 const WIKI_SLUG = /^[a-z0-9](?:[a-z0-9-]{0,78}[a-z0-9])?$/;
 
 /**
  * Lien vers une page du wiki des règles. Il porte `data-wiki-slug` : l'aperçu au survol (@bbfrance/wiki-preview) le
- * reconnaît ainsi. Une adresse de page invalide laisse le texte seul.
+ * reconnaît ainsi. `[wiki=page#repere]` mène à un intertitre précis de la page. Une adresse de page invalide laisse le
+ * texte seul.
  */
 function renderWikiLinks(html: string, wikiBaseUrl: string | undefined): string {
   const base = wikiBaseUrl === undefined ? undefined : wikiBaseUrl.replace(/\/+$/, "");
   const external = base !== undefined && base !== "" && /^https?:\/\/[a-z0-9.:-]+$/i.test(base);
-  return html.replace(WIKI_TAG, (match, slug: string | undefined, label: string) => {
+  return html.replace(WIKI_TAG, (match, slug: string | undefined, anchor: string | undefined, label: string) => {
     const target = (slug ?? label).trim().toLowerCase();
     if (base === undefined || !WIKI_SLUG.test(target) || (base !== "" && !external)) return label;
     const attrs = external ? ' target="_blank" rel="noopener noreferrer"' : "";
-    return `<a href="${base}/fiche/${target}" data-wiki-slug="${target}" class="bb-wiki-link"${attrs}>${label}</a>`;
+    const fragment = anchor ? `#${anchor}` : "";
+    return `<a href="${base}/fiche/${target}${fragment}" data-wiki-slug="${target}" class="bb-wiki-link"${attrs}>${label}</a>`;
   });
 }
 
@@ -209,6 +211,10 @@ export function parseBBCode(text: string, postStatusMap?: QuoteStatusMap, curren
   }
   
   // Alignment blocks
+  // Encadré neutre (exemples du livre dans le wiki) : un bloc à fond léger, sans étiquette ajoutée au texte
+  while (/\[box\]((?:(?!\[box\])[\s\S])*?)\[\/box\]/i.test(html)) {
+    html = html.replace(/\[box\]((?:(?!\[box\])[\s\S])*?)\[\/box\]/i, (match, content) => `<div class="bb-box">${content.trim()}</div>`);
+  }
   while (/\[center\]((?:(?!\[center\])[\s\S])*?)\[\/center\]/i.test(html)) {
     html = html.replace(/\[center\]((?:(?!\[center\])[\s\S])*?)\[\/center\]/i, "<div style='text-align: center;'>$1</div>");
   }
@@ -473,13 +479,14 @@ export function parseInlineBBCode(text: string): string {
     });
   }
   html = html.replace(/\[hr\]/gi, " --- ");
+  html = html.replace(/\[\/?box\]/gi, "");
   html = html.replace(/\[img(?: align=(?:left|right|center))?\].*?\[\/img\]/gi, "📸 Image");
   html = html.replace(/\[youtube(?: align=(?:left|right|center))?\].*?\[\/youtube\]/gi, "🎥 Vidéo");
   html = html.replace(/\[twitch(?:[^\]]*)\].*?\[\/twitch\]/gi, "🎥 Twitch");
   html = html.replace(/\[url=(.*?)\](.*?)\[\/url\]/gi, "$2");
   html = html.replace(/\[url\](.*?)\[\/url\]/gi, "$1");
   html = html.replace(/\[topic=([a-zA-Z0-9_-]+)\](.*?)\[\/topic\]/gi, "📌 $2");
-  html = html.replace(WIKI_TAG, "$2");
+  html = html.replace(WIKI_TAG, "$3");
   html = html.replace(/\[title=[a-z0-9-]+\]([\s\S]*?)\[\/title\]/g, "$1");
   html = html.replace(/\[anchor=[a-z0-9-]+\]/g, "");
   html = html.replace(/\[goto=[a-z0-9-]+\]([\s\S]*?)\[\/goto\]/g, "$1");

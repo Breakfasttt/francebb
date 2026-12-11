@@ -5,6 +5,6 @@ sourceKind: GW_BOOK
 sourceRef: page 134
 fields: {"category": "Agilité", "usage": "Active"}
 ---
-Ce joueur peut tenter de Réceptionner le ballon s'il atterrit sur une case dans sa Zone de Tacle suite à une Passe, un Renvoi ou un Coup d'Envoi. Il ne peut pas utiliser cette Compétence pour tenter de Réceptionner le ballon s'il atterrit sur une case dans sa Zone de Tacle suite à un Rebond.
+Ce joueur peut tenter de [wiki=actions-de-passe#t-receptionner-le-ballon]Réceptionner[/wiki] le ballon s'il atterrit sur une case dans sa [wiki=etat-des-joueurs#t-zones-de-tacle]Zone de Tacle[/wiki] suite à une Passe, un [wiki=actions-de-passe#t-renvois]Renvoi[/wiki] ou un [wiki=le-debut-d-une-phase#t-le-coup-d-envoi]Coup d'Envoi[/wiki]. Il ne peut pas utiliser cette Compétence pour tenter de Réceptionner le ballon s'il atterrit sur une case dans sa Zone de Tacle suite à un [wiki=principes-generaux#t-ballons-rebondissants]Rebond[/wiki].
 
-De plus, ce joueur peut appliquer un modificateur de +1 à ses Test d'Agilité quand il tente de Réceptionner le ballon dans le cadre d'une [wiki=actions-de-passe]Action de Passe[/wiki] s'il est sur la case cible.
+De plus, ce joueur peut appliquer un modificateur de +1 à ses [wiki=profils-de-joueurs-et-tests-de-caracteristiques#t-7-ag-agilite]Test d'Agilité[/wiki] quand il tente de Réceptionner le ballon dans le cadre d'une [wiki=actions-de-passe]Action de Passe[/wiki] s'il est sur la case cible.

@@ -8,7 +8,7 @@ fields: {"nafKind": "Errata", "nafSection": "Règles générales", "bookPages": 
 ---
 [b]Secure the Ball[/b] — Page(s): 46, 59, FAQ — Errata
 
-The -1 modifier from Pouring Rain applies to Secure the Ball.
+[box]The -1 modifier from Pouring Rain applies to Secure the Ball.[/box]
 
 === traduction ===
-Le modificateur de -1 de l'Averse s'applique à la Sécurisation du Ballon.
+[box]Le modificateur de -1 de l'[wiki=averse]Averse[/wiki] s'applique à la [wiki=actions-de-securisation-du-ballon]Sécurisation du Ballon[/wiki].[/box]

@@ -6,4 +6,4 @@ sourceRef: page 207
 fields: {"ma": "7", "st": "2", "ag": "3+", "pa": "4+", "av": "8+", "cost": 120000, "skills": ["Équilibre", "Esquive", "Joueur Déloyal", "Minus", "Monté sur Ressort", "Poids Plume", "Solitaire (4+)", "Sprint"], "playsFor": ["Bagarre des Terres Arides", "Défi des Bas-fonds"], "specialRule": "Schboïng !", "keywords": ["Gobelin", "Spécial"]}
 ---
 [b]RÈGLE SPÉCIALE[/b]
-[b]Schboïng ! :[/b] Une fois par match, quand Scrappa tente d'Intercepter une [wiki=actions-de-passe]Action de Passe[/wiki], il peut jeter un D6. Sur 2+, Scrappa n'a pas besoin de faire un jet pour Intercepter ; à la place, il Intercepte automatiquement l'Action de Passe et prend possession du ballon.
+[box][b]Schboïng ! :[/b] Une fois par match, quand Scrappa tente d'[wiki=actions-de-passe#t-interceptions]Intercepter[/wiki] une [wiki=actions-de-passe]Action de Passe[/wiki], il peut jeter un D6. Sur 2+, Scrappa n'a pas besoin de faire un jet pour Intercepter ; à la place, il Intercepte automatiquement l'Action de Passe et prend possession du ballon.[/box]

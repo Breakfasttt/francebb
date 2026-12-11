@@ -17,7 +17,7 @@ Once per game, if a team has Bretonnian Pastries and a player on the team has be
 
 [b](15 000 pièces d'or) Disponible pour toute équipe[/b]
 
-Une fois par match, si une équipe a des Pâtisseries Bretonniennes et qu'un joueur de l'équipe a été mis K.-O., le Coach peut annoncer qu'il utilise les Pâtisseries Bretonniennes. Le Coach jette un D6 et, sur 2+, le joueur est placé à la place dans le Box des Réserves de sa Fosse. Sur un 1 naturel, le joueur se réveille, mange la pâtisserie et sombre aussitôt dans un coma digestif : il reste K.-O. et les Pâtisseries sont perdues.
+Une fois par match, si une équipe a des Pâtisseries Bretonniennes et qu'un joueur de l'équipe a été mis [wiki=la-fin-d-une-phase#t-retablissement-des-joueurs-k-o]K.-O.[/wiki], le Coach peut annoncer qu'il utilise les Pâtisseries Bretonniennes. Le Coach jette un D6 et, sur 2+, le joueur est placé à la place dans le [wiki=le-sol-sacre-de-nuffle#t-fosses]Box des Réserves de sa Fosse[/wiki]. Sur un 1 naturel, le joueur se réveille, mange la pâtisserie et sombre aussitôt dans un coma digestif : il reste K.-O. et les Pâtisseries sont perdues.
 
 === notes ===
 Contenu du [wiki=spike-journal-19]Spike! Journal 19[/wiki] ([wiki=bretonniens]Bretonniens[/wiki]), en anglais seulement ; texte repris du site communautaire Blood Bowl Base, à vérifier avec le magazine. [wiki=acheter-des-coups-de-pouce]Coup de Pouce[/wiki] de la ligue à thème [wiki=jolly-jouster-cup]Jolly Jouster Cup[/wiki], si le Commissaire de la ligue le permet.

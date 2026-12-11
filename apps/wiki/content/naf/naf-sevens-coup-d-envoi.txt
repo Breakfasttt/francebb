@@ -8,7 +8,7 @@ fields: {"nafKind": "Errata", "nafSection": "Sevens", "bookPages": "SJ22 p10", "
 ---
 [b]Kick-off[/b] — Page(s): SJ22 p10 — Errata
 
-The kicking coach must nominate a target square in the area between the receiving team’s End Zone and Line of Scrimmage, not in No Man’s Land.
+[box]The kicking coach must nominate a target square in the area between the receiving team’s End Zone and Line of Scrimmage, not in No Man’s Land.[/box]
 
 === traduction ===
-Le Coach qui engage doit désigner une case cible dans la zone entre la Zone d'En-but de l'équipe qui reçoit et la Ligne d'Engagement, pas dans le No Man's Land.
+[box]Le Coach qui engage doit désigner une case cible dans la zone entre la Zone d'En-but de l'équipe qui reçoit et la Ligne d'Engagement, pas dans le [wiki=sevens-le-terrain]No Man[/wiki]'s Land.[/box]

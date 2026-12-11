@@ -1,0 +1,10 @@
+---
+type: SECTION
+title: Règles spéciales
+sortKey: 120
+sourceKind: COMMUNITY
+fields: {"group":"Équipes et joueurs","homeOrder":120,"image":"https://assets.warhammer-community.com/gallery/all/i5qgkb7dbrh4inpe.jpg","imageSource":"https://www.warhammer-community.com/en-gb/articles/xETlPus8/jim-and-bobs-guide-to-blood-bowl-leagues/"}
+---
+
+=== notes ===
+Les règles spéciales d'équipe.

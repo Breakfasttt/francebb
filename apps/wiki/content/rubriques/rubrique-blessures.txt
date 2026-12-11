@@ -1,0 +1,10 @@
+---
+type: SECTION
+title: Blessures
+sortKey: 80
+sourceKind: COMMUNITY
+fields: {"group":"Le jeu","homeOrder":80,"image":"https://assets.warhammer-community.com/articles/0797a4d6-4742-4191-b517-22b9b916cb7b/aeopedyfovxzkgtp.jpg","imageSource":"https://www.warhammer-community.com/en-gb/articles/gLa38mIl/the-only-thing-arriving-with-a-bigger-bang-than-barik-farblasts-bazooka-is-todays-blood-bowl-faq/"}
+---
+
+=== notes ===
+Tableaux de blessure et d'élimination, blessures persistantes.

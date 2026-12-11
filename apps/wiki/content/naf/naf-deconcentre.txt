@@ -8,7 +8,7 @@ fields: {"nafKind": "FAQ", "nafSection": "Règles générales", "bookPages": "39
 ---
 [b]Distracted[/b] — Page(s): 39, FAQ — FAQ
 
-Upon activation, Distracted is removed before declaring an action.
+[box]Upon activation, Distracted is removed before declaring an action.[/box]
 
 === traduction ===
-À l'activation, l'état Déconcentré est retiré avant d'annoncer une action.
+[box]À l'activation, l'état [wiki=etat-des-joueurs#t-deconcentre]Déconcentré[/wiki] est retiré avant d'annoncer une action.[/box]

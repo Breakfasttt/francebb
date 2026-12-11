@@ -5,4 +5,4 @@ sourceKind: GW_BOOK
 sourceRef: page 127
 fields: {"usage": "Passif", "mandatory": true}
 ---
-Appliquez un modificateur de +1 à tout Jet d'Élimination fait contre ce joueur.
+Appliquez un modificateur de +1 à tout [wiki=armure-et-blessures#t-jets-d-elimination]Jet d'Élimination[/wiki] fait contre ce joueur.

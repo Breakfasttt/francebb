@@ -6,11 +6,11 @@ sourceKind: NAF
 sourceRef: https://www.thenaf.net/naf-recommendations-and-clarifications-for-bb2025/ — 4. Skills
 fields: {"nafKind": "Errata", "nafSection": "Compétences", "bookPages": "137, FAQ", "nafDate": "9 décembre 2026", "clarifies": ["appuis-surs"]}
 ---
-[b]Steady Footing[/b] — Page(s): 137, FAQ — Errata
+[b][wiki=appuis-surs]Steady Footing[/wiki][/b] — Page(s): 137, FAQ — Errata
 
-[b]May only be used during the player’s activation.[/b]
+[box][b]May only be used during the player’s activation.[/b][/box]
 
 === traduction ===
-Ne peut être utilisée que pendant l'activation du joueur.
+[box]Ne peut être utilisée que pendant l'activation du joueur.[/box]
 
 [i]En gras sur la page de la NAF : changement depuis la version d'août 2026.[/i]

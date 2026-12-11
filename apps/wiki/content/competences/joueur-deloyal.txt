@@ -5,4 +5,4 @@ sourceKind: GW_BOOK
 sourceRef: page 130
 fields: {"category": "Scélérate", "usage": "Active"}
 ---
-Quand ce joueur effectue une [wiki=actions-d-agression]Action d'Agression[/wiki], il peut appliquer un modificateur de +1 soit au Jet d'Armure, soit au Jet de Blessure. On peut appliquer ce modificateur après avoir fait le jet.
+Quand ce joueur effectue une [wiki=actions-d-agression]Action d'Agression[/wiki], il peut appliquer un modificateur de +1 soit au [wiki=armure-et-blessures]Jet d'Armure[/wiki], soit au [wiki=armure-et-blessures#t-jets-de-blessure]Jet de Blessure[/wiki]. On peut appliquer ce modificateur après avoir fait le jet.

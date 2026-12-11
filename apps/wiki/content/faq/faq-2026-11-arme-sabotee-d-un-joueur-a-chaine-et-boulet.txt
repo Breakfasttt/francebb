@@ -7,9 +7,10 @@ sourceRef: Blood Bowl Designer's Commentary, novembre 2026 — https://assets.wa
 fields: {"faqKind": "Question-réponse", "faqStatus": "Déjà dans la FAQ de mai 2026", "bookPages": "135", "faqDate": "novembre 2026 (publiée le 9 décembre 2026)", "clarifies": ["saboteur", "chaines-et-boulet"]}
 ---
 [b]Q:[/b] If a sabotaged weapon goes off for a player with the Ball & Chain Trait, and a 4+ is rolled, do you make an Injury roll for the player or are they just automatically Knocked Out? (pg. 135)
-[b]A:[/b] The latter. Before an Armour Roll can be made, the player is removed from the pitch and automatically Knocked Out.
+
+[box][b]A:[/b] The latter. Before an Armour Roll can be made, the player is removed from the pitch and automatically Knocked Out.[/box]
 
 === traduction ===
-Q : Si l'arme sabotée d'un joueur avec Chaîne et Boulet se déclenche et qu'on obtient 4+, fait-on un jet de Blessure ou est-il automatiquement K.-O. ? (p. 135)
+[b]Q :[/b] Si l'[wiki=saboteur]arme sabotée[/wiki] d'un joueur avec [wiki=chaines-et-boulet]Chaîne et Boulet[/wiki] se déclenche et qu'on obtient 4+, fait-on un [wiki=armure-et-blessures#t-jets-de-blessure]jet de Blessure[/wiki] ou est-il automatiquement K.-O. ? (p. 135)
 
-R : Automatiquement K.-O. Avant tout Jet d'Armure, le joueur est retiré du terrain et automatiquement mis K.-O.
+[box][b]R :[/b] Automatiquement K.-O. Avant tout [wiki=armure-et-blessures]Jet d'Armure[/wiki], le joueur est retiré du terrain et automatiquement mis K.-O.[/box]

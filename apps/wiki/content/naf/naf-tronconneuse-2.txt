@@ -8,7 +8,7 @@ fields: {"nafKind": "FAQ", "nafSection": "Compétences", "bookPages": "126", "na
 ---
 [b]Chainsaw[/b] — Page(s): 126 — FAQ
 
-No +3 modifier applies on a failed Block against a Chainsaw player.
+[box]No +3 modifier applies on a failed Block against a Chainsaw player.[/box]
 
 === traduction ===
-Aucun modificateur de +3 ne s'applique lors d'un Blocage raté contre un joueur avec Tronçonneuse.
+[box]Aucun modificateur de +3 ne s'applique lors d'un [wiki=actions-de-blocage]Blocage[/wiki] raté contre un joueur avec [wiki=tronconneuse]Tronçonneuse[/wiki].[/box]

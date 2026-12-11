@@ -6,9 +6,9 @@ sourceKind: NAF
 sourceRef: https://www.thenaf.net/naf-recommendations-and-clarifications-for-bb2025/ — 4. Skills
 fields: {"nafKind": "Errata", "nafSection": "Compétences", "bookPages": "124, FAQ", "nafDate": "9 décembre 2026", "clarifies": ["chaines-et-boulet"]}
 ---
-[b]Ball & Chain[/b] — Page(s): 124, FAQ — Errata
+[b][wiki=chaines-et-boulet]Ball & Chain[/wiki][/b] — Page(s): 124, FAQ — Errata
 
-Moving off the pitch causes a Turnover. The player is not automatically KO’d.
+[box]Moving off the pitch causes a [wiki=principes-generaux#t-le-turnover]Turnover[/wiki]. The player is not automatically KO’d.[/box]
 
 === traduction ===
-Sortir du terrain cause un Turnover. Le joueur n'est pas automatiquement K.-O.
+[box]Sortir du terrain cause un [wiki=principes-generaux#t-le-turnover]Turnover[/wiki]. Le joueur n'est pas automatiquement K.-O.[/box]

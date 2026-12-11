@@ -6,4 +6,4 @@ sourceKind: GW_BOOK
 sourceRef: page 143
 fields: {"roll": "11"}
 ---
-Tout joueur de votre équipe qui Réceptionne avec succès le ballon suite à une [wiki=actions-de-passe]Action de Passe[/wiki] gagne 1 PSP.
+Tout joueur de votre équipe qui [wiki=actions-de-passe#t-receptionner-le-ballon]Réceptionne[/wiki] avec succès le ballon suite à une [wiki=actions-de-passe]Action de Passe[/wiki] gagne 1 [wiki=jeu-en-ligue#t-gagner-des-points-de-star-player]PSP[/wiki].

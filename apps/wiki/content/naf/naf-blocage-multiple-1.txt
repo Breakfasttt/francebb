@@ -8,7 +8,7 @@ fields: {"nafKind": "Changement depuis BB2020", "nafSection": "Compétences", "b
 ---
 [b]Multiple Block[/b] — Page(s): 53, 132, FAQ — Change
 
-Multiple Block cannot be used with Special Actions.
+[box]Multiple Block cannot be used with Special Actions.[/box]
 
 === traduction ===
-Blocage Multiple ne peut pas être utilisé avec des Actions Spéciales.
+[box][wiki=blocage-multiple]Blocage Multiple[/wiki] ne peut pas être utilisé avec des [wiki=le-tour-d-equipe#t-actions-speciales]Actions Spéciales[/wiki].[/box]

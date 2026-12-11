@@ -6,11 +6,11 @@ sourceKind: GW_BOOK
 sourceRef: page 215
 ---
 [list]
-[*][b]RA'COPHAGUS L'INAMOVIBLE[/b] – GARDIEN DES TOMBES
-[*][b]TENTAUM L'ÉTRANGE[/b] – BLITZEUR DES ROIS DES TOMBES
-[*][b]IMHOTEP DE LA MER DE FIEL[/b] – TROIS-QUARTS SQUELETTE
+[*][b]RA'COPHAGUS L'INAMOVIBLE[/b] – [wiki=rois-des-tombes-gardien-des-tombes-gros-bras]GARDIEN DES TOMBES[/wiki]
+[*][b]TENTAUM L'ÉTRANGE[/b] – [wiki=rois-des-tombes-squelette-blitzer]BLITZEUR DES ROIS DES TOMBES[/wiki]
+[*][b]IMHOTEP DE LA MER DE FIEL[/b] – [wiki=rois-des-tombes-trois-quart-squelette]TROIS-QUARTS SQUELETTE[/wiki]
 [*][b]KHNUMHOTEP, VEILLEUR DES ROIS[/b] – GARDIEN DES TOMBES
-[*][b]SEEKHEM DES VENTS VIFS[/b] – LANCEUR DES ROIS DES TOMBES
+[*][b]SEEKHEM DES VENTS VIFS[/b] – [wiki=rois-des-tombes-squelette-lanceur]LANCEUR DES ROIS DES TOMBES[/wiki]
 [*][b]NIMROD LE STUDIEUX[/b] – TROIS-QUARTS SQUELETTE
 [*][b]YAKBIM L'ÉTERNEL NÉANT[/b] – TROIS-QUARTS SQUELETTE
 [/list]

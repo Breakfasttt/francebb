@@ -6,9 +6,9 @@ sourceKind: NAF
 sourceRef: https://www.thenaf.net/naf-recommendations-and-clarifications-for-bb2025/ — 3. General items
 fields: {"nafKind": "Errata", "nafSection": "Règles générales", "bookPages": "35, FAQ", "nafDate": "9 décembre 2026", "clarifies": ["principes-generaux"]}
 ---
-[b]Turnovers[/b] — Page(s): 35, FAQ — Errata
+[b][wiki=principes-generaux#t-le-turnover]Turnovers[/wiki][/b] — Page(s): 35, FAQ — Errata
 
-A ball caught by an opponent after a failed Hand-Off is a Turnover.
+[box]A ball caught by an opponent after a failed Hand-Off is a Turnover.[/box]
 
 === traduction ===
-Un ballon réceptionné par un adversaire après une Transmission ratée est un Turnover.
+[box]Un ballon réceptionné par un adversaire après une [wiki=actions-de-transmission]Transmission[/wiki] ratée est un [wiki=principes-generaux#t-le-turnover]Turnover[/wiki].[/box]

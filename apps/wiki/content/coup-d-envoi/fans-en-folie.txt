@@ -6,4 +6,4 @@ sourceKind: GW_BOOK
 sourceRef: page 48
 fields: {"roll": "6"}
 ---
-Chaque Coach jette un D6 et y ajoute le nombre de Cheerleaders sur sa [wiki=fiches-d-equipe]Fiche d'Équipe[/wiki]. La première [wiki=actions-de-blocage]Action de Blocage[/wiki] effectuée lors du prochain Tour du Coach qui a obtenu le résultat le plus élevé reçoit un Soutien Offensif supplémentaire. Si les deux Coachs obtiennent le même résultat, les deux reçoivent ce bénéfice lors de leur prochain Tour.
+Chaque Coach jette un D6 et y ajoute le nombre de [wiki=recruter-une-equipe#t-cheerleaders]Cheerleaders[/wiki] sur sa [wiki=fiches-d-equipe]Fiche d'Équipe[/wiki]. La première [wiki=actions-de-blocage]Action de Blocage[/wiki] effectuée lors du prochain Tour du Coach qui a obtenu le résultat le plus élevé reçoit un [wiki=actions-de-blocage#t-soutiens-offensifs]Soutien Offensif[/wiki] supplémentaire. Si les deux Coachs obtiennent le même résultat, les deux reçoivent ce bénéfice lors de leur prochain Tour.

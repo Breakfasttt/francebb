@@ -7,9 +7,10 @@ sourceRef: Blood Bowl Designer's Commentary, novembre 2026 — https://assets.wa
 fields: {"faqKind": "Question-réponse", "faqStatus": "Déjà dans la FAQ de mai 2026", "bookPages": "132", "faqDate": "novembre 2026 (publiée le 9 décembre 2026)", "clarifies": ["petit-remontant"]}
 ---
 [b]Q:[/b] Can a player benefit from the Pick-me-up Trait if the player with the Trait is Distracted? (pg. 132)
-[b]A.[/b] No.
+
+[box][b]A.[/b] No.[/box]
 
 === traduction ===
-Q : Un joueur peut-il profiter du Trait Petit Remontant si le joueur qui a ce Trait est Déconcentré ? (p. 132)
+[b]Q :[/b] Un joueur peut-il profiter du Trait [wiki=petit-remontant]Petit Remontant[/wiki] si le joueur qui a ce Trait est [wiki=etat-des-joueurs#t-deconcentre]Déconcentré[/wiki] ? (p. 132)
 
-R : Non.
+[box][b]R :[/b] Non.[/box]

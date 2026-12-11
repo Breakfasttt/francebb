@@ -7,8 +7,11 @@ sourceRef: Blood Bowl Designer's Commentary, novembre 2026 — https://assets.wa
 fields: {"faqKind": "Errata", "faqStatus": "Nouveau en novembre 2026", "bookPages": "162", "faqDate": "novembre 2026 (publiée le 9 décembre 2026)", "clarifies": ["bretonniens", "bretonniens-chevalier-du-graal"]}
 ---
 [b]Page 162 – Bretonnian Teams – Grail Knight[/b]
+
 - Change ST from 4
 - Change Cost to 100,000
 
 === traduction ===
-Page 162 – Équipes de Bretonniens – Chevalier du Graal. La Force passe à 4 (le PDF écrit « Change ST from 4 » : erreur de rédaction, le passage à 4 est confirmé). Le coût passe à 100 000.
+[b]Page 162 – Équipes de [wiki=bretonniens]Bretonniens[/wiki] – [wiki=bretonniens-chevalier-du-graal]Chevalier du Graal[/wiki].[/b]
+
+La [wiki=profils-de-joueurs-et-tests-de-caracteristiques#t-6-f-force]Force[/wiki] passe à 4 (le PDF écrit « Change ST from 4 » : erreur de rédaction, le passage à 4 est confirmé). Le coût passe à 100 000.

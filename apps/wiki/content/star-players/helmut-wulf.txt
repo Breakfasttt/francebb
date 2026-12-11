@@ -6,4 +6,4 @@ sourceRef: page 202
 fields: {"ma": "6", "st": "3", "ag": "3+", "pa": "-", "av": "9+", "cost": 140000, "skills": ["Arme Secrète", "Pro", "Sans Ballon", "Solitaire (4+)", "Stabilité", "Tronçonneuse"], "playsFor": ["Classique du Vieux Monde"], "specialRule": "Vieux Pro", "keywords": ["Humain", "Spécial"]}
 ---
 [b]RÈGLE SPÉCIALE[/b]
-[b]Vieux Pro :[/b] Une fois par match, Helmut peut utiliser sa compétence Pro pour relancer un unique dé d'un jet d'Armure.
+[box][b]Vieux Pro :[/b] Une fois par match, Helmut peut utiliser sa compétence [wiki=pro]Pro[/wiki] pour relancer un unique dé d'un [wiki=armure-et-blessures]jet d'Armure[/wiki].[/box]

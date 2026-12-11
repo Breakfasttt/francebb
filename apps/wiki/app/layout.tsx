@@ -22,7 +22,7 @@ const wikiFont = localFont({
 });
 
 export const metadata: Metadata = {
-  title: { default: "Règles de Blood Bowl — FranceBB", template: "%s — Règles FranceBB" },
+  title: { default: "Règles de Blood Bowl — WikiFranceBB", template: "%s — WikiFranceBB" },
   description: "Les règles de Blood Bowl 2025, la FAQ de Games Workshop et les recommandations de la NAF, page par page.",
 };
 

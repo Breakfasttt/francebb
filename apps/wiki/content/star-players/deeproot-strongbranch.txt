@@ -6,4 +6,4 @@ sourceRef: page 197
 fields: {"ma": "2", "st": "7", "ag": "5+", "pa": "4+", "av": "11+", "cost": 280000, "skills": ["Blocage", "Bras Musclé", "Châtaigne", "Crâne Épais", "Dans le Mille", "Lancer de Coéquipier", "Solitaire (4+)", "Stabilité", "Timmm-ber!"], "playsFor": ["Ligue Sylvestre"], "specialRule": "Fiable", "keywords": ["Homme-arbre", "Gros Bras"]}
 ---
 [b]RÈGLE SPÉCIALE[/b]
-[b]Fiable :[/b] Si Deeproot fait une Maladresse sur Lancer quand il effectue une [wiki=actions-de-lancer-de-coequipier]Action de Lancer de Coéquipier[/wiki], le joueur lancé Rebondit normalement mais atterrit sans mal automatiquement.
+[box][b]Fiable :[/b] Si Deeproot fait une [wiki=actions-de-lancer-de-coequipier#t-maladresse-sur-lancer]Maladresse sur Lancer[/wiki] quand il effectue une [wiki=actions-de-lancer-de-coequipier]Action de Lancer de Coéquipier[/wiki], le joueur lancé [wiki=principes-generaux#t-ballons-rebondissants]Rebondit[/wiki] normalement mais atterrit sans mal automatiquement.[/box]

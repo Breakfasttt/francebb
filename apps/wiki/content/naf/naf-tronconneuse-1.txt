@@ -8,7 +8,7 @@ fields: {"nafKind": "Changement depuis BB2020", "nafSection": "Compétences", "b
 ---
 [b]Chainsaw[/b] — Page(s): 126, 131 — Change
 
-Mighty Blow can be applied to armor or injury roll when blocking a player with Chainsaw, in addition to +3 modifier.
+[box]Mighty Blow can be applied to armor or injury roll when blocking a player with Chainsaw, in addition to +3 modifier.[/box]
 
 === traduction ===
-Châtaigne peut s'appliquer au jet d'Armure ou de Blessure quand on bloque un joueur avec Tronçonneuse, en plus du modificateur de +3.
+[box][wiki=chataigne]Châtaigne[/wiki] peut s'appliquer au [wiki=armure-et-blessures]jet d[/wiki]'Armure ou de Blessure quand on bloque un joueur avec [wiki=tronconneuse]Tronçonneuse[/wiki], en plus du modificateur de +3.[/box]

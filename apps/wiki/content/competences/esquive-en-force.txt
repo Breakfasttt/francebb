@@ -5,4 +5,4 @@ sourceKind: GW_BOOK
 sourceRef: page 128
 fields: {"category": "Force", "usage": "Active"}
 ---
-Une fois par Tour, quand ce joueur tente d'Esquiver, il peut appliquer un modificateur de +1 au Test d'Agilité s'il a une Caractéristique de Force de 3 ou moins, un modificateur de +2 au Test d'Agilité s'il a une Caractéristique de Force de 4, ou un modificateur de +3 au Test d'Agilité s'il a une Caractéristique de Force de 5 ou plus.
+Une fois par Tour, quand ce joueur tente d'[wiki=actions-de-mouvement#t-esquiver]Esquiver[/wiki], il peut appliquer un modificateur de +1 au [wiki=profils-de-joueurs-et-tests-de-caracteristiques#t-7-ag-agilite]Test d'Agilité[/wiki] s'il a une [wiki=profils-de-joueurs-et-tests-de-caracteristiques#t-6-f-force]Caractéristique de Force[/wiki] de 3 ou moins, un modificateur de +2 au Test d'Agilité s'il a une Caractéristique de Force de 4, ou un modificateur de +3 au Test d'Agilité s'il a une Caractéristique de Force de 5 ou plus.

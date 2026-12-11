@@ -8,7 +8,7 @@ fields: {"nafKind": "FAQ", "nafSection": "Compétences", "bookPages": "39, 133",
 ---
 [b]Pile Driver[/b] — Page(s): 39, 133 — FAQ
 
-Pile Driver may be used in the opponent’s turn on a failed Block.
+[box]Pile Driver may be used in the opponent’s turn on a failed Block.[/box]
 
 === traduction ===
-Marteau-pilon peut être utilisé pendant le tour de l'adversaire sur un Blocage raté.
+[box][wiki=marteau-pilon]Marteau-pilon[/wiki] peut être utilisé pendant le tour de l'adversaire sur un [wiki=actions-de-blocage]Blocage[/wiki] raté.[/box]

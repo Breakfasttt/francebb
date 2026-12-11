@@ -8,7 +8,7 @@ fields: {"nafKind": "FAQ", "nafSection": "Compétences", "bookPages": "128, 136,
 ---
 [b]Hit and Run[/b] — Page(s): 128, 136, FAQ — FAQ
 
-Hit and Run may be used with Stab on a Blitz Action. Activation still ends.
+[box]Hit and Run may be used with Stab on a Blitz Action. Activation still ends.[/box]
 
 === traduction ===
-Frappe-et-court peut être utilisée avec Poignard lors d'une Action de Blitz. L'activation prend quand même fin.
+[box][wiki=frappe-et-court]Frappe-et-court[/wiki] peut être utilisée avec [wiki=poignard]Poignard[/wiki] lors d'une [wiki=actions-de-blitz]Action de Blitz[/wiki]. L'activation prend quand même fin.[/box]

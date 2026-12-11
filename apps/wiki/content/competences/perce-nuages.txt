@@ -5,4 +5,4 @@ sourceKind: GW_BOOK
 sourceRef: page 132
 fields: {"category": "Passe", "usage": "Active"}
 ---
-Quand ce joueur effectue une [wiki=actions-de-passe]Action de Passe[/wiki], les joueurs adverses ne peuvent pas tenter d'Intercepter le ballon.
+Quand ce joueur effectue une [wiki=actions-de-passe]Action de Passe[/wiki], les joueurs adverses ne peuvent pas tenter d'[wiki=actions-de-passe#t-interceptions]Intercepter[/wiki] le ballon.

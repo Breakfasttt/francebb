@@ -5,4 +5,4 @@ sourceKind: GW_BOOK
 sourceRef: page 130
 fields: {"usage": "Actif"}
 ---
-Ce joueur peut annoncer l'Action Lancer de Coéquipier comme décrit en page 76.
+Ce joueur peut annoncer l'Action Lancer de Coéquipier comme décrit en [wiki=actions-de-lancer-de-coequipier]page 76[/wiki].

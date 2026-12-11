@@ -6,9 +6,9 @@ sourceKind: NAF
 sourceRef: https://www.thenaf.net/naf-recommendations-and-clarifications-for-bb2025/ — 4. Skills
 fields: {"nafKind": "FAQ", "nafSection": "Compétences", "bookPages": "63, 137", "nafDate": "9 décembre 2026", "clarifies": ["appuis-surs"]}
 ---
-[b]Steady Footing[/b] — Page(s): 63, 137 — FAQ
+[b][wiki=appuis-surs]Steady Footing[/wiki][/b] — Page(s): 63, 137 — FAQ
 
-The decision to Follow-Up happens before any other dice are rolled.
+[box]The decision to Follow-Up happens before any other dice are rolled.[/box]
 
 === traduction ===
-La décision de Suivre se prend avant de jeter tout autre dé.
+[box]La décision de [wiki=actions-de-blocage#t-poursuivre]Suivre[/wiki] se prend avant de jeter tout autre dé.[/box]

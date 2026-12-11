@@ -295,6 +295,15 @@
   margin-top: 0;
 }
 
+/* Encadré neutre ([box]) : exemples du livre, à part du texte de la règle */
+.bb-box {
+  margin: 0.75rem 0;
+  padding: 0.75rem 1rem;
+  border: 1px solid var(--bb-border);
+  border-radius: var(--bb-radius-md);
+  background: var(--bb-surface-2);
+}
+
 /* Repères dans une page ([anchor], [goto]) : le repère ne prend pas de place, le renvoi a l'allure d'un lien discret */
 .bb-anchor {
   scroll-margin-top: 5rem;

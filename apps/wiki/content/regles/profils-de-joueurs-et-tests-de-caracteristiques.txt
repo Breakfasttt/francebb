@@ -8,28 +8,30 @@ sourceRef: pages 36-37
 [b]Les joueurs de Blood Bowl sont pétris de noblesse; ils pratiquent le jeu divin de Nuffle à grand renfort d'une habileté, d'une grâce, d'une puissance et d'une agilité dont le commun des mortels ne peut que rêver. Du moins, c'est ce dont ils sont convaincus ! Dans tous les cas, ils foulent le gazon et l'astrogranite en quête de célébrité et de gloire pour leur équipe, et pour divertir les dizaines de fans qui ont payé de leur poche pour les voir jouer. Même les blessures les plus graves ne sauraient empêcher un sportif de jouer et, parfois, même la mort ne représente qu'un désagrément mineur ![/b]
 
 [b]PROFIL DE JOUEUR[/b]
-Chaque joueur est doté d'une série de Caractéristiques, Compétences et Traits qui forment collectivement son profil. Cet enchaînement de lettres, de chiffres et de mots peut vous sembler déroutant de prime abord, mais nous allons vous expliquer ce que tout cela signifie : vous allez tout comprendre en un tournemain !
+Chaque joueur est doté d'une série de Caractéristiques, [wiki=competences]Compétences[/wiki] et [wiki=traits]Traits[/wiki] qui forment collectivement son profil. Cet enchaînement de lettres, de chiffres et de mots peut vous sembler déroutant de prime abord, mais nous allons vous expliquer ce que tout cela signifie : vous allez tout comprendre en un tournemain !
 
 [b]1. NOM DU JOUEUR[/b]
 Pour faire simple, c'est le nom du type du joueur, et on l'utilise pour déterminer le profil dont on parle.
 
 [b]2. MOTS-CLÉS[/b]
-Ce sont les mots-clés du joueur. Ici, on peut voir que ce profil a les mots-clés Humain et Blitzer.
+Ce sont les [wiki=principes-generaux#t-mots-cles]mots-clés[/wiki] du joueur. Ici, on peut voir que ce profil a les mots-clés [wiki=humain]Humain[/wiki] et [wiki=blitzeur]Blitzer[/wiki].
 
 [b]3. QTÉ – QUANTITÉ[/b]
-Ceci indique combien de fois on peut prendre ce joueur dans une équipe. Par exemple, si le type d'un joueur a une Quantité de 0-2, alors on ne peut pas prendre plus de deux joueurs de ce type dans une équipe.
+Ceci indique combien de fois on peut prendre ce joueur dans une équipe.
+
+[box][b]Par exemple[/b], si le type d'un joueur a une Quantité de 0-2, alors on ne peut pas prendre plus de deux joueurs de ce type dans une équipe.[/box]
 
 [b]4. COÛT[/b]
 Il s'agit du coût en pièces d'or nécessaire pour recruter ce joueur sur votre [wiki=fiches-d-equipe]Fiche d'Équipe[/wiki]. On parle aussi de Frais d'Embauche du joueur.
 
 [b]5. M – MOUVEMENT[/b]
-Il s'agit du nombre de cases qu'un joueur peut parcourir lors d'une [wiki=actions-de-mouvement]Action de Mouvement[/wiki]. Les Actions de Mouvement sont couvertes en détail en page 54.
+Il s'agit du nombre de cases qu'un joueur peut parcourir lors d'une [wiki=actions-de-mouvement]Action de Mouvement[/wiki]. Les Actions de Mouvement sont couvertes en détail en [wiki=actions-de-mouvement]page 54[/wiki].
 
 [b]6. F – FORCE[/b]
-Il s'agit de la force physique d'un joueur. Plus la valeur est élevée, plus le joueur est fort. La Force est utilisée lors d'une [wiki=actions-de-blocage]Action de Blocage[/wiki], détaillée en page 60.
+Il s'agit de la force physique d'un joueur. Plus la valeur est élevée, plus le joueur est fort. La Force est utilisée lors d'une [wiki=actions-de-blocage]Action de Blocage[/wiki], détaillée en [wiki=actions-de-blocage]page 60[/wiki].
 
 [b]7. AG – AGILITÉ[/b]
-Elle représente l'adresse et la dextérité d'un joueur, et est représentée par un résultat requis (ex : 3+). Quand on demande à un joueur de faire un Test d'Agilité, il jette un D6 et compare la valeur du résultat à sa Caractéristique d'Agilité pour voir si le test est réussi ou non.
+Elle représente l'adresse et la dextérité d'un joueur, et est représentée par un [wiki=principes-generaux#t-jets-a-resultat-requis]résultat requis[/wiki] (ex : 3+). Quand on demande à un joueur de faire un Test d'Agilité, il jette un [wiki=l-equipement-du-sport#t-d6]D6[/wiki] et compare la valeur du résultat à sa Caractéristique d'Agilité pour voir si le test est réussi ou non.
 
 [b]8. CP – CAPACITÉ DE PASSE[/b]
 Elle illustre l'aptitude du joueur à lancer le ballon, et est représentée par un résultat requis (ex : 3+). Si le joueur doit faire un Test de Capacité de Passe, il jette un D6 et compare la valeur du résultat à sa Caractéristique de Capacité de Passe pour voir si le test est réussi.
@@ -37,7 +39,7 @@ Elle illustre l'aptitude du joueur à lancer le ballon, et est représentée par
 [b]9. AR – ARMURE[/b]
 L'Armure illustre la robustesse du joueur, et est représentée par un résultat requis (ex : 9+). Ceci peut-être dû aux protections que porte le joueur, sa résistance naturelle aux chocs, voire un peu des deux !
 
-Parfois, les règles demandent qu'on fasse un Jet d'Armure contre un joueur. En ce cas, le Coach adverse jette 2D6 et compare la valeur du résultat à l'Armure du Joueur. Si le Jet d'Armure rate, rien ne se passe : l'armure du joueur a sauvé ce dernier, cette fois. Si le Jet d'Armure réussit, alors l'armure du joueur est "pénétrée" et il risque d'être blessé. Les blessures sont expliquées en page 66.
+Parfois, les règles demandent qu'on fasse un [wiki=armure-et-blessures]Jet d'Armure[/wiki] contre un joueur. En ce cas, le Coach adverse jette 2D6 et compare la valeur du résultat à l'Armure du Joueur. Si le Jet d'Armure rate, rien ne se passe : l'armure du joueur a sauvé ce dernier, cette fois. Si le Jet d'Armure réussit, alors l'armure du joueur est "pénétrée" et il risque d'être blessé. Les blessures sont expliquées en [wiki=armure-et-blessures]page 66[/wiki].
 
 Les Caractéristiques ont une valeur maximum et minimum, et on ne peut jamais les améliorer ni les réduire au-delà ou en deçà des valeurs indiquées ci-dessous. De plus, on ne peut jamais améliorer plus de deux fois une Caractéristique.
 
@@ -57,6 +59,6 @@ Les Traits sont des capacités intrinsèques aux individus qui en disposent, et 
 [b]11. PRINCIPALE & SECONDAIRE[/b]
 Au cours d'une ligue, les joueurs auront l'opportunité d'ajouter de nouvelles Compétences à leur répertoire. Ces sections montrent quels types de Compétence correspondent aux forces du joueur, et qu'il peut donc apprendre plus facilement (Principale) et lesquels lui demandent plus d'efforts à perfectionner (Secondaire).
 
-Ne vous inquiétez pas de ceci pour l'heure, car le gain de Compétences sera couvert plus loin, en page 97.
+Ne vous inquiétez pas de ceci pour l'heure, car le gain de Compétences sera couvert plus loin, en [wiki=jeu-en-ligue]page 97[/wiki].
 === notes ===
 Le livre illustre ces rubriques par la carte d'un joueur, Chevalier du Graal : Humain, Blitzeur (0-2), 95 000 PO, M 7, F 3, AG 3+, CP 4+, AR 10+, Compétences & Traits : [wiki=appuis-surs]Appuis Sûrs[/wiki], [wiki=blocage]Blocage[/wiki], [wiki=intrepide]Intrépide[/wiki] ; Développement de joueur : Principales : Force, Générales ; Secondaire : Agilité. Les numéros 1 à 11 renvoient aux parties de cette carte.

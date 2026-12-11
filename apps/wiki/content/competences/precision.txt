@@ -5,4 +5,4 @@ sourceKind: GW_BOOK
 sourceRef: page 133
 fields: {"category": "Passe", "usage": "Active"}
 ---
-Quand ce joueur effectue une [wiki=actions-de-passe]Action de Passe[/wiki] qui est une Passe Rapide ou une Passe Courte, il peut appliquer un modificateur de +1 au Test de Capacité de Passe.
+Quand ce joueur effectue une [wiki=actions-de-passe]Action de Passe[/wiki] qui est une [wiki=actions-de-passe#t-mesurer-la-portee]Passe Rapide[/wiki] ou une Passe Courte, il peut appliquer un modificateur de +1 au Test de [wiki=profils-de-joueurs-et-tests-de-caracteristiques#t-8-cp-capacite-de-passe]Capacité de Passe[/wiki].

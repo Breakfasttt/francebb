@@ -5,4 +5,4 @@ sourceKind: GW_BOOK
 sourceRef: page 128
 fields: {"category": "Agilité", "usage": "Active"}
 ---
-Une fois par Tour, ce joueur peut relancer un unique D6 quand il tente de Foncer.
+Une fois par Tour, ce joueur peut relancer un unique D6 quand il tente de [wiki=actions-de-mouvement#t-foncer]Foncer[/wiki].

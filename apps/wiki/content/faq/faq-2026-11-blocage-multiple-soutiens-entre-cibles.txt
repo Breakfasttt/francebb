@@ -7,9 +7,10 @@ sourceRef: Blood Bowl Designer's Commentary, novembre 2026 — https://assets.wa
 fields: {"faqKind": "Question-réponse", "faqStatus": "Déjà dans la FAQ de mai 2026", "bookPages": "132", "faqDate": "novembre 2026 (publiée le 9 décembre 2026)", "clarifies": ["blocage-multiple"]}
 ---
 [b]Q:[/b] If a player is using Multiple Block to make Blocks against two opposition players, can those players provide Defensive Assists to one another? (pg. 132)
-[b]A:[/b] Yes, if they would normally provide Defensive Assists. As both Blocks happen simultaneously, determine how many Defensive Assists a target will get as normal, including the other target player, then roll the Block Dice.
+
+[box][b]A:[/b] Yes, if they would normally provide Defensive Assists. As both Blocks happen simultaneously, determine how many Defensive Assists a target will get as normal, including the other target player, then roll the Block Dice.[/box]
 
 === traduction ===
-Q : Si un joueur utilise Blocage Multiple pour bloquer deux adversaires, ceux-ci peuvent-ils se fournir des Soutiens Défensifs ? (p. 132)
+[b]Q :[/b] Si un joueur utilise [wiki=blocage-multiple]Blocage Multiple[/wiki] pour bloquer deux adversaires, ceux-ci peuvent-ils se fournir des [wiki=actions-de-blocage#t-soutiens-defensifs]Soutiens Défensifs[/wiki] ? (p. 132)
 
-R : Oui, s'ils fourniraient normalement des Soutiens Défensifs. Comme les deux Blocages ont lieu en même temps, déterminez normalement les Soutiens Défensifs de chaque cible, en comptant l'autre cible, puis jetez les Dés de Blocage.
+[box][b]R :[/b] Oui, s'ils fourniraient normalement des Soutiens Défensifs. Comme les deux Blocages ont lieu en même temps, déterminez normalement les Soutiens Défensifs de chaque cible, en comptant l'autre cible, puis jetez les [wiki=actions-de-blocage#t-des-de-blocage]Dés de Blocage[/wiki].[/box]

@@ -6,4 +6,4 @@ sourceRef: page 199
 fields: {"ma": "5", "st": "4", "ag": "4+", "pa": "6+", "av": "9+", "cost": 175000, "skills": ["Blocage", "Griffes", "Juggernaut", "Projection", "Solitaire (4+)", "Stabilité"], "playsFor": ["Défi des Bas-fonds"], "specialRule": "Ruée Frénétique", "keywords": ["Skaven", "Bloqueur"]}
 ---
 [b]RÈGLE SPÉCIALE[/b]
-[b]Ruée Frénétique :[/b] Une fois par mi-temps, quand Glart déclare une [wiki=actions-de-blitz]Action de Blitz[/wiki], il peut gagner la Compétence [wiki=frenesie]Frénésie[/wiki] jusqu'à la fin de son activation. Glart ne peut pas utiliser la Compétence [wiki=projection]Projection[/wiki] à un Tour auquel il utilise cette règle spéciale.
+[box][b]Ruée Frénétique :[/b] Une fois par mi-temps, quand Glart déclare une [wiki=actions-de-blitz]Action de Blitz[/wiki], il peut gagner la Compétence [wiki=frenesie]Frénésie[/wiki] jusqu'à la fin de son activation. Glart ne peut pas utiliser la Compétence [wiki=projection]Projection[/wiki] à un Tour auquel il utilise cette règle spéciale.[/box]
