@@ -3,7 +3,7 @@ type: STAR_PLAYER
 title: Dribl
 sourceKind: GW_BOOK
 sourceRef: page 197
-fields: {"ma": "8", "st": "2", "ag": "3+", "pa": "4+", "av": "8+", "cost": 230000, "skills": ["Agression Éclair", "Esquive", "Glissade Contrôlée", "Joueur Déloyal", "Minus", "Solitaire (4+)", "Sournois"], "playsFor": ["Super-ligue de Lustrie"], "keywords": ["Skink", "Spécial"], "specialRule": "Duo Sournois"}
+fields: {"ma": "8", "st": "2", "ag": "3+", "pa": "4+", "av": "8+", "cost": 230000, "skills": ["Agression Éclair", "Esquive", "Glissade Contrôlée", "Joueur Déloyal", "Minus", "Solitaire (4+)", "Sournois"], "playsFor": ["Super-ligue de Lustrie"], "keywords": ["Skink", "Spécial"], "specialRule": "Duo Sournois", "image": "https://assets.warhammer-community.com/articles/73a793de-2b3d-47c7-a4f6-b709f39d2778/whmuxskmdzrz4axl.jpg", "imageSource": "https://www.warhammer-community.com/en-gb/articles/ayail7mj/drull-and-dribl-are-a-dynamic-duo-of-dirty-players-coming-to-foul-their-way-to-victory/"}
 ---
 [b]PO pour les deux :[/b] 230 000
 

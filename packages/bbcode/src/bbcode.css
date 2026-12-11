@@ -278,6 +278,23 @@
   text-decoration-color: currentColor;
 }
 
+/* Intertitre d'un texte ([title=nom]) : voix Heading, repère visé par le sommaire sous la barre du haut */
+.bb-title {
+  margin: 1.25rem 0 0.25rem;
+  font-family: var(--bb-font-sans);
+  font-stretch: 75%;
+  font-size: 1.05rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+  color: var(--bb-text);
+  scroll-margin-top: 5rem;
+  text-wrap: balance;
+}
+.bb-title:first-child {
+  margin-top: 0;
+}
+
 /* Repères dans une page ([anchor], [goto]) : le repère ne prend pas de place, le renvoi a l'allure d'un lien discret */
 .bb-anchor {
   scroll-margin-top: 5rem;

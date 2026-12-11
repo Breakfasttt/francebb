@@ -3,7 +3,7 @@ type: STAR_PLAYER
 title: Zolcath le Zoat
 sourceKind: GW_BOOK
 sourceRef: page 210
-fields: {"ma": "5", "st": "5", "ag": "4+", "pa": "5+", "av": "10+", "cost": 220000, "skills": ["Châtaigne", "Équilibre", "Juggernaut", "Présence Perturbante", "Queue Préhensile", "Régénération", "Solitaire (4+)"], "playsFor": ["Ligue des Royaumes Elfiques", "Super-ligue de Lustrie"], "specialRule": "\"Excusez-moi, êtes-vous un Zoat ?\"", "keywords": ["Zoat", "Gros Bras"]}
+fields: {"ma": "5", "st": "5", "ag": "4+", "pa": "5+", "av": "10+", "cost": 220000, "skills": ["Châtaigne", "Équilibre", "Juggernaut", "Présence Perturbante", "Queue Préhensile", "Régénération", "Solitaire (4+)"], "playsFor": ["Ligue des Royaumes Elfiques", "Super-ligue de Lustrie"], "specialRule": "\"Excusez-moi, êtes-vous un Zoat ?\"", "keywords": ["Zoat", "Gros Bras"], "image": "https://assets.warhammer-community.com/articles/44872399-4ec9-4d40-88e8-669f535c24e7/k291i79hpt1vkh5r.jpg", "imageSource": "https://www.warhammer-community.com/en-gb/articles/um5xxrsk/zolcath-the-enigma-revealed/"}
 ---
 [b]RÈGLE SPÉCIALE[/b]
 [b]"Excusez-moi, êtes-vous un Zoat ?" :[/b] Une fois par match, quand Zolcath est activé, il peut choisir un joueur adverse à 3 cases ou moins. Le joueur choisi perd immédiatement sa Zone de Tacle jusqu'à sa prochaine activation.

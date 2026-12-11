@@ -1,19 +1,27 @@
-/** Panneau gauche du wiki : les rubriques et leur nombre de pages, la rubrique ouverte marquée. */
+/** Panneau gauche du wiki (ordinateur) : les rubriques en trois groupes, leur nombre de pages, la rubrique ouverte marquée. */
 import Link from "next/link";
 import { PanelLink, PanelTitle } from "@bbfrance/app-shell";
-import { ENTRY_TYPES, type EntryTypeName } from "@/lib/entryTypes";
+import { typeInfo, type EntryTypeName } from "@/lib/entryTypes";
 import { countByType } from "@/lib/entries";
+import { SECTION_GROUPS } from "@/lib/sectionGroups";
 
 export default async function SectionNav({ active }: { active?: EntryTypeName }) {
   const counts = await countByType();
   return (
-    <nav aria-labelledby="sections-title">
-      <PanelTitle id="sections-title">Rubriques</PanelTitle>
-      {ENTRY_TYPES.map((info) => (
-        <PanelLink key={info.type} href={`/${info.section}`} active={info.type === active} count={counts.get(info.type) ?? 0} linkComponent={Link}>
-          {info.label}
-        </PanelLink>
+    <>
+      {SECTION_GROUPS.map((group, i) => (
+        <nav key={group.label} aria-labelledby={`sections-${i}`}>
+          <PanelTitle id={`sections-${i}`}>{group.label}</PanelTitle>
+          {group.types.map((type) => {
+            const info = typeInfo(type);
+            return (
+              <PanelLink key={type} href={`/${info.section}`} active={type === active} count={counts.get(type) ?? 0} linkComponent={Link}>
+                {info.label}
+              </PanelLink>
+            );
+          })}
+        </nav>
       ))}
-    </nav>
+    </>
   );
 }

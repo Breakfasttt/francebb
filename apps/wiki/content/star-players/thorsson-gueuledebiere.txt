@@ -3,7 +3,7 @@ type: STAR_PLAYER
 title: Thorsson Stoutmead
 sourceKind: GW_BOOK
 sourceRef: page 209
-fields: {"ma": "6", "st": "3", "ag": "4+", "pa": "3+", "av": "8+", "cost": 170000, "skills": ["Blocage", "Crâne Épais", "Ivrogne", "Solitaire (4+)"], "playsFor": ["Classique du Vieux Monde", "Super-ligue du Bord du Monde"], "specialRule": "Coup de Fût de Bière", "keywords": ["Humain", "Trois-quarts"]}
+fields: {"ma": "6", "st": "3", "ag": "4+", "pa": "3+", "av": "8+", "cost": 170000, "skills": ["Blocage", "Crâne Épais", "Ivrogne", "Solitaire (4+)"], "playsFor": ["Classique du Vieux Monde", "Super-ligue du Bord du Monde"], "specialRule": "Coup de Fût de Bière", "keywords": ["Humain", "Trois-quarts"], "image": "https://assets.warhammer-community.com/articles/683ea5df-9fe5-4cca-8cab-4d51eff3671b/tjsp2rllehrzzc1c.jpg", "imageSource": "https://www.warhammer-community.com/en-gb/articles/fcvofwmv/the-legendary-thorsson-stoutmead-brings-an-entire-mead-keg-to-the-blood-bowl-pitch/"}
 ---
 [b]RÈGLE SPÉCIALE[/b]
 [b]Coup de Fût de Bière :[/b] Une fois par Phase, au début de son activation, Thorsson peut choisir un joueur adverse à 3 cases ou moins et jeter un D6. Sur 3+, le joueur choisi est immédiatement Plaqué. Sur 2, rien ne se passe. Sur 1, Thorsson Chute. Après avoir utilisé cette règle spéciale, l'activation de Thorsson prend fin.

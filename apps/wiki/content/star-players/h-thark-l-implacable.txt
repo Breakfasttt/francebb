@@ -3,7 +3,7 @@ type: STAR_PLAYER
 title: H'thark l'Implacable
 sourceKind: GW_BOOK
 sourceRef: page 202
-fields: {"ma": "6", "st": "6", "ag": "4+", "pa": "6+", "av": "10+", "cost": 300000, "skills": ["Blocage", "Crâne Épais", "Défenseur", "Équilibre", "Esquive en Force", "Instable", "Juggernaut", "Solitaire (4+)", "Sprint"], "playsFor": ["Bagarre des Terres Arides", "Favoris de Hashut"], "specialRule": "Élan Implacable", "keywords": ["Nain", "Blitzeur"], "megaStar": true}
+fields: {"ma": "6", "st": "6", "ag": "4+", "pa": "6+", "av": "10+", "cost": 300000, "skills": ["Blocage", "Crâne Épais", "Défenseur", "Équilibre", "Esquive en Force", "Instable", "Juggernaut", "Solitaire (4+)", "Sprint"], "playsFor": ["Bagarre des Terres Arides", "Favoris de Hashut"], "specialRule": "Élan Implacable", "keywords": ["Nain", "Blitzeur"], "megaStar": true, "image": "https://assets.warhammer-community.com/pcbwsws5j8gm0y1c.jpg", "imageSource": "https://www.warhammer-community.com/en-gb/articles/Gc9lDoGr/the-new-chao-dwarfs-star-player-is-four-hooves-of-unmitigated-destruction/"}
 ---
 [b]RÈGLE SPÉCIALE[/b]
 [b]Élan Implacable :[/b] Chaque fois que H'Thark effectue une [wiki=actions-de-blocage]Action de Blocage[/wiki] dans le cadre d'une [wiki=actions-de-blitz]Action de Blitz[/wiki], il peut relancer un unique Dé de Blocage.

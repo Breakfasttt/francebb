@@ -3,7 +3,7 @@ type: TEAM
 title: Alliance du Vieux Monde
 sourceKind: GW_BOOK
 sourceRef: page 160
-fields: {"tier": "1", "rerollCost": 70000, "apothecary": true, "specialRules": [], "leagues": ["Classique du Vieux Monde"]}
+fields: {"tier": "1", "rerollCost": 70000, "apothecary": true, "specialRules": [], "leagues": ["Classique du Vieux Monde"], "image": "https://assets.warhammer-community.com/articles/8f764d62-a0b4-49f1-a12c-17e44ef07270/vo2iio4snhlycjyg.jpg", "imageSource": "https://www.warhammer-community.com/en-gb/articles/zzrHVOH4/sunday-preview-four-harbingers-herald-a-new-season-of-warhammer-age-of-sigmar-and-a-fresh-flavour-for-blood-bowl/"}
 ---
 [b]ÉQUIPES CÉLÈBRES : MIDDENHEIM MAULERS, AVERLAND ALL-STARS, BLUCHEIM BERSERKERS[/b]
 Il y a de nombreuses cités dans le Vieux Monde, dont la plupart sont des métropoles grouillantes aux cultures diverses et variées. Même si ces cités abritent principalement des [wiki=humains]Humains[/wiki], on y retrouve régulièrement des [wiki=nains]Nains[/wiki] et des [wiki=halflings]Halflings[/wiki] venus faire du commerce ou faire bénéficier les citadins de leur artisanat. Bien entendu, ces races peuvent également se mélanger sur les terrains de Blood Bowl, et elles forment parfois leurs propres équipes. Ces équipes de l'Alliance du Vieux Monde allient le meilleur de chaque race: la fiabilité des Humains, la robustesse des Nains et la... la chose, quelle qu'elle soit, dans laquelle les Halflings se pensent habiles. Quoi qu'il en soit, les équipes de l'Alliance du Vieux Monde nous prouvent que les Humains, Nains et Halflings peuvent accomplir de grandes choses quand ils acceptent de mettre leurs différences de côté et de jouer ensemble pour la beauté du sport... et pour un gros paquet d'or !

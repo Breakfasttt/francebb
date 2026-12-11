@@ -40,7 +40,7 @@ spacing:
 
 # Design System : FranceBB
 
-> Ce fichier **dirige** l'apparence du site : toute nouvelle page ou refonte s'y conforme. Le thème par défaut est « Saison 3 » (clair, parchemin, barre de navigation rouge, depuis le 22/11/2026) ; les couleurs de l'en-tête de ce fichier sont celles du thème « Sombre », qui reste la référence de la grammaire des couleurs ci-dessous ; la source de vérité des couleurs reste `packages/ui/src/themes/themeData.mjs`, celle des tailles et polices `packages/ui/src/tokens.css`. Le rangement des fichiers et l'outillage technique sont dans le skill `ui`, l'inventaire des composants dans le skill `reuse-first`.
+> Ce fichier **dirige** l'apparence du site : toute nouvelle page ou refonte s'y conforme. Le thème par défaut est « Saison 3 » (clair, parchemin, barre de navigation bleu marine, depuis le 22/11/2026) ; les couleurs de l'en-tête de ce fichier sont celles du thème « Sombre », qui reste la référence de la grammaire des couleurs ci-dessous ; la source de vérité des couleurs reste `packages/ui/src/themes/themeData.mjs`, celle des tailles et polices `packages/ui/src/tokens.css`. Le rangement des fichiers et l'outillage technique sont dans le skill `ui`, l'inventaire des composants dans le skill `reuse-first`.
 
 ## L'idée : la feuille de match
 
@@ -141,7 +141,7 @@ Ces motifs signent un site généré par IA ou un modèle tout fait. Ils sont re
 - tout centré, les grands vides latéraux sur ordinateur, l'espacement identique partout ;
 - plus d'un bouton rouge plein par écran ;
 - les états vides passe-partout (grande icône + « Aucun élément pour l'instant ») ;
-- les logos dessinés ou les images générées : le nom **BBFRANCE** s'écrit en voix Display, sans écusson ;
+- les logos dessinés ou les images générées : le nom **FranceBB** s'écrit en voix Display, sans écusson ;
 - les images de remplissage (placeholder) ;
 - les formules creuses : « Découvrez », « N'hésitez pas », « crucial », « Bienvenue sur la plateforme de référence ».
 

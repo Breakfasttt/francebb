@@ -3,7 +3,7 @@ type: STAR_PLAYER
 title: Anqi Panqi
 sourceKind: GW_BOOK
 sourceRef: page 195
-fields: {"ma": "7", "st": "4", "ag": "5+", "pa": "6+", "av": "10+", "cost": 190000, "skills": ["Blocage", "Instable", "Projection", "Solitaire (4+)", "Stabilité"], "playsFor": ["Super-ligue de Lustrie"], "specialRule": "Coup Sauvage", "keywords": ["Homme-lézard", "Bloqueur"]}
+fields: {"ma": "7", "st": "4", "ag": "5+", "pa": "6+", "av": "10+", "cost": 190000, "skills": ["Blocage", "Instable", "Projection", "Solitaire (4+)", "Stabilité"], "playsFor": ["Super-ligue de Lustrie"], "specialRule": "Coup Sauvage", "keywords": ["Homme-lézard", "Bloqueur"], "image": "https://assets.warhammer-community.com/bb_anqipanqireveal-sept23-mini.jpg", "imageSource": "https://www.warhammer-community.com/en-gb/articles/mfx9p6ij/blocking-balls-like-the-best-in-the-business-another-star-player-returns-from-lustria/"}
 ---
 [b]RÈGLE SPÉCIALE[/b]
 [b]Coup Sauvage :[/b] Une fois par match, quand Anqi Panqi effectue une [wiki=actions-de-blocage]Action de Blocage[/wiki] contre un adversaire, il peut choisir de relancer autant de dés de Blocage qu'il le souhaite.

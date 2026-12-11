@@ -5,6 +5,7 @@
  * Ce fichier n'importe que entryTypes.ts, pour être testé seul (tests/unit/entryFields.test.mjs).
  */
 import type { EntryTypeName } from "./entryTypes";
+import { isGwSourcePage, isWikiImageUrl } from "@bbfrance/wiki-preview/images";
 
 export type FieldKind = "text" | "number" | "list" | "flag" | "image";
 
@@ -96,11 +97,13 @@ const TYPE_FIELDS: Record<EntryTypeName, FieldSpec[]> = {
 
 /**
  * Image de la fiche, commune à toutes les pages : affichée en tête de la fiche de résumé et dans l'aperçu au survol
- * d'un lien. Le wiki n'héberge aucune image : seule une adresse ImgBB (envoyée depuis le formulaire) est acceptée.
+ * d'un lien. Le wiki n'héberge aucune image : une adresse ImgBB (envoyée depuis le formulaire) ou une image laissée sur
+ * un site de Games Workshop (lien direct, avec sa page source pour le crédit).
  */
 export const PICTURE_FIELDS: FieldSpec[] = [
   { key: "image", label: "Image", kind: "image", hint: "Envoie une image : elle est hébergée par ImgBB, pas par le wiki" },
   { key: "imageCaption", label: "Légende de l'image", kind: "text", hint: "Courte, ex. « Griff Oberwald en 2499 »" },
+  { key: "imageSource", label: "Page source de l'image", kind: "text", hint: "Pour une image de Games Workshop : l'adresse de la page où elle se trouve (boutique, Warhammer Community)" },
 ];
 export const PICTURE_KEYS = new Set(PICTURE_FIELDS.map((spec) => spec.key));
 
@@ -108,10 +111,8 @@ export const ENTRY_FIELDS = Object.fromEntries(
   (Object.entries(TYPE_FIELDS) as [EntryTypeName, FieldSpec[]][]).map(([type, specs]) => [type, [...specs, ...PICTURE_FIELDS]])
 ) as Record<EntryTypeName, FieldSpec[]>;
 
-/** Adresse d'image acceptée : une image ImgBB en https, sans caractère qui casserait un attribut. */
-export function isImgbbImageUrl(value: string): boolean {
-  return /^https:\/\/i\.ibb\.co\/[A-Za-z0-9._~\/-]{1,200}$/.test(value);
-}
+/** Adresse d'image acceptée : ImgBB ou un site de Games Workshop (règle commune, @bbfrance/wiki-preview/images). */
+export const isAllowedImageUrl = isWikiImageUrl;
 
 export type FieldValue = string | number | boolean | string[];
 export type EntryFieldValues = Record<string, FieldValue>;
@@ -132,6 +133,11 @@ export function cleanFields(type: EntryTypeName, raw: unknown): { ok: true; fiel
     switch (spec.kind) {
       case "text":
         if (typeof value !== "string" && typeof value !== "number") return { ok: false, error: `« ${spec.label} » doit être un texte.` };
+        if (spec.key === "imageSource") {
+          if (!isGwSourcePage(String(value).trim())) return { ok: false, error: `« ${spec.label} » : l'adresse d'une page d'un site de Games Workshop.` };
+          fields[spec.key] = String(value).trim();
+          break;
+        }
         if (String(value).trim()) fields[spec.key] = String(value).trim().slice(0, MAX_TEXT);
         break;
       case "number": {
@@ -154,7 +160,7 @@ export function cleanFields(type: EntryTypeName, raw: unknown): { ok: true; fiel
       case "image": {
         const url = String(value).trim();
         if (!url) break;
-        if (!isImgbbImageUrl(url)) return { ok: false, error: `« ${spec.label} » : envoie l'image avec le bouton, le wiki n'accepte que les images hébergées par ImgBB.` };
+        if (!isWikiImageUrl(url)) return { ok: false, error: `« ${spec.label} » : envoie l'image avec le bouton, ou colle l'adresse d'une image d'un site de Games Workshop. Le wiki n'héberge aucune image.` };
         fields[spec.key] = url;
         break;
       }

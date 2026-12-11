@@ -3,7 +3,7 @@ type: STAR_PLAYER
 title: Boa Kon'ssstriktr
 sourceKind: GW_BOOK
 sourceRef: page 196
-fields: {"ma": "6", "st": "3", "ag": "3+", "pa": "4+", "av": "9+", "cost": 180000, "skills": ["Esquive", "Glissade Contrôlée", "Libération Contrôlée", "Parade", "Queue Préhensile", "Regard Hypnotique", "Solitaire (4+)"], "playsFor": ["Super-ligue de Lustrie"], "specialRule": "Regarde-moi Dans les Yeux", "keywords": ["Homme-serpent", "Coureur"]}
+fields: {"ma": "6", "st": "3", "ag": "3+", "pa": "4+", "av": "9+", "cost": 180000, "skills": ["Esquive", "Glissade Contrôlée", "Libération Contrôlée", "Parade", "Queue Préhensile", "Regard Hypnotique", "Solitaire (4+)"], "playsFor": ["Super-ligue de Lustrie"], "specialRule": "Regarde-moi Dans les Yeux", "keywords": ["Homme-serpent", "Coureur"], "image": "https://assets.warhammer-community.com/articles/37961471-c64a-46a5-8158-2cb9b2b3c801/dlnfjefk5api4gmm.jpg", "imageSource": "https://www.warhammer-community.com/en-gb/articles/e3hjtvdi/mesmerise-your-way-to-a-touchdown-with-amazon-star-player-boa-konssstriktr/"}
 ---
 [b]RÈGLE SPÉCIALE[/b]
 [b]Regarde-moi Dans les Yeux :[/b] Une fois par match, si Boa commence son activation en Marquan un joueur adverse en possession du ballon, il peut jeter un D6. Sur 1, rien ne se passe, sur 2+, le joueur adverse perd le ballon, Boa prend immédiatement possession du ballon, et l'activation de Boa prend immédiatement fin.

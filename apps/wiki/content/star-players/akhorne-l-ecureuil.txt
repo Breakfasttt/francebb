@@ -3,7 +3,7 @@ type: STAR_PLAYER
 title: Akhorne l'Écureuil
 sourceKind: GW_BOOK
 sourceRef: page 195
-fields: {"ma": "7", "st": "1", "ag": "2+", "pa": "-", "av": "6+", "cost": 80000, "skills": ["Esquive", "Frénésie", "Glissade Contrôlée", "Griffes", "Intrépide", "Microbe", "Minus", "Rétablissement", "Sans Ballon", "Solitaire (4+)"], "playsFor": ["Toute équipe"], "specialRule": "Rage Aveugle", "keywords": ["Écureuil", "Blitzeur"]}
+fields: {"ma": "7", "st": "1", "ag": "2+", "pa": "-", "av": "6+", "cost": 80000, "skills": ["Esquive", "Frénésie", "Glissade Contrôlée", "Griffes", "Intrépide", "Microbe", "Minus", "Rétablissement", "Sans Ballon", "Solitaire (4+)"], "playsFor": ["Toute équipe"], "specialRule": "Rage Aveugle", "keywords": ["Écureuil", "Blitzeur"], "image": "https://assets.warhammer-community.com/articles/686944e0-094a-4222-9ec4-2895b6adc0ab/qwfeasxsa7k6g7cb.jpg", "imageSource": "https://www.warhammer-community.com/en-gb/articles/9rkrfni7/blood-bowl-death-zone-introduces-fast-food-sponsorships-and-mid-game-mutations/"}
 ---
 [b]RÈGLE SPÉCIALE[/b]
 [b]Rage Aveugle :[/b] Akhorne peut choisir de relancer le D6 quand il fait un jet pour la compétence [wiki=intrepide]Intrépide[/wiki].

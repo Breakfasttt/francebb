@@ -30,3 +30,25 @@
     color-scheme: var(--bb-scheme);
   }
 }
+
+/* Liens externes d'un texte (sources, PDF de Games Workshop) : même couleur que les autres liens du wiki, avec une
+   flèche ↗ qui dit qu'ils quittent le site. Le BBCode partagé les colore en rouge par un style en ligne, d'où !important. */
+.bbcode-content-wrapper a[target="_blank"]:not(.bb-wiki-link) {
+  color: var(--bb-text) !important;
+  text-decoration-color: var(--bb-border) !important;
+  text-underline-offset: 4px;
+}
+.bbcode-content-wrapper a[target="_blank"]:not(.bb-wiki-link)::after {
+  content: "\00a0↗";
+  color: var(--bb-text-muted);
+  text-decoration: none;
+  display: inline-block;
+}
+
+/* Figurine détourée sur fond blanc (accueil) : dans les thèmes clairs, le blanc se fond dans la teinte de la case ;
+   dans les thèmes sombres, l'image reste telle quelle (le mélange l'assombrirait). */
+:root:not([data-theme]) .wiki-cutout,
+[data-theme="saison3"] .wiki-cutout,
+[data-theme="naf"] .wiki-cutout {
+  mix-blend-mode: multiply;
+}

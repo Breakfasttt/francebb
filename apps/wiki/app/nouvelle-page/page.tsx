@@ -16,7 +16,7 @@ export default async function NewEntryPage({ searchParams }: Props) {
   const info = ENTRY_TYPES.find((entry) => entry.type === requested) ?? null;
   if (!(await getWikiMember())) redirect(`/connexion?callbackUrl=${encodeURIComponent(`/nouvelle-page${info ? `?type=${info.type}` : ""}`)}`);
   return (
-    <SiteLayout header={<PageHeader title={info ? `Nouvelle page : ${info.singular}` : "Proposer une page"} backHref={info ? `/${info.section}` : "/"} />}>
+    <SiteLayout header={<PageHeader title={info ? `Nouvelle page : ${info.singular}` : "Proposer une page"} backHref={info ? `/${info.section}` : "/"} className="px-0 lg:px-0 xl:px-0" />}>
       <RevisionForm
         type={(info?.type as EntryTypeName | undefined) ?? null}
         defaults={{ title: "", officialText: "", sourceKind: "GW_BOOK", sourceRef: "", translation: "", body: "", tips: "", history: "", fields: {} }}

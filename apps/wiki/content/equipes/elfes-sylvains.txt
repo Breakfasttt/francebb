@@ -3,7 +3,7 @@ type: TEAM
 title: Elfes Sylvains
 sourceKind: GW_BOOK
 sourceRef: page 165
-fields: {"tier": "1", "rerollCost": 50000, "apothecary": true, "specialRules": [], "leagues": ["Ligue des Royaumes Elfiques", "Ligue Sylvestre"]}
+fields: {"tier": "1", "rerollCost": 50000, "apothecary": true, "specialRules": [], "leagues": ["Ligue des Royaumes Elfiques", "Ligue Sylvestre"], "image": "https://assets.warhammer-community.com/articles/eca6648f-726d-4999-9c36-39f6293726aa/9syccmbauxgllye7.jpg", "imageSource": "https://www.warhammer-community.com/en-gb/articles/fiEMyrOp/touchline-tactics-wood-elf-teams/"}
 ---
 [b]ÉQUIPES CÉLÈBRES : ATHELORN AVENGERS, BIL BALI ARCHERS, GREENGLADE ROOTERS[/b]
 Les Elfes Sylvains sont naturellement doués pour le Blood Bowl: aussi vifs qu'une brise printanière et imprédictibles qu'un climat d'automne. En règle générale, l'agilité naturelle des Elfes Sylvains suffit à les tenir à l'écart de tout danger et à esquiver sans effort quand un adversaire belliqueux essaie de les tacler, mais étant donné que ceux-ci refusent le plus souvent de porter des pièces de protection (car cela risquerait de jurer avec leurs coiffures et leurs justaucorps flambant neufs), cela finit rarement bien pour les Elfes quand un adversaire parvient enfin à les jeter à terre ! Leurs équipes peuvent heureusement compter sur les Danseurs de Guerre, des guerriers athlétiques entraînés au corps à corps et capables de venir à bout de n'importe quelle cible. Les autres membres de l'équipe excellent dans le jeu de passe et passent des heures à s'entraîner pour parfaire leurs passes de précision et leurs réceptions acrobatiques.

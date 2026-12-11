@@ -72,9 +72,14 @@ export async function getEntryForEdit(type: EntryTypeName, slug: string) {
   });
 }
 
-/** Recherche plein texte dans les versions courantes (colonne searchVector, configuration french_unaccent). */
-export async function searchEntries(q: string, limit = 30) {
+/**
+ * Recherche plein texte dans les versions courantes (colonne searchVector, configuration french_unaccent). La page
+ * dont le titre est le mot cherché passe en tête (« blocage » → la compétence Blocage), puis celles dont le titre
+ * commence par ce mot, puis le reste par pertinence. `type` limite la recherche à une rubrique.
+ */
+export async function searchEntries(q: string, limit = 30, type: EntryTypeName | null = null) {
   if (q.trim().length < 2) return [];
+  const words = q.trim();
   return prisma.$queryRaw<{ slug: string; title: string; type: EntryTypeName; headline: string }[]>`
     WITH query AS (SELECT websearch_to_tsquery('french_unaccent', ${q}) AS tsq)
     SELECT e."slug", e."title", e."type"::text AS "type",
@@ -83,7 +88,14 @@ export async function searchEntries(q: string, limit = 30) {
     JOIN "Revision" AS r ON r."id" = e."currentRevisionId"
     CROSS JOIN query
     WHERE e."hidden" = false AND r."searchVector" @@ query.tsq
-    ORDER BY ts_rank(r."searchVector", query.tsq) DESC, e."title" ASC
+      AND (${type}::text IS NULL OR e."type"::text = ${type}::text)
+    ORDER BY
+      CASE
+        WHEN unaccent(lower(e."title")) = unaccent(lower(${words})) THEN 0
+        WHEN unaccent(lower(e."title")) LIKE unaccent(lower(${words})) || '%' THEN 1
+        ELSE 2
+      END,
+      ts_rank(r."searchVector", query.tsq) DESC, e."title" ASC
     LIMIT ${limit}`;
 }
 
@@ -118,14 +130,18 @@ export async function getWikiIndex(): Promise<IndexEntry[]> {
     orderBy: [{ sortKey: { sort: "asc", nulls: "last" } }, { title: "asc" }],
     select: { slug: true, title: true, type: true, sortKey: true, parent: { select: { slug: true } }, currentRevision: { select: { fields: true } } },
   });
-  return entries.map((entry) => ({
-    slug: entry.slug,
-    title: entry.title,
-    type: entry.type as EntryTypeName,
-    sortKey: entry.sortKey,
-    parentSlug: entry.parent?.slug ?? null,
-    fields: (entry.currentRevision?.fields ?? {}) as Record<string, unknown>,
-  }));
+  // Ordre du livre (sortKey), puis alphabétique à la française : « Élus du Chaos » avec les E, pas après « Vampires »
+  const collator = new Intl.Collator("fr", { sensitivity: "base", numeric: true });
+  return entries
+    .map((entry) => ({
+      slug: entry.slug,
+      title: entry.title,
+      type: entry.type as EntryTypeName,
+      sortKey: entry.sortKey,
+      parentSlug: entry.parent?.slug ?? null,
+      fields: (entry.currentRevision?.fields ?? {}) as Record<string, unknown>,
+    }))
+    .sort((a, b) => (a.sortKey ?? Number.MAX_SAFE_INTEGER) - (b.sortKey ?? Number.MAX_SAFE_INTEGER) || collator.compare(a.title, b.title));
 }
 
 /** Chiffres du wiki pour l'en-tête de l'accueil. */

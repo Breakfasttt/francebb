@@ -4,14 +4,16 @@
  * Ce fichier n'importe que d'autres fichiers testables (tests/unit/preview.test.mjs).
  */
 import type { WikiPreview, WikiPreviewFact } from "@bbfrance/wiki-preview";
-import { ENTRY_FIELDS, PICTURE_KEYS, formatFieldValue, isImgbbImageUrl, type EntryFieldValues } from "./entryFields";
+import { isGwImageUrl, isWikiImageUrl } from "@bbfrance/wiki-preview/images";
+import { ENTRY_FIELDS, PICTURE_KEYS, formatFieldValue, type EntryFieldValues } from "./entryFields";
 import { entryPath, typeInfo, type EntryTypeName } from "./entryTypes";
 
 const STAT_KEYS = ["ma", "st", "ag", "pa", "av"];
 const MAX_FACTS = 6;
 const MAX_ITEMS = 8;
 
-export function buildPreview(entry: { slug: string; title: string; type: EntryTypeName; fields: EntryFieldValues }): WikiPreview {
+/** `gwHidden` : réglage qui masque le contenu de Games Workshop ; ses images sont alors retirées de la carte. */
+export function buildPreview(entry: { slug: string; title: string; type: EntryTypeName; fields: EntryFieldValues }, gwHidden = false): WikiPreview {
   const specs = ENTRY_FIELDS[entry.type];
   const values = entry.fields;
   const stats: WikiPreviewFact[] = specs
@@ -28,7 +30,8 @@ export function buildPreview(entry: { slug: string; title: string; type: EntryTy
       : formatFieldValue(spec, value);
     if (text) facts.push({ label: spec.label, value: text });
   }
-  const image = typeof values.image === "string" && isImgbbImageUrl(values.image) ? values.image : undefined;
+  const gwImage = isGwImageUrl(values.image);
+  const image = isWikiImageUrl(values.image) && !(gwImage && gwHidden) ? values.image : undefined;
   return {
     slug: entry.slug,
     title: entry.title,
@@ -36,6 +39,7 @@ export function buildPreview(entry: { slug: string; title: string; type: EntryTy
     path: entryPath(entry.type, entry.slug),
     image,
     imageCaption: image && typeof values.imageCaption === "string" ? values.imageCaption : undefined,
+    imageCredit: image && gwImage ? "© Games Workshop" : undefined,
     stats,
     facts,
   };

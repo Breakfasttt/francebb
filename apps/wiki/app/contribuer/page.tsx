@@ -8,7 +8,7 @@ export const metadata: Metadata = { title: "Contribuer" };
 
 export default function ContributePage() {
   return (
-    <SiteLayout header={<PageHeader title="Contribuer" subtitle="Le wiki est écrit par la communauté, et chaque modification est relue." backHref="/" />} aside={<WikiAside />}>
+    <SiteLayout header={<PageHeader title="Contribuer" subtitle="Le wiki est écrit par la communauté, et chaque modification est relue." backHref="/" className="px-0 lg:px-0 xl:px-0" />} aside={<WikiAside />}>
       <article className="flex max-w-3xl flex-col gap-5 text-bb-text">
         <section className="flex flex-col gap-2">
           <h2 className="border-b border-bb-border pb-1 font-bb-heading text-lg">Proposer une modification</h2>

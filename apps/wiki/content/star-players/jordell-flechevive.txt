@@ -3,7 +3,7 @@ type: STAR_PLAYER
 title: Jordell Freshbreeze
 sourceKind: GW_BOOK
 sourceRef: page 203
-fields: {"ma": "8", "st": "3", "ag": "1+", "pa": "3+", "av": "8+", "cost": 280000, "skills": ["Appuis Sûrs", "Blocage", "Esquive", "Glissade Contrôlée", "Réception Plongeante", "Saut", "Solitaire (4+)"], "playsFor": ["Ligue des Royaumes Elfiques", "Ligue Sylvestre"], "specialRule": "Vif comme la Bise", "keywords": ["Elfe", "Blitzeur"]}
+fields: {"ma": "8", "st": "3", "ag": "1+", "pa": "3+", "av": "8+", "cost": 280000, "skills": ["Appuis Sûrs", "Blocage", "Esquive", "Glissade Contrôlée", "Réception Plongeante", "Saut", "Solitaire (4+)"], "playsFor": ["Ligue des Royaumes Elfiques", "Ligue Sylvestre"], "specialRule": "Vif comme la Bise", "keywords": ["Elfe", "Blitzeur"], "image": "https://assets.warhammer-community.com/articles/65628458-a790-46a8-a7f0-0f1d1e85e825/nucsh7e6sarxmbwq.jpg", "imageSource": "https://www.warhammer-community.com/en-gb/articles/8h9vcp7z/jordell-freshbreeze-the-nimblest-living-blood-bowl-player-limbers-up-and-leaps-onto-the-gridiron/"}
 ---
 [b]RÈGLE SPÉCIALE[/b]
 [b]Vif comme la Bise :[/b] Une fois par match, Jordell a le droit de réussir un seul Test d'Esquive, de Saut ou pour Foncer sur 2+, quels que soient les modificateurs.

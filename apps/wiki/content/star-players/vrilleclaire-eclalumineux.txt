@@ -3,7 +3,7 @@ type: STAR_PLAYER
 title: Swiftvine Glimmershard
 sourceKind: GW_BOOK
 sourceRef: page 209
-fields: {"ma": "7", "st": "2", "ag": "3+", "pa": "5+", "av": "7+", "cost": 110000, "skills": ["Glissade Contrôlée", "Minus", "Parade", "Poignard", "Présence Perturbante", "Solitaire (4+)"], "playsFor": ["Ligue Sylvestre"], "specialRule": "Explosion de Fureur", "keywords": ["Fiel-follet", "Spécial"]}
+fields: {"ma": "7", "st": "2", "ag": "3+", "pa": "5+", "av": "7+", "cost": 110000, "skills": ["Glissade Contrôlée", "Minus", "Parade", "Poignard", "Présence Perturbante", "Solitaire (4+)"], "playsFor": ["Ligue Sylvestre"], "specialRule": "Explosion de Fureur", "keywords": ["Fiel-follet", "Spécial"], "image": "https://assets.warhammer-community.com/bb_mapleswift-may30-minis-ekjqdvidsi.jpg", "imageSource": "https://www.warhammer-community.com/en-gb/articles/fmqprbjz/a-spite-and-a-treeman-walk-out-onto-the-gridiron/"}
 ---
 [b]RÈGLE SPÉCIALE[/b]
 [b]Explosion de Fureur :[/b] Une fois par mi-temps, tant qu'elle est Debout au début de son activation, Swiftvine peut se placer adjacente à un joueur adverse Debout à 3 cases ou moins d'elle et faire immédiatement une Action Spéciale de Poignard contre lui. Elle peut ensuite se placer sur une case inoccupée à 3 cases ou moins de sa nouvelle position. Puis son activation prend immédiatement fin. Ceci compte comme l'action de Blitz de l'équipe pour le Tour.

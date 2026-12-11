@@ -3,7 +3,7 @@ type: STAR_PLAYER
 title: Varag Mâche-Goule
 sourceKind: GW_BOOK
 sourceRef: page 209
-fields: {"ma": "6", "st": "5", "ag": "3+", "pa": "5+", "av": "10+", "cost": 260000, "skills": ["Blocage", "Châtaigne", "Crâne Épais", "Haine (Mort-vivant)", "Instable", "Rétablissement", "Solitaire (4+)"], "playsFor": ["Bagarre des Terres Arides"], "specialRule": "Krump et Écrase", "keywords": ["Orque", "Bloqueur"]}
+fields: {"ma": "6", "st": "5", "ag": "3+", "pa": "5+", "av": "10+", "cost": 260000, "skills": ["Blocage", "Châtaigne", "Crâne Épais", "Haine (Mort-vivant)", "Instable", "Rétablissement", "Solitaire (4+)"], "playsFor": ["Bagarre des Terres Arides"], "specialRule": "Krump et Écrase", "keywords": ["Orque", "Bloqueur"], "image": "https://assets.warhammer-community.com/gallery/all/dfhlto2gqrkr22h2.jpg", "imageSource": "https://www.warhammer-community.com/en-gb/articles/lxvw1gbq/waaagh-ere-come-da-black-orcs/"}
 ---
 [b]RÈGLE SPÉCIALE[/b]
 [b]Krump et Écrase :[/b] Une fois par match, quand un joueur adverse est plaqué suite à une [wiki=actions-de-blocage]Action de Blocage[/wiki] effectuée par Varag, il peut relancer le Jet d'Armure.

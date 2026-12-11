@@ -3,7 +3,7 @@ type: STAR_PLAYER
 title: Withergrasp Doubledrool
 sourceKind: GW_BOOK
 sourceRef: page 210
-fields: {"ma": "6", "st": "3", "ag": "3+", "pa": "4+", "av": "9+", "cost": 170000, "skills": ["Deux Têtes", "Lutte", "Queue Préhensile", "Répulsion", "Solitaire (4+)", "Tacle", "Tentacules"], "playsFor": ["Favoris de Nurgle"], "specialRule": "Attention !", "keywords": ["Homme-bête", "Bloqueur"]}
+fields: {"ma": "6", "st": "3", "ag": "3+", "pa": "4+", "av": "9+", "cost": 170000, "skills": ["Deux Têtes", "Lutte", "Queue Préhensile", "Répulsion", "Solitaire (4+)", "Tacle", "Tentacules"], "playsFor": ["Favoris de Nurgle"], "specialRule": "Attention !", "keywords": ["Homme-bête", "Bloqueur"], "image": "https://assets.warhammer-community.com/articles/5b40f295-566c-4431-8e25-62beaca96fd6/0tklowufmjygaynk.jpg", "imageSource": "https://www.warhammer-community.com/en-gb/articles/18merzj3/blood-bowl-star-player-withergrasp-doubledrool-denies-dodges-by-keeping-four-eyes-on-the-opposition/"}
 ---
 [b]RÈGLE SPÉCIALE[/b]
 [b]Attention ! :[/b] La première fois à chaque Phase que Withergrasp est la cible d'une [wiki=actions-de-blocage]Action de Blocage[/wiki] effectuée par un joueur adverse, il compte comme ayant la Compétence [wiki=esquive]Esquive[/wiki].

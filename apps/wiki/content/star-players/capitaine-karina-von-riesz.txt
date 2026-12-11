@@ -3,7 +3,7 @@ type: STAR_PLAYER
 title: Cap'taine Karina von Riesz
 sourceKind: GW_BOOK
 sourceRef: page 196
-fields: {"ma": "7", "st": "4", "ag": "2+", "pa": "3+", "av": "9+", "cost": 230000, "skills": ["Esquive", "Regard Hypnotique", "Régénération", "Rétablissement", "Soif de Sang (2+)", "Solitaire (4+)"], "playsFor": ["Spot de Sylvanie"], "specialRule": "Morceau de Choix", "keywords": ["Vampire", "Coureur"]}
+fields: {"ma": "7", "st": "4", "ag": "2+", "pa": "3+", "av": "9+", "cost": 230000, "skills": ["Esquive", "Regard Hypnotique", "Régénération", "Rétablissement", "Soif de Sang (2+)", "Solitaire (4+)"], "playsFor": ["Spot de Sylvanie"], "specialRule": "Morceau de Choix", "keywords": ["Vampire", "Coureur"], "image": "https://assets.warhammer-community.com/articles/8afd789e-d829-4ca6-82e6-f079c83b0b42/sgvnhz5pz1mg0q83.jpg", "imageSource": "https://www.warhammer-community.com/en-gb/articles/rd4n5kxx/cut-your-teeth-on-the-new-vampire-star-players/"}
 ---
 [b]RÈGLE SPÉCIALE[/b]
 [b]Morceau de Choix :[/b] Une fois par match, quand Karina rate un jet de Soif de Sang, elle a le droit de mordre un joueur adverse ayant 3 ou moins en F comme si c'était un coéquipier [b]Trois-quarts Sbire[/b]. Cette règle spéciale ne permet pas à Karina de mordre des [wiki=star-players]Star Players[/wiki].

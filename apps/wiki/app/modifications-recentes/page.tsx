@@ -12,7 +12,7 @@ export const metadata: Metadata = { title: "Modifications récentes" };
 export default async function RecentChangesPage() {
   const changes = await getRecentChanges(100);
   return (
-    <SiteLayout header={<PageHeader title="Modifications récentes" subtitle="Les dernières versions validées des pages." backHref="/" />} aside={<WikiAside />}>
+    <SiteLayout header={<PageHeader title="Modifications récentes" subtitle="Les dernières versions validées des pages." backHref="/" className="px-0 lg:px-0 xl:px-0" />} aside={<WikiAside />}>
       {changes.length === 0 ? (
         <EmptyState title="Aucune modification pour l'instant" />
       ) : (

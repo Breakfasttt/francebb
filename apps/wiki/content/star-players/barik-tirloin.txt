@@ -3,7 +3,7 @@ type: STAR_PLAYER
 title: Barik Farblast
 sourceKind: GW_BOOK
 sourceRef: page 195
-fields: {"ma": "6", "st": "3", "ag": "4+", "pa": "3+", "av": "9+", "cost": 80000, "skills": ["Arme Secrète", "Canonnier", "Crâne Épais", "Passe", "Passe Désespérée", "Prise Sûre", "Solitaire (4+)"], "playsFor": ["Classique du Vieux Monde", "Super-ligue du Bord du Monde"], "specialRule": "Et Boum !", "keywords": ["Nain", "Lanceur"]}
+fields: {"ma": "6", "st": "3", "ag": "4+", "pa": "3+", "av": "9+", "cost": 80000, "skills": ["Arme Secrète", "Canonnier", "Crâne Épais", "Passe", "Passe Désespérée", "Prise Sûre", "Solitaire (4+)"], "playsFor": ["Classique du Vieux Monde", "Super-ligue du Bord du Monde"], "specialRule": "Et Boum !", "keywords": ["Nain", "Lanceur"], "image": "https://assets.warhammer-community.com/articles/0797a4d6-4742-4191-b517-22b9b916cb7b/g4ngr1gspsbojb51.jpg", "imageSource": "https://www.warhammer-community.com/en-gb/articles/gla38mil/the-only-thing-arriving-with-a-bigger-bang-than-barik-farblasts-bazooka-is-todays-blood-bowl-faq/"}
 ---
 [b]RÈGLE SPÉCIALE[/b]
 [b]Et Boum ! :[/b] Chaque fois que Barik fait une [wiki=passe-desesperee]Passe Désespérée[/wiki], il peut relancer n'importe quels résultats de déviation pour déterminer où le ballon atterrit, et tout coéquipier qui tente de réceptionner le ballon applique un modificateur de +1 au jet.

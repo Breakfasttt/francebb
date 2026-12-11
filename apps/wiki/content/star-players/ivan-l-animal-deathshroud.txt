@@ -3,7 +3,7 @@ type: STAR_PLAYER
 title: Ivan 'l'Animal' Deathshroud
 sourceKind: GW_BOOK
 sourceRef: page 202
-fields: {"ma": "6", "st": "4", "ag": "4+", "pa": "5+", "av": "9+", "cost": 210000, "skills": ["Arracher le Ballon", "Blocage", "Haine (Nain)", "Juggernaut", "Présence Perturbante", "Régénération", "Solitaire (4+)", "Tacle"], "playsFor": ["Spot de Sylvanie"], "specialRule": "Fléau des Nains", "keywords": ["Humain", "Mort-vivant", "Squelette", "Blitzeur"], "megaStar": true}
+fields: {"ma": "6", "st": "4", "ag": "4+", "pa": "5+", "av": "9+", "cost": 210000, "skills": ["Arracher le Ballon", "Blocage", "Haine (Nain)", "Juggernaut", "Présence Perturbante", "Régénération", "Solitaire (4+)", "Tacle"], "playsFor": ["Spot de Sylvanie"], "specialRule": "Fléau des Nains", "keywords": ["Humain", "Mort-vivant", "Squelette", "Blitzeur"], "megaStar": true, "image": "https://assets.warhammer-community.com/articles/5daddcd2-c5d7-4941-95b1-2c7fb663dd20/kwr7nhnlhqawxvep.jpg", "imageSource": "https://www.warhammer-community.com/en-gb/articles/eavfqrju/dwarf-problems-enlist-the-undead-blood-bowl-superstar-with-a-1400-year-old-grudge/"}
 ---
 [b]RÈGLE SPÉCIALE[/b]
 [b]Fléau des [wiki=nains]Nains[/wiki] :[/b] Une fois par match, quand un joueur adverse est Plaqué suite à une [wiki=actions-de-blocage]Action de Blocage[/wiki] effectuée par Ivan, vous pouvez appliquer un modificateur supplémentaire de +1 au Jet d'Armure ou au Jet de Blessure. Si c'est contre un joueu [b]Nain[/b], ce peut être un modificateur de +2 à la place.

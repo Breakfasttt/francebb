@@ -43,7 +43,90 @@ export function hasFaqMarks(text: string): boolean {
   return /\[(faq|errata)(=[^\]]*)?\]/i.test(text);
 }
 
+/**
+ * Intertitres du livre : une ligne qui ne contient qu'un passage en gras tout en capitales (« [b]POUSSÉES À LA
+ * CHAÎNE[/b] ») devient un intertitre avec repère (`[title=poussees-a-la-chaine]…[/title]` du BBCode partagé), que le
+ * sommaire de la page vise. Le texte lui-même ne change pas.
+ */
+const HEADING_LINE = /^\[b\]([^\[\]\n]{2,80})\[\/b\][ \t\r]*$/gm;
+
+function isHeadingText(text: string): boolean {
+  return /\p{Lu}/u.test(text) && !/\p{Ll}/u.test(text);
+}
+
+function headingId(text: string): string {
+  const id = text
+    .normalize("NFD")
+    .replace(/[\u0300-\u036f]/g, "")
+    .toLowerCase()
+    .replace(/[^a-z0-9]+/g, "-")
+    .replace(/^-+|-+$/g, "")
+    .slice(0, 50)
+    .replace(/-+$/, "");
+  return id || "section";
+}
+
+/** Libellé de sommaire d'un intertitre en capitales : « POUSSÉES À LA CHAÎNE » → « Poussées à la chaîne ». */
+function headingLabel(text: string): string {
+  // « ÉQUIPES CÉLÈBRES : KARA TEMPLE HARPIES… » : seul l'intitulé avant les deux-points va au sommaire (des noms
+  // propres passés en minuscules seraient faux)
+  const lower = text.split(/\s:/)[0].trim().toLocaleLowerCase("fr");
+  return lower.charAt(0).toLocaleUpperCase("fr") + lower.slice(1);
+}
+
+export type TextHeading = { id: string; label: string };
+
+/** Parcourt les intertitres d'un texte et leur donne un identifiant unique (suffixe -2, -3… en cas de doublon). */
+function walkHeadings(text: string, onHeading: (heading: TextHeading, raw: string) => string): string {
+  const seen = new Map<string, number>();
+  return text.replace(HEADING_LINE, (line: string, inner: string) => {
+    if (!isHeadingText(inner)) return line;
+    const base = `t-${headingId(inner)}`;
+    const count = (seen.get(base) ?? 0) + 1;
+    seen.set(base, count);
+    return onHeading({ id: count > 1 ? `${base}-${count}` : base, label: headingLabel(inner) }, inner);
+  });
+}
+
+/** Les intertitres d'un texte, dans l'ordre, pour le sommaire. */
+export function extractHeadings(text: string): TextHeading[] {
+  const headings: TextHeading[] = [];
+  walkHeadings(text, (heading) => {
+    headings.push(heading);
+    return "";
+  });
+  return headings;
+}
+
+/** Remplace les intertitres par des titres avec repère. */
+export function expandHeadings(text: string): string {
+  return walkHeadings(text, (heading, raw) => `[title=${heading.id}]${raw}[/title]`);
+}
+
+/**
+ * Chapeau d'ambiance : un premier paragraphe long entièrement en gras (le texte d'ouverture d'un chapitre) passe en
+ * italique, pour ne pas peser plus lourd que la règle qui suit. Les mots ne changent pas.
+ */
+export function softenLede(text: string): string {
+  return text.replace(/^\[b\]([^\[\]\n]{160,})\[\/b\][ \t]*$/m, (line: string, inner: string, offset: number) => (text.slice(0, offset).trim() === "" ? `[i]${inner}[/i]` : line));
+}
+
+/**
+ * Sépare le chapeau d'ambiance (premier paragraphe long entièrement en gras) du reste du texte, pour que la page le
+ * replie sur téléphone. Sans chapeau, `lede` est null et `rest` est le texte entier.
+ */
+export function splitLede(text: string): { lede: string | null; rest: string } {
+  const match = /^\s*\[b\]([^\[\]\n]{160,})\[\/b\][ \t\r]*(?:\n|$)/.exec(text);
+  if (!match) return { lede: null, rest: text };
+  return { lede: match[1], rest: text.slice(match[0].length).replace(/^\s*\n/, "") };
+}
+
+/** Le texte renvoie-t-il à un schéma ou à des icônes du livre (que le wiki ne reprend pas) ? */
+export function mentionsBookFigure(text: string): boolean {
+  return /sch[ée]mas?\s+ci-dessous|ic[ôo]nes?\b[^.]{0,80}ci-dessous|comme (?:indiqué|illustré) (?:par|sur) (?:le|les) sch[ée]ma/i.test(text);
+}
+
 /** Toutes les conversions propres au wiki, avant le rendu BBCode. */
 export function expandWikiMarkup(text: string): string {
-  return expandFaqMarks(text);
+  return expandHeadings(softenLede(expandFaqMarks(text)));
 }

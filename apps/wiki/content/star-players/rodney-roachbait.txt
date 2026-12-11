@@ -3,7 +3,7 @@ type: STAR_PLAYER
 title: Rodney Roachbait
 sourceKind: GW_BOOK
 sourceRef: page 206
-fields: {"ma": "6", "st": "2", "ag": "3+", "pa": "4+", "av": "7+", "cost": 70000, "skills": ["Glissade Contrôlée", "Lutte", "Minus", "Réception", "Réception Plongeante", "Rétablissement", "Solitaire (4+)", "Sur le Ballon"], "playsFor": ["Ligue Sylvestre"], "specialRule": "Prise du Jour", "keywords": ["Gnome", "Spécial"]}
+fields: {"ma": "6", "st": "2", "ag": "3+", "pa": "4+", "av": "7+", "cost": 70000, "skills": ["Glissade Contrôlée", "Lutte", "Minus", "Réception", "Réception Plongeante", "Rétablissement", "Solitaire (4+)", "Sur le Ballon"], "playsFor": ["Ligue Sylvestre"], "specialRule": "Prise du Jour", "keywords": ["Gnome", "Spécial"], "image": "https://assets.warhammer-community.com/articles/5ad58adb-ee3d-4128-ad6f-d83ae340b17a/1okwmk0wzxitah3p.jpg", "imageSource": "https://www.warhammer-community.com/en-gb/articles/vqa9gygn/the-gnomes-of-blood-bowl-have-hooked-a-fantastic-fisherman-for-a-star-player/"}
 ---
 [b]RÈGLE SPÉCIALE[/b]
 [b]Prise du Jour :[/b] Une fois par mi-temps, si Rodney est Debout et commence son activation dans les 3 cases du ballon si celui-ci est au sol, il peut lancer un D6. Sur 1-2, rien ne se passe. Sur 3+, Rodney prend immédiatement possession du ballon.

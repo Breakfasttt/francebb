@@ -3,7 +3,7 @@ type: TEAM
 title: Nurgle
 sourceKind: GW_BOOK
 sourceRef: page 180
-fields: {"tier": "3", "rerollCost": 60000, "apothecary": false, "specialRules": ["Bagarreurs Brutaux", "Favoris de Nurgle"], "leagues": ["Clash du Chaos"]}
+fields: {"tier": "3", "rerollCost": 60000, "apothecary": false, "specialRules": ["Bagarreurs Brutaux", "Favoris de Nurgle"], "leagues": ["Clash du Chaos"], "image": "https://assets.warhammer-community.com/articles/f74c390e-d8bc-49b6-b3f3-9f4d630a070e/decvk992nzrtdc5w.jpg", "imageSource": "https://www.warhammer-community.com/en-gb/articles/3rgTB32T/touchline-tactics-how-to-get-the-most-out-of-nurgle-in-blood-bowl/"}
 ---
 [b]ÉQUIPES CÉLÈBRES : NURGLE'S ROTTERS, BILE-CITY BLIGHTKINGS, DISEASED DESTROYERS[/b]
 Les joueurs de Nurgle sont à l'image de leur divinité : lents, lourds, putrides et abominablement résistants. Leurs équipes font lentement monter la balle telle une fièvre miasmatique le long du terrain et triomphent de leurs adversaires à l'usure à l'aide d'un savant mélange d'impacts purulents et de manoeuvres à soulever le coeur. Les membres de ces équipes ont reçu toutes sortes de dons de la part de Grand-père Nurgle. Les Putrescents pestiférés constituent le gros de la ligne d'engagement, les obèses Boursouflés apportent un surplus de muscle et clouent au sol les joueurs adverses qui traversent leurs lignes. Les Pestigors sont des Hommes-bêtes bénis de Nurgle, et affectés d'innombrables maladies. Et aucune équipe ne serait complète sans un Rejeton Putride, un joueur si choyé par le Dieu de la Peste qu'il n'est plus qu'une masse de chair palpitante et suintante de pus. Quand une équipe de Nurgle entre sur le terrain, il n'y a pas que l'enthousiasme des fans qui est contagieux !

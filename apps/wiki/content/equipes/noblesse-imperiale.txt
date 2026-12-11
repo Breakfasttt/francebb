@@ -3,7 +3,7 @@ type: TEAM
 title: Noblesse Impériale
 sourceKind: GW_BOOK
 sourceRef: page 178
-fields: {"tier": "2", "rerollCost": 60000, "apothecary": true, "specialRules": [], "leagues": ["Classique du Vieux Monde"]}
+fields: {"tier": "2", "rerollCost": 60000, "apothecary": true, "specialRules": [], "leagues": ["Classique du Vieux Monde"], "image": "https://assets.warhammer-community.com/bb_imperials-apr29-players-yiwomlweho.jpg", "imageSource": "https://www.warhammer-community.com/en-gb/articles/mljcx7ih/touchline-tactics-how-to-play-imperial-nobility-in-blood-bowl/"}
 ---
 [b]ÉQUIPES CÉLÈBRES : BOGENHAFEN BARONS, OSTERMARK DUKES, AVERLAND EARLS[/b]
 Nombreux sont les nobles de l'Empire à éprouver un profond amour pour le Blood Bowl tout en bénéficiant d'immenses richesses: la combinaison idéale pour former une équipe privée. Si certains nobles se contentent de posséder une équipe, de renflouer ses caisses et de la regarder partir à la chasse aux trophées, d'autres y voient le moyen d'accomplir leur rêve de devenir joueur de Blood Bowl. Ces derniers recrutent alors quelques ruffians pour les protéger sur le terrain, ainsi que leur propre valetaille pour compléter les effectifs. Ils cherchent aussi à recruter des joueurs expérimentés dont le travail sera de s'assurer que leur noble ait l'air d'une star sur le terrain! L'objectif principal des équipes de la Noblesse Impériale est de s'assurer que leur propriétaire rentre chez lui satisfait, soit en remportant le match, soit en l'aidant à marquer plein de touchdowns. Après tout, ce dernier peut très bien décider de ne plus les payer s'il en est mécontent !

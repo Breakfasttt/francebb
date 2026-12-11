@@ -6,7 +6,7 @@
  */
 import { NextResponse, type NextRequest } from "next/server";
 import { WIKI_SLUG_PATTERN } from "@bbfrance/wiki-preview";
-import { getPreviewEntry } from "@/lib/entries";
+import { getPreviewEntry, isGwContentHidden } from "@/lib/entries";
 import { allowedPreviewOrigin, buildPreview } from "@/lib/preview";
 
 function corsHeaders(request: NextRequest): Record<string, string> {
@@ -20,7 +20,7 @@ export async function GET(request: NextRequest, { params }: { params: Promise<{ 
   if (!WIKI_SLUG_PATTERN.test(slug)) return NextResponse.json({ error: "Adresse invalide." }, { status: 400, headers });
   const entry = await getPreviewEntry(slug);
   if (!entry) return NextResponse.json({ error: "Page introuvable." }, { status: 404, headers });
-  return NextResponse.json(buildPreview(entry), {
+  return NextResponse.json(buildPreview(entry, await isGwContentHidden()), {
     headers: { ...headers, "Cache-Control": "public, max-age=60, s-maxage=300, stale-while-revalidate=600" },
   });
 }

@@ -57,3 +57,12 @@ test("une longue liste dit combien d'éléments restent", () => {
   const preview = buildPreview({ slug: "x", title: "X", type: "STAR_PLAYER", fields: { skills: ["a", "b", "c", "d", "e", "f", "g", "h", "i", "j"] } });
   assert.equal(preview.facts[0].value, "a, b, c, d, e, f, g, h et 2 autres");
 });
+
+test("une image de Games Workshop est acceptée avec son crédit, et retirée si le contenu GW est masqué", () => {
+  const fields = { image: "https://assets.warhammer-community.com/team.jpg" };
+  const shown = buildPreview({ slug: "x", title: "X", type: "TEAM", fields });
+  assert.equal(shown.image, fields.image);
+  assert.equal(shown.imageCredit, "© Games Workshop");
+  assert.equal(buildPreview({ slug: "x", title: "X", type: "TEAM", fields }, true).image, undefined);
+  assert.equal(buildPreview({ slug: "x", title: "X", type: "TEAM", fields: { image: "https://evil.example/a.jpg" } }).image, undefined);
+});

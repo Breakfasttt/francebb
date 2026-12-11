@@ -3,7 +3,7 @@ type: STAR_PLAYER
 title: Grashnak Blackhoof
 sourceKind: GW_BOOK
 sourceRef: page 200
-fields: {"ma": "6", "st": "6", "ag": "4+", "pa": "6+", "av": "9+", "cost": 240000, "skills": ["Châtaigne", "Cornes", "Crâne Épais", "Frénésie", "Fureur Débridée", "Solitaire (4+)"], "playsFor": ["Clash du Chaos"], "specialRule": "Encorné par le Taureau", "keywords": ["Minotaure", "Gros Bras"]}
+fields: {"ma": "6", "st": "6", "ag": "4+", "pa": "6+", "av": "9+", "cost": 240000, "skills": ["Châtaigne", "Cornes", "Crâne Épais", "Frénésie", "Fureur Débridée", "Solitaire (4+)"], "playsFor": ["Clash du Chaos"], "specialRule": "Encorné par le Taureau", "keywords": ["Minotaure", "Gros Bras"], "image": "https://assets.warhammer-community.com/gallery/all/ibybucdm89yrfpay.jpg", "imageSource": "https://www.warhammer-community.com/en-gb/articles/5lto7ef0/gore-the-gridiron-in-blood-bowl-with-the-great-black-bull/"}
 ---
 [b]RÈGLE SPÉCIALE[/b]
 [b]Encorné par le Taureau :[/b] Une fois par match, quand Grashnak effectue une [wiki=actions-de-blocage]Action de Blocage[/wiki] dans le cadre d'une [wiki=actions-de-blitz]Action de Blitz[/wiki], il peut lancer 1 Dé de Blocage supplémentaire contre le joueur adverse quelle que soit sa Force, jusqu'à un maximum de 3 Dés de Blocage. Si Grashnak effectue une seconde Action de Blocage en raison de la Compétence [wiki=frenesie]Frénésie[/wiki], la seconde Action de Blocage bénéficie aussi de cette règle.

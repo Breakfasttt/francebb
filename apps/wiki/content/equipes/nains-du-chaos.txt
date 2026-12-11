@@ -3,7 +3,7 @@ type: TEAM
 title: Nains du Chaos
 sourceKind: GW_BOOK
 sourceRef: page 177
-fields: {"tier": "1", "rerollCost": 70000, "apothecary": true, "specialRules": ["Favoris de Hashut"], "leagues": ["Bagarre des Terres Arides", "Clash du Chaos"]}
+fields: {"tier": "1", "rerollCost": 70000, "apothecary": true, "specialRules": ["Favoris de Hashut"], "leagues": ["Bagarre des Terres Arides", "Clash du Chaos"], "image": "https://assets.warhammer-community.com/preorders-sep28-chaosdwarfteam.jpg", "imageSource": "https://www.warhammer-community.com/en-gb/articles/QcFGD3S7/saturday-pre-orders-chaos-dwarfs-denizens-of-the-underhells-and-more/"}
 ---
 [b]ÉQUIPES CÉLÈBRES : ZHARR-NAGGRUND ZIGGURATS, UZKULAK UNDERTAKERS, ASH RIDGE INFERNOS[/b]
 À l'instar de leurs cousins des Montagnes du Bord du Monde, les Nains du Chaos sont des individus robustes et stoïques qui comptent sur leurs tripes pour remporter des victoires. Mais la comparaison s'arrête là, car les Nains du Chaos n'ont absolument aucun scrupule à briser les règles si le besoin s'en fait sentir, et font un usage excessif des armes secrètes, appareils incendiaires et toutes sortes de machineries létales. C'est pour cette raison que la NAF avait banni les équipes de Nains du Chaos de la compétition internationale, mais quand le corps gouvernant du Blood Bowl s'est effondré, celles-ci ont fait leur grand retour dans les tournois! Ces équipes n'emploient pas seulement des Nains du Chaos : l'ossature de l'équipe est formée de Hobgobelins, qui écopent du sale boulot, des Centaures-taureaux mutants endossent le rôle de blitzers, tandis que de terribles Minotaures déchaînent leur violence pour la gloire de Hashut.

@@ -45,7 +45,7 @@ export default async function RevisionPage({ params }: { params: Promise<{ id: s
   const isPending = revision.status === "PENDING";
   return (
     <SiteLayout
-      header={<PageHeader title={revision.title} subtitle={`${typeInfo(type).label} · ${STATUS[revision.status]}`} backHref="/relecture" />}
+      header={<PageHeader title={revision.title} subtitle={`${typeInfo(type).label} · ${STATUS[revision.status]}`} backHref="/relecture" className="px-0 lg:px-0 xl:px-0" />}
       aside={
         isPending ? (
           <ReviewActions revisionId={revision.id} canReview={canReviewRevision(member, revision.authorId)} canWithdraw={revision.authorId === member.id} />

@@ -3,7 +3,7 @@ type: TEAM
 title: Gobelins
 sourceKind: GW_BOOK
 sourceRef: page 168
-fields: {"tier": "4", "rerollCost": 60000, "apothecary": true, "specialRules": ["Chantage et Corruption"], "leagues": ["Bagarre des Terres Arides", "Défi des Bas-fonds"]}
+fields: {"tier": "4", "rerollCost": 60000, "apothecary": true, "specialRules": ["Chantage et Corruption"], "leagues": ["Bagarre des Terres Arides", "Défi des Bas-fonds"], "image": "https://assets.warhammer-community.com/articles/7c3ebe53-9367-4775-b561-9a3906e986bd/e7akicassmqbwjur.jpg", "imageSource": "https://www.warhammer-community.com/en-gb/articles/WsgtVmPY/touchline-tactics-how-to-play-goblins-in-blood-bowl/"}
 ---
 [b]ÉQUIPES CÉLÈBRES : SCARCRAG SNIVELLERS, LOWDOWN RATS, THE GREENBOYZ[/b]
 Les Gobelins sont la lie du monde du Blood Bowl. Bruyants, odieux et totalement insensibles au degré de nuisance qu'ils induisent chez les autres, les Gobelins se retrouvent fréquemment autour des stades de Blood Bowl, où leur attitude tapageuse est légèrement mieux tolérée qu'ailleurs. Avec leurs singeries puériles, leurs chants ultra-vulgaires t leur art consommé de l'insulte, les Gobelins brillent mille fois plus dans les gradins que sur le terrain! Mais quand leurs équipes doivent y entrer, sur le terrain, elles le font rarement sans y introduire un arsenal d'armes "secrètes". De nombreuses équipes de Gobelins recrutent également des Trolls patauds, qui ont autant de chances de lancer leurs petits équipiers à travers tout le terrain pour leur faire marquer un touchdown spectaculaire que de les mâchouiller d'un air absent! Les équipes de Gobelins ne sont donc guère performantes, mais par Nuffle, qu'elles sont divertissantes !

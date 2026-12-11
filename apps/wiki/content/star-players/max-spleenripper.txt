@@ -3,7 +3,7 @@ type: STAR_PLAYER
 title: Max Spleenripper
 sourceKind: GW_BOOK
 sourceRef: page 205
-fields: {"ma": "5", "st": "4", "ag": "4+", "pa": "-", "av": "9+", "cost": 130000, "skills": ["Arme Secrète", "Sans Ballon", "Solitaire (4+)", "Tronçonneuse"], "playsFor": ["Favoris de Khorne"], "specialRule": "Carnage Maximal", "keywords": ["Humain", "Spécial"]}
+fields: {"ma": "5", "st": "4", "ag": "4+", "pa": "-", "av": "9+", "cost": 130000, "skills": ["Arme Secrète", "Sans Ballon", "Solitaire (4+)", "Tronçonneuse"], "playsFor": ["Favoris de Khorne"], "specialRule": "Carnage Maximal", "keywords": ["Humain", "Spécial"], "image": "https://assets.warhammer-community.com/articles/266494e1-7bd3-4848-a06b-bdb07bd1679e/qhpg8lwpvyajxo9o.jpg", "imageSource": "https://www.warhammer-community.com/en-gb/articles/2yxvapmx/whats-the-easiest-way-to-become-a-blood-bowl-star-player-grab-a-whopping-chainsaw/"}
 ---
 [b]RÈGLE SPÉCIALE[/b]
 [b]Carnage Maximal :[/b] Une fois par match, après que Max a effectué une Action Spéciale d'Attaque de Tronçonneuse, il peut immédiatement effectuer une autre Action Spéciale d'Attaque de Tronçonneuse qui cible un joueur adverse différent.

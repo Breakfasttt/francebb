@@ -19,7 +19,7 @@ export default async function MembersPage() {
   ]);
   return (
     <SiteLayout
-      header={<PageHeader title="Membres du wiki" subtitle="Les relecteurs valident les propositions des autres membres." backHref="/relecture" />}
+      header={<PageHeader title="Membres du wiki" subtitle="Les relecteurs valident les propositions des autres membres." backHref="/relecture" className="px-0 lg:px-0 xl:px-0" />}
       aside={
         <div className="flex flex-col gap-2">
           <GwContentToggle hidden={gwHidden} />

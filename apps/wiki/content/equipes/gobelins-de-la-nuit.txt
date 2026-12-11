@@ -3,7 +3,7 @@ type: TEAM
 title: Gobelins de la Nuit
 sourceKind: COMMUNITY
 sourceRef: Spike! Journal 23 (novembre 2026), d'après Blood Bowl Base (bloodbowlbase.ru/bb2025/teams/Night_Goblin)
-fields: {"rerollCost": 70000, "apothecary": true, "specialRules": ["Chantage et Corruption"], "leagues": ["Défi des Bas-fonds"]}
+fields: {"rerollCost": 70000, "apothecary": true, "specialRules": ["Chantage et Corruption"], "leagues": ["Défi des Bas-fonds"], "image": "https://assets.warhammer-community.com/articles/0-2026/november/wc-16-11/bb_nightgobnotes-nov19-1-feature-jvwv4f3hz6.jpg", "imageSource": "https://www.warhammer-community.com/en-gb/articles/cldbqvox/designers-notes-night-goblin-blood-bowl-team/"}
 ---
 
 

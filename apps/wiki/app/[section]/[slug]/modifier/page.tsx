@@ -23,7 +23,7 @@ export default async function EditPage({ params }: Props) {
   if (!(await getWikiMember())) redirect(`/connexion?callbackUrl=${encodeURIComponent(`${path}/modifier`)}`);
   const current = entry.currentRevision;
   return (
-    <SiteLayout header={<PageHeader title="Proposer une modification" subtitle={entry.title} backHref={path} />}>
+    <SiteLayout header={<PageHeader title="Proposer une modification" subtitle={entry.title} backHref={path} className="px-0 lg:px-0 xl:px-0" />}>
       <RevisionForm
         type={entry.type as EntryTypeName}
         defaults={{

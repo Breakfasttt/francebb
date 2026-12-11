@@ -1,7 +1,8 @@
 /**
  * Aperçu d'une page du wiki des règles (carte 229) : la « petite carte » renvoyée par l'adresse publique du wiki
- * `/api/apercu/<adresse>`, et sa lecture sûre côté navigateur. Ce fichier n'importe rien, pour être testé seul.
+ * `/api/apercu/<adresse>`, et sa lecture sûre côté navigateur. Ce fichier n'importe que images.ts, pour être testé seul.
  */
+import { isWikiImageUrl } from "./images";
 
 /** Une ligne de la carte : « Coût : 90 000 po ». */
 export interface WikiPreviewFact {
@@ -16,8 +17,10 @@ export interface WikiPreview {
   kind: string;
   /** Adresse de la page sur le wiki, sans le domaine : /competences/esquive */
   path: string;
-  /** Image ImgBB de la fiche, si elle en a une */
+  /** Image de la fiche (ImgBB ou site de Games Workshop), si elle en a une */
   image?: string;
+  /** Crédit à afficher sous l'image (« © Games Workshop »), si elle vient de Games Workshop */
+  imageCredit?: string;
   imageCaption?: string;
   /** Caractéristiques d'un joueur (M, F, AG, CP, AR), dans l'ordre */
   stats: WikiPreviewFact[];
@@ -63,7 +66,8 @@ export function readWikiPreview(data: unknown): WikiPreview | null {
     title,
     kind: text(raw.kind) ?? "",
     path,
-    image: image && /^https:\/\/i\.ibb\.co\/[A-Za-z0-9._~/-]+$/.test(image) ? image : undefined,
+    image: image && isWikiImageUrl(image) ? image : undefined,
+    imageCredit: text(raw.imageCredit) ?? undefined,
     imageCaption: text(raw.imageCaption) ?? undefined,
     stats: facts(raw.stats, 5),
     facts: facts(raw.facts, 8),

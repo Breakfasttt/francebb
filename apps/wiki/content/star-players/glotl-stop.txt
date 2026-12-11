@@ -3,7 +3,7 @@ type: STAR_PLAYER
 title: Glotl Stop
 sourceKind: GW_BOOK
 sourceRef: page 199
-fields: {"ma": "6", "st": "6", "ag": "5+", "pa": "6+", "av": "10+", "cost": 260000, "skills": ["Châtaigne", "Crâne Épais", "Frénésie", "Queue Préhensile", "Sauvagerie Animale", "Solitaire (4+)", "Stabilité"], "playsFor": ["Super-ligue de Lustrie"], "specialRule": "Sauvagerie Primordiale", "keywords": ["Homme-lézard", "Gros Bras"]}
+fields: {"ma": "6", "st": "6", "ag": "5+", "pa": "6+", "av": "10+", "cost": 260000, "skills": ["Châtaigne", "Crâne Épais", "Frénésie", "Queue Préhensile", "Sauvagerie Animale", "Solitaire (4+)", "Stabilité"], "playsFor": ["Super-ligue de Lustrie"], "specialRule": "Sauvagerie Primordiale", "keywords": ["Homme-lézard", "Gros Bras"], "image": "https://assets.warhammer-community.com/articles/d6e4bcc8-63f2-41a9-8279-6e993bd6ebdf/ovfpxsy31kcmyaqv.jpg", "imageSource": "https://www.warhammer-community.com/en-gb/articles/ucdul1m8/glotl-stop-is-the-cold-blooded-star-player-whos-red-hot-in-blood-bowl/"}
 ---
 [b]RÈGLE SPÉCIALE[/b]
 [b]Sauvagerie Primordiale :[/b] Une fois par match, quand Glotl rate un jet de Sauvagerie Animale, il peut s'en prendre à un joueur adverse plutôt qu'à un coéquipier.

@@ -3,7 +3,7 @@ type: STAR_PLAYER
 title: Comte Luthor von Drakenborg
 sourceKind: GW_BOOK
 sourceRef: page 197
-fields: {"ma": "6", "st": "5", "ag": "2+", "pa": "3+", "av": "10+", "cost": 300000, "skills": ["Blocage", "Glissade Contrôlée", "Regard Hypnotique", "Régénération", "Solitaire (4+)"], "playsFor": ["Spot de Sylvanie"], "specialRule": "Vedette du Spectacle", "keywords": ["Vampire", "Bloqueur"]}
+fields: {"ma": "6", "st": "5", "ag": "2+", "pa": "3+", "av": "10+", "cost": 300000, "skills": ["Blocage", "Glissade Contrôlée", "Regard Hypnotique", "Régénération", "Solitaire (4+)"], "playsFor": ["Spot de Sylvanie"], "specialRule": "Vedette du Spectacle", "keywords": ["Vampire", "Bloqueur"], "image": "https://assets.warhammer-community.com/articles/8afd789e-d829-4ca6-82e6-f079c83b0b42/x5hfqdtjzrxadtnl.jpg", "imageSource": "https://www.warhammer-community.com/en-gb/articles/rd4n5kxx/cut-your-teeth-on-the-new-vampire-star-players/"}
 ---
 [b]RÈGLE SPÉCIALE[/b]
 [b]Vedette du Spectacle :[/b] Une fois par match, quand le Comte Luthor marque un [wiki=touchdown]Touchdown[/wiki], le coach qui le contrôle gagne une relance d'équipe jusqu'à la fin de la prochaine phase de jeu. Si cette relance n'est pas utilisée avant la fin de la prochaine phase de jeu, elle est perdue.

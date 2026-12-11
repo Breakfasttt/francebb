@@ -26,8 +26,17 @@ export function WikiPreviewCard({ preview, fallbackTitle, href, loading = false 
           {preview.image && (
             <figure className="border-b border-bb-border bg-bb-surface-2 p-3">
               {/* eslint-disable-next-line @next/next/no-img-element -- image ImgBB, rien n'est hébergé par FranceBB */}
-              <img src={preview.image} alt={preview.imageCaption ?? `Image : ${preview.title}`} loading="lazy" className="mx-auto max-h-40 w-auto rounded-bb-sm object-contain" />
-              {preview.imageCaption && <figcaption className="mt-2 text-center text-xs text-bb-text-muted">{preview.imageCaption}</figcaption>}
+              <img
+                src={preview.image}
+                alt={preview.imageCaption ?? `Image : ${preview.title}`}
+                loading="lazy"
+                referrerPolicy="no-referrer"
+                onError={(event) => event.currentTarget.closest("figure")?.setAttribute("hidden", "")}
+                className="mx-auto max-h-40 w-auto rounded-bb-sm object-contain"
+              />
+              {(preview.imageCaption || preview.imageCredit) && (
+                <figcaption className="mt-2 text-center text-xs text-bb-text-muted">{[preview.imageCaption, preview.imageCredit].filter(Boolean).join(" · ")}</figcaption>
+              )}
             </figure>
           )}
           <div className="flex flex-col gap-3 p-3">

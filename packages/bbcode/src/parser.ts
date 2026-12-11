@@ -155,12 +155,14 @@ function renderWikiLinks(html: string, wikiBaseUrl: string | undefined): string 
 const ANCHOR_ID = "[a-z0-9](?:[a-z0-9-]{0,58}[a-z0-9])?";
 
 /**
+ * Intertitre avec repère : `[title=nom]Texte[/title]` devient un titre de niveau 3 qu'un sommaire ou un lien peut viser.
  * Repères dans une même page : `[anchor=nom]` pose un repère (note de bas de page, paragraphe…), `[goto=nom]texte[/goto]`
  * y renvoie (ou vers une section de la page qui porte cet identifiant). Le nom n'accepte que minuscules, chiffres et
  * tirets : aucun attribut piégé ne peut passer.
  */
 function renderAnchors(html: string): string {
   return html
+    .replace(new RegExp(`\\[title=(${ANCHOR_ID})\\]([\\s\\S]*?)\\[/title\\]`, "g"), '<h3 id="$1" class="bb-title">$2</h3>')
     .replace(new RegExp(`\\[anchor=(${ANCHOR_ID})\\]`, "g"), '<span id="$1" class="bb-anchor"></span>')
     .replace(new RegExp(`\\[goto=(${ANCHOR_ID})\\]([\\s\\S]*?)\\[/goto\\]`, "g"), '<a href="#$1" class="bb-goto">$2</a>');
 }
@@ -439,8 +441,8 @@ export function parseBBCode(text: string, postStatusMap?: QuoteStatusMap, curren
   });
   
   // 13. Clean up newlines between block-level tags to avoid redundant <br /> gaps
-  html = html.replace(/(<\/div>|<\/ul>|<\/table>|<\/details>|<\/blockquote>|<\/section>|<hr.*?>)\s*\n/gi, '$1');
-  html = html.replace(/\n\s*(<div|<ul|<table|<details|<blockquote|<section|<hr)/gi, '$1');
+  html = html.replace(/(<\/div>|<\/ul>|<\/table>|<\/details>|<\/blockquote>|<\/section>|<\/h3>|<hr.*?>)\s*\n/gi, '$1');
+  html = html.replace(/\n\s*(<div|<ul|<table|<details|<blockquote|<section|<h3|<hr)/gi, '$1');
 
   // 14. Replace Newlines with <br />
   html = html.replace(/\r\n|\r|\n/g, "<br />");
@@ -478,6 +480,7 @@ export function parseInlineBBCode(text: string): string {
   html = html.replace(/\[url\](.*?)\[\/url\]/gi, "$1");
   html = html.replace(/\[topic=([a-zA-Z0-9_-]+)\](.*?)\[\/topic\]/gi, "📌 $2");
   html = html.replace(WIKI_TAG, "$2");
+  html = html.replace(/\[title=[a-z0-9-]+\]([\s\S]*?)\[\/title\]/g, "$1");
   html = html.replace(/\[anchor=[a-z0-9-]+\]/g, "");
   html = html.replace(/\[goto=[a-z0-9-]+\]([\s\S]*?)\[\/goto\]/g, "$1");
   while (/\[quote(?:=([^|\]]+)\|?([a-zA-Z0-9_-]*)(?:\|([^\]]*))?)?\]((?:(?!\[quote)[\s\S])*?)\[\/quote\]/i.test(html)) {

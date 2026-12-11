@@ -3,7 +3,7 @@ type: TEAM
 title: Snotlings
 sourceKind: GW_BOOK
 sourceRef: page 188
-fields: {"tier": "4", "rerollCost": 70000, "apothecary": true, "specialRules": ["Chantage et Corruption", "Trois-quarts à Vil Prix", "Déferlement"], "leagues": ["Défi des Bas-fonds"]}
+fields: {"tier": "4", "rerollCost": 70000, "apothecary": true, "specialRules": ["Chantage et Corruption", "Trois-quarts à Vil Prix", "Déferlement"], "leagues": ["Défi des Bas-fonds"], "image": "https://assets.warhammer-community.com/articles/6f8e33b1-f480-481b-a071-ab70aab57b78/pqmqsneo9uwzlcnj.jpg", "imageSource": "https://www.warhammer-community.com/en-gb/articles/oUGPVAkX/the-crud-creek-nosepickers-take-to-the-gridiron/"}
 ---
 [b]ÉQUIPES CÉLÈBRES : LES "REDOUTABLES" CRUD-CREEK NOSEPICKERS, LES "FUNESTES" DOOMSPIRE DEATH-DEALERS, LES "FABULEUX" PHEIFHOLM FUNGUS FARMERS[/b]
 L'enthousiasme des Snotlings pour le Blood Bowl n'est égalé que par leur totale inutilité en jeu ! Mais vous aurez beau le leur répéter, cela ne servira rien, car les Snotlings entretiennent savamment le mythe de leur propre supériorité sur les autres races. Tout le monde s'accorde également à dire que les équipes de Snotlings sont les plus détestées des officiels du Blood Bowl. Ils mentent, ils trichent, ils volent, ils apportent des armes et machines de mort en pleine partie, et on ne sait jamais très bien combien de ces microbes grouillants se trouvent sur le terrain, ce qui pousse de nombreux arbitres à baisser les bras ! Cela fait largement les affaires des Snotlings, qui en profitent pour faire entrer leurs Lance-champis, R'bondisseurs, Échassiers ainsi que leurs célèbres Chariots à Pompe sur le terrain !

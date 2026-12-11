@@ -29,7 +29,7 @@ export default async function LoginPage({ searchParams }: Props) {
   }
 
   return (
-    <SiteLayout header={<PageHeader title="Connexion" subtitle="Connecte-toi avec ton compte FranceBB pour proposer des modifications." backHref="/" />}>
+    <SiteLayout header={<PageHeader title="Connexion" subtitle="Connecte-toi avec ton compte FranceBB pour proposer des modifications." backHref="/" className="px-0 lg:px-0 xl:px-0" />}>
       <div className="flex max-w-md flex-col gap-6">
         {authProviders.hub ? (
           <form action={hubLogin}>
