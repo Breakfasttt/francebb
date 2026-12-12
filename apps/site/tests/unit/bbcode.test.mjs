@@ -110,3 +110,11 @@ test("un intertitre ne perd sa marge haute que s'il ouvre le texte ou un bloc", 
   assert.match(parseBBCode("Texte.\n\n[title=b]B[/title]\nSuite"), /Texte\.<h3 id="b" class="bb-title">/);
   assert.match(parseBBCode("[box][title=c]C[/title]\nExemple[/box]"), /<div class="bb-box"><h3 id="c" class="bb-title bb-title-first">/);
 });
+
+test("[code] et [noparse] montrent les balises telles quelles", () => {
+  const block = parseBBCode("[code][b]gras[/b]\n[url=javascript:alert(1)]x[/url][/code]");
+  assert.match(block, /<pre[^>]*>&#91;b&#93;gras&#91;\/b&#93;<br \/>&#91;url=javascript:alert\(1\)&#93;x&#91;\/url&#93;<\/pre>/);
+  assert.doesNotMatch(block, /<strong>|<a /);
+  assert.equal(parseBBCode("Écris [noparse][i]x[/i][/noparse] !"), 'Écris <code class="bb-inline-code">&#91;i&#93;x&#91;/i&#93;</code> !');
+  assert.equal(parseBBCode("a\u0000verbatim0\u0000b"), "averbatim0b");
+});

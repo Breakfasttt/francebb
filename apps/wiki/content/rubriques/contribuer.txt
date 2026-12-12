@@ -1,0 +1,180 @@
+---
+type: SECTION
+title: Contribuer au wiki
+sortKey: 1000
+sourceKind: COMMUNITY
+sourceRef:
+---
+=== notes ===
+Le wiki est écrit par la communauté. Toute personne connectée avec son compte FranceBB peut modifier une page ou en créer une : la modification est publiée tout de suite, et l’historique garde chaque version. Cette page est elle-même une page du wiki : si une explication manque, ajoute-la. Avant de commencer, lis les [wiki=regles-du-wiki]règles du wiki[/wiki] : ce qu’on peut publier ici, et ce qu’on ne peut pas.
+
+[b]MODIFIER UNE PAGE[/b]
+[list=1]
+[*]Connecte-toi (bouton « Connexion » en haut à droite).
+[*]Ouvre la page et choisis « Modifier la page », ou le lien « Modifier » à droite d’une section pour aller droit au bon champ.
+[*]Change le texte, puis écris en une phrase ce que tu as changé dans « Résumé de ta modification » : il apparaît dans l’historique.
+[*]Clique sur « Publier » : c’est en ligne.
+[/list]
+
+Si quelqu’un a publié pendant que tu écrivais, le wiki te le dit au lieu d’écraser son travail : recharge la page et refais ta modification sur la nouvelle version.
+
+[b]CRÉER UNE PAGE[/b]
+[list=1]
+[*]Clique sur « Créer une page » (panneau de gauche, ou en tête d’une rubrique pour y créer la page directement).
+[*]Choisis sa rubrique : Compétences, Star Players, Équipes… Elle décide des champs de la fiche (caractéristiques, coût, catégorie…) et de l’adresse de la page.
+[*]Donne-lui un titre : l’adresse s’en déduit (« Main de Dieu » donne main-de-dieu).
+[*]Remplis les champs, le texte officiel et sa source, puis publie.
+[/list]
+
+Avant de créer une page, cherche-la : elle existe peut-être sous un autre nom. Une page en double se corrige en faisant de l’une un renvoi vers l’autre (voir [goto=t-renvois-et-rubriques]Renvois et rubriques[/goto]).
+
+[b]LE TEXTE OFFICIEL, MOT POUR MOT[/b]
+[list]
+[*][b]Mot pour mot :[/b] recopie le texte du livre, de la FAQ ou de la NAF exactement, sans le reformuler. En Blood Bowl, chaque mot compte.
+[*][b]La source :[/b] la page du livre (« page 64 »), la date de la FAQ ou l’adresse de la recommandation NAF.
+[*][b]Un mot illisible[/b] s’écrit [noparse][?][/noparse] : ne le devine pas.
+[*][b]Une coquille du livre[/b] se recopie telle quelle et se signale dans les notes de la page.
+[*][b]Un texte en anglais[/b] garde sa version d’origine dans « Texte officiel » ; la traduction va dans « Traduction non officielle », et c’est elle qui s’affiche en premier.
+[/list]
+
+Tes explications, tes exemples de jeu et tes conseils vont dans « Notes et exemples » et « Conseils de jeu », avec tes mots.
+
+[b]METTRE EN FORME : LES BASES[/b]
+Le texte s’écrit en BBCode : une balise ouvre, une balise ferme. Le bouton d’aperçu de l’éditeur montre le rendu avant de publier.
+
+[code]
+[b]gras[/b], [i]italique[/i], [u]souligné[/u], [s]barré[/s]
+2[sup]e[/sup] édition, H[sub]2[/sub]O
+[/code]
+[b]gras[/b], [i]italique[/i], [u]souligné[/u], [s]barré[/s]
+2[sup]e[/sup] édition, H[sub]2[/sub]O
+
+[b]INTERTITRES ET SOMMAIRE[/b]
+Une ligne seule, en gras et tout en capitales, devient un intertitre : il entre au sommaire de la page et reçoit un repère qu’un lien peut viser.
+
+[code]
+[b]JETS DE BLESSURE[/b]
+Quand on doit faire un Jet de Blessure…
+[/code]
+Le repère se forme à partir du texte : « t- », puis l’intertitre en minuscules, sans accents, mots séparés par des tirets. JETS DE BLESSURE donne [noparse]t-jets-de-blessure[/noparse].
+
+[b]LISTES[/b]
+[code]
+[list]
+[*]une puce
+[*][b]DÉS :[/b] un élément qui commence par un mot-clé
+[/list]
+
+[list=1]
+[*]première étape
+[*]deuxième étape
+[/list]
+[/code]
+[list]
+[*]une puce
+[*][b]DÉS :[/b] un élément qui commence par un mot-clé
+[/list]
+[list=1]
+[*]première étape
+[*]deuxième étape
+[/list]
+
+[b]TABLEAUX[/b]
+Pour un tableau du livre (résultats d’un D6, d’un 2D6…), avec seulement les mots du livre : pas d’en-tête inventé.
+
+[code]
+[table]
+[tr][th]D6[/th][th]Résultat[/th][/tr]
+[tr][td]1-3[/td][td]Raté[/td][/tr]
+[tr][td]4-6[/td][td]Réussi[/td][/tr]
+[/table]
+[/code]
+[table]
+[tr][th]D6[/th][th]Résultat[/th][/tr]
+[tr][td]1-3[/td][td]Raté[/td][/tr]
+[tr][td]4-6[/td][td]Réussi[/td][/tr]
+[/table]
+
+[b]ENCADRÉS, CITATIONS, BLOCS REPLIABLES[/b]
+L’encadré met à part un exemple du livre (« Par exemple : ») ou un résumé.
+
+[code]
+[box][b]Par exemple :[/b] un Coureur Gobelin tente une Esquive…[/box]
+[/code]
+[box][b]Par exemple :[/b] un Coureur Gobelin tente une Esquive…[/box]
+
+La citation reprend la parole de quelqu’un : un joueur, un commentateur, un message du forum.
+
+[code]
+[quote]Le Blood Bowl, c’est la guerre avec un ballon.[/quote]
+[/code]
+[quote]Le Blood Bowl, c’est la guerre avec un ballon.[/quote]
+
+Le bloc repliable range un long détail que tout le monde n’a pas besoin de lire.
+
+[code]
+[accordion=Les cas particuliers]Le texte qui se déplie.[/accordion]
+[/code]
+[accordion=Les cas particuliers]Le texte qui se déplie.[/accordion]
+
+Un trait horizontal sépare deux grandes parties : [noparse][hr][/noparse], à utiliser avec parcimonie.
+
+[b]LES LIENS[/b]
+Vers une autre page du wiki, avec son adresse (la fin de son adresse dans le navigateur) : son aperçu s’affiche au survol.
+
+[code]
+Le joueur peut relancer grâce à [wiki=esquive]Esquive[/wiki].
+Voir les [wiki=armure-et-blessures#t-jets-de-blessure]Jets de Blessure[/wiki].
+[/code]
+Le joueur peut relancer grâce à [wiki=esquive]Esquive[/wiki].
+Voir les [wiki=armure-et-blessures#t-jets-de-blessure]Jets de Blessure[/wiki].
+
+Vers un endroit de la même page : un intertitre (son repère), ou un repère que tu poses toi-même avec [noparse][anchor=nom][/noparse]. Le nom s’écrit en minuscules, chiffres et tirets.
+
+[code]
+[goto=t-les-liens]Revenir aux liens[/goto]
+[anchor=ma-note]Une note qu’on veut pouvoir viser.
+[/code]
+[goto=t-les-liens]Revenir aux liens[/goto]
+
+Les sections d’une page ont déjà leur repère : [noparse][goto=precisions][/noparse] mène aux précisions FAQ et NAF, [noparse][goto=historique-regles][/noparse] à l’historique des règles.
+
+Vers un autre site : [noparse][url=https://www.thenaf.net]la NAF[/url][/noparse].
+
+[b]LES MARQUES DE LA FAQ[/b]
+Le livre signale les ajouts de la FAQ de Games Workshop par la couleur et l’italique ; le wiki les signale par une balise. Le passage est surligné et suivi de sa mention.
+
+[code]
+[faq]Un commentaire de conception, en rose dans le livre.[/faq]
+[errata]Une règle corrigée, en italique dans le livre.[/errata]
+[errata=novembre 2026]Une correction d’une FAQ plus récente, traduite.[/errata]
+[/code]
+[faq]Un commentaire de conception, en rose dans le livre.[/faq]
+[errata]Une règle corrigée, en italique dans le livre.[/errata]
+
+Avec une date, la mention indique « traduction non officielle » et renvoie à l’historique de la page, qui montre l’avant et l’après.
+
+[b]MONTRER UNE BALISE TELLE QUELLE[/b]
+Pour écrire une balise sans qu’elle agisse, comme dans cette page : dans une phrase, entoure-la de la balise [noparse][noparse][/noparse] (fermée par sa balise de fin, avec la barre oblique) ; pour plusieurs lignes, un bloc de code (bouton « Bloc de code » de l’éditeur).
+
+[b]IMAGES[/b]
+Le bouton « Ajouter une image » de l’éditeur envoie l’image chez ImgBB : le wiki n’héberge aucune image. Une image de Games Workshop se met dans le champ « Image » de la fiche, avec l’adresse de la page où elle se trouve, pour le crédit. Jamais d’image générée.
+
+[b]CE QU’ON N’UTILISE PAS[/b]
+[list]
+[*][b]Couleur, taille, centrage :[/b] [noparse][color][/noparse], [noparse][size][/noparse] et [noparse][center][/noparse] rendent le texte illisible dans certains thèmes. Le gras et les intertitres suffisent.
+[*][b]Un mot ajouté au texte officiel :[/b] pas de « Note : » ni d’en-tête de tableau inventé. Ce que tu veux ajouter va dans les notes.
+[/list]
+
+[b]RENVOIS ET RUBRIQUES[/b]
+[list]
+[*][b]Renvoi :[/b] le champ « Renvoie vers » d’une page (une adresse, avec un repère si besoin : [noparse]rubrique-blessures#t-mort[/noparse]) en fait un renvoi. Ouvrir la page mène directement là, et son aperçu montre le paragraphe visé. Pour relire ou modifier un renvoi, cherche-le : le lien « Ouvrir la page-renvoi » l’affiche lui-même.
+[*][b]Rubriques :[/b] une page est rangée dans la rubrique de sa sorte. Son champ « Rubriques » (une par ligne, le nom ou l’adresse) la range aussi ailleurs ; elle apparaît alors dans la liste de ces rubriques.
+[*][b]Nouvelle rubrique :[/b] « Créer une page », puis « Nouvelle rubrique ». Une rubrique est une page : son texte s’affiche en tête, puis la liste de ses pages. Elle peut se ranger dans une autre rubrique par son propre champ « Rubriques ». Le lien « Toutes les rubriques » du panneau les liste toutes.
+[/list]
+
+[b]L’HISTORIQUE[/b]
+Une erreur, un vandalisme ? Dans l’historique de la page, « Annuler cette modification » remet la version d’avant, et « Revenir à cette version » remet une version plus ancienne. Rien n’est jamais effacé : chaque retour en arrière est lui-même une version, qui s’annule de la même façon. Le lien « Modifications récentes » du panneau montre tout ce qui change sur le wiki.
+
+[b]PAR OÙ COMMENCER[/b]
+Ouvre une page avec le lien « Page au hasard » du panneau : une faute, un lien qui manque, un exemple de jeu à ajouter ? Corrige-le.

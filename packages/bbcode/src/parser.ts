@@ -181,7 +181,23 @@ export function parseBBCode(text: string, postStatusMap?: QuoteStatusMap, curren
     .replace(/</g, "&lt;")
     .replace(/>/g, "&gt;")
     .replace(/"/g, "&quot;")
-    .replace(/'/g, "&#039;");
+    .replace(/'/g, "&#039;")
+    // Caractère réservé aux marques internes de l'étape 1 bis
+    .replace(/\u0000/g, "");
+
+  // 1 bis. Texte montré tel quel : [noparse]…[/noparse] dans la ligne, [code]…[/code] en bloc. Leur contenu est mis
+  // de côté avant toute autre balise (ses crochets deviennent des entités), puis remis à l'étape 12 bis : un exemple
+  // « [b]gras[/b] » s'affiche donc avec ses balises, sans être mis en forme.
+  const verbatim: string[] = [];
+  const keep = (htmlBlock: string) => {
+    verbatim.push(htmlBlock);
+    return `\u0000verbatim${verbatim.length - 1}\u0000`;
+  };
+  const literal = (inner: string) => inner.replace(/\[/g, "&#91;").replace(/\]/g, "&#93;").replace(/\u0000/g, "");
+  html = html.replace(/\[noparse\]([\s\S]*?)\[\/noparse\]/gi, (match, inner: string) => keep(`<code class="bb-inline-code">${literal(inner)}</code>`));
+  html = html.replace(/\[code\]([\s\S]*?)\[\/code\]/gi, (match, inner: string) =>
+    keep(`<pre style='background: var(--bb-surface-2); padding: 1rem; border-radius: 8px; border: 1px solid var(--bb-border); font-family: monospace; white-space: pre-wrap; overflow-x: auto; color: var(--bb-text); margin: 1rem 0; font-size: 0.85rem;'>${literal(inner.replace(/^\r?\n/, "").replace(/\r?\n$/, ""))}</pre>`)
+  );
 
   // 2. Replace basic formatting
   // Using while loops for nested tags
@@ -223,11 +239,6 @@ export function parseBBCode(text: string, postStatusMap?: QuoteStatusMap, curren
   }
   while (/\[justify\]((?:(?!\[justify\])[\s\S])*?)\[\/justify\]/i.test(html)) {
     html = html.replace(/\[justify\]((?:(?!\[justify\])[\s\S])*?)\[\/justify\]/i, "<div style='text-align: justify;'>$1</div>");
-  }
-
-  // Code blocks
-  while (/\[code\]((?:(?!\[code\])[\s\S])*?)\[\/code\]/i.test(html)) {
-    html = html.replace(/\[code\]((?:(?!\[code\])[\s\S])*?)\[\/code\]/i, "<pre style='background: var(--bb-surface-2); padding: 1rem; border-radius: 8px; border: 1px solid var(--bb-border); font-family: monospace; white-space: pre-wrap; overflow-x: auto; color: var(--bb-text); margin: 1rem 0; font-size: 0.85rem;'>$1</pre>");
   }
 
   // Sub/Sup
@@ -446,9 +457,12 @@ export function parseBBCode(text: string, postStatusMap?: QuoteStatusMap, curren
     html = html.replace(regex, `$1${emoji}`);
   });
   
+  // 12 bis. Retour du texte montré tel quel (étape 1 bis), après les smileys
+  html = html.replace(/\u0000verbatim(\d+)\u0000/g, (match, index: string) => verbatim[Number(index)] ?? "");
+
   // 13. Clean up newlines between block-level tags to avoid redundant <br /> gaps
-  html = html.replace(/(<\/div>|<\/ul>|<\/table>|<\/details>|<\/blockquote>|<\/section>|<\/h3>|<hr.*?>)\s*\n/gi, '$1');
-  html = html.replace(/\n\s*(<div|<ul|<table|<details|<blockquote|<section|<h3|<hr)/gi, '$1');
+  html = html.replace(/(<\/div>|<\/ul>|<\/table>|<\/details>|<\/blockquote>|<\/section>|<\/h3>|<\/pre>|<hr.*?>)\s*\n/gi, '$1');
+  html = html.replace(/\n\s*(<div|<ul|<table|<details|<blockquote|<section|<h3|<pre|<hr)/gi, '$1');
 
   // 14. Replace Newlines with <br />
   html = html.replace(/\r\n|\r|\n/g, "<br />");

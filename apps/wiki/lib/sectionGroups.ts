@@ -16,4 +16,5 @@ export const WIKI_TOOLS: { href: string; label: string }[] = [
   { href: "/rubriques", label: "Toutes les rubriques" },
   { href: "/hasard", label: "Page au hasard" },
   { href: "/contribuer", label: "Contribuer" },
+  { href: "/rubriques/regles-du-wiki", label: "Règles du wiki" },
 ];

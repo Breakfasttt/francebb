@@ -10,12 +10,32 @@
  */
 import { SLUG_PATTERN } from "./entryTypes";
 
+/**
+ * Passages montrés tels quels ([code]…[/code], [noparse]…[/noparse], carte 232) : les conversions du wiki
+ * (intertitres, marques de la FAQ, liens relevés) ne les touchent pas. Ils sont mis de côté le temps de la conversion.
+ */
+const VERBATIM = /\[(code|noparse)\][\s\S]*?\[\/\1\]/gi;
+
+let verbatimCall = 0;
+
+function outsideVerbatim(text: string, convert: (text: string) => string): string {
+  const kept: string[] = [];
+  // Une marque propre à cet appel : deux appels imbriqués ne remettent pas les passages l'un de l'autre
+  const call = ++verbatimCall;
+  const masked = text.replace(VERBATIM, (block) => {
+    kept.push(block);
+    return `\u0003${call}:${kept.length - 1}\u0003`;
+  });
+  if (kept.length === 0) return convert(text);
+  return convert(masked).replace(new RegExp(`\u0003${call}:(\\d+)\u0003`, "g"), (_match, index: string) => kept[Number(index)] ?? "");
+}
+
 const WIKI_TAG = /\[wiki(?:=([a-z0-9-]{1,80})(?:#[a-z0-9-]{1,60})?)?\]([\s\S]*?)\[\/wiki\]/gi;
 
 /** Adresses des pages citées par un texte, sans doublon. */
 export function extractWikiSlugs(text: string): string[] {
   const slugs = new Set<string>();
-  for (const match of text.matchAll(WIKI_TAG)) {
+  for (const match of text.replace(VERBATIM, "").matchAll(WIKI_TAG)) {
     const target = (match[1] ?? match[2]).trim().toLowerCase();
     if (SLUG_PATTERN.test(target)) slugs.add(target);
   }
@@ -70,7 +90,8 @@ function headingId(text: string): string {
 function headingLabel(text: string): string {
   // « ÉQUIPES CÉLÈBRES : KARA TEMPLE HARPIES… » : seul l'intitulé avant les deux-points va au sommaire (des noms
   // propres passés en minuscules seraient faux)
-  const lower = text.split(/\s:/)[0].trim().toLocaleLowerCase("fr");
+  // Les sigles du jeu restent en capitales (« Les marques de la FAQ », « Gagner des PSP »)
+  const lower = text.split(/\s:/)[0].trim().toLocaleLowerCase("fr").replace(/\b(faq|naf|psp|bbcode)\b/g, (word) => (word === "bbcode" ? "BBCode" : word.toUpperCase()));
   return lower.charAt(0).toLocaleUpperCase("fr") + lower.slice(1);
 }
 
@@ -79,13 +100,15 @@ export type TextHeading = { id: string; label: string };
 /** Parcourt les intertitres d'un texte et leur donne un identifiant unique (suffixe -2, -3… en cas de doublon). */
 function walkHeadings(text: string, onHeading: (heading: TextHeading, raw: string) => string): string {
   const seen = new Map<string, number>();
-  return text.replace(HEADING_LINE, (line: string, inner: string) => {
-    if (!isHeadingText(inner)) return line;
-    const base = `t-${headingId(inner)}`;
-    const count = (seen.get(base) ?? 0) + 1;
-    seen.set(base, count);
-    return onHeading({ id: count > 1 ? `${base}-${count}` : base, label: headingLabel(inner) }, inner);
-  });
+  return outsideVerbatim(text, (outside) =>
+    outside.replace(HEADING_LINE, (line: string, inner: string) => {
+      if (!isHeadingText(inner)) return line;
+      const base = `t-${headingId(inner)}`;
+      const count = (seen.get(base) ?? 0) + 1;
+      seen.set(base, count);
+      return onHeading({ id: count > 1 ? `${base}-${count}` : base, label: headingLabel(inner) }, inner);
+    })
+  );
 }
 
 /** Les intertitres d'un texte, dans l'ordre, pour le sommaire. */
@@ -128,7 +151,7 @@ export function mentionsBookFigure(text: string): boolean {
 
 /** Toutes les conversions propres au wiki, avant le rendu BBCode. */
 export function expandWikiMarkup(text: string): string {
-  return expandHeadings(softenLede(expandFaqMarks(text)));
+  return outsideVerbatim(text, (outside) => expandHeadings(softenLede(expandFaqMarks(outside))));
 }
 
 /**

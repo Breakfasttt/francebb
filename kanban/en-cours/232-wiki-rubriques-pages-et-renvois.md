@@ -49,3 +49,9 @@ Fait le 12/12/2026, sans migration de base.
 Limites connues : une rubrique créée par un membre n'apparaît pas sur l'accueil ni dans le panneau de gauche (elle se trouve par `/rubriques`, par sa rubrique parente et par la recherche) ; le nombre de pages d'une rubrique d'origine compte ses pages-renvois.
 
 À essayer à la main (connecté, avec `AUTH_SECRET` réglé) : créer une rubrique, y ranger une page par son champ « Rubriques », ranger la rubrique dans une autre ; changer le renvoi d'une page depuis `?renvoi=non`.
+
+Suite du 12/12/2026 (demande du responsable) :
+
+- **Contribuer** devient une page du wiki : la rubrique `contribuer` (`content/rubriques/contribuer.txt`, `/contribuer` y mène), avec le tutoriel complet : modifier et créer une page, texte officiel, chaque balise avec son code et son rendu, renvois, rubriques, historique. Le sommaire d'une rubrique lit les intertitres de ses notes quand elle n'a pas de texte officiel.
+- **Texte montré tel quel** (paquet `@bbfrance/bbcode`, donc aussi sur le site) : `[code]` n'interprète plus les balises qu'il contient, et la nouvelle balise `[noparse]…[/noparse]` fait de même dans une ligne. Les conversions du wiki (intertitres, marques de la FAQ, liens relevés) ne touchent pas ces passages.
+- **Texte du wiki à 17 px** au lieu de 16 (`html { font-size: 106.25% }` dans `apps/wiki/app/globals.css`) ; le site ne change pas.

@@ -20,6 +20,11 @@
 @source "../../../packages/wiki-preview/src";
 
 @layer base {
+  /* Texte un peu plus grand que sur le site (17 px au lieu de 16, demande du 12/12/2026) : le wiki se lit longtemps.
+     Tout ce qui est en rem suit (titres, marges) ; les seuils téléphone / ordinateur ne bougent pas. */
+  html {
+    font-size: 106.25%;
+  }
   body {
     min-height: 100dvh;
     background: var(--bb-bg);

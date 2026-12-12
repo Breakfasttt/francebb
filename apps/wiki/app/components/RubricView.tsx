@@ -202,7 +202,8 @@ export default async function RubricView({ slug, builtin, basePath, query }: { s
 
   // Texte de la rubrique : texte officiel (avec sa source) et notes, comme une page
   const officialShown = Boolean(revision?.officialText) && !(gwHidden && isGw(revision!.sourceKind));
-  const headings = revision && officialShown ? extractHeadings(revision.translation || revision.officialText) : [];
+  // Sommaire : intertitres du texte officiel, ou des notes pour une rubrique sans texte officiel (page d'aide)
+  const headings = revision ? extractHeadings(officialShown ? revision.translation || revision.officialText : revision.officialText ? "" : revision.body) : [];
   const pagePath = `/rubriques/${slug}`;
   const newHref = `/nouvelle-page${builtin ? `?type=${builtin.type}` : `?rubrique=${encodeURIComponent(rubric.title)}`}`;
   const toc: TocItem[] = [...headings];

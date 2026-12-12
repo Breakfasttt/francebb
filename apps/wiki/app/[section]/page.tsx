@@ -32,7 +32,7 @@ async function AllRubrics() {
   const rubrics = await getRubrics();
   const groups = [
     { title: "Rubriques du livre", items: rubrics.filter((rubric) => rubric.type) },
-    { title: "Rubriques des membres", items: rubrics.filter((rubric) => !rubric.type) },
+    { title: "Autres rubriques", items: rubrics.filter((rubric) => !rubric.type) },
   ].filter((group) => group.items.length > 0);
   return (
     <>

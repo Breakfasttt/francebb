@@ -1,0 +1,47 @@
+---
+type: SECTION
+title: Règles du wiki
+sortKey: 1001
+sourceKind: COMMUNITY
+sourceRef:
+fields: {"rubriques": ["Contribuer au wiki"]}
+---
+=== notes ===
+Le wiki est ouvert à toute la communauté : chacun publie sans relecture préalable. Ça ne marche que si tout le monde respecte quelques règles simples. En publiant une modification, tu les acceptes.
+
+[b]CE QUI EST INTERDIT[/b]
+[list]
+[*][b]Le contenu illégal[/b], quel qu’il soit.
+[*][b]L’apologie[/b] du terrorisme, des crimes, de la violence réelle ou de l’automutilation. Les tacles, les Éliminations et les Morts sur le terrain de Blood Bowl sont de la fiction : ils ont leur place ici, pas la violence du monde réel.
+[*][b]La haine et la discrimination[/b] : propos racistes, sexistes, homophobes, transphobes, antisémites, validistes, ou visant une religion, une origine, un handicap.
+[*][b]Le contenu pornographique[/b] ou sexuellement explicite, texte ou image.
+[*][b]Les attaques personnelles[/b] : insultes, harcèlement, moqueries visant un coach, un organisateur ou un membre.
+[*][b]Les données personnelles[/b] d’autrui : adresse, téléphone, email, photo d’une personne sans son accord.
+[*][b]La publicité et le spam[/b] : liens commerciaux, promotion sans rapport avec Blood Bowl.
+[*][b]Le vandalisme[/b] : effacer une page, la remplir de n’importe quoi, glisser une fausse règle.
+[*][b]Se faire passer pour quelqu’un d’autre[/b], ou contourner un bannissement avec un autre compte.
+[/list]
+
+[b]DROITS D’AUTEUR[/b]
+[list]
+[*][b]Le texte de Games Workshop[/b] (livre, FAQ) est cité mot pour mot, avec sa source, pour que la communauté puisse vérifier une règle. Il peut être retiré du wiki à la demande de son auteur.
+[*][b]Ne recopie pas[/b] le texte d’un autre site, d’un forum ou d’un livre sans l’accord de son auteur : résume-le avec tes mots et donne le lien.
+[*][b]Les images[/b] : seulement celles que tu as le droit de partager (tes photos de figurines, tes schémas), ou celles de Games Workshop avec l’adresse de leur page, pour le crédit. Jamais d’image générée par une IA.
+[/list]
+
+[b]LA QUALITÉ DU WIKI[/b]
+[list]
+[*][b]Les règles officielles[/b] se recopient sans les reformuler, avec leur source : voir [wiki=contribuer]Contribuer au wiki[/wiki].
+[*][b]Ton avis[/b] (une tactique, une interprétation, un conseil) va dans « Notes et exemples » ou « Conseils de jeu », jamais dans le texte officiel.
+[*][b]Une règle qui fait débat[/b] s’appuie sur une source : la FAQ de Games Workshop, une recommandation de la NAF. Sans source, présente les deux lectures plutôt que d’imposer la tienne.
+[*][b]Pas de guerre d’édition[/b] : si quelqu’un annule ta modification, n’annule pas son annulation. Discutez-en sur le forum de FranceBB.
+[/list]
+
+[b]CE QUI SE PASSE EN CAS DE PROBLÈME[/b]
+[list]
+[*]N’importe quel membre connecté peut annuler une modification depuis l’historique de la page : c’est le premier réflexe face à un vandalisme.
+[*]Les administrateurs du wiki peuvent masquer une page et bannir un membre du wiki. Un contenu illégal est retiré dès qu’ils en ont connaissance.
+[*]Le nombre de modifications par heure est limité, pour freiner le vandalisme en masse.
+[/list]
+
+Tu vois un contenu qui enfreint ces règles et tu ne peux pas le corriger toi-même ? Signale-le à l’équipe sur le forum de FranceBB.

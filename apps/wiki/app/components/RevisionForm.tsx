@@ -7,6 +7,7 @@
  * Chaque bloc porte un repère (#champ-…) : le lien « Modifier » d'une section de la page y mène directement.
  */
 import { useState, useTransition } from "react";
+import Link from "next/link";
 import { useRouter } from "next/navigation";
 import { BBCodeEditor, type BBCodeEditorServices } from "@bbfrance/bbcode/react";
 import { IMAGE_UPLOAD_MAX_BYTES, sendImageFile } from "@bbfrance/image-upload";
@@ -170,6 +171,10 @@ export default function RevisionForm({ type: initialType, defaults, submitLabel,
       <Field label="Résumé de ta modification" htmlFor="rev-summary" hint="Ce que tu as changé et pourquoi : il apparaît dans l'historique de la page.">
         <Input id="rev-summary" name="summary" maxLength={300} />
       </Field>
+
+      <p className="text-sm text-pretty text-bb-text-muted">
+        En publiant, tu acceptes les <Link href="/rubriques/regles-du-wiki" target="_blank" rel="noopener" className="text-bb-text underline decoration-bb-border underline-offset-4 hover:text-bb-accent-text">règles du wiki</Link> : pas de contenu illégal, haineux ou pornographique, pas d&apos;attaque personnelle, texte officiel recopié mot pour mot.
+      </p>
 
       <div className="flex flex-wrap gap-3 max-lg:sticky max-lg:bottom-0 max-lg:border-t max-lg:border-bb-border max-lg:bg-bb-bg max-lg:py-3">
         <Button type="submit" variant="primary" size="tap" disabled={pending}>{pending ? "Publication…" : submitLabel}</Button>

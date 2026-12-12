@@ -1,7 +1,7 @@
 /** Tests unitaires des liens entre pages et de la comparaison de versions (carte 229). */
 import { test } from "node:test";
 import assert from "node:assert/strict";
-import { expandFaqMarks, expandHeadings, extractHeadings, extractWikiSlugs, hasFaqMarks, softenLede } from "../../lib/wikiText.ts";
+import { expandFaqMarks, expandHeadings, expandWikiMarkup, extractHeadings, extractWikiSlugs, hasFaqMarks, softenLede } from "../../lib/wikiText.ts";
 import { hasChanges, lineDiff } from "../../lib/lineDiff.ts";
 
 test("pages citées, sans doublon", () => {
@@ -58,4 +58,15 @@ test("chapeau séparé du texte, renvoi aux schémas du livre", async () => {
   assert.deepEqual(splitLede("Règle."), { lede: null, rest: "Règle." });
   assert.equal(mentionsBookFigure("comme indiqué par les schémas ci-dessous"), true);
   assert.equal(mentionsBookFigure("Le joueur est repoussé."), false);
+});
+
+test("[code] et [noparse] : ni intertitre, ni marque de la FAQ, ni lien relevé à l'intérieur", () => {
+  const text = "[b]VRAI TITRE[/b]\n[code][b]EXEMPLE[/b]\n[faq]x[/faq] [wiki=esquive]E[/wiki][/code] [noparse][wiki=blocage]B[/wiki][/noparse]";
+  assert.deepEqual(extractHeadings(text).map((heading) => heading.id), ["t-vrai-titre"]);
+  assert.deepEqual(extractWikiSlugs(text), []);
+  assert.match(expandWikiMarkup(text), /\[code\]\[b\]EXEMPLE\[\/b\]\n\[faq\]x\[\/faq\]/);
+});
+
+test("sommaire : les sigles restent en capitales", () => {
+  assert.deepEqual(extractHeadings("[b]LES MARQUES DE LA FAQ[/b]\n[b]GAGNER DES PSP[/b]").map((heading) => heading.label), ["Les marques de la FAQ", "Gagner des PSP"]);
 });
