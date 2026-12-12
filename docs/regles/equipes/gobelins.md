@@ -7,14 +7,19 @@
 - **Apothicaire** : oui
 - **Règles spéciales** : Chantage et Corruption
 - **Ligues** : Bagarre des Terres Arides, Défi des Bas-fonds
+- **imageSource** : https://www.warhammer-community.com/en-gb/articles/WsgtVmPY/touchline-tactics-how-to-play-goblins-in-blood-bowl/
 
 #### ÉQUIPES CÉLÈBRES : SCARCRAG SNIVELLERS, LOWDOWN RATS, THE GREENBOYZ
-Les Gobelins sont la lie du monde du Blood Bowl. Bruyants, odieux et totalement insensibles au degré de nuisance qu'ils induisent chez les autres, les Gobelins se retrouvent fréquemment autour des stades de Blood Bowl, où leur attitude tapageuse est légèrement mieux tolérée qu'ailleurs. Avec leurs singeries puériles, leurs chants ultra-vulgaires t leur art consommé de l'insulte, les Gobelins brillent mille fois plus dans les gradins que sur le terrain! Mais quand leurs équipes doivent y entrer, sur le terrain, elles le font rarement sans y introduire un arsenal d'armes "secrètes". De nombreuses équipes de Gobelins recrutent également des Trolls patauds, qui ont autant de chances de lancer leurs petits équipiers à travers tout le terrain pour leur faire marquer un touchdown spectaculaire que de les mâchouiller d'un air absent! Les équipes de Gobelins ne sont donc guère performantes, mais par Nuffle, qu'elles sont divertissantes !
+Les Gobelins sont la lie du monde du Blood Bowl. Bruyants, odieux et totalement insensibles au degré de nuisance qu'ils induisent chez les autres, les Gobelins se retrouvent fréquemment autour des stades de Blood Bowl, où leur attitude tapageuse est légèrement mieux tolérée qu'ailleurs.
 
-**LIGUES :** Bagarre des Terres Arides ou Défi des Bas-fonds
+Avec leurs singeries puériles, leurs chants ultra-vulgaires t leur art consommé de l'insulte, les Gobelins brillent mille fois plus dans les gradins que sur le terrain! Mais quand leurs équipes doivent y entrer, sur le terrain, elles le font rarement sans y introduire un arsenal d'armes "secrètes".
+
+De nombreuses équipes de Gobelins recrutent également des Trolls patauds, qui ont autant de chances de lancer leurs petits équipiers à travers tout le terrain pour leur faire marquer un touchdown spectaculaire que de les mâchouiller d'un air absent! Les équipes de Gobelins ne sont donc guère performantes, mais par Nuffle, qu'elles sont divertissantes !
+
+[box]**LIGUES :** Bagarre des Terres Arides ou Défi des Bas-fonds
 **RÈGLES SPÉCIALES :** Chantage et Corruption
 
-0-8 relances d'équipe : 60 000 pièces d'or chacune. Apothicaire : OUI
+0-8 relances d'équipe : 60 000 pièces d'or chacune. [wiki=armure-et-blessures#t-apothicaires]Apothicaire[/wiki] : OUI[/box]
 
 **Notes du wiki (pas le texte officiel)** :
 

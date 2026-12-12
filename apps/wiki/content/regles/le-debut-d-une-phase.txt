@@ -41,7 +41,7 @@ La première chose à faire pour l'équipe qui engage est de désigner le joueur
 [b]PLACER LE COUP D'ENVOI[/b]
 Le Coach de l'équipe qui engage place le ballon sur n'importe quelle case de la moitié de terrain adverse. Il s'agit de la case cible, là où le joueur a l'intention d'envoyer le ballon.
 
-[b]LE COUP D'ENVOI DÉVIE[/b]
+[b]LE COUP D'ENVOIE DÉVIE[/b]
 Il n'est pas rare que le botter parte n'importe où; en fait, c'est même plus probable qu'un coup de pied précis ! Après avoir placé le ballon, celui-ci [wiki=principes-generaux#t-devier]Dévie[/wiki] de la case cible ; il s'agit de la case où le ballon atterrira. À ce moment, le ballon est encore haut dans les airs, et on ne peut pas le réceptionner avant d'avoir résolu l'Événement de Coup d'Envoi.
 
 [b]L'ÉVÈNEMENT DE COUP D'ENVOI[/b]
@@ -74,3 +74,6 @@ S'il y a un joueur sur cette case, alors celui-ci peut immédiatement essayer de
 Le ballon doit atterrir dans la moitié de terrain adverse pour que le coup d'envoi soit légal. Si le ballon finit par sortir du terrain ou franchir la Ligne d'Engagement pour atteindre la moitié de terrain de l'équipe qui engage, que ce soit à cause d'une Déviation, d'un Rebond ou autre, cela cause une Remise en Jeu.
 
 Quand une Remise en Jeu se produit, après avoir résolu entièrement l'Événement de Coup d'Envoi, le Coach de l'équipe qui réceptionne peut donner le ballon à n'importe lequel de ses joueurs [wiki=etat-des-joueurs#t-joueurs-debout]Debout[/wiki] sur le terrain. S'il n'y a pas de joueur Debout à qui confier le ballon, il peut placer le ballon sur une case vide de sa moitié de terrain à la place.
+
+=== notes ===
+Coquille du livre recopiée telle quelle : « LE COUP D'ENVOIE DÉVIE » (pour « LE COUP D'ENVOI DÉVIE »).

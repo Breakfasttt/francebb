@@ -4,7 +4,7 @@
 
 **Toutes les équipes n'ont pas été créées égales. Certains sont plus difficiles à coacher que d'autres, soit en raison des types de joueur et des Compétences accessibles à l'équipe, ou simplement parce que leur historique en a décidé ainsi : après tout, quelles sont les chances de Halflings aussi petits qu'indolents face à une équipe d'Élus du Chaos barbares et colossaux mus par une rage meurtrière ?**
 
-Ceci est entièrement intentionnel, et les équipes sont classées dans l'une de quatre Catégories à l'aune de leurs performances. Ceci confère aux nouveaux coachs une idée générale de la difficulté de jouer une équipe particulière. Ces Catégories servent aussi en Jeu Égal afin d'équilibrer les choses entre les équipes; les équipes de Catégories inférieures ont plus de Points de Compétence à dépenser pour s'améliorer et rivaliser avec les équipes des Catégories supérieures.
+Ceci est entièrement intentionnel, et les équipes sont classées dans l'une de quatre Catégories à l'aune de leurs performances. Ceci confère aux nouveaux coachs une idée générale de la difficulté de jouer une équipe particulière. Ces Catégories servent aussi en Jeu Égal afin d'équilibrer les choses entre les équipes; les équipes de Catégories inférieures ont plus de [wiki=jeu-egal#t-points-de-competence]Points de Compétence[/wiki] à dépenser pour s'améliorer et rivaliser avec les équipes des Catégories supérieures.
 
 La Catégorie de chaque équipe est constamment révisée par l'équipe des règles de Blood Bowl afin que nous nous assurions que le jeu reste aussi équilibré et à jour que possible. Vous trouverez la Liste des Catégories la plus à jour dans les Commentaires de Conception de Blood Bowl sur warhammer-community.com.
 

@@ -1,0 +1,28 @@
+---
+type: LORE
+title: Salutations amis sportifs !
+sortKey: 1
+sourceKind: GW_BOOK
+sourceRef: pages 1-2
+---
+[b]Bienvenue dans la 3[sup]e[/sup] Saison de Blood Bowl, le jeu de football fantastique! À Blood Bowl, vous tenez le rôle du coach de votre propre équipe et menez onze maniaques sanguinaires bardés d'acier et de pointes sur un terrain où vous devrez défaire vos rivaux de la manière la plus violente et la plus distrayante possible! Avec de la chance, la fortune, la notoriété et l'adulation du public seront vôtres ![/b]
+
+[b]Vous trouverez dans ce livre tout ce que vous avez besoin de savoir pour jouer au jeu complet. De la longue histoire de Nuffle et de ce jeu sacré aux règles complètes nécessaires pour jouer à Blood Bowl, que ce soit en jeu amical, en ligue ou en tournoi. Vous y trouverez également la liste complète des Compétences et des Traits utilisés par les joueurs, les fiches d'équipe des différentes races qui jouent au jeu ainsi que les règles de nombreux [wiki=star-players]Star Players[/wiki] : les plus grandes stars de ce sport à avoir jamais foulé les terrains ![/b]
+
+[b]Mais laissons plutôt la parole à deux véritables légendes de ce sport, notre duo de présentateurs vedettes pour Cabalvision : Jim et Bob![/b]
+
+"Bonsoir, amis sportifs! Ici Jim Johnson, qui vous accueille pour une nouvelle rencontre de Blood Bowl palpitante ! Bienvenue au Stade Mémoriel de l'Empereur Luitpold 1[sup]er[/sup] pour la finale du XLV[sup]e[/sup] Blood Bowl Classic, lors de laquelle nous allons assister au choc entre les Brionne Barons et les Nehekhara Nightmares pour déterminer les champions de cette année. Je suis accompagné, comme toujours, par mon co-présentateur, un légendaire pionnier du Blood Bowl : l'énigmatique Bob Bifford!"
+
+[b]"Bonsoir, Jim. Et quelle saison nous avons vécue! Les nouvelles équipes ont poussé comme des champignons, et notre sport ne s'en est jamais aussi bien porté !"[/b]
+
+"Bien dit, Bob! Le Blood Bowl gagne en popularité dans le monde entier et nous voyons des équipes émergentes occuper les sommets des classements et tenir la dragée haute aux mastodontes du circuit compétitif. Regardez les adversaires du jour : les Brionne Barons et les Nehekhara Nightmares disputent tous deux leur premier Blood Bowl Classic, et ils se sont tous deux qualifiés en finale. C'est remarquable!"
+
+[b]"Tout à fait, Jim, un véritable exploit. À titre personnel, je suis juste heureux de ne pas avoir à me coltiner ces poseurs d'Elfes chétifs toute la soirée."[/b]
+
+"T'as la rancune tenace, hein, Bob ? Eh bien, il est temps pour nous d'accueillir les deux équipes qui entrent sur le terrain. Fleurs de lys contre sacs d'os, le choc est imminent ! [b]C'EST PARTI POUR LE BLOOD BOWL ![/b]"
+
+[hr]
+[box]Cette version des Règles Officielles de Blood Bowl contient des règles additionnelles provenant de sources variées telles que Teams of Legend, Spike! The Fantasy Football Journal et les Almanachs du Blood Bowl, toutes éditées par Games Workshop. Plus important encore, elle est à jour avec le contenu de la FAQ Mai 2026. Pour finir, elle inclut aussi le roster Slann, le seul roster non-officiel approuvé pour les tournois officiels de la NAF. Toutes les pages contenant des règles ayant été modifiées ou ajoutées (quelle qu'en soit la source) sont marquées en en-tête d'un logo "FAQ" (ou un logo idoine). Les additions et modifications sont indiquées comme suit : les erratas sont écrits en - [i]italique[/i] - et une sélection utile des Commentaires de Conception est écrite en - rose -. Bonne lecture !![/box]
+
+=== notes ===
+Page 1 du livre (« Salutations amis sportifs ! ») : introduction, puis dialogue entre Jim Johnson et Bob Bifford (les répliques de Bob sont en gras). L'encadré final est la note d'édition de la page 2 (sommaire), dans un cadre rose ; « FAQ Mai 2026 », « FAQ » et « rose » y sont imprimés en rose, sans être des commentaires de conception. Le sommaire et les mentions légales de la page 2 ne sont pas repris.

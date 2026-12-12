@@ -7,16 +7,21 @@
 - **Apothicaire** : oui
 - **Règles spéciales** : Chantage et Corruption
 - **Ligues** : Défi des Bas-fonds
+- **imageSource** : https://www.warhammer-community.com/en-gb/articles/zzrHVOH4/sunday-preview-four-harbingers-herald-a-new-season-of-warhammer-age-of-sigmar-and-a-fresh-flavour-for-blood-bowl/
 
 #### ÉQUIPES CÉLÈBRES : UNDERWORLD CREEPERS, CRAGMERE CRITTERS, FUNGAL COWBOYS
-Il est étrange de constater ce qui unit les individus: il s'agit parfois d'un respect mutuel, parfois d'un intérêt commun ou l'adoration d'une seule et même équipe; et parfois, il s'agit simplement du fait que ces individus vivent dans les mêmes égouts puants! C'est en tout cas ce qu'il se passe avec les équipes des Bas-fonds, composées à la fois de Skavens, de Gobelins et de Snotlings, accompagnés d'un gros bras pour faire bonne mesure! Ces équipes sont avant tout victimes de leur indigence; aucune des races qui les composent n'est assez populeuse pour former ses propres équipes, et elles ont ainsi besoin les unes des autres sur le terrain. Mais il faut dire que, malgré le dédain ostentatoire des Skavens pour leurs congénères Gobelins (qui semblent quant à eux bien moins affectés vis-à-vis de cette relation), toutes les parties bénéficient de cet arrangement, surtout quand il est question de faire infuser les divers champignons hallucinogènes des peaux-vertes dans les élixirs de malepierre des hommes-rats !
+Il est étrange de constater ce qui unit les individus: il s'agit parfois d'un respect mutuel, parfois d'un intérêt commun ou l'adoration d'une seule et même équipe; et parfois, il s'agit simplement du fait que ces individus vivent dans les mêmes égouts puants! C'est en tout cas ce qu'il se passe avec les équipes des Bas-fonds, composées à la fois de Skavens, de Gobelins et de Snotlings, accompagnés d'un gros bras pour faire bonne mesure!
 
-**LIGUES :** Défi des Bas-fonds
+Ces équipes sont avant tout victimes de leur indigence; aucune des races qui les composent n'est assez populeuse pour former ses propres équipes, et elles ont ainsi besoin les unes des autres sur le terrain.
+
+Mais il faut dire que, malgré le dédain ostentatoire des Skavens pour leurs congénères Gobelins (qui semblent quant à eux bien moins affectés vis-à-vis de cette relation), toutes les parties bénéficient de cet arrangement, surtout quand il est question de faire infuser les divers champignons hallucinogènes des peaux-vertes dans les élixirs de malepierre des hommes-rats !
+
+[box]**LIGUES :** Défi des Bas-fonds
 **RÈGLES SPÉCIALES :** Chantage et Corruption
 
 Une équipe des Bas-fonds peut inclure un seul Gros Bras, choisi parmi les suivants :
 
-0-8 relances d'équipe : 70 000 pièces d'or chacune. Apothicaire : OUI
+0-8 relances d'équipe : 70 000 pièces d'or chacune. [wiki=armure-et-blessures#t-apothicaires]Apothicaire[/wiki] : OUI[/box]
 
 **Notes du wiki (pas le texte officiel)** :
 

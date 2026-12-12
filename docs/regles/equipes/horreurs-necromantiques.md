@@ -7,14 +7,19 @@
 - **Apothicaire** : oui
 - **Règles spéciales** : Maîtres de la Non-vie
 - **Ligues** : Spot de Sylvanie
+- **imageSource** : https://www.warhammer-community.com/en-gb/articles/NpTbCuCY/touchline-tactics-how-to-play-necromantic-horror-in-blood-bowl/
 
 #### ÉQUIPES CÉLÈBRES : WOLFENBURG CRYPT-STEALERS, BRUENDAR GRIMJACKS, PUMPKIN-PATCH PETRIFIERS
-La mort n'est pas toujours synonyme de fin de carrière, et de nombreux joueurs prometteurs partis trop tôt se sont vus ressuscités aux côtés de toutes sortes de créatures de la nuit au sein des équipes d'Horreurs Nécromatiques. Même si les Zombies constituent le gros de ces équipes, ces êtres titubants et décérébrés ne sont pas les meilleurs joueurs de Blood Bowl qui soient! Par conséquent, les nécromanciens qui re-composent ces équipes y ajoutent d'autres types de morts-vivants pour accomplir les tâches plus spécialisées. Les sinistres Goules constituent des coureurs idéaux, les Spectres excellent dans les blocages et les Golems de Chair sommairement rapiécés fournissent un peu de muscle. Mais les vraies stars de ces équipes sont indubitablement les Loups-garous, des joueurs canins à l'incroyable vigueur. Quand vous jouez contre une équipe d'Horreurs Nécromantiques, ce n'est pas seulement des ténèbres que vous devez avoir peur, mais de tout ce qui y rôde !
+La mort n'est pas toujours synonyme de fin de carrière, et de nombreux joueurs prometteurs partis trop tôt se sont vus ressuscités aux côtés de toutes sortes de créatures de la nuit au sein des équipes d'Horreurs Nécromatiques.
 
-**LIGUES :** Spot de Sylvanie
+Même si les Zombies constituent le gros de ces équipes, ces êtres titubants et décérébrés ne sont pas les meilleurs joueurs de Blood Bowl qui soient! Par conséquent, les nécromanciens qui re-composent ces équipes y ajoutent d'autres types de morts-vivants pour accomplir les tâches plus spécialisées. Les sinistres Goules constituent des coureurs idéaux, les Spectres excellent dans les blocages et les Golems de Chair sommairement rapiécés fournissent un peu de muscle.
+
+Mais les vraies stars de ces équipes sont indubitablement les Loups-garous, des joueurs canins à l'incroyable vigueur. Quand vous jouez contre une équipe d'Horreurs Nécromantiques, ce n'est pas seulement des ténèbres que vous devez avoir peur, mais de tout ce qui y rôde !
+
+[box]**LIGUES :** Spot de Sylvanie
 **RÈGLES SPÉCIALES :** Maîtres de la Non-vie
 
-0-8 relances d'équipe : 70 000 pièces d'or chacune. Apothicaire : OUI
+0-8 relances d'équipe : 70 000 pièces d'or chacune. [wiki=armure-et-blessures#t-apothicaires]Apothicaire[/wiki] : OUI[/box]
 
 **Notes du wiki (pas le texte officiel)** :
 

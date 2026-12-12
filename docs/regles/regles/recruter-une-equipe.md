@@ -2,20 +2,20 @@
 
 *Source : Livre de règles 2025 (à jour de la FAQ de mai 2026), pages 85-91*
 
-**Maintenant que vous savez comment disputer un match, il est temps de vous expliquer comment composer votre propre Fiche d'Équipe. Toutes sortes d'équipes jouent au Blood Bowl, des Humains aux Nains, des Elfes aux Orques, et même des Morts-vivants. Dans cette section, nous vous détaillerons le processus de recrutement de votre équipe et vous fournirons une Liste d'Équipe vierge à photocopier pour votre usage personnel.**
+**Maintenant que vous savez comment disputer un match, il est temps de vous expliquer comment composer votre propre Fiche d'Équipe. Toutes sortes d'équipes jouent au Blood Bowl, des Humains aux Nains, des Elfes aux Orques, et même des Morts-vivants. Dans cette section, nous vous détaillerons le processus de recrutement de votre équipe et vous fournirons une [goto=t-listes-d-equipe]Liste d'Équipe[/goto] vierge à photocopier pour votre usage personnel.**
 
 #### FICHES D'ÉQUIPE !
-**Il existe plusieurs Fiches d'Équipe différentes à votre disposition, que vous trouverez en pages 160-188. Chacune d'elles listera plusieurs informations importantes, comme quels joueurs peuvent être recrutés pour cette équipe, leur profil, dont leurs Frais d'Embauche, le coût des Relances d'Équipe, toute Règle Spéciale concernant l'équipe, les Ligues pour lesquelles l'équipe peut jouer, et bien davantage.**
+**Il existe plusieurs Fiches d'Équipe différentes à votre disposition, que vous trouverez en pages 160-188. Chacune d'elles listera plusieurs informations importantes, comme quels joueurs peuvent être recrutés pour cette équipe, leur profil, dont leurs Frais d'Embauche, le coût des [wiki=principes-generaux#t-relances-d-equipe]Relances d'Équipe[/wiki], toute Règle Spéciale concernant l'équipe, les Ligues pour lesquelles l'équipe peut jouer, et bien davantage.**
 
 #### LISTES D'ÉQUIPE
-Quand vous recrutez votre équipe, vous devrez remplir une Liste d'Équipe. Elle contient des champs pour noter chaque joueur recruté, son nom, son poste, ses Frais d'Embauche et son profil. Il y a aussi un champ pour noter ses Points de Star Player (PSP), qui servent à améliorer le joueur; ne vous préoccupez pas de ceci pour l'heure, nous aborderons la question de l'amélioration des joueurs en page 96. La Valeur Actuelle d'un joueur est égale à ses Frais d'Embauche plus la Hausse de Valeur dont il bénéficie en vertu de ses améliorations de joueur.
+Quand vous recrutez votre équipe, vous devrez remplir une Liste d'Équipe. Elle contient des champs pour noter chaque joueur recruté, son nom, son poste, ses Frais d'Embauche et son profil. Il y a aussi un champ pour noter ses [wiki=jeu-en-ligue#t-gagner-des-points-de-star-player]Points de Star Player[/wiki] (PSP), qui servent à améliorer le joueur; ne vous préoccupez pas de ceci pour l'heure, nous aborderons la question de l'amélioration des joueurs en page 96. La Valeur Actuelle d'un joueur est égale à ses Frais d'Embauche plus la [wiki=jeu-en-ligue#t-hausse-de-valeur]Hausse de Valeur[/wiki] dont il bénéficie en vertu de ses améliorations de joueur.
 
 Des champs servent aussi à noter d'autres informations, par exemple si le joueur doit rater son prochain match (RPM), ou s'il a des Blessures Persistantes (BP). Ceci ne sert qu'en Jeu en Ligue, auquel nous viendrons plus tard.
 
-Enfin, vous trouverez des champs pour d'autres informations importantes, comme le Staff de Banc de Touche recruté, les Fans Dévoués de l'équipe, le nombre et le coût des Relances d'Équipe de l'équipe, la quantité de pièces d'or dont dispose sa Trésorerie, et si l'équipe a un Apothicaire.
+Enfin, vous trouverez des champs pour d'autres informations importantes, comme le [goto=t-embaucher-du-staff-de-banc-de-touche]Staff de Banc de Touche[/goto] recruté, les [goto=t-fans-devoues]Fans Dévoués[/goto] de l'équipe, le nombre et le coût des Relances d'Équipe de l'équipe, la quantité de pièces d'or dont dispose sa [goto=t-tresorerie]Trésorerie[/goto], et si l'équipe a un [wiki=armure-et-blessures#t-apothicaires]Apothicaire[/wiki].
 
 #### FEUILLE DE RÉSULTAT DE MATCH
-Au verso de la Liste d'Équipe se trouve une Feuille de Résultat de Match. Elle est parfaite pour tenir le compte des matchs que votre équipe a joués, et consigner l'issue de ces matchs. Vous pouvez y noter le score, le nombre d'Éliminations infligées, les Coups de Pouce que vous avez achetés (le cas échéant), votre Valeur d'Équipe (VE) suite au match, vos gains et s'il s'agissait d'une Rencontre de Ligue ou d'une Rencontre Amicale, entre autres choses.
+Au verso de la Liste d'Équipe se trouve une Feuille de Résultat de Match. Elle est parfaite pour tenir le compte des matchs que votre équipe a joués, et consigner l'issue de ces matchs. Vous pouvez y noter le score, le nombre d'[wiki=armure-et-blessures#t-jets-d-elimination]Éliminations[/wiki] infligées, les Coups de Pouce que vous avez achetés (le cas échéant), votre [goto=t-valeur-d-equipe]Valeur d'Équipe[/goto] (VE) suite au match, vos gains et s'il s'agissait d'une [wiki=organiser-une-ligue#t-rencontres-de-ligue]Rencontre de Ligue[/wiki] ou d'une [wiki=organiser-une-ligue#t-matchs-amicaux]Rencontre Amicale[/wiki], entre autres choses.
 
 #### BUDGET DE SÉLECTION D'ÉQUIPE
 Le Budget de Sélection d'Équipe est la quantité de pièces d'or que votre équipe doit dépenser lorsque vous la rassemblez. Quand vous commencez une équipe en Jeu en Ligue, vous aurez en général un Budget de Sélection d'Équipe de 1 000 000 de pièces d'or : il s'agit de la valeur la plus courante pour une équipe débutante. En Jeu Hors-concours ou en Jeu Égal (et parfois même en Jeu en Ligue) il arrive que vous ayez un Budget de Sélection d'Équipe supérieur.
@@ -37,11 +37,11 @@ Une équipe ne peut jamais compter plus de 16 joueurs sur sa Liste d'Équipe.
 En Jeu en Ligue, il arrivera que vous ayez moins de 11 joueurs sur votre Liste d'Équipe, en raison des blessures ou, pire, des morts que peuvent subir vos joueurs. Ce cas de figure est autorisé, bien que guère optimal, et est couvert plus loin en page 94.
 
 #### POSTES DES JOUEURS
-Le profil de chaque joueur donnera plusieurs Mots-clés, dont un sera toujours son poste. S'ils n'offrent pas de règles spécifiques en tant que tels, il arrive que certaines règles interagissent avec certains postes de joueur, il est donc important de connaître chacun d'eux. Ils vous donnent aussi une idée du rôle de chaque joueur sur le terrain. Dans des cas rares, un joueur peut avoir plusieurs postes sur son profil.
+Le profil de chaque joueur donnera plusieurs [wiki=principes-generaux#t-mots-cles]Mots-clés[/wiki], dont un sera toujours son poste. S'ils n'offrent pas de règles spécifiques en tant que tels, il arrive que certaines règles interagissent avec certains postes de joueur, il est donc important de connaître chacun d'eux. Ils vous donnent aussi une idée du rôle de chaque joueur sur le terrain. Dans des cas rares, un joueur peut avoir plusieurs postes sur son profil.
 
 - **TROIS-QUARTS :** L'épine dorsale de toute équipe. Toute équipe a au moins 1 joueur avec le poste de **Trois-quarts**, et elle peut en prendre jusqu'à 16.
 - **LANCEUR :** Le **Lanceur** fait souvent office de capitaine pour l'équipe, il annonce les manoeuvres sur le terrain et dirige le flux du match. Il est aussi chargé des passes de précision pour ses coéquipiers.
-- **RECEVEUR :** Le **Receveur** a pour mission de se placer à l'autre bout d'une passe pour Réceptionner le ballon avant de l'emmener dans la Zone d'En-but pour marquer un Touchdown.
+- **RECEVEUR :** Le **Receveur** a pour mission de se placer à l'autre bout d'une passe pour [wiki=actions-de-passe#t-receptionner-le-ballon]Réceptionner le ballon[/wiki] avant de l'emmener dans la [wiki=le-sol-sacre-de-nuffle#t-le-terrain-de-blood-bowl]Zone d'En-but[/wiki] pour marquer un Touchdown.
 - **COUREUR :** Certaines équipes préfèrent un **Coureur** aux Lanceurs ou Receveurs, en misant sur la vitesse plutôt qu'une passe risquée par-dessus les têtes de l'adversaire.
 - **BLITZEUR :** Souvent utilisé en attaque, un **Blitzeur** est chargé de percer la ligne pour que ses coéquipiers la traversent sans heurts.
 - **BLOQUEUR :** Joueur robuste et défensif, le **Bloqueur** sert d'ancre aux lignes et mise sur sa carrure pour écraser l'adversaire sur le terrain.
@@ -59,7 +59,7 @@ Le Staff de Banc de Touche est vital pour votre équipe, en fournissant un souti
 #### COACHS ASSISTANTS
 Une équipe peut embaucher jusqu'à 6 Coachs Assistants. Chaque Coach Assistant coûte 10 000 pièces d'or. Au cours d'une ligue, on peut embaucher des Coachs Assistants supplémentaires pour le même coût. Une équipe ne peut jamais avoir plus de 6 Coachs Assistants sur sa Liste d'Équipe.
 
-Une équipe tire profit de ses Coachs Assistants lors du résultat Coaching Brillant sur le Tableau d'Événement de Coup d'Envoi, comme décrit en page 48.
+Une équipe tire profit de ses Coachs Assistants lors du résultat Coaching Brillant sur le [wiki=le-debut-d-une-phase#t-tableau-des-evenements-de-coup-d-envoi]Tableau d'Événement de Coup d'Envoi[/wiki], comme décrit en page 48.
 
 #### CHEERLEADERS
 Une équipe peut embaucher jusqu'à 6 Cheerleaders. Chaque Cheerleader coûte 10 000 pièces d'or. Au cours d'une ligue, on peut embaucher des Cheerleaders supplémentaires pour le même coût. Une équipe ne peut jamais avoir plus de 6 Cheerleaders sur sa Liste d'Équipe.
@@ -77,9 +77,13 @@ L'effet d'un Apothicaire est décrit en page 68.
 Vous aurez besoin de noter une poignée d'autres choses sur la Liste d'Équipe de votre équipe, dont le nombre de ses Fans Dévoués, sa Trésorerie et sa Valeur d'Équipe, et tout ceci est expliqué ci-après.
 
 #### FANS DÉVOUÉS
-Chaque équipe sera suivie de supporters fanatiques qui l'encourageront envers et contre tout, et voyageront aux quatre coins du monde connu pour assister à ses matchs. Ces fans ont bien des raisons de soutenir leur équipe préférée: souvent, ils viennent de la même ville ou de la même région que l'équipe, et il est logique à leurs yeux d'encourager leur club local. Certains fans soutiennent une équipe parce que c'est ce que font leurs parents, tandis que d'autres seront mus par des raisons moins logiques, comme le fait que leur équipe était première de sa division quand ils ont commencé à s'intéresser au Blood Bowl, ou juste parce qu'ils en aiment les couleurs !
+Chaque équipe sera suivie de supporters fanatiques qui l'encourageront envers et contre tout, et voyageront aux quatre coins du monde connu pour assister à ses matchs.
 
-Quand vous recrutez une équipe, elle aura automatiquement une Caractéristique de Fans Dévoués de 1 (ce qui représente 1 000 Fans Dévoués). Quand vous recrutez votre équipe, vous pouvez améliorer sa Caractéristique de Fans Dévoués jusqu'à un maximum de 3 (bien qu'elle puisse augmenter encore au cours de la ligue), au coût de 5 000 pièces d'or par amélioration de Fans Dévoués. Par exemple, une équipe peut améliorer sa Caractéristique de Fans Dévoués de 1 jusqu'à 3 au coût de 10 000 pièces d'or.
+Ces fans ont bien des raisons de soutenir leur équipe préférée: souvent, ils viennent de la même ville ou de la même région que l'équipe, et il est logique à leurs yeux d'encourager leur club local. Certains fans soutiennent une équipe parce que c'est ce que font leurs parents, tandis que d'autres seront mus par des raisons moins logiques, comme le fait que leur équipe était première de sa division quand ils ont commencé à s'intéresser au Blood Bowl, ou juste parce qu'ils en aiment les couleurs !
+
+Quand vous recrutez une équipe, elle aura automatiquement une Caractéristique de Fans Dévoués de 1 (ce qui représente 1 000 Fans Dévoués). Quand vous recrutez votre équipe, vous pouvez améliorer sa Caractéristique de Fans Dévoués jusqu'à un maximum de 3 (bien qu'elle puisse augmenter encore au cours de la ligue), au coût de 5 000 pièces d'or par amélioration de Fans Dévoués.
+
+[box]**Par exemple**, une équipe peut améliorer sa Caractéristique de Fans Dévoués de 1 jusqu'à 3 au coût de 10 000 pièces d'or.[/box]
 
 En Jeu en Ligue, votre Caractéristique de Fans Dévoués peut varier après chaque match en fonction du résultat, toutefois, elle ne peut jamais être supérieure à 7 ni inférieure à 1.
 

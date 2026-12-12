@@ -6,14 +6,19 @@
 - **Coût d'une relance** : 50 000 po
 - **Apothicaire** : oui
 - **Ligues** : Ligue des Royaumes Elfiques, Ligue Sylvestre
+- **imageSource** : https://www.warhammer-community.com/en-gb/articles/fiEMyrOp/touchline-tactics-wood-elf-teams/
 
 #### ÉQUIPES CÉLÈBRES : ATHELORN AVENGERS, BIL BALI ARCHERS, GREENGLADE ROOTERS
-Les Elfes Sylvains sont naturellement doués pour le Blood Bowl: aussi vifs qu'une brise printanière et imprédictibles qu'un climat d'automne. En règle générale, l'agilité naturelle des Elfes Sylvains suffit à les tenir à l'écart de tout danger et à esquiver sans effort quand un adversaire belliqueux essaie de les tacler, mais étant donné que ceux-ci refusent le plus souvent de porter des pièces de protection (car cela risquerait de jurer avec leurs coiffures et leurs justaucorps flambant neufs), cela finit rarement bien pour les Elfes quand un adversaire parvient enfin à les jeter à terre ! Leurs équipes peuvent heureusement compter sur les Danseurs de Guerre, des guerriers athlétiques entraînés au corps à corps et capables de venir à bout de n'importe quelle cible. Les autres membres de l'équipe excellent dans le jeu de passe et passent des heures à s'entraîner pour parfaire leurs passes de précision et leurs réceptions acrobatiques.
+Les Elfes Sylvains sont naturellement doués pour le Blood Bowl: aussi vifs qu'une brise printanière et imprédictibles qu'un climat d'automne.
 
-**LIGUES :** Ligue des Royaumes Elfiques ou Ligue Sylvestre
+En règle générale, l'agilité naturelle des Elfes Sylvains suffit à les tenir à l'écart de tout danger et à esquiver sans effort quand un adversaire belliqueux essaie de les tacler, mais étant donné que ceux-ci refusent le plus souvent de porter des pièces de protection (car cela risquerait de jurer avec leurs coiffures et leurs justaucorps flambant neufs), cela finit rarement bien pour les Elfes quand un adversaire parvient enfin à les jeter à terre !
+
+Leurs équipes peuvent heureusement compter sur les Danseurs de Guerre, des guerriers athlétiques entraînés au corps à corps et capables de venir à bout de n'importe quelle cible. Les autres membres de l'équipe excellent dans le jeu de passe et passent des heures à s'entraîner pour parfaire leurs passes de précision et leurs réceptions acrobatiques.
+
+[box]**LIGUES :** Ligue des Royaumes Elfiques ou Ligue Sylvestre
 **RÈGLES SPÉCIALES :** Néant
 
-0-8 relances d'équipe : 50 000 pièces d'or chacune. Apothicaire : OUI
+0-8 relances d'équipe : 50 000 pièces d'or chacune. [wiki=armure-et-blessures#t-apothicaires]Apothicaire[/wiki] : OUI[/box]
 
 **Notes du wiki (pas le texte officiel)** :
 

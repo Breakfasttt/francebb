@@ -1,0 +1,31 @@
+---
+type: LORE
+title: Quatrième de couverture
+sortKey: 903
+sourceKind: GW_BOOK
+sourceRef: page 216
+---
+[b]WARHAMMER BLOOD BOWL[/b]
+[b]★ LE JEU DE FOOTBALL FANTASTIQUE ★[/b]
+
+[b]Blood Bowl est un jeu de plateau pour deux joueurs où vous dirigerez votre propre équipe de superstars du sport jusqu'à la gloire, qu'il s'agisse d'Orques cruels, de [wiki=nains]Nains[/wiki] obstinés, d'Elfes mystiques, de Morts-vivants effrayants ou d'inflexibles [wiki=humains]Humains[/wiki]. Le [i]Livre de Règles de Blood Bowl[/i] vous fera découvrir tout ce qu'un coach aspirant peut rêver de savoir, des règles complètes du jeu aux listes des équipes qui y jouent, en passant par la riche histoire de ce sport unique, et bien plus encore ![/b]
+
+[b]LA GRANDE HISTOIRE DE BLOOD BOWL[/b]
+L'histoire palpitante du jeu divin de Nuffle présentée dans le détail et toute sa superbe. Que les fans d'anecdotes sportives se préparent à être ravis !
+
+[b]RÈGLES DE BLOOD BOWL[/b]
+Les règles complètes du jeu moderne de Blood Bowl sont détaillées dans les pages de cet ouvrage, couvertes exhaustivement et accompagnées d'exemples et de schémas. Apprendre les tenants et aboutissants du Blood Bowl n'a jamais été aussi facile !
+
+[b]JEU EN LIGUE ET JEU ÉGAL[/b]
+Ce livre inclut les règles pour organiser et participer à des Ligues de Blood Bowl, développer une équipe au fil de la saison, améliorer vos joueurs et gérer leurs blessures. Les adeptes des tournois trouveront tout ce dont ils ont besoin pour participer à des événements organisés pour Blood Bowl.
+
+[b]ÉQUIPES DE BLOOD BOWL[/b]
+Des fiches pour toutes les équipes actuelles de Blood Bowl, ainsi que les règles pour créer votre équipe, et toutes les règles spéciales associées.
+
+[b]STAR PLAYERS ET COUPS DE POUCE[/b]
+Ce livre de règles contient les règles de nombre des vedettes les plus adulées à avoir jamais chaussé les crampons. Vous trouverez aussi les règles pour les [wiki=acheter-des-coups-de-pouce]Coups de Pouce[/wiki], dont des Sorciers, des Cheerleaders et bien d'avantage !
+
+Alors, amis sportifs; rassemblez vos équipes, affûtez vos stratégies et préparez-vous à jouer à BLOOD BOWL!
+
+=== notes ===
+Dos du livre (page sans numéro). Les mentions légales du bas de page (code produit, ISBN, adresses de Games Workshop) ne sont pas reprises. « bien d'avantage » : coquille du livre, recopiée telle quelle.

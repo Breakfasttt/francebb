@@ -8,12 +8,16 @@
 - **Ligues** : Défi des Bas-fonds
 
 #### ÉQUIPES CÉLÈBRES : SKAVENBLIGHT SCRAMBLERS, WARPFIRE WANDERERS, SNICK-TAIL SCUTTLERS
-Depuis que le Blood Bowl s'est répandu dans les différentes cités souterraines et réseaux d'égouts du Vieux Monde, il est devenu très populaire chez ceux qui résident dans ces profondeurs putrides. C'est notamment le cas pour les Skavens, qui semblent faits pour jouer au Blood Bowl, avec un style de jeu axé sur la course et les passes. Les Skavens sont rapides, agiles et sournois, et ils n'ont pas leur pareil pour traverser les lignes adverses ballon en main. L'exemple le plus manifeste est celui des Coureurs d'Égouts, des vermines à la vitesse foudroyante capables de tracer les plus vifs des joueurs. Mais en dehors de la vitesse, les Skavens aiment à employer la malepierre pour gagner un avantage sur l'adversaire. Sa consommation n'a parfois pas plus d'effet qu'une crise de paranoïa ou un frétillement de moustaches, mais en plus grandes quantités, elle peut engendrer toutes sortes de mutations bénéfiques ou ridicules pour l'équipe !
+Depuis que le Blood Bowl s'est répandu dans les différentes cités souterraines et réseaux d'égouts du Vieux Monde, il est devenu très populaire chez ceux qui résident dans ces profondeurs putrides. C'est notamment le cas pour les Skavens, qui semblent faits pour jouer au Blood Bowl, avec un style de jeu axé sur la course et les passes.
 
-**LIGUES :** Défi des Bas-fonds
+Les Skavens sont rapides, agiles et sournois, et ils n'ont pas leur pareil pour traverser les lignes adverses ballon en main. L'exemple le plus manifeste est celui des Coureurs d'Égouts, des vermines à la vitesse foudroyante capables de tracer les plus vifs des joueurs.
+
+Mais en dehors de la vitesse, les Skavens aiment à employer la malepierre pour gagner un avantage sur l'adversaire. Sa consommation n'a parfois pas plus d'effet qu'une crise de paranoïa ou un frétillement de moustaches, mais en plus grandes quantités, elle peut engendrer toutes sortes de mutations bénéfiques ou ridicules pour l'équipe !
+
+[box]**LIGUES :** Défi des Bas-fonds
 **RÈGLES SPÉCIALES :** Néant
 
-0-8 relances d'équipe : 50 000 pièces d'or chacune. Apothicaire : OUI
+0-8 relances d'équipe : 50 000 pièces d'or chacune. [wiki=armure-et-blessures#t-apothicaires]Apothicaire[/wiki] : OUI[/box]
 
 **Notes du wiki (pas le texte officiel)** :
 

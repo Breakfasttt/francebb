@@ -6,14 +6,19 @@
 - **Coût d'une relance** : 70 000 po
 - **Apothicaire** : oui
 - **Ligues** : Super-ligue de Lustrie
+- **imageSource** : https://www.warhammer-community.com/en-gb/articles/gj9ncxhn/touchline-tactics-how-to-play-lizardmen-in-blood-bowl/
 
 #### ÉQUIPES CÉLÈBRES : GWAKA'MOLI CRATER GATORS, SOTEK VIPERS, LUSTRIA CROAKERS
-C'est une chose admise parmi les historiens du Blood Bowl que les Hommes-lézards furent l'une des premières races à jouer au Jeu Sacré. Les découvertes d'immenses temples-stades, d'antiques bas-reliefs représentant des matchs, et autres reliques datant pour certaines de plus de 8 000 ans semblent corroborer ces affirmations, même si le jeu qui se jouait il y a plusieurs millénaires de cela n'avait sans doute pas grand-chose à voir avec la version moderne. Quoi qu'il en soit, les Hommes-lézards ont eu un profond impact sur la scène sportive au fil des dernières années, et on les retrouve de plus en plus souvent dans les stades de Lustrie et d'ailleurs. Leurs équipes sont composées de différentes espèces reptiliennes oeuvrant de concert. Les Skinks rapides comme l'éclair traversent le terrain, tandis que leurs cousins caméléons s'attellent à retrouver la balle et à la leur transmettre. La vitesse des Skinks est complétée par la force et la bestialité des Saurus, capables de laminer les lignes adverses. Et n'oublions pas les Kroxigors, ces colosses à écailles sont si féroces que même un Ogre y réfléchirait à deux fois avant de les attaquer !
+C'est une chose admise parmi les historiens du Blood Bowl que les Hommes-lézards furent l'une des premières races à jouer au Jeu Sacré. Les découvertes d'immenses temples-stades, d'antiques bas-reliefs représentant des matchs, et autres reliques datant pour certaines de plus de 8 000 ans semblent corroborer ces affirmations, même si le jeu qui se jouait il y a plusieurs millénaires de cela n'avait sans doute pas grand-chose à voir avec la version moderne.
 
-**LIGUES :** Super-ligue de Lustrie
+Quoi qu'il en soit, les Hommes-lézards ont eu un profond impact sur la scène sportive au fil des dernières années, et on les retrouve de plus en plus souvent dans les stades de Lustrie et d'ailleurs.
+
+Leurs équipes sont composées de différentes espèces reptiliennes oeuvrant de concert. Les Skinks rapides comme l'éclair traversent le terrain, tandis que leurs cousins caméléons s'attellent à retrouver la balle et à la leur transmettre. La vitesse des Skinks est complétée par la force et la bestialité des Saurus, capables de laminer les lignes adverses. Et n'oublions pas les Kroxigors, ces colosses à écailles sont si féroces que même un Ogre y réfléchirait à deux fois avant de les attaquer !
+
+[box]**LIGUES :** Super-ligue de Lustrie
 **RÈGLES SPÉCIALES :** Néant
 
-0-8 relances d'équipe : 70 000 pièces d'or chacune. Apothicaire : OUI
+0-8 relances d'équipe : 70 000 pièces d'or chacune. [wiki=armure-et-blessures#t-apothicaires]Apothicaire[/wiki] : OUI[/box]
 
 **Notes du wiki (pas le texte officiel)** :
 

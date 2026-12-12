@@ -7,14 +7,19 @@
 - **Apothicaire** : oui
 - **Règles spéciales** : Bagarreurs Brutaux, Chantage et Corruption
 - **Ligues** : Super-ligue du Bord du Monde
+- **imageSource** : https://www.warhammer-community.com/en-gb/articles/khvayJOF/blood-bowl-team-updates-for-the-new-edition/
 
 #### ÉQUIPES CÉLÈBRES : DWARF GIANTS, WARHAMMERERS, GRUDGE BEARERS
-Les Nains furent l'une des premières races à jouer à la version moderne du Blood Bowl; après tout, ce fut l'un des leurs, le légendaire Roze-El, qui a traduit l'antique Grimoire de Nuffle. En conséquence, de nombreux Nains jugent qu'eux, et eux seuls, ont le droit de modifier les règles selon leur bon vouloir, afin de favoriser leur style de jeu, bien entendu. Plus petits et bien plus lents que les autres races, les Nains adoptent une stratégie de déplacement méthodique d'un bord à l'autre du terrain, en faisant bon usage de leur robustesse naturelle pour faire brouter la pelouse aux lignes adverses. Les équipes de Nains sont loin d'être les plus spectaculaires sur le terrain, mais si vous êtes amateurs de bonne baston à l'ancienne, vous serez émerveillés de voir ces Nains se frayer un chemin sanglant par la seule force de leur obstination !
+Les Nains furent l'une des premières races à jouer à la version moderne du Blood Bowl; après tout, ce fut l'un des leurs, le légendaire Roze-El, qui a traduit l'antique Grimoire de Nuffle. En conséquence, de nombreux Nains jugent qu'eux, et eux seuls, ont le droit de modifier les règles selon leur bon vouloir, afin de favoriser leur style de jeu, bien entendu.
 
-**LIGUES :** Super-ligue du Bord du Monde
+Plus petits et bien plus lents que les autres races, les Nains adoptent une stratégie de déplacement méthodique d'un bord à l'autre du terrain, en faisant bon usage de leur robustesse naturelle pour faire brouter la pelouse aux lignes adverses.
+
+Les équipes de Nains sont loin d'être les plus spectaculaires sur le terrain, mais si vous êtes amateurs de bonne baston à l'ancienne, vous serez émerveillés de voir ces Nains se frayer un chemin sanglant par la seule force de leur obstination !
+
+[box]**LIGUES :** Super-ligue du Bord du Monde
 **RÈGLES SPÉCIALES :** Bagarreurs Brutaux, Chantage & Corruption
 
-0-8 relances d'équipe : 60 000 pièces d'or chacune. Apothicaire : OUI
+0-8 relances d'équipe : 60 000 pièces d'or chacune. [wiki=armure-et-blessures#t-apothicaires]Apothicaire[/wiki] : OUI[/box]
 
 **Notes du wiki (pas le texte officiel)** :
 

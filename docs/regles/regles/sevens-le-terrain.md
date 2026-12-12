@@ -29,7 +29,7 @@ Just as with normal Blood Bowl, each team in a game of Blood Bowl Sevens will ha
 
 **Traduction non officielle** :
 
-Le Blood Bowl Sevens se joue sur un terrain spécifique qui présente de nombreuses similitudes avec le terrain de Blood Bowl habituel, mais qui est plus court et plus étroit afin de permettre un jeu plus rapide et riche en action. Il existe quelques différences essentielles à connaître, que nous allons passer en revue ici. Un terrain de Sevens se compose de plusieurs sections :
+Le Blood Bowl Sevens se joue sur un terrain spécifique qui présente de nombreuses similitudes avec le [wiki=le-sol-sacre-de-nuffle#t-le-terrain-de-blood-bowl]terrain de Blood Bowl habituel[/wiki], mais qui est plus court et plus étroit afin de permettre un jeu plus rapide et riche en action. Il existe quelques différences essentielles à connaître, que nous allons passer en revue ici. Un terrain de Sevens se compose de plusieurs sections :
 
 #### Le Terrain
 
@@ -45,13 +45,13 @@ Un terrain de Blood Bowl Sevens comporte :
 
 #### Fosses
 
-Tout comme au Blood Bowl normal, chaque équipe d'un match de Blood Bowl Sevens aura sa propre Fosse. Les Fosses utilisées pour le Blood Bowl Sevens sont presque identiques aux Fosses normales, décrites en page 24 du *Livre de règles de Blood Bowl*, à une distinction importante près. Sur une Fosse de Blood Bowl Sevens, la Piste de Tours et la Piste de Relances d'Équipe ne vont chacune que jusqu'à six, au lieu des huit habituels. En effet, un match de Blood Bowl Sevens ne compte que six Tours par mi-temps.
+Tout comme au Blood Bowl normal, chaque équipe d'un match de Blood Bowl Sevens aura sa propre Fosse. Les Fosses utilisées pour le Blood Bowl Sevens sont presque identiques aux Fosses normales, décrites en [wiki=le-sol-sacre-de-nuffle#t-fosses]page 24[/wiki] du *Livre de règles de Blood Bowl*, à une distinction importante près. Sur une Fosse de Blood Bowl Sevens, la Piste de Tours et la Piste de [wiki=principes-generaux#t-relances-d-equipe]Relances d'Équipe[/wiki] ne vont chacune que jusqu'à six, au lieu des huit habituels. En effet, un match de Blood Bowl Sevens ne compte que six Tours par mi-temps.
 
 - **Le Box des Réserves :** C'est ici que se tiennent les joueurs en bonne santé, prêts pour la prochaine Phase.
 - **Le Box des Joueurs K.-O. :** Les joueurs qui ont été mis K.-O. sont placés ici jusqu'à ce qu'ils se rétablissent.
 - **Le Box des Joueurs Éliminés :** Tout joueur blessé, ou pire, est placé ici pour le reste du match.
-- **Piste de Tours :** C'est ici qu'une équipe place son Marqueur de Tour, qui est crucial pour tenir le compte du Tour où en est l'équipe.
-- **Pistes de Relances d'Équipe :** C'est ici qu'une équipe place son Marqueur de Relance d'Équipe, qui sert à tenir le compte du nombre de Relances d'Équipe restant actuellement à l'équipe.
+- **Piste de Tours :** C'est ici qu'une équipe place son [wiki=l-equipement-du-sport#t-marqueur-de-tour]Marqueur de Tour[/wiki], qui est crucial pour tenir le compte du Tour où en est l'équipe.
+- **Pistes de Relances d'Équipe :** C'est ici qu'une équipe place son [wiki=l-equipement-du-sport#t-marqueur-de-relance-d-equipe]Marqueur de Relance d'Équipe[/wiki], qui sert à tenir le compte du nombre de Relances d'Équipe restant actuellement à l'équipe.
 - **La Piste de Score :** Un élément des plus importants dans n'importe quel match ! Chaque fois qu'une équipe marque un Touchdown, elle le consigne ici.
 
 **Notes du wiki (pas le texte officiel)** :

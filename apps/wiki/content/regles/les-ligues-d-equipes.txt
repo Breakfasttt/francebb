@@ -3,8 +3,12 @@ type: RULE
 title: Les Équipes et leurs Ligues
 sortKey: 152
 sourceKind: GW_BOOK
-sourceRef: pages 152-153
+sourceRef: pages 151-153
 ---
+[b]Les équipes de Blood Bowl sont aussi diverses que variées. Des Elfes élégants aux Nains stoïques, des petits Halflings aux colossaux Ogres, des Humains bien entraînés aux Skavens sournois : il existe une équipe pour tout le monde et tous les styles de jeu ![/b]
+
+Ces espèces viennent des quatre coins du monde connu, et on ne compte plus les équipes de chaque type qui se sont affrontées sur le terrain au fil des années. Certaines sont composées de blancs-becs remplis d'espoir, d'autres sont des équipes au palmarès bien rempli et aux joueurs vétérans, mais la majeure partie d'entre elles sont un mélange d'un peu tout cela. Si certaines équipes atteignent parfois les sommets avant de sombrer dans les tréfonds des annales du Blood Bowl, la plupart ne seront jamais guère plus qu'une note de bas de page, condamnées à n'être qu'une réponse parmi d'autres lors du quiz d'une soirée à thème dans une taverne du Vieux Monde !
+
 [b]LES ÉQUIPES DE BLOOD BOWL ![/b]
 [b]Dans cette section, nous présenterons toutes les différentes [wiki=fiches-d-equipe]Fiches d'Équipe[/wiki] à partir desquelles vous pouvez composer vos équipes. Dans chaque Fiche d'Équipe, vous trouverez les différents types de joueurs que l'équipe peut aligner, leur profil, et combien on peut en embaucher. Une Fiche d'Équipe indique aussi le coût d'une [wiki=principes-generaux#t-relances-d-equipe]Relance d'Équipe[/wiki] et si l'équipe peut embaucher un [wiki=armure-et-blessures#t-apothicaires]Apothicaire[/wiki]. Elle stipule aussi la ou les Ligues pour lesquelles joue l'équipe, et ses règles spéciales. Nous vous expliquons ceci ci-après.[/b]
 

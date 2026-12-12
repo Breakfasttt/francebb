@@ -3,7 +3,7 @@ type: RULE
 title: Traits
 sortKey: 125
 sourceKind: GW_BOOK
-sourceRef: page 122
+sourceRef: pages 122-123
 ---
 [b]D'une manière générale, les Traits sont des aptitudes qu'on ne peut pas apprendre, mais des aspects uniques de la ménagerie fantastique que sont les joueurs de Blood Bowl. Il est important de savoir quand un joueur peut utiliser ses Traits au cours d'un match. Comme pour les Compétences, chaque Trait sera soit Actif, soit Passif.[/b]
 
@@ -58,6 +58,9 @@ Les Traits sont indiqués par ce symbole :
 [*][wiki=toujours-affame]Toujours Affamé*[/wiki]
 [*][wiki=tronconneuse]Tronçonneuse*[/wiki]
 [/list]
+
+[b]LISTE DES COMPÉTENCES ET TRAITS ![/b]
+Vous trouverez ici la description de chaque Compétence et Trait qu'on trouve actuellement dans le jeu.
 
 === historique ===
 [b]FAQ de mai 2026 (intégrée au livre de règles)[/b]

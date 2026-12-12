@@ -8,7 +8,7 @@ To make your game even more exciting, you can use the following special rules an
 
 #### Clingy Customer:
 
-Whenever the Karond Kar Cleavers are the kicking team for a Drive, the ball is replaced with an Octopus Ball. Whenever a player in possession of an Octopus Ball is activated, the player's Coach rolls a D6. If a 1 is rolled, until the end of the Turn, the player's Move Allowance is 3 and they gain the Ball & Chain Trait. The player must attempt to move a number of squares equal to its Move Allowance - a Turnover can end the Turn early as normal.
+Whenever the Karond Kar Cleavers are the kicking team for a Drive, the ball is replaced with an Octopus Ball. Whenever a player in possession of an Octopus Ball is activated, the player's Coach rolls a D6. If a 1 is rolled, until the end of the Turn, the player's Move Allowance is 3 and they gain the Ball & Chain Trait. The player must attempt to move a number of squares equal to its Move Allowance - a [wiki=principes-generaux#t-le-turnover]Turnover[/wiki] can end the Turn early as normal.
 
 Once a player has been affected by this rule, the ball becomes a normal ball.
 
@@ -46,27 +46,27 @@ Pour rendre votre match encore plus palpitant, vous pouvez utiliser les règles 
 
 #### Client Collant :
 
-Chaque fois que les Karond Kar Cleavers sont l'équipe qui engage lors d'une Phase, le ballon est remplacé par un Ballon Pieuvre. Chaque fois qu'un joueur en possession d'un Ballon Pieuvre est activé, le Coach du joueur jette un D6. Si un 1 est obtenu, jusqu'à la fin du Tour, le Mouvement du joueur est de 3 et il gagne le Trait Chaîne et Boulet. Le joueur doit tenter de se déplacer d'un nombre de cases égal à son Mouvement ; un Turnover peut mettre fin au Tour plus tôt, normalement.
+Chaque fois que les Karond Kar Cleavers sont l'équipe qui engage lors d'une Phase, le ballon est remplacé par un Ballon Pieuvre. Chaque fois qu'un joueur en possession d'un Ballon Pieuvre est activé, le Coach du joueur jette un D6. Si un 1 est obtenu, jusqu'à la fin du Tour, le [wiki=profils-de-joueurs-et-tests-de-caracteristiques#t-5-m-mouvement]Mouvement[/wiki] du joueur est de 3 et il gagne le Trait Chaîne et Boulet. Le joueur doit tenter de se déplacer d'un nombre de cases égal à son Mouvement ; un [wiki=principes-generaux#t-le-turnover]Turnover[/wiki] peut mettre fin au Tour plus tôt, normalement.
 
 Une fois qu'un joueur a été affecté par cette règle, le ballon redevient un ballon normal.
 
 #### Mers Agitées :
 
-Si un Joueur est Repoussé dans le Public et devrait être placé dans le Box des Réserves, il est placé dans le Box des Joueurs K.-O. à la place.
+Si un Joueur est [wiki=actions-de-blocage#t-pousse-dans-le-public]Repoussé dans le Public[/wiki] et devrait être placé dans le [wiki=le-sol-sacre-de-nuffle#t-fosses]Box des Réserves[/wiki], il est placé dans le Box des Joueurs K.-O. à la place.
 
 #### Un Coup de Tentacule :
 
-Au début du Tour de chaque équipe, le Coach adverse peut choisir jusqu'à un joueur de l'équipe active qui occupe une case adjacente à la Ligne de Touche et faire un Jet d'Armure pour ce joueur. Si l'Armure du joueur est pénétrée, il est Plaqué normalement. Si un double 6 est obtenu au Jet d'Armure, le joueur est à la place attrapé par un tentacule, retiré du terrain et considéré comme ayant été Repoussé dans le Public. Cela ne provoque pas de Turnover, même si le joueur choisi était en possession du ballon.
+Au début du Tour de chaque équipe, le Coach adverse peut choisir jusqu'à un joueur de l'équipe active qui occupe une case adjacente à la [wiki=le-sol-sacre-de-nuffle#t-le-terrain-de-blood-bowl]Ligne de Touche[/wiki] et faire un Jet d'Armure pour ce joueur. Si l'Armure du joueur est pénétrée, il est [wiki=etat-des-joueurs#t-etre-plaque]Plaqué[/wiki] normalement. Si un double 6 est obtenu au Jet d'Armure, le joueur est à la place attrapé par un tentacule, retiré du terrain et considéré comme ayant été Repoussé dans le Public. Cela ne provoque pas de Turnover, même si le joueur choisi était en possession du ballon.
 
 #### Exploits
 
 #### Caledor Dragons
 
-**Le Lion à l'Affût :** Ayez au moins un Blitzeur Elfe Noir, un Assassin Elfe Noir et une Furie Elfe Noire À Terre et Sonnés, K.-O. et/ou dans le Box des Joueurs Éliminés en même temps. Au moins l'un d'entre eux doit l'avoir été à la suite d'un Blocage effectué par un Lion Blanc.
+**Le Lion à l'Affût :** Ayez au moins un Blitzeur Elfe Noir, un Assassin Elfe Noir et une Furie Elfe Noire [wiki=etat-des-joueurs#t-a-terre]À Terre[/wiki] et [wiki=etat-des-joueurs#t-sonne]Sonnés[/wiki], K.-O. et/ou dans le Box des Joueurs Éliminés en même temps. Au moins l'un d'entre eux doit l'avoir été à la suite d'un Blocage effectué par un Lion Blanc.
 
 **Apprends à Partager ! :** Marquez un Touchdown sans qu'un Prince Dragon soit entré en possession du ballon pendant la Phase.
 
-**Grâce des Hauts Elfes :** À la fin du match, ayez réalisé plus de Réussites que les Karond Kar Cleavers.
+**Grâce des Hauts Elfes :** À la fin du match, ayez réalisé plus de [wiki=jeu-en-ligue#t-reussites]Réussites[/wiki] que les Karond Kar Cleavers.
 
 #### Kar Karond Cleavers
 

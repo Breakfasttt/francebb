@@ -6,14 +6,19 @@
 - **Coût d'une relance** : 60 000 po
 - **Règles spéciales** : Bagarreurs Brutaux, Favoris de Nurgle
 - **Ligues** : Clash du Chaos
+- **imageSource** : https://www.warhammer-community.com/en-gb/articles/3rgTB32T/touchline-tactics-how-to-get-the-most-out-of-nurgle-in-blood-bowl/
 
 #### ÉQUIPES CÉLÈBRES : NURGLE'S ROTTERS, BILE-CITY BLIGHTKINGS, DISEASED DESTROYERS
-Les joueurs de Nurgle sont à l'image de leur divinité : lents, lourds, putrides et abominablement résistants. Leurs équipes font lentement monter la balle telle une fièvre miasmatique le long du terrain et triomphent de leurs adversaires à l'usure à l'aide d'un savant mélange d'impacts purulents et de manoeuvres à soulever le coeur. Les membres de ces équipes ont reçu toutes sortes de dons de la part de Grand-père Nurgle. Les Putrescents pestiférés constituent le gros de la ligne d'engagement, les obèses Boursouflés apportent un surplus de muscle et clouent au sol les joueurs adverses qui traversent leurs lignes. Les Pestigors sont des Hommes-bêtes bénis de Nurgle, et affectés d'innombrables maladies. Et aucune équipe ne serait complète sans un Rejeton Putride, un joueur si choyé par le Dieu de la Peste qu'il n'est plus qu'une masse de chair palpitante et suintante de pus. Quand une équipe de Nurgle entre sur le terrain, il n'y a pas que l'enthousiasme des fans qui est contagieux !
+Les joueurs de Nurgle sont à l'image de leur divinité : lents, lourds, putrides et abominablement résistants. Leurs équipes font lentement monter la balle telle une fièvre miasmatique le long du terrain et triomphent de leurs adversaires à l'usure à l'aide d'un savant mélange d'impacts purulents et de manoeuvres à soulever le coeur.
 
-**LIGUES :** Clash du Chaos
+Les membres de ces équipes ont reçu toutes sortes de dons de la part de Grand-père Nurgle. Les Putrescents pestiférés constituent le gros de la ligne d'engagement, les obèses Boursouflés apportent un surplus de muscle et clouent au sol les joueurs adverses qui traversent leurs lignes. Les Pestigors sont des Hommes-bêtes bénis de Nurgle, et affectés d'innombrables maladies. Et aucune équipe ne serait complète sans un Rejeton Putride, un joueur si choyé par le Dieu de la Peste qu'il n'est plus qu'une masse de chair palpitante et suintante de pus.
+
+Quand une équipe de Nurgle entre sur le terrain, il n'y a pas que l'enthousiasme des fans qui est contagieux !
+
+[box]**LIGUES :** Clash du Chaos
 **RÈGLES SPÉCIALES :** Bagarreurs Brutaux, Favoris de Nurgle
 
-0-8 relances d'équipe : 60 000 pièces d'or chacune. Apothicaire : NON
+0-8 relances d'équipe : 60 000 pièces d'or chacune. [wiki=armure-et-blessures#t-apothicaires]Apothicaire[/wiki] : NON[/box]
 
 **Notes du wiki (pas le texte officiel)** :
 

@@ -38,23 +38,23 @@ Le Terrain de l'Opulence Elfique a deux faces : l'une représente un astrogranit
 
 #### Sol de Marbre :
 
-Quand un joueur effectue une Action de Mouvement, il peut tenter de Foncer une fois de plus pendant son activation. Cependant, chaque fois qu'un Jet de Blessure est effectué pour un joueur, il est K.-O. sur un résultat de 7-9. Si un joueur a aussi le Trait Crâne Épais, il est alors K.-O. sur un résultat de 8 ou 9 à la place.
+Quand un joueur effectue une Action de Mouvement, il peut tenter de [wiki=actions-de-mouvement#t-foncer]Foncer[/wiki] une fois de plus pendant son activation. Cependant, chaque fois qu'un [wiki=armure-et-blessures#t-jets-de-blessure]Jet de Blessure[/wiki] est effectué pour un joueur, il est K.-O. sur un résultat de 7-9. Si un joueur a aussi le Trait Crâne Épais, il est alors K.-O. sur un résultat de 8 ou 9 à la place.
 
 À la fin de la première mi-temps, retournez le plateau sur la face Pelouse Verdoyante du terrain : le désordre causé pendant la première mi-temps a imposé un changement de lieu !
 
 #### Pelouse Verdoyante :
 
-Les joueurs peuvent relancer le D6 quand ils tentent de Foncer. De plus, chaque fois qu'un joueur est Plaqué, appliquez un modificateur de -1 à tout Jet de Blessure effectué pour lui.
+Les joueurs peuvent relancer le D6 quand ils tentent de Foncer. De plus, chaque fois qu'un joueur est [wiki=etat-des-joueurs#t-etre-plaque]Plaqué[/wiki], appliquez un modificateur de -1 à tout Jet de Blessure effectué pour lui.
 
 #### Ballons des Hauts Elfes
 
 #### Ballon Dragonnet
 
-Tant qu'il est en possession d'un Ballon Dragonnet, un joueur gagne le Trait Souffle Ardent. Si un 1 est obtenu dans le cadre de ce Trait, appliquez un modificateur de +1 au Jet d'Armure effectué contre le joueur. De plus, chaque fois qu'un Ballon Dragonnet devrait Valdinguer, il Valdingue une fois de plus.
+Tant qu'il est en possession d'un Ballon Dragonnet, un joueur gagne le Trait Souffle Ardent. Si un 1 est obtenu dans le cadre de ce Trait, appliquez un modificateur de +1 au Jet d'Armure effectué contre le joueur. De plus, chaque fois qu'un Ballon Dragonnet devrait [wiki=principes-generaux#t-valdinguer]Valdinguer[/wiki], il Valdingue une fois de plus.
 
 #### Ballon Pierre Chatoyante
 
-Tant qu'il est en possession d'un Ballon Pierre Chatoyante, un joueur gagne la Compétence Appuis Sûrs et, chaque fois qu'il fait un Test de Capacité de Passe, appliquez un modificateur de +1 au jet. Cependant, chaque fois qu'un joueur tente de Réceptionner un Ballon Pierre Chatoyante, il subit un modificateur de -1 au jet.
+Tant qu'il est en possession d'un Ballon Pierre Chatoyante, un joueur gagne la Compétence Appuis Sûrs et, chaque fois qu'il fait un Test de [wiki=profils-de-joueurs-et-tests-de-caracteristiques#t-8-cp-capacite-de-passe]Capacité de Passe[/wiki], appliquez un modificateur de +1 au jet. Cependant, chaque fois qu'un joueur tente de [wiki=actions-de-passe#t-receptionner-le-ballon]Réceptionner[/wiki] un Ballon Pierre Chatoyante, il subit un modificateur de -1 au jet.
 
 **Notes du wiki (pas le texte officiel)** :
 

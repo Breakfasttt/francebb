@@ -45,9 +45,10 @@ Chercher un terme : `Grep` sur ce dossier (les termes de jeu ont une majuscule :
 - [Compétences de Passe](regles/competences-de-passe.md) — page 121
 - [Compétences de Mutation](regles/competences-de-mutation.md) — page 121
 - [Compétences Scélérates](regles/competences-scelerates.md) — page 121
-- [Traits](regles/traits.md) — page 122
+- [Traits](regles/traits.md) — pages 122-123
 - [Acheter des Coups de Pouce](regles/acheter-des-coups-de-pouce.md) — pages 141-142
-- [Les Équipes et leurs Ligues](regles/les-ligues-d-equipes.md) — pages 152-153
+- [Les Équipes et leurs Ligues](regles/les-ligues-d-equipes.md) — pages 151-153
+- [Règles Spéciales d'Équipe](regles/regles-speciales-d-equipe.md) — page 154
 - [Catégories d'Équipe](regles/categories-d-equipe.md) — page 156
 - [Fiches d'Équipe et Sélection des Ligues](regles/fiches-d-equipe.md) — page 159
 - [Les Star Players](regles/les-star-players.md) — pages 193-194
@@ -146,7 +147,7 @@ Chercher un terme : `Grep` sur ce dossier (les termes de jeu ont une majuscule :
 
 ## [Univers du Blood Bowl (histoire, ligues, anecdotes)](univers.md)
 
-25 fiches : L'Histoire du Blood Bowl, Une longue histoire, L'Ère du jeu libre, Les Majeurs, Blood Bowl à travers le monde, Le Panthéon du Blood Bowl, Les Statistiques de Jim Johnson, Bagarre des Terres Arides, Clash du Chaos, Ligue des Royaumes Elfiques, Coupe Dé à Coudre Halfling, Super-ligue de Lustrie, Classique du Vieux Monde, Spot de Sylvanie, Défi des Bas-fonds, Ligue Sylvestre, Super-ligue du Bord du Monde, Anecdotes du livre, Publicités du Vieux Monde, Kit de nouvelle saison, Spike! Journal 19 – Bretonniens, Spike! Journal 20 – Rois des Tombes, Spike! Journal 21 – Hauts Elfes, Spike! Journal 22 – Blood Bowl Sevens, Spike! Journal 23 – Gobelins de la Nuit
+27 fiches : Salutations amis sportifs !, L'Histoire du Blood Bowl, Une longue histoire, L'Ère du jeu libre, Les Majeurs, Blood Bowl à travers le monde, Le Panthéon du Blood Bowl, Les Statistiques de Jim Johnson, Bagarre des Terres Arides, Clash du Chaos, Ligue des Royaumes Elfiques, Coupe Dé à Coudre Halfling, Super-ligue de Lustrie, Classique du Vieux Monde, Spot de Sylvanie, Défi des Bas-fonds, Ligue Sylvestre, Super-ligue du Bord du Monde, Anecdotes du livre, Publicités du Vieux Monde, Kit de nouvelle saison, Quatrième de couverture, Spike! Journal 19 – Bretonniens, Spike! Journal 20 – Rois des Tombes, Spike! Journal 21 – Hauts Elfes, Spike! Journal 22 – Blood Bowl Sevens, Spike! Journal 23 – Gobelins de la Nuit
 
 ## [FAQ Games Workshop](faq.md)
 

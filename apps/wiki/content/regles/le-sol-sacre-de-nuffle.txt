@@ -13,7 +13,7 @@ Quel que soit le stade en question, que le terrain soit temporaire ou jouisse de
 Un terrain de Blood Bowl se compose de plusieurs sections, qui méritent de plus amples explications avant que vous vous lanciez, car certaines indiquent où vous pourrez placer vos joueurs. Chacune est numérotée sur le schéma ci-dessous afin que vous puissiez les localiser.
 
 [list=1]
-[*][b]ZONES D'EN-BUT :[/b] Ce sont les zones le long des bords courts du terrain, où les joueurs doivent amener le ballon pour marquer un [wiki=touchdown]Touchdown[/wiki].
+[*][b]ONES D'EN-BUT :[/b] Ce sont les zones le long des bords courts du terrain, où les joueurs doivent amener le ballon pour marquer un [wiki=touchdown]Touchdown[/wiki].
 [*][b]COULOIRS LATÉRAUX :[/b] Ce sont les zones de part et d'autre du terrain, courant d'une Zone d'En-but à l'autre. Elles font quatre cases de large.
 [*][b]LIGNES DE TOUCHE :[/b] Elles courent d'une Zone d'En-but à l'autre et délimitent le bord du terrain.
 [*][b]CHAMP CENTRE :[/b] C'est la zone au milieu du terrain entre les deux Couloirs Latéraux, qui court d'une Zone d'En-but à l'autre.
@@ -34,4 +34,5 @@ Un terrain de Blood Bowl se compose de plusieurs sections, qui méritent de plus
 [/list]
 
 === notes ===
+Coquille du livre recopiée telle quelle : « ONES D'EN-BUT » (pour « ZONES D'EN-BUT »).
 Le schéma du livre montre le terrain et deux Fosses numérotés de 1 à 6 selon les listes ci-dessus.

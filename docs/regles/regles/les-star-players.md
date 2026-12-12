@@ -11,15 +11,15 @@ Les Star Players sont de toutes sortes, et chacun dispose de son domaine d'exper
 #### LISTE DES STAR PLAYERS !
 **Les pages suivantes vous présentent certains des Star Players actuellement disponibles pour Blood Bowl. Chaque joueur s'est taillé une solide réputation dans les annales de la discipline, que ce soit par ses prouesses athlétiques épatantes ou pour son comportement invariablement peu scrupuleux ! Vous trouverez plus de Star Players dans le PDF de Star Players sur warhammer-community.com, et d'autres apparaîtront dans de futures publications dédiées à Blood Bowl.**
 
-Chaque Star Player a son propre profil complet, avec ses Caractéristiques, ses Compétences et ses Traits. Le profil dispose aussi d'une section "Joue Pour", qui liste une ou plusieurs des Ligues pour lesquelles le Star Player peut jouer. Les Star Players peuvent jouer seulement pour les équipes jouant dans la même Ligue qu'eux. Parfois, un Star Player n'aura pas de Ligue listée, mais une règle spéciale à la place. Dans ce cas, le Star Player peut jouer seulement pour une équipe qui a aussi cette règle spéciale.
+Chaque Star Player a son propre profil complet, avec ses [wiki=profils-de-joueurs-et-tests-de-caracteristiques#t-profil-de-joueur]Caractéristiques[/wiki], ses Compétences et ses Traits. Le profil dispose aussi d'une section "Joue Pour", qui liste une ou plusieurs des Ligues pour lesquelles le Star Player peut jouer. Les Star Players peuvent jouer seulement pour les équipes jouant dans la même Ligue qu'eux. Parfois, un Star Player n'aura pas de Ligue listée, mais une règle spéciale à la place. Dans ce cas, le Star Player peut jouer seulement pour une équipe qui a aussi cette règle spéciale.
 
-***Premier exemple :** Griff Oberwald peut jouer pour les équipes de la Classique du Vieux Monde, donc une équipe doit avoir choisi la Ligue Classique du Vieux Monde quand on a sélectionné sa Feuille d'Équipe afin d'embaucher Griff Oberwald.*
+[box]**Premier exemple :** Griff Oberwald peut jouer pour les équipes de la Classique du Vieux Monde, donc une équipe doit avoir choisi la Ligue Classique du Vieux Monde quand on a sélectionné sa Feuille d'Équipe afin d'embaucher Griff Oberwald.[/box]
 
-***Deuxième exemple :** Un Star Player avec la règle spéciale Favori de Khorne peut seulement jouer pour les équipes qui ont la règle spéciale Favoris de Khorne, et non pas celles qui ont choisi un autre type de Favoris de... comme Nurgle ou Slaanesh.*
+[box]**Deuxième exemple :** Un Star Player avec la règle spéciale Favori de Khorne peut seulement jouer pour les équipes qui ont la règle spéciale Favoris de Khorne, et non pas celles qui ont choisi un autre type de Favoris de... comme Nurgle ou Slaanesh.[/box]
 
 Chaque profil de Star Player indique aussi un coût en pièce d'or qu'une équipe doit payer afin de l'embaucher, ainsi qu'une règle spéciale unique que le Star Player peut utiliser pendant le match.
 
-En Jeu en Ligue, on peut embaucher les Star Players en tant que Coups de Pouce comme décrit en page 142. En Jeu Égal et en Jeu Hors-concours, on peut embaucher les Star Players avec les pièces d'or du Budget de Sélection d'Équipe, et en utilisant des Points de Compétence, comme décrit en page 112.
+En Jeu en Ligue, on peut embaucher les Star Players en tant que Coups de Pouce comme décrit en page 142. En Jeu Égal et en Jeu Hors-concours, on peut embaucher les Star Players avec les pièces d'or du [wiki=recruter-une-equipe#t-budget-de-selection-d-equipe]Budget de Sélection d'Équipe[/wiki], et en utilisant des Points de Compétence, comme décrit en page 112.
 
 **Notes du wiki (pas le texte officiel)** :
 

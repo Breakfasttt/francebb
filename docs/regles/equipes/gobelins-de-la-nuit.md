@@ -6,12 +6,13 @@
 - **Apothicaire** : oui
 - **Règles spéciales** : Chantage et Corruption
 - **Ligues** : Défi des Bas-fonds
+- **imageSource** : https://www.warhammer-community.com/en-gb/articles/cldbqvox/designers-notes-night-goblin-blood-bowl-team/
 
 **Notes du wiki (pas le texte officiel)** :
 
 Données de la communauté (site Blood Bowl Base), reprises du Spike! Journal 23 : à vérifier avec le magazine. Les noms français sont des traductions provisoires, le Spike! n'étant pas publié en français.
 
-Équipe parue dans le Spike! Journal 23 (novembre 2026). Personnel : Cheerleader 10 000 po, Coach Assistant 10 000 po, Apothicaire 50 000 po, Relance d'Équipe 70 000 po. Pas encore de catégorie : elle n'est pas dans la liste des catégories de Games Workshop (mai 2026), parue avant l'équipe.
+Équipe parue dans le Spike! Journal 23 (novembre 2026). Personnel : Cheerleader 10 000 po, Coach Assistant 10 000 po, [wiki=armure-et-blessures#t-apothicaires]Apothicaire[/wiki] 50 000 po, [wiki=principes-generaux#t-relances-d-equipe]Relance d'Équipe[/wiki] 70 000 po. Pas encore de catégorie : elle n'est pas dans la liste des catégories de Games Workshop (mai 2026), parue avant l'équipe.
 
 EN : Night Goblin team — Underworld Challenge (league), Bribery and Corruption (special rule).
 

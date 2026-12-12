@@ -6,14 +6,19 @@
 - **Coût d'une relance** : 60 000 po
 - **Apothicaire** : oui
 - **Ligues** : Coupe Dé à Coudre Halfling, Ligue Sylvestre
+- **imageSource** : https://www.warhammer-community.com/en-gb/articles/nZgcnwLI/touchline-tactics-how-to-play-halflings-in-blood-bowl/
 
 #### ÉQUIPES CÉLÈBRES : GREENFIELD GRASSHUGGERS, BLUEBAY CRAMMERS, MOOT MIGHTIES
-C'est un euphémisme de dire que les Halflings ne sont pas faits pour le Blood Bowl. Ils n'ont ni la rapidité ou l'agilité des Elfes, ni la robustesse des Nains. Ils sont trop petits pour lancer ou attraper décemment la balle, et leurs courtes jambes couronnées par de larges bedaines les empêchent de courir bien vite. Mais ce que les équipes de Halflings perdent en qualité de jeu, elles le compensent en quantité, et alignent généralement bien plus de joueurs que les autres, surtout quand il y a un grand buffet à la clé, auquel cas c'est la moitié du Moot qui s'engage! Ce qui sauve les équipes de Halflings, c'est que nombre d'entre elles ont noué une alliance avec les Hommes-arbres qui vivent dans les forêts du Moot. Si une équipe parvient à apporter deux de ces béhémoths boisés sur le terrain, sa masse de petites jambes poilues et de ventres replets débordant du maillot ne paraît soudainement plus si pathétique !
+C'est un euphémisme de dire que les Halflings ne sont pas faits pour le Blood Bowl. Ils n'ont ni la rapidité ou l'agilité des Elfes, ni la robustesse des Nains. Ils sont trop petits pour lancer ou attraper décemment la balle, et leurs courtes jambes couronnées par de larges bedaines les empêchent de courir bien vite.
 
-**LIGUES :** Coupe Dé à Coudre Halfling ou Ligue Sylvestre
+Mais ce que les équipes de Halflings perdent en qualité de jeu, elles le compensent en quantité, et alignent généralement bien plus de joueurs que les autres, surtout quand il y a un grand buffet à la clé, auquel cas c'est la moitié du Moot qui s'engage!
+
+Ce qui sauve les équipes de Halflings, c'est que nombre d'entre elles ont noué une alliance avec les Hommes-arbres qui vivent dans les forêts du Moot. Si une équipe parvient à apporter deux de ces béhémoths boisés sur le terrain, sa masse de petites jambes poilues et de ventres replets débordant du maillot ne paraît soudainement plus si pathétique !
+
+[box]**LIGUES :** Coupe Dé à Coudre Halfling ou Ligue Sylvestre
 **RÈGLES SPÉCIALES :** Néant
 
-0-8 relances d'équipe : 60 000 pièces d'or chacune. Apothicaire : OUI
+0-8 relances d'équipe : 60 000 pièces d'or chacune. [wiki=armure-et-blessures#t-apothicaires]Apothicaire[/wiki] : OUI[/box]
 
 **Notes du wiki (pas le texte officiel)** :
 

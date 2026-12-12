@@ -30,15 +30,15 @@ Les nobles les plus riches de Bretonnie résident dans les nombreux châteaux qu
 
 Le Terrain de la Cour Bretonne a deux faces : l'une représente la cour au début du match, l'autre la montre après avoir subi un bombardement de la part des habitants en colère ! Si les deux Coachs sont d'accord, les règles suivantes peuvent être utilisées pour représenter les conditions inhabituelles du terrain :
 
-**Cour du Château :** Chaque fois qu'un Jet d'Armure est effectué pour un joueur qui est Plaqué, appliquez un modificateur de +1 au jet. De plus, à la fin de la première mi-temps, retournez le plateau sur la face Splendeur en Ruine, car les masses de paysans opprimés déclenchent une émeute qui déborde sur le terrain.
+**Cour du Château :** Chaque fois qu'un Jet d'Armure est effectué pour un joueur qui est [wiki=etat-des-joueurs#t-etre-plaque]Plaqué[/wiki], appliquez un modificateur de +1 au jet. De plus, à la fin de la première mi-temps, retournez le plateau sur la face Splendeur en Ruine, car les masses de paysans opprimés déclenchent une émeute qui déborde sur le terrain.
 
-**Splendeur en Ruine :** Les joueurs appliquent un modificateur de -1 au test chaque fois qu'ils tentent de Foncer. De plus, si un joueur Temporise à la fin de son activation, ne jetez pas de dé pour voir s'il y a une Intervention du Public : elle a lieu automatiquement, car une grosse pierre atterrit sur la tête du joueur hésitant !
+**Splendeur en Ruine :** Les joueurs appliquent un modificateur de -1 au test chaque fois qu'ils tentent de [wiki=actions-de-mouvement#t-foncer]Foncer[/wiki]. De plus, si un joueur [wiki=touchdown#t-temporiser]Temporise[/wiki] à la fin de son activation, ne jetez pas de dé pour voir s'il y a une Intervention du Public : elle a lieu automatiquement, car une grosse pierre atterrit sur la tête du joueur hésitant !
 
 #### Ballons Bretonniens
 
 #### Ballon Orné
 
-Si un joueur qui a commencé son activation avec un Ballon Orné termine son tour toujours en sa possession, jetez un D6. Sur un résultat de 1, le joueur devient Déconcentré, car il essaie de percer les secrets de l'œuvre d'art qu'il tient entre ses mains.
+Si un joueur qui a commencé son activation avec un Ballon Orné termine son tour toujours en sa possession, jetez un D6. Sur un résultat de 1, le joueur devient [wiki=etat-des-joueurs#t-deconcentre]Déconcentré[/wiki], car il essaie de percer les secrets de l'œuvre d'art qu'il tient entre ses mains.
 
 #### Ballon Béni
 

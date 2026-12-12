@@ -10,9 +10,10 @@
 - **Joue pour** : Toute équipe
 - **Règle spéciale** : Rage Aveugle
 - **Mots-clés** : Écureuil, Blitzeur
+- **imageSource** : https://www.warhammer-community.com/en-gb/articles/9rkrfni7/blood-bowl-death-zone-introduces-fast-food-sponsorships-and-mid-game-mutations/
 
 #### RÈGLE SPÉCIALE
-**Rage Aveugle :** Akhorne peut choisir de relancer le D6 quand il fait un jet pour la compétence Intrépide.
+[box]**Rage Aveugle :** Akhorne peut choisir de relancer le D6 quand il fait un jet pour la compétence Intrépide.[/box]
 
 ---
 
@@ -26,9 +27,10 @@
 - **Joue pour** : Super-ligue de Lustrie
 - **Règle spéciale** : Coup Sauvage
 - **Mots-clés** : Homme-lézard, Bloqueur
+- **imageSource** : https://www.warhammer-community.com/en-gb/articles/mfx9p6ij/blocking-balls-like-the-best-in-the-business-another-star-player-returns-from-lustria/
 
 #### RÈGLE SPÉCIALE
-**Coup Sauvage :** Une fois par match, quand Anqi Panqi effectue une Action de Blocage contre un adversaire, il peut choisir de relancer autant de dés de Blocage qu'il le souhaite.
+[box]**Coup Sauvage :** Une fois par match, quand Anqi Panqi effectue une Action de Blocage contre un adversaire, il peut choisir de relancer autant de [wiki=actions-de-blocage#t-des-de-blocage]dés de Blocage[/wiki] qu'il le souhaite.[/box]
 
 ---
 
@@ -42,9 +44,10 @@
 - **Joue pour** : Classique du Vieux Monde, Super-ligue du Bord du Monde
 - **Règle spéciale** : Et Boum !
 - **Mots-clés** : Nain, Lanceur
+- **imageSource** : https://www.warhammer-community.com/en-gb/articles/gla38mil/the-only-thing-arriving-with-a-bigger-bang-than-barik-farblasts-bazooka-is-todays-blood-bowl-faq/
 
 #### RÈGLE SPÉCIALE
-**Et Boum ! :** Chaque fois que Barik fait une Passe Désespérée, il peut relancer n'importe quels résultats de déviation pour déterminer où le ballon atterrit, et tout coéquipier qui tente de réceptionner le ballon applique un modificateur de +1 au jet.
+[box]**Et Boum ! :** Chaque fois que Barik fait une Passe Désespérée, il peut relancer n'importe quels résultats de [wiki=principes-generaux#t-devier]déviation[/wiki] pour déterminer où le ballon atterrit, et tout coéquipier qui tente de [wiki=actions-de-passe#t-receptionner-le-ballon]réceptionner le ballon[/wiki] applique un modificateur de +1 au jet.[/box]
 
 ---
 
@@ -58,9 +61,10 @@
 - **Joue pour** : Favoris de Nurgle
 - **Règle spéciale** : Régurgitation Putride
 - **Mots-clés** : Humain, Bloqueur
+- **imageSource** : https://www.warhammer-community.com/en-gb/articles/gk4ftsif/meet-the-star-player-who-clears-the-pitch-with-fouls-and-foulness-alike/
 
 #### RÈGLE SPÉCIALE
-**Régurgitation Putride :** Une fois par mi-temps, Bilerot peut utiliser l'Action Spéciale Gerbe de Vomi. Elle peut être utilisée même si Bilerot a déjà effectué une Action de Blocage à ce Tour.
+[box]**Régurgitation Putride :** Une fois par mi-temps, Bilerot peut utiliser l'Action Spéciale Gerbe de Vomi. Elle peut être utilisée même si Bilerot a déjà effectué une Action de Blocage à ce Tour.[/box]
 
 ---
 
@@ -74,9 +78,10 @@
 - **Joue pour** : Super-ligue de Lustrie
 - **Règle spéciale** : Regarde-moi Dans les Yeux
 - **Mots-clés** : Homme-serpent, Coureur
+- **imageSource** : https://www.warhammer-community.com/en-gb/articles/e3hjtvdi/mesmerise-your-way-to-a-touchdown-with-amazon-star-player-boa-konssstriktr/
 
 #### RÈGLE SPÉCIALE
-**Regarde-moi Dans les Yeux :** Une fois par match, si Boa commence son activation en Marquan un joueur adverse en possession du ballon, il peut jeter un D6. Sur 1, rien ne se passe, sur 2+, le joueur adverse perd le ballon, Boa prend immédiatement possession du ballon, et l'activation de Boa prend immédiatement fin.
+[box]**Regarde-moi Dans les Yeux :** Une fois par match, si Boa commence son activation en [wiki=etat-des-joueurs#t-marquer-et-etre-marque]Marquant[/wiki] un joueur adverse en possession du ballon, il peut jeter un D6. Sur 1, rien ne se passe, sur 2+, le joueur adverse perd le ballon, Boa prend immédiatement possession du ballon, et l'activation de Boa prend immédiatement fin.[/box]
 
 ---
 
@@ -92,7 +97,7 @@
 - **Mots-clés** : Gobelin, Spécial
 
 #### RÈGLE SPÉCIALE
-**Kaboum ! :** Une fois par match, si un joueur adverse Réceptionne une Bombe lancée par Bomber, vous avez le droit de décider qu'elle explose plutôt que laisser le joueur adverse tenter immédiatement de la renvoyer.
+[box]**Kaboum ! :** Une fois par match, si un joueur adverse [wiki=actions-de-passe#t-receptionner-le-ballon]Réceptionne[/wiki] une Bombe lancée par Bomber, vous avez le droit de décider qu'elle explose plutôt que laisser le joueur adverse tenter immédiatement de la renvoyer.[/box]
 
 ---
 
@@ -106,9 +111,10 @@
 - **Joue pour** : Spot de Sylvanie
 - **Règle spéciale** : Morceau de Choix
 - **Mots-clés** : Vampire, Coureur
+- **imageSource** : https://www.warhammer-community.com/en-gb/articles/rd4n5kxx/cut-your-teeth-on-the-new-vampire-star-players/
 
 #### RÈGLE SPÉCIALE
-**Morceau de Choix :** Une fois par match, quand Karina rate un jet de Soif de Sang, elle a le droit de mordre un joueur adverse ayant 3 ou moins en F comme si c'était un coéquipier **Trois-quarts Sbire**. Cette règle spéciale ne permet pas à Karina de mordre des Star Players.
+[box]**Morceau de Choix :** Une fois par match, quand Karina rate un jet de Soif de Sang, elle a le droit de mordre un joueur adverse ayant 3 ou moins en [wiki=profils-de-joueurs-et-tests-de-caracteristiques#t-6-f-force]F[/wiki] comme si c'était un coéquipier **Trois-quarts Sbire**. Cette règle spéciale ne permet pas à Karina de mordre des Star Players.[/box]
 
 ---
 
@@ -122,9 +128,10 @@
 - **Joue pour** : Coupe Dé à Coudre Halfling, Classique du Vieux Monde
 - **Règle spéciale** : Buffet à Volonté
 - **Mots-clés** : Halfling, Spécial
+- **imageSource** : https://www.warhammer-community.com/en-gb/articles/wqhzlzpd/a-delicious-duo-of-halfing-star-players-bring-the-half-time-snacks-to-blood-bowl/
 
 #### RÈGLE SPÉCIALE
-**Buffet à Volonté :** Une fois par match, Cindy peut effectuer deux actions de Lancer de Bombe plutôt qu'une; notez qu'elle doit annoncer cela avant de faire la première action. Immédiatement après avoir effectué la deuxième action de Lancer de Bombe, jetez un D6. Sur 1-3 Cindy est immédiatement Expulsée.
+[box]**Buffet à Volonté :** Une fois par match, Cindy peut effectuer deux actions de Lancer de Bombe plutôt qu'une; notez qu'elle doit annoncer cela avant de faire la première action. Immédiatement après avoir effectué la deuxième action de Lancer de Bombe, jetez un D6. Sur 1-3 Cindy est immédiatement [wiki=actions-d-agression#t-etre-expulse]Expulsée[/wiki].[/box]
 
 ---
 
@@ -138,9 +145,10 @@
 - **Joue pour** : Spot de Sylvanie
 - **Règle spéciale** : Vedette du Spectacle
 - **Mots-clés** : Vampire, Bloqueur
+- **imageSource** : https://www.warhammer-community.com/en-gb/articles/rd4n5kxx/cut-your-teeth-on-the-new-vampire-star-players/
 
 #### RÈGLE SPÉCIALE
-**Vedette du Spectacle :** Une fois par match, quand le Comte Luthor marque un Touchdown, le coach qui le contrôle gagne une relance d'équipe jusqu'à la fin de la prochaine phase de jeu. Si cette relance n'est pas utilisée avant la fin de la prochaine phase de jeu, elle est perdue.
+[box]**Vedette du Spectacle :** Une fois par match, quand le Comte Luthor marque un Touchdown, le coach qui le contrôle gagne une [wiki=principes-generaux#t-relances-d-equipe]relance d'équipe[/wiki] jusqu'à la fin de la prochaine phase de jeu. Si cette relance n'est pas utilisée avant la fin de la prochaine phase de jeu, elle est perdue.[/box]
 
 ---
 
@@ -158,7 +166,7 @@
 **PO pour les deux :** 250 000
 
 #### RÈGLE SPÉCIALE
-**Je Te Porte :** Grak & Crumbleberry doivent être embauchés en tant que paire. De plus, tant qu'il porte Crumbleberry, Grak gagne les Compétences Esquive en Force et Esquive.
+[box]**Je Te Porte :** Grak & Crumbleberry doivent être embauchés en tant que paire. De plus, tant qu'il porte Crumbleberry, Grak gagne les Compétences Esquive en Force et Esquive.[/box]
 
 ---
 
@@ -172,18 +180,19 @@
 - **Joue pour** : Toute équipe sauf les équipes de Nains
 - **Règle spéciale** : Have a Present, Ya Git
 - **Mots-clés** : Gros Bras, Gobelin, Spécial
+- **imageSource** : https://www.warhammer-community.com/en-gb/articles/8prrlmvd/da-red-gobbo-returns-with-a-new-festive-miniature/
 
-#### Have a Present, Ya Git
-A team with the Red Gobbo gains an additional Bribe for each half. If the Bribe is not used in a half, it is lost.
+[box]**Have a Present, Ya Git**
+A team with the Red Gobbo gains an additional Bribe for each half. If the Bribe is not used in a half, it is lost.[/box]
 
-#### Exhibition Play Only
-If both coaches agree, Da Red Gobbo's Squigmobile can be hired as a Star Player during Exhibition Play. He cannot be used in either League Play or Matched Play.
+[box]**Exhibition Play Only**
+If both coaches agree, Da Red Gobbo's Squigmobile can be hired as a Star Player during Exhibition Play. He cannot be used in either League Play or Matched Play.[/box]
 
 **Traduction non officielle** :
 
-**Have a Present, Ya Git** : une équipe qui a le Red Gobbo gagne un Pot-de-vin supplémentaire à chaque mi-temps. Un Pot-de-vin non utilisé pendant la mi-temps est perdu.
+[box]**Have a Present, Ya Git** : une équipe qui a le Red Gobbo gagne un Pot-de-vin supplémentaire à chaque mi-temps. Un Pot-de-vin non utilisé pendant la mi-temps est perdu.[/box]
 
-Jeu Hors-concours seulement : si les deux Coachs sont d'accord, Da Red Gobbo's Squigmobile peut être engagée comme Star Player en Jeu Hors-concours. Elle ne peut pas être utilisée en Jeu en Ligue ni en Jeu Égal.
+[box]**Jeu Hors-concours seulement :** si les deux Coachs sont d'accord, Da Red Gobbo's Squigmobile peut être engagée comme Star Player en Jeu Hors-concours. Elle ne peut pas être utilisée en Jeu en Ligue ni en Jeu Égal.[/box]
 
 **Notes du wiki (pas le texte officiel)** :
 
@@ -203,7 +212,7 @@ Réservé au Jeu Hors-concours. Données de la communauté (site Blood Bowl Base
 - **Mots-clés** : Homme-arbre, Gros Bras
 
 #### RÈGLE SPÉCIALE
-**Fiable :** Si Deeproot fait une Maladresse sur Lancer quand il effectue une Action de Lancer de Coéquipier, le joueur lancé Rebondit normalement mais atterrit sans mal automatiquement.
+[box]**Fiable :** Si Deeproot fait une [wiki=actions-de-lancer-de-coequipier#t-maladresse-sur-lancer]Maladresse sur Lancer[/wiki] quand il effectue une Action de Lancer de Coéquipier, le joueur lancé [wiki=principes-generaux#t-ballons-rebondissants]Rebondit[/wiki] normalement mais atterrit sans mal automatiquement.[/box]
 
 ---
 
@@ -217,11 +226,12 @@ Réservé au Jeu Hors-concours. Données de la communauté (site Blood Bowl Base
 - **Joue pour** : Super-ligue de Lustrie
 - **Mots-clés** : Skink, Spécial
 - **Règle spéciale** : Duo Sournois
+- **imageSource** : https://www.warhammer-community.com/en-gb/articles/ayail7mj/drull-and-dribl-are-a-dynamic-duo-of-dirty-players-coming-to-foul-their-way-to-victory/
 
 **PO pour les deux :** 230 000
 
 #### RÈGLE SPÉCIALE
-**Duo Sournois :** Dribl et Drull doivent être embauchés en tant que paire. De plus, chaque fois que Dribl ou Drull effectue soit une Action d'Agression soit une Action Spéciale de Poignard contre un joueur adverse Marqué à la fois par Dribl et Drull, il peut appliquer un modificateur de +1 au jet.
+[box]**Duo Sournois :** Dribl et Drull doivent être embauchés en tant que paire. De plus, chaque fois que Dribl ou Drull effectue soit une Action d'Agression soit une [wiki=le-tour-d-equipe#t-actions-speciales]Action Spéciale[/wiki] de Poignard contre un joueur adverse [wiki=etat-des-joueurs#t-marquer-et-etre-marque]Marqué[/wiki] à la fois par Dribl et Drull, il peut appliquer un modificateur de +1 au jet.[/box]
 
 ---
 
@@ -235,11 +245,12 @@ Réservé au Jeu Hors-concours. Données de la communauté (site Blood Bowl Base
 - **Joue pour** : Super-ligue de Lustrie
 - **Mots-clés** : Skink, Spécial
 - **Règle spéciale** : Duo Sournois
+- **imageSource** : https://www.warhammer-community.com/en-gb/articles/ayail7mj/drull-and-dribl-are-a-dynamic-duo-of-dirty-players-coming-to-foul-their-way-to-victory/
 
 **PO pour les deux :** 230 000
 
 #### RÈGLE SPÉCIALE
-**Duo Sournois :** Dribl et Drull doivent être embauchés en tant que paire. De plus, chaque fois que Dribl ou Drull effectue soit une Action d'Agression soit une Action Spéciale de Poigand contre un joueur adverse Marqué à la fois par Dribl et Drull, il peut appliquer un modificateur de +1 au jet.
+[box]**Duo Sournois :** Dribl et Drull doivent être embauchés en tant que paire. De plus, chaque fois que Dribl ou Drull effectue soit une Action d'Agression soit une [wiki=le-tour-d-equipe#t-actions-speciales]Action Spéciale[/wiki] de Poignard contre un joueur adverse [wiki=etat-des-joueurs#t-marquer-et-etre-marque]Marqué[/wiki] à la fois par Dribl et Drull, il peut appliquer un modificateur de +1 au jet.[/box]
 
 ---
 
@@ -255,7 +266,7 @@ Réservé au Jeu Hors-concours. Données de la communauté (site Blood Bowl Base
 - **Mots-clés** : Elfe, Receveur
 
 #### RÈGLE SPÉCIALE
-**Danse Hypnotisante :** Une fois par mi-temps, Eldril peut relancer le dé quand il effectue une Action Spéciale de Regard Hypnotique.
+[box]**Danse Hypnotisante :** Une fois par mi-temps, Eldril peut relancer le dé quand il effectue une [wiki=le-tour-d-equipe#t-actions-speciales]Action Spéciale[/wiki] de Regard Hypnotique.[/box]
 
 ---
 
@@ -269,9 +280,10 @@ Réservé au Jeu Hors-concours. Données de la communauté (site Blood Bowl Base
 - **Joue pour** : Super-ligue de Lustrie
 - **Règle spéciale** : Malédiction Funeste
 - **Mots-clés** : Humain, Trois-quarts
+- **imageSource** : https://www.warhammer-community.com/en-gb/articles/ufudyvh8/blood-bowls-latest-superstar-loves-frogs-hexes-and-being-weird-on-the-pitch/
 
 #### RÈGLE SPÉCIALE
-**Malédiction Funeste :** Une fois par match, au début de l'activation d'Estelle, elle a le droit de choisir un joueur adverse à 5 cases ou moins d'elle puis de jeter un D6. Sur 2+, le joueur choisi devient Déconcentré et on ne peut pas l'activer au tour suivant de son équipe.
+[box]**Malédiction Funeste :** Une fois par match, au début de l'activation d'Estelle, elle a le droit de choisir un joueur adverse à 5 cases ou moins d'elle puis de jeter un D6. Sur 2+, le joueur choisi devient [wiki=etat-des-joueurs#t-deconcentre]Déconcentré[/wiki] et on ne peut pas l'activer au tour suivant de son équipe.[/box]
 
 ---
 
@@ -285,9 +297,10 @@ Réservé au Jeu Hors-concours. Données de la communauté (site Blood Bowl Base
 - **Joue pour** : Bagarre des Terres Arides, Défi des Bas-fonds
 - **Règle spéciale** : Derviche Tourbillonnant
 - **Mots-clés** : Gobelin, Spécial
+- **imageSource** : https://www.warhammer-community.com/en-gb/articles/ptpqgwlf/revealed-ripper-bolgrot-and-fungus-take-to-the-gridiron/
 
 #### RÈGLE SPÉCIALE
-**Derviche Tourbillonnant :** Une fois par Activation, Fungus peut relancer le D6 quand il détermine dans quelle direction il se déplace.
+[box]**Derviche Tourbillonnant :** Une fois par Activation, Fungus peut relancer le D6 quand il détermine dans quelle direction il se déplace.[/box]
 
 ---
 
@@ -303,7 +316,7 @@ Réservé au Jeu Hors-concours. Données de la communauté (site Blood Bowl Base
 - **Mots-clés** : Skaven, Bloqueur
 
 #### RÈGLE SPÉCIALE
-**Ruée Frénétique :** Une fois par mi-temps, quand Glart déclare une Action de Blitz, il peut gagner la Compétence Frénésie jusqu'à la fin de son activation. Glart ne peut pas utiliser la Compétence Projection à un Tour auquel il utilise cette règle spéciale.
+[box]**Ruée Frénétique :** Une fois par mi-temps, quand Glart déclare une Action de Blitz, il peut gagner la Compétence Frénésie jusqu'à la fin de son activation. Glart ne peut pas utiliser la Compétence Projection à un Tour auquel il utilise cette règle spéciale.[/box]
 
 ---
 
@@ -319,7 +332,7 @@ Réservé au Jeu Hors-concours. Données de la communauté (site Blood Bowl Base
 - **Mots-clés** : Elfe, Lanceur
 
 #### RÈGLE SPÉCIALE
-**Tout ou Rien :** Une fois par match, quand Gloriel est activée, elle peut utiliser cette règle spéciale. En ce cas, Gloriel gagne la Compétence Passe Désespérée jusqu'à la fin de son activation.
+[box]**Tout ou Rien :** Une fois par match, quand Gloriel est activée, elle peut utiliser cette règle spéciale. En ce cas, Gloriel gagne la Compétence Passe Désespérée jusqu'à la fin de son activation.[/box]
 
 ---
 
@@ -333,9 +346,10 @@ Réservé au Jeu Hors-concours. Données de la communauté (site Blood Bowl Base
 - **Joue pour** : Super-ligue de Lustrie
 - **Règle spéciale** : Sauvagerie Primordiale
 - **Mots-clés** : Homme-lézard, Gros Bras
+- **imageSource** : https://www.warhammer-community.com/en-gb/articles/ucdul1m8/glotl-stop-is-the-cold-blooded-star-player-whos-red-hot-in-blood-bowl/
 
 #### RÈGLE SPÉCIALE
-**Sauvagerie Primordiale :** Une fois par match, quand Glotl rate un jet de Sauvagerie Animale, il peut s'en prendre à un joueur adverse plutôt qu'à un coéquipier.
+[box]**Sauvagerie Primordiale :** Une fois par match, quand Glotl rate un jet de Sauvagerie Animale, il peut s'en prendre à un joueur adverse plutôt qu'à un coéquipier.[/box]
 
 ---
 
@@ -353,7 +367,7 @@ Réservé au Jeu Hors-concours. Données de la communauté (site Blood Bowl Base
 **PO pour les deux :** 250 000
 
 #### RÈGLE SPÉCIALE
-**Je Te Porte :** Grak & Crumbleberry doivent être embauchés en tant que paire. De plus, une fois par mi-temps, si Grak commence son activation adjacent à Crumbleberry, il peut le ramasser ; retirez Crumbleberry du terrain temporairement. À la fin de l'activation de Grak, placez Crumbleberry sur une case inoccupée adjacente à Grak.
+[box]**Je Te Porte :** Grak & Crumbleberry doivent être embauchés en tant que paire. De plus, une fois par mi-temps, si Grak commence son activation adjacent à Crumbleberry, il peut le ramasser ; retirez Crumbleberry du terrain temporairement. À la fin de l'activation de Grak, placez Crumbleberry sur une case inoccupée adjacente à Grak.[/box]
 
 ---
 
@@ -367,9 +381,10 @@ Réservé au Jeu Hors-concours. Données de la communauté (site Blood Bowl Base
 - **Joue pour** : Clash du Chaos
 - **Règle spéciale** : Encorné par le Taureau
 - **Mots-clés** : Minotaure, Gros Bras
+- **imageSource** : https://www.warhammer-community.com/en-gb/articles/5lto7ef0/gore-the-gridiron-in-blood-bowl-with-the-great-black-bull/
 
 #### RÈGLE SPÉCIALE
-**Encorné par le Taureau :** Une fois par match, quand Grashnak effectue une Action de Blocage dans le cadre d'une Action de Blitz, il peut lancer 1 Dé de Blocage supplémentaire contre le joueur adverse quelle que soit sa Force, jusqu'à un maximum de 3 Dés de Blocage. Si Grashnak effectue une seconde Action de Blocage en raison de la Compétence Frénésie, la seconde Action de Blocage bénéficie aussi de cette règle.
+[box]**Encorné par le Taureau :** Une fois par match, quand Grashnak effectue une Action de Blocage dans le cadre d'une Action de Blitz, il peut lancer 1 [wiki=actions-de-blocage#t-des-de-blocage]Dé de Blocage[/wiki] supplémentaire contre le joueur adverse quelle que soit sa Force, jusqu'à un maximum de 3 Dés de Blocage. Si Grashnak effectue une seconde Action de Blocage en raison de la Compétence Frénésie, la seconde Action de Blocage bénéficie aussi de cette règle.[/box]
 
 ---
 
@@ -383,9 +398,10 @@ Réservé au Jeu Hors-concours. Données de la communauté (site Blood Bowl Base
 - **Joue pour** : Spot de Sylvanie
 - **Règle spéciale** : Éthérée
 - **Mots-clés** : Mort-vivant, Spectre, Spécial
+- **imageSource** : https://www.warhammer-community.com/en-gb/articles/8a4h1bo9/meet-gretchen-wachter-the-blood-bowl-player-who-hates-blood-bowl/
 
 #### RÈGLE SPÉCIALE
-**Éthérée :** Une fois par match, quand Gretchen est activée, elle peut utiliser cette règle spéciale. Jusqu'à la fin de son activation, Gretchen n'a pas à faire de jet d'Esquive pour quitter une case dans la Zone de Tacle d'un Joueur adverse.
+[box]**Éthérée :** Une fois par match, quand Gretchen est activée, elle peut utiliser cette règle spéciale. Jusqu'à la fin de son activation, Gretchen n'a pas à faire de jet d'[wiki=actions-de-mouvement#t-esquiver]Esquive[/wiki] pour quitter une case dans la [wiki=etat-des-joueurs#t-zones-de-tacle]Zone de Tacle[/wiki] d'un Joueur adverse.[/box]
 
 ---
 
@@ -400,9 +416,10 @@ Réservé au Jeu Hors-concours. Données de la communauté (site Blood Bowl Base
 - **Règle spéciale** : Grand Professionnel
 - **Mots-clés** : Humain, Blitzeur
 - **megaStar** : oui
+- **imageSource** : https://www.warhammer-community.com/en-gb/articles/c96KzhAg/more-than-just-good-looks/
 
 #### RÈGLE SPÉCIALE
-**Grand Professionnel :** Une fois par match, Griff peut appliquer un modificateur de +1 à un jet d'Agilité qu'il a effectué. Ce modificateur peut être appliqué après que le jet ait été effectué.
+[box]**Grand Professionnel :** Une fois par match, Griff peut appliquer un modificateur de +1 à un jet d'Agilité qu'il a effectué. Ce modificateur peut être appliqué après que le jet ait été effectué.[/box]
 
 **Notes du wiki (pas le texte officiel)** :
 
@@ -424,7 +441,7 @@ Méga-star en Jeu Égal (4 Points de Compétence au lieu de 2, une seule par éq
 **COMPÉTENCES & TRAITS :** Blocage, Blocage Multiple ou *[FAQ]* Frénésie, Crâne Épais, Haine (**Gros Bras**), Intrépide, Solitaire (4+)
 
 #### RÈGLE SPÉCIALE
-**Tueur :** Une fois par match, quand un **Gros Bras** adverse est Plaqué en résultat d'un Blocage de Grim, vous pouvez appliquer un modificateur additionnel de +1 au jet d'Armure ou de Blessure. Ce modificateur peut être appliqué après que le jet de dés a été effectué.
+[box]**Tueur :** Une fois par match, quand un **Gros Bras** adverse est [wiki=etat-des-joueurs#t-etre-plaque]Plaqué[/wiki] en résultat d'un Blocage de Grim, vous pouvez appliquer un modificateur additionnel de +1 au jet d'Armure ou de [wiki=armure-et-blessures#t-jets-de-blessure]Blessure[/wiki]. Ce modificateur peut être appliqué après que le jet de dés a été effectué.[/box]
 
 **Historique des règles (errata et FAQ)** :
 
@@ -447,7 +464,7 @@ Passages ajoutés ou corrigés par cette FAQ, signalés dans le texte (le livre 
 - **Mots-clés** : Nain, Bloqueur
 
 #### RÈGLE SPÉCIALE
-**Sagesse du Nain Blanc :** Une fois par match, quand Grombrindal est activé, il peut choisir un coéquipier à 2 cases ou moins. Ce coéquipier gagne une des Compétences suivantes jusqu'à la fin du tour : Châtaigne, Équilibre, Esquive en Force, Intrépide.
+[box]**Sagesse du Nain Blanc :** Une fois par match, quand Grombrindal est activé, il peut choisir un coéquipier à 2 cases ou moins. Ce coéquipier gagne une des Compétences suivantes jusqu'à la fin du tour : Châtaigne, Équilibre, Esquive en Force, Intrépide.[/box]
 
 ---
 
@@ -461,9 +478,10 @@ Passages ajoutés ou corrigés par cette FAQ, signalés dans le texte (le livre 
 - **Joue pour** : Favoris de Nurgle
 - **Règle spéciale** : Casse-croûte
 - **Mots-clés** : Humain, Bloqueur
+- **imageSource** : https://www.warhammer-community.com/en-gb/articles/b1shi0ex/nurgle-star-player-guffle-pussmaw-is-guaranteed-to-take-a-bite-out-of-the-opposition/
 
 #### RÈGLE SPÉCIALE
-**Casse-croûte :** Une fois par match, si Guffle Marque un joueur adverse qui Réceptionne le ballon. Il peut faire immédiatement un Jet d'Armure contre le joueur. Si l'Armure de la cible est pénétrée, Guffle prend immédiatement possession du ballon. Aucun Turnover ne survient suite à l'usage de cette règle spéciale.
+[box]**Casse-croûte :** Une fois par match, si Guffle [wiki=etat-des-joueurs#t-marquer-et-etre-marque]Marque[/wiki] un joueur adverse qui [wiki=actions-de-passe#t-receptionner-le-ballon]Réceptionne le ballon[/wiki]. Il peut faire immédiatement un Jet d'Armure contre le joueur. Si l'Armure de la cible est pénétrée, Guffle prend immédiatement possession du ballon. Aucun [wiki=principes-generaux#t-le-turnover]Turnover[/wiki] ne survient suite à l'usage de cette règle spéciale.[/box]
 
 ---
 
@@ -478,9 +496,10 @@ Passages ajoutés ou corrigés par cette FAQ, signalés dans le texte (le livre 
 - **Règle spéciale** : Élan Implacable
 - **Mots-clés** : Nain, Blitzeur
 - **megaStar** : oui
+- **imageSource** : https://www.warhammer-community.com/en-gb/articles/Gc9lDoGr/the-new-chao-dwarfs-star-player-is-four-hooves-of-unmitigated-destruction/
 
 #### RÈGLE SPÉCIALE
-**Élan Implacable :** Chaque fois que H'Thark effectue une Action de Blocage dans le cadre d'une Action de Blitz, il peut relancer un unique Dé de Blocage.
+[box]**Élan Implacable :** Chaque fois que H'Thark effectue une Action de Blocage dans le cadre d'une Action de Blitz, il peut relancer un unique [wiki=actions-de-blocage#t-des-de-blocage]Dé de Blocage[/wiki].[/box]
 
 **Notes du wiki (pas le texte officiel)** :
 
@@ -501,7 +520,7 @@ Méga-star en Jeu Égal (4 Points de Compétence au lieu de 2, une seule par éq
 - **megaStar** : oui
 
 #### RÈGLE SPÉCIALE
-**Traître :** Une fois par match, si Hakflem est adjacent à un coéquipier qui est en possession du ballon quand il est activé, Hakflem a le droit d'entrer en possession du ballon. S'il le fait, le coéquipier est immédiatement Plaqué. Cela n'entraîne pas de Turnover même si le coéquipier est Éliminé.
+[box]**Traître :** Une fois par match, si Hakflem est adjacent à un coéquipier qui est en possession du ballon quand il est activé, Hakflem a le droit d'entrer en possession du ballon. S'il le fait, le coéquipier est immédiatement [wiki=etat-des-joueurs#t-etre-plaque]Plaqué[/wiki]. Cela n'entraîne pas de [wiki=principes-generaux#t-le-turnover]Turnover[/wiki] même si le coéquipier est Éliminé.[/box]
 
 **Notes du wiki (pas le texte officiel)** :
 
@@ -521,7 +540,7 @@ Méga-star en Jeu Égal (4 Points de Compétence au lieu de 2, une seule par éq
 - **Mots-clés** : Humain, Spécial
 
 #### RÈGLE SPÉCIALE
-**Vieux Pro :** Une fois par match, Helmut peut utiliser sa compétence Pro pour relancer un unique dé d'un jet d'Armure.
+[box]**Vieux Pro :** Une fois par match, Helmut peut utiliser sa compétence Pro pour relancer un unique dé d'un jet d'Armure.[/box]
 
 ---
 
@@ -536,9 +555,10 @@ Méga-star en Jeu Égal (4 Points de Compétence au lieu de 2, une seule par éq
 - **Règle spéciale** : Fléau des Nains
 - **Mots-clés** : Humain, Mort-vivant, Squelette, Blitzeur
 - **megaStar** : oui
+- **imageSource** : https://www.warhammer-community.com/en-gb/articles/eavfqrju/dwarf-problems-enlist-the-undead-blood-bowl-superstar-with-a-1400-year-old-grudge/
 
 #### RÈGLE SPÉCIALE
-**Fléau des Nains :** Une fois par match, quand un joueur adverse est Plaqué suite à une Action de Blocage effectuée par Ivan, vous pouvez appliquer un modificateur supplémentaire de +1 au Jet d'Armure ou au Jet de Blessure. Si c'est contre un joueu **Nain**, ce peut être un modificateur de +2 à la place.
+[box]**Fléau des Nains :** Une fois par match, quand un joueur adverse est [wiki=etat-des-joueurs#t-etre-plaque]Plaqué[/wiki] suite à une Action de Blocage effectuée par Ivan, vous pouvez appliquer un modificateur supplémentaire de +1 au Jet d'Armure ou au [wiki=armure-et-blessures#t-jets-de-blessure]Jet de Blessure[/wiki]. Si c'est contre un joueur **Nain**, ce peut être un modificateur de +2 à la place.[/box]
 
 **Notes du wiki (pas le texte officiel)** :
 
@@ -556,9 +576,10 @@ Méga-star en Jeu Égal (4 Points de Compétence au lieu de 2, une seule par éq
 - **Joue pour** : Classique du Vieux Monde
 - **Règle spéciale** : Maraudage
 - **Mots-clés** : Humain, Blitzeur
+- **imageSource** : https://www.warhammer-community.com/en-gb/articles/a7cuhy9d/blood-bowl-fans-meet-ivar-eriksson-norscas-less-dressed-answer-to-griff-oberwald/
 
 #### RÈGLE SPÉCIALE
-**Maraudage :** Une fois par Phase, quand Ivar commence son activation, il peut choisir un coéquipier Démarqué à 5 cases ou moins. Le joueur choisi peut immédiatement se déplacer d'une case, mais à l'issue de ce déplacement il doit Marquer un joueur adverse.
+[box]**Maraudage :** Une fois par Phase, quand Ivar commence son activation, il peut choisir un coéquipier [wiki=etat-des-joueurs#t-joueurs-demarques]Démarqué[/wiki] à 5 cases ou moins. Le joueur choisi peut immédiatement se déplacer d'une case, mais à l'issue de ce déplacement il doit [wiki=etat-des-joueurs#t-marquer-et-etre-marque]Marquer[/wiki] un joueur adverse.[/box]
 
 ---
 
@@ -572,9 +593,10 @@ Méga-star en Jeu Égal (4 Points de Compétence au lieu de 2, une seule par éq
 - **Joue pour** : Ligue des Royaumes Elfiques
 - **Règle spéciale** : La Lame Éclair
 - **Mots-clés** : Elfe, Coureur
+- **imageSource** : https://www.warhammer-community.com/en-gb/articles/cvdk0nxb/living-legend-jeremiah-kool-returns-to-blood-bowl-to-take-back-the-title-of-greatest-of-all-time/
 
 #### RÈGLE SPÉCIALE
-**La Lame Éclair :** Une fois par match, au début de son activation, Jeremiah peut déclarer une Action Spéciale de Poignard contre un adversaire qu'il marque. Après avoir effectué son Action Spéciale de Poignard, Jeremiah peut effectuer une Action de Mouvement avant que son activation ne se termine.
+[box]**La Lame Éclair :** Une fois par match, au début de son activation, Jeremiah peut déclarer une [wiki=le-tour-d-equipe#t-actions-speciales]Action Spéciale[/wiki] de Poignard contre un adversaire qu'il [wiki=etat-des-joueurs#t-marquer-et-etre-marque]marque[/wiki]. Après avoir effectué son Action Spéciale de Poignard, Jeremiah peut effectuer une Action de Mouvement avant que son activation ne se termine.[/box]
 
 ---
 
@@ -588,9 +610,10 @@ Méga-star en Jeu Égal (4 Points de Compétence au lieu de 2, une seule par éq
 - **Joue pour** : Ligue des Royaumes Elfiques, Ligue Sylvestre
 - **Règle spéciale** : Vif comme la Bise
 - **Mots-clés** : Elfe, Blitzeur
+- **imageSource** : https://www.warhammer-community.com/en-gb/articles/8h9vcp7z/jordell-freshbreeze-the-nimblest-living-blood-bowl-player-limbers-up-and-leaps-onto-the-gridiron/
 
 #### RÈGLE SPÉCIALE
-**Vif comme la Bise :** Une fois par match, Jordell a le droit de réussir un seul Test d'Esquive, de Saut ou pour Foncer sur 2+, quels que soient les modificateurs.
+[box]**Vif comme la Bise :** Une fois par match, Jordell a le droit de réussir un seul Test d'[wiki=actions-de-mouvement#t-esquiver]Esquive[/wiki], de Saut ou pour [wiki=actions-de-mouvement#t-foncer]Foncer[/wiki] sur 2+, quels que soient les modificateurs.[/box]
 
 ---
 
@@ -606,7 +629,7 @@ Méga-star en Jeu Égal (4 Points de Compétence au lieu de 2, une seule par éq
 - **Mots-clés** : Nain, Bloqueur
 
 #### RÈGLE SPÉCIALE
-**Détermination Naine :** Une fois par match, quand l'Armure de Josef est passée, vous pouvez faire relancer le Jet d'Armure.
+[box]**Détermination Naine :** Une fois par match, quand l'Armure de Josef est passée, vous pouvez faire relancer le Jet d'Armure.[/box]
 
 ---
 
@@ -622,7 +645,7 @@ Méga-star en Jeu Égal (4 Points de Compétence au lieu de 2, une seule par éq
 - **Mots-clés** : Humain, Blitzeur
 
 #### RÈGLE SPÉCIALE
-**Indomptable :** Une fois par match, quand Karla réussit son jet pour la Compétence Intrépide, elle peut augmenter sa Caractéristique de Force afin qu'elle soit le double de celle de la cible de l'Action de Blocage.
+[box]**Indomptable :** Une fois par match, quand Karla réussit son jet pour la Compétence Intrépide, elle peut augmenter sa [wiki=profils-de-joueurs-et-tests-de-caracteristiques#t-6-f-force]Caractéristique de Force[/wiki] afin qu'elle soit le double de celle de la cible de l'Action de Blocage.[/box]
 
 ---
 
@@ -636,9 +659,10 @@ Méga-star en Jeu Égal (4 Points de Compétence au lieu de 2, une seule par éq
 - **Joue pour** : Ligue des Royaumes Elfiques
 - **Règle spéciale** : Encre Noire
 - **Mots-clés** : Elfe, Coureur
+- **imageSource** : https://www.warhammer-community.com/en-gb/articles/cpw3hjeg/tackle-the-terrors-of-the-deep-with-blood-bowl-star-player-kiroth-krakeneye/
 
 #### RÈGLE SPÉCIALE
-**Encre Noire :** Une fois par match, au début de n'importe laquelle de ses activations, Kiroth a le droit de choisir un joueur adverse qu'il Marque. Le joueur choisit devient Déconcentré jusqu'à sa prochaine activation.
+[box]**Encre Noire :** Une fois par match, au début de n'importe laquelle de ses activations, Kiroth a le droit de choisir un joueur adverse qu'il [wiki=etat-des-joueurs#t-marquer-et-etre-marque]Marque[/wiki]. Le joueur choisit devient [wiki=etat-des-joueurs#t-deconcentre]Déconcentré[/wiki] jusqu'à sa prochaine activation.[/box]
 
 ---
 
@@ -652,9 +676,10 @@ Méga-star en Jeu Égal (4 Points de Compétence au lieu de 2, une seule par éq
 - **Joue pour** : Défi des Bas-fonds
 - **Règle spéciale** : Je Reviendrai !
 - **Mots-clés** : Skaven, Gros Bras, Spécial
+- **imageSource** : https://www.warhammer-community.com/en-gb/articles/xlezdbte/how-does-a-blood-bowl-star-earn-a-name-like-the-verminator-try-being-banned-for-life-27-times/
 
 #### RÈGLE SPÉCIALE
-**Je Reviendrai ! :** La première fois pendant le match que Kreek est censé être Expulsé en raison du Trait Arme Secrète, il n'est pas Expulsé et peut continuer à prendre part au match. Le Coach de Kreek ne peut pas Contester la Décision quand Kreek utilise cette règle spéciale.
+[box]**Je Reviendrai ! :** La première fois pendant le match que Kreek est censé être [wiki=actions-d-agression#t-etre-expulse]Expulsé[/wiki] en raison du Trait Arme Secrète, il n'est pas Expulsé et peut continuer à prendre part au match. Le Coach de Kreek ne peut pas [wiki=actions-d-agression#t-contester-la-decision]Contester la Décision[/wiki] quand Kreek utilise cette règle spéciale.[/box]
 
 **Notes du wiki (pas le texte officiel)** :
 
@@ -690,7 +715,7 @@ Ce Star Player ne figure pas dans le livre de règles de 2025 (pages 195 à 211)
 - **Mots-clés** : Gobelin, Spécial
 
 #### RÈGLE SPÉCIALE
-**Le Plus Sournois de Tous :** Si votre équipe inclut le Gob' Noir, vous pouvez déclarer deux Actions d'Agression par Tour au lieu d'une. Cependant, l'une d'elles doit être déclarée par le Gob' Noir lui-même.
+[box]**Le Plus Sournois de Tous :** Si votre équipe inclut le Gob' Noir, vous pouvez déclarer deux Actions d'Agression par Tour au lieu d'une. Cependant, l'une d'elles doit être déclarée par le Gob' Noir lui-même.[/box]
 
 ---
 
@@ -706,7 +731,7 @@ Ce Star Player ne figure pas dans le livre de règles de 2025 (pages 195 à 211)
 - **Règle spéciale** : Seigneur du Chaos
 
 #### RÈGLE SPÉCIALE
-**Seigneur du Chaos :** Une fois par match, quand Lord Borak effectue une Action de Blocage, il peut relancer un unique Dé de Blocage.
+[box]**Seigneur du Chaos :** Une fois par match, quand Lord Borak effectue une Action de Blocage, il peut relancer un unique [wiki=actions-de-blocage#t-des-de-blocage]Dé de Blocage[/wiki].[/box]
 
 ---
 
@@ -724,7 +749,7 @@ Ce Star Player ne figure pas dans le livre de règles de 2025 (pages 195 à 211)
 **PO pour les deux :** 300 000
 
 #### RÈGLE SPÉCIALE
-**Travail en Tandem :** Les Jumeaux Swift doivent être embauchés en tant que paire. De plus, si Lucien effectue une Action de Blocage contre un joueur adverse que Valen Marque aussi, Lucien peut relancer un unique dé de Blocage.
+[box]**Travail en Tandem :** Les Jumeaux Swift doivent être embauchés en tant que paire. De plus, si Lucien effectue une Action de Blocage contre un joueur adverse que Valen [wiki=etat-des-joueurs#t-marquer-et-etre-marque]Marque[/wiki] aussi, Lucien peut relancer un unique [wiki=actions-de-blocage#t-des-de-blocage]dé de Blocage[/wiki].[/box]
 
 ---
 
@@ -738,9 +763,10 @@ Ce Star Player ne figure pas dans le livre de règles de 2025 (pages 195 à 211)
 - **Joue pour** : Ligue Sylvestre
 - **Règle spéciale** : Sarments Cruels
 - **Mots-clés** : Homme-arbre, Gros Bras
+- **imageSource** : https://www.warhammer-community.com/en-gb/articles/fmqprbjz/a-spite-and-a-treeman-walk-out-onto-the-gridiron/
 
 #### RÈGLE SPÉCIALE
-**Sarments Cruels :** Une fois par mi-temps, quand Maple annonce une Action de Blocage, il peut le faire contre un joueur adverse qui est à 2 cases de lui, selon toutes les règles normales pour effectuer une action de Blocage, sauf qu'il ne peut pas poursuivre.
+[box]**Sarments Cruels :** Une fois par mi-temps, quand Maple annonce une Action de Blocage, il peut le faire contre un joueur adverse qui est à 2 cases de lui, selon toutes les règles normales pour effectuer une action de Blocage, sauf qu'il ne peut pas [wiki=actions-de-blocage#t-poursuivre]poursuivre[/wiki].[/box]
 
 ---
 
@@ -754,9 +780,10 @@ Ce Star Player ne figure pas dans le livre de règles de 2025 (pages 195 à 211)
 - **Joue pour** : Favoris de Khorne
 - **Règle spéciale** : Carnage Maximal
 - **Mots-clés** : Humain, Spécial
+- **imageSource** : https://www.warhammer-community.com/en-gb/articles/2yxvapmx/whats-the-easiest-way-to-become-a-blood-bowl-star-player-grab-a-whopping-chainsaw/
 
 #### RÈGLE SPÉCIALE
-**Carnage Maximal :** Une fois par match, après que Max a effectué une Action Spéciale d'Attaque de Tronçonneuse, il peut immédiatement effectuer une autre Action Spéciale d'Attaque de Tronçonneuse qui cible un joueur adverse différent.
+[box]**Carnage Maximal :** Une fois par match, après que Max a effectué une [wiki=le-tour-d-equipe#t-actions-speciales]Action Spéciale[/wiki] d'Attaque de Tronçonneuse, il peut immédiatement effectuer une autre Action Spéciale d'Attaque de Tronçonneuse qui cible un joueur adverse différent.[/box]
 
 ---
 
@@ -771,9 +798,10 @@ Ce Star Player ne figure pas dans le livre de règles de 2025 (pages 195 à 211)
 - **Règle spéciale** : La Baliste
 - **Mots-clés** : Ogre, Gros Bras
 - **megaStar** : oui
+- **imageSource** : https://www.warhammer-community.com/en-gb/articles/8k8p2xrd/morg-n-thorg-a-blood-bowl-retrospective/
 
 #### RÈGLE SPÉCIALE
-**La Baliste :** Une fois par match, quand Morg effectue une Action de Lancer de Coéquipier, il peut relancer le Jet de Passe.
+[box]**La Baliste :** Une fois par match, quand Morg effectue une Action de Lancer de Coéquipier, il peut relancer le Jet de Passe.[/box]
 
 **Notes du wiki (pas le texte officiel)** :
 
@@ -791,9 +819,10 @@ Méga-star en Jeu Égal (4 Points de Compétence au lieu de 2, une seule par éq
 - **Joue pour** : Bagarre des Terres Arides, Défi des Bas-fonds
 - **Règle spéciale** : Fô les kogner tant k'ils sont à terre !
 - **Mots-clés** : Gobelin, Spécial
+- **imageSource** : https://www.warhammer-community.com/en-gb/articles/lqds9xav/nobbla-blackwarts-back-a-lethal-legend-returns-to-blood-bowl/
 
 #### RÈGLE SPÉCIALE
-**Fô les kogner tant k'ils sont à terre ! :** Une fois par match, Nobbla peut utiliser l'Action Spéciale d'Attaque de Tronçonneuse contre un joueur adverse À Terre ou Sonné. Ceci ne compte pas comme une Action d'Agression et Nobbla ne peut pas être Expulsé quand il utilise cette règle spéciale.
+[box]**Fô les kogner tant k'ils sont à terre ! :** Une fois par match, Nobbla peut utiliser l'Action Spéciale d'Attaque de Tronçonneuse contre un joueur adverse [wiki=etat-des-joueurs#t-a-terre]À Terre[/wiki] ou [wiki=etat-des-joueurs#t-sonne]Sonné[/wiki]. Ceci ne compte pas comme une Action d'Agression et Nobbla ne peut pas être [wiki=actions-d-agression#t-etre-expulse]Expulsé[/wiki] quand il utilise cette règle spéciale.[/box]
 
 ---
 
@@ -807,9 +836,10 @@ Méga-star en Jeu Égal (4 Points de Compétence au lieu de 2, une seule par éq
 - **Joue pour** : Coupe Dé à Coudre Halfling, Classique du Vieux Monde
 - **Mots-clés** : Halfling, Blitzeur
 - **Règle spéciale** : Patte de Lapin
+- **imageSource** : https://www.warhammer-community.com/en-gb/articles/wqhzlzpd/a-delicious-duo-of-halfing-star-players-bring-the-half-time-snacks-to-blood-bowl/
 
 #### RÈGLE SPÉCIALE
-**Patte de Lapin :** Une fois par match, Puggy peut relancer un dé qui a été jeté soit pour un jet d'un seul dé, pour un jet de plusieurs dés ou pour un jet faisant partie d'un groupe de dés, néamnoins, il ne peut pas s'agir d'un dé jeté pour un jet d'Armure, de Blessure ou d'Élimination.
+[box]**Patte de Lapin :** Une fois par match, Puggy peut relancer un dé qui a été jeté soit pour un [wiki=principes-generaux#t-jets-d-un-seul-de]jet d'un seul dé[/wiki], pour un [wiki=principes-generaux#t-jets-de-plusieurs-des]jet de plusieurs dés[/wiki] ou pour un jet faisant partie d'un [wiki=principes-generaux#t-groupes-de-des]groupe de dés[/wiki], néanmoins, il ne peut pas s'agir d'un dé jeté pour un jet d'Armure, de [wiki=armure-et-blessures#t-jets-de-blessure]Blessure[/wiki] ou d'[wiki=armure-et-blessures#t-jets-d-elimination]Élimination[/wiki].[/box]
 
 ---
 
@@ -823,9 +853,10 @@ Méga-star en Jeu Égal (4 Points de Compétence au lieu de 2, une seule par éq
 - **Joue pour** : Bagarre des Terres Arides
 - **Mots-clés** : Gobelin, Spécial
 - **Règle spéciale** : Expert en Toxines
+- **imageSource** : https://www.warhammer-community.com/en-gb/articles/iplgevbu/this-delightfully-devious-hobgoblin-star-player-backstabs-with-the-best-of-them/
 
 #### RÈGLE SPÉCIALE
-**Expert en Toxines :** Une fois par match, quand Rashnak réussit à pénétrer l'armure d'un joueur adverse suite à une Action Spéciale de Poignard, vous pouvez appliquer un modificateur supplémentaire de +1 au Jet de Blessure. Ce modificateur peut être appliqué après avoir fait le jet.
+[box]**Expert en Toxines :** Une fois par match, quand Rashnak réussit à pénétrer l'armure d'un joueur adverse suite à une [wiki=le-tour-d-equipe#t-actions-speciales]Action Spéciale[/wiki] de Poignard, vous pouvez appliquer un modificateur supplémentaire de +1 au [wiki=armure-et-blessures#t-jets-de-blessure]Jet de Blessure[/wiki]. Ce modificateur peut être appliqué après avoir fait le jet.[/box]
 
 ---
 
@@ -839,9 +870,10 @@ Méga-star en Jeu Égal (4 Points de Compétence au lieu de 2, une seule par éq
 - **Joue pour** : Bagarre des Terres Arides, Défi des Bas-fonds
 - **Règle spéciale** : Troll Intellectuel
 - **Mots-clés** : Troll, Gros Bras
+- **imageSource** : https://www.warhammer-community.com/en-gb/articles/ptpqgwlf/revealed-ripper-bolgrot-and-fungus-take-to-the-gridiron/
 
 #### RÈGLE SPÉCIALE
-**Troll Intellectuel :** Une fois par match, Ripper peut relancer un dé qui a été jeté soit pour un jet d'un seul dé, pour un jet de plusieurs dés ou pour un jet faisant partie d'un groupe de dés, néamnoins, il ne peut pas s'agir d'un dé jeté pour un jet d'Armure, de Blessure ou d'Élimination.
+[box]**Troll Intellectuel :** Une fois par match, Ripper peut relancer un dé qui a été jeté soit pour un [wiki=principes-generaux#t-jets-d-un-seul-de]jet d'un seul dé[/wiki], pour un [wiki=principes-generaux#t-jets-de-plusieurs-des]jet de plusieurs dés[/wiki] ou pour un jet faisant partie d'un [wiki=principes-generaux#t-groupes-de-des]groupe de dés[/wiki], néanmoins, il ne peut pas s'agir d'un dé jeté pour un jet d'Armure, de [wiki=armure-et-blessures#t-jets-de-blessure]Blessure[/wiki] ou d'[wiki=armure-et-blessures#t-jets-d-elimination]Élimination[/wiki].[/box]
 
 ---
 
@@ -855,9 +887,10 @@ Méga-star en Jeu Égal (4 Points de Compétence au lieu de 2, une seule par éq
 - **Joue pour** : Ligue Sylvestre
 - **Règle spéciale** : Prise du Jour
 - **Mots-clés** : Gnome, Spécial
+- **imageSource** : https://www.warhammer-community.com/en-gb/articles/vqa9gygn/the-gnomes-of-blood-bowl-have-hooked-a-fantastic-fisherman-for-a-star-player/
 
 #### RÈGLE SPÉCIALE
-**Prise du Jour :** Une fois par mi-temps, si Rodney est Debout et commence son activation dans les 3 cases du ballon si celui-ci est au sol, il peut lancer un D6. Sur 1-2, rien ne se passe. Sur 3+, Rodney prend immédiatement possession du ballon.
+[box]**Prise du Jour :** Une fois par mi-temps, si Rodney est [wiki=etat-des-joueurs#t-joueurs-debout]Debout[/wiki] et commence son activation dans les 3 cases du ballon si celui-ci est au sol, il peut lancer un D6. Sur 1-2, rien ne se passe. Sur 3+, Rodney prend immédiatement possession du ballon.[/box]
 
 ---
 
@@ -871,9 +904,10 @@ Méga-star en Jeu Égal (4 Points de Compétence au lieu de 2, une seule par éq
 - **Joue pour** : Ligue Sylvestre
 - **Mots-clés** : Gnome, Bloqueur
 - **Règle spéciale** : Saut Bondissant
+- **imageSource** : https://www.warhammer-community.com/en-gb/articles/echscw1y/rowena-forestfoot-enlists-a-full-size-stag-to-help-the-gnomes-win-at-blood-bowl/
 
 #### RÈGLE SPÉCIALE
-**Saut Bondissant :** Une fois par match, après avoir déclaré qu'elle effectuera un Saut mais avant d'avoir jeté les dés, Rowana peut choisir d'utiliser cette règle spéciale. Si elle l'utilise, Rowana ne subit pas de modificateurs négatifs pour le jet d'Agilité et peut choisir de relancer le résultat.
+[box]**Saut Bondissant :** Une fois par match, après avoir déclaré qu'elle effectuera un Saut mais avant d'avoir jeté les dés, Rowana peut choisir d'utiliser cette règle spéciale. Si elle l'utilise, Rowana ne subit pas de modificateurs négatifs pour le [wiki=profils-de-joueurs-et-tests-de-caracteristiques#t-7-ag-agilite]jet d'Agilité[/wiki] et peut choisir de relancer le résultat.[/box]
 
 ---
 
@@ -889,7 +923,7 @@ Méga-star en Jeu Égal (4 Points de Compétence au lieu de 2, une seule par éq
 - **Règle spéciale** : Ongles Acérés
 
 #### RÈGLE SPÉCIALE
-**Ongles Acérés :** Une fois par mi-temps, quand Roxanna annonce une Action de Blitz, elle gagne la Compétence Griffes jusqu'à la fin de son activation.
+[box]**Ongles Acérés :** Une fois par mi-temps, quand Roxanna annonce une Action de Blitz, elle gagne la Compétence Griffes jusqu'à la fin de son activation.[/box]
 
 **Notes du wiki (pas le texte officiel)** :
 
@@ -907,9 +941,10 @@ La carte du livre écrit « Saut Solitaire », sans virgule ni valeur entre pare
 - **Joue pour** : Coupe Dé à Coudre Halfling
 - **Règle spéciale** : Bélier
 - **Mots-clés** : Halfling, Blitzeur
+- **imageSource** : https://www.warhammer-community.com/en-gb/articles/unqtatxt/trample-the-blood-bowl-pitch-with-the-rambunctious-rumbelow-sheepskin/
 
 #### RÈGLE SPÉCIALE
-**Bélier :** Une fois par match, quand un joueur adverse est Plaqué en résultat d'un Blocage de Rumbelow, vous pouvez appliquer un modificateur additionnel de +1 au Jet d'Armure ou au Jet de Blessure. Ce modificateur peut être appliqué après le jet de dés.
+[box]**Bélier :** Une fois par match, quand un joueur adverse est [wiki=etat-des-joueurs#t-etre-plaque]Plaqué[/wiki] en résultat d'un Blocage de Rumbelow, vous pouvez appliquer un modificateur additionnel de +1 au Jet d'Armure ou au [wiki=armure-et-blessures#t-jets-de-blessure]Jet de Blessure[/wiki]. Ce modificateur peut être appliqué après le jet de dés.[/box]
 
 ---
 
@@ -925,7 +960,7 @@ La carte du livre écrit « Saut Solitaire », sans virgule ni valeur entre pare
 - **Mots-clés** : Gobelin, Spécial
 
 #### RÈGLE SPÉCIALE
-**Schboïng ! :** Une fois par match, quand Scrappa tente d'Intercepter une Action de Passe, il peut jeter un D6. Sur 2+, Scrappa n'a pas besoin de faire un jet pour Intercepter ; à la place, il Intercepte automatiquement l'Action de Passe et prend possession du ballon.
+[box]**Schboïng ! :** Une fois par match, quand Scrappa tente d'[wiki=actions-de-passe#t-interceptions]Intercepter[/wiki] une Action de Passe, il peut jeter un D6. Sur 2+, Scrappa n'a pas besoin de faire un jet pour Intercepter ; à la place, il Intercepte automatiquement l'Action de Passe et prend possession du ballon.[/box]
 
 ---
 
@@ -939,9 +974,10 @@ La carte du livre écrit « Saut Solitaire », sans virgule ni valeur entre pare
 - **Joue pour** : Favoris de Khorne
 - **Mots-clés** : Rejeton, Gros Bras
 - **Règle spéciale** : Fureur du Dieu du Sang
+- **imageSource** : https://www.warhammer-community.com/en-gb/articles/x1tvip5v/meet-the-khornate-star-player-who-is-never-not-tackling-and-taking-skulls/
 
 #### RÈGLE SPÉCIALE
-**Fureur du Dieu du Sang :** Une fois par match, si Scyla obtient un 1 pour son jet de Fureur Débridée après avoir annoncé une Action de Blocage, alors, au lieu d'appliquer les effets habituels de Fureur Débridée, Scyla peut effectuer deux Actions de Blocage à la place. La première Action de Blocage doit être entièrement résolue, y compris l'utilisation de la Compétence Frénésie, avant d'effectuer la seconde.
+[box]**Fureur du Dieu du Sang :** Une fois par match, si Scyla obtient un 1 pour son jet de Fureur Débridée après avoir annoncé une Action de Blocage, alors, au lieu d'appliquer les effets habituels de Fureur Débridée, Scyla peut effectuer deux Actions de Blocage à la place. La première Action de Blocage doit être entièrement résolue, y compris l'utilisation de la Compétence Frénésie, avant d'effectuer la seconde.[/box]
 
 ---
 
@@ -955,9 +991,10 @@ La carte du livre écrit « Saut Solitaire », sans virgule ni valeur entre pare
 - **Joue pour** : Défi des Bas-fonds
 - **Mots-clés** : Skaven, Coureur
 - **Règle spéciale** : Maître Assassin
+- **imageSource** : https://www.warhammer-community.com/en-gb/articles/sazyorqv/sneak-stab-and-score-with-a-newly-returned-skaven-star-player/
 
 #### RÈGLE SPÉCIALE
-**Maître Assassin :** Une fois par match, quand Skitter effectue une Action Spéciale de Poignard, il peut choisir de relancer le Jet d'Armure.
+[box]**Maître Assassin :** Une fois par match, quand Skitter effectue une [wiki=le-tour-d-equipe#t-actions-speciales]Action Spéciale[/wiki] de Poignard, il peut choisir de relancer le Jet d'Armure.[/box]
 
 ---
 
@@ -973,7 +1010,7 @@ La carte du livre écrit « Saut Solitaire », sans virgule ni valeur entre pare
 - **Mots-clés** : Yéti, Gros Bras
 
 #### RÈGLE SPÉCIALE
-**Faire Vibrer le Public :** Une fois par match, quand Skrorg provoque le retrait d'un joueur adverse en raison d'une Élimination suite à une Action de Blocage, le Coach de Skrorg gagne 1 Relance d'Équipe jusqu'à la fin de la Phase en cours. Si cette Relance d'Équipe n'a pas été utilisée d'ici la fin de la Phase, elle est perdue.
+[box]**Faire Vibrer le Public :** Une fois par match, quand Skrorg provoque le retrait d'un joueur adverse en raison d'une Élimination suite à une Action de Blocage, le Coach de Skrorg gagne 1 [wiki=principes-generaux#t-relances-d-equipe]Relance d'Équipe[/wiki] jusqu'à la fin de la Phase en cours. Si cette Relance d'Équipe n'a pas été utilisée d'ici la fin de la Phase, elle est perdue.[/box]
 
 ---
 
@@ -987,9 +1024,10 @@ La carte du livre écrit « Saut Solitaire », sans virgule ni valeur entre pare
 - **Joue pour** : Spot de Sylvanie, Super-ligue du Bord du Monde
 - **Règle spéciale** : Fort en Jeu de Passe
 - **Mots-clés** : Nain, Mort-vivant, Squelette, Lanceur
+- **imageSource** : https://www.warhammer-community.com/en-gb/articles/qrvcf6gq/blood-bowl-pitchside-report-skrull-halfheight-revealed/
 
 #### RÈGLE SPÉCIALE
-**Fort en Jeu de Passe :** Une fois par match, quand Skrull effectue une Action de Passe, il peut modifier le résultat du Test de Compétence de Passe de la valeur de sa caractéristique de F, jusqu'à un maximum de 6.
+[box]**Fort en Jeu de Passe :** Une fois par match, quand Skrull effectue une Action de Passe, il peut modifier le résultat du [wiki=profils-de-joueurs-et-tests-de-caracteristiques#t-8-cp-capacite-de-passe]Test de Compétence de Passe[/wiki] de la valeur de sa caractéristique de [wiki=profils-de-joueurs-et-tests-de-caracteristiques#t-6-f-force]F[/wiki], jusqu'à un maximum de 6.[/box]
 
 ---
 
@@ -1003,9 +1041,10 @@ La carte du livre écrit « Saut Solitaire », sans virgule ni valeur entre pare
 - **Joue pour** : Ligue Sylvestre
 - **Règle spéciale** : Explosion de Fureur
 - **Mots-clés** : Fiel-follet, Spécial
+- **imageSource** : https://www.warhammer-community.com/en-gb/articles/fmqprbjz/a-spite-and-a-treeman-walk-out-onto-the-gridiron/
 
 #### RÈGLE SPÉCIALE
-**Explosion de Fureur :** Une fois par mi-temps, tant qu'elle est Debout au début de son activation, Swiftvine peut se placer adjacente à un joueur adverse Debout à 3 cases ou moins d'elle et faire immédiatement une Action Spéciale de Poignard contre lui. Elle peut ensuite se placer sur une case inoccupée à 3 cases ou moins de sa nouvelle position. Puis son activation prend immédiatement fin. Ceci compte comme l'action de Blitz de l'équipe pour le Tour.
+[box]**Explosion de Fureur :** Une fois par mi-temps, tant qu'elle est [wiki=etat-des-joueurs#t-joueurs-debout]Debout[/wiki] au début de son activation, Swiftvine peut se placer adjacente à un joueur adverse Debout à 3 cases ou moins d'elle et faire immédiatement une [wiki=le-tour-d-equipe#t-actions-speciales]Action Spéciale[/wiki] de Poignard contre lui. Elle peut ensuite se placer sur une case inoccupée à 3 cases ou moins de sa nouvelle position. Puis son activation prend immédiatement fin. Ceci compte comme l'action de Blitz de l'équipe pour le Tour.[/box]
 
 ---
 
@@ -1019,9 +1058,10 @@ La carte du livre écrit « Saut Solitaire », sans virgule ni valeur entre pare
 - **Joue pour** : Classique du Vieux Monde, Super-ligue du Bord du Monde
 - **Règle spéciale** : Coup de Fût de Bière
 - **Mots-clés** : Humain, Trois-quarts
+- **imageSource** : https://www.warhammer-community.com/en-gb/articles/fcvofwmv/the-legendary-thorsson-stoutmead-brings-an-entire-mead-keg-to-the-blood-bowl-pitch/
 
 #### RÈGLE SPÉCIALE
-**Coup de Fût de Bière :** Une fois par Phase, au début de son activation, Thorsson peut choisir un joueur adverse à 3 cases ou moins et jeter un D6. Sur 3+, le joueur choisi est immédiatement Plaqué. Sur 2, rien ne se passe. Sur 1, Thorsson Chute. Après avoir utilisé cette règle spéciale, l'activation de Thorsson prend fin.
+[box]**Coup de Fût de Bière :** Une fois par Phase, au début de son activation, Thorsson peut choisir un joueur adverse à 3 cases ou moins et jeter un D6. Sur 3+, le joueur choisi est immédiatement [wiki=etat-des-joueurs#t-etre-plaque]Plaqué[/wiki]. Sur 2, rien ne se passe. Sur 1, Thorsson [wiki=etat-des-joueurs#t-chuter]Chute[/wiki]. Après avoir utilisé cette règle spéciale, l'activation de Thorsson prend fin.[/box]
 
 ---
 
@@ -1039,7 +1079,7 @@ La carte du livre écrit « Saut Solitaire », sans virgule ni valeur entre pare
 **PO pour les deux :** 300 000
 
 #### RÈGLE SPÉCIALE
-**Travail en Tandem :** Les Jumeaux Swift doivent être embauchés en tant que paire. De plus, si Valen effectue une Action de Passe qui cible une case où se trouve Lucien, alors Valen ne subit aucun modificateur au Test de CP en raison de la portée de l'Action de Passe.
+[box]**Travail en Tandem :** Les Jumeaux Swift doivent être embauchés en tant que paire. De plus, si Valen effectue une Action de Passe qui cible une case où se trouve Lucien, alors Valen ne subit aucun modificateur au [wiki=profils-de-joueurs-et-tests-de-caracteristiques#t-8-cp-capacite-de-passe]Test de CP[/wiki] en raison de la [wiki=actions-de-passe#t-mesurer-la-portee]portée[/wiki] de l'Action de Passe.[/box]
 
 ---
 
@@ -1053,9 +1093,10 @@ La carte du livre écrit « Saut Solitaire », sans virgule ni valeur entre pare
 - **Joue pour** : Bagarre des Terres Arides
 - **Règle spéciale** : Krump et Écrase
 - **Mots-clés** : Orque, Bloqueur
+- **imageSource** : https://www.warhammer-community.com/en-gb/articles/lxvw1gbq/waaagh-ere-come-da-black-orcs/
 
 #### RÈGLE SPÉCIALE
-**Krump et Écrase :** Une fois par match, quand un joueur adverse est plaqué suite à une Action de Blocage effectuée par Varag, il peut relancer le Jet d'Armure.
+[box]**Krump et Écrase :** Une fois par match, quand un joueur adverse est [wiki=etat-des-joueurs#t-etre-plaque]plaqué[/wiki] suite à une Action de Blocage effectuée par Varag, il peut relancer le Jet d'Armure.[/box]
 
 ---
 
@@ -1069,9 +1110,10 @@ La carte du livre écrit « Saut Solitaire », sans virgule ni valeur entre pare
 - **Joue pour** : Spot de Sylvanie
 - **Règle spéciale** : Mutilation Sauvage
 - **Mots-clés** : Loup-garou, Mort-vivant, Blitzeur
+- **imageSource** : https://www.warhammer-community.com/en-gb/articles/fzqthipm/meet-wilhelm-chaney-the-goodest-boy-to-ever-play-blood-bowl/
 
 #### RÈGLE SPÉCIALE
-**Mutilation Sauvage :** Une fois par match, quand Wilhelm fait un Jet de Blessure contre un joueur adverse, il a le droit de relancer le résultat.
+[box]**Mutilation Sauvage :** Une fois par match, quand Wilhelm fait un [wiki=armure-et-blessures#t-jets-de-blessure]Jet de Blessure[/wiki] contre un joueur adverse, il a le droit de relancer le résultat.[/box]
 
 ---
 
@@ -1087,7 +1129,7 @@ La carte du livre écrit « Saut Solitaire », sans virgule ni valeur entre pare
 - **Mots-clés** : Dryade, Blitzeur
 
 #### RÈGLE SPÉCIALE
-**Fureur Sylvestre :** Une fois par match, quand Willow effectue une Action de Blocage ayant pour conséquence qu'elle est Plaquée, elle a le droit de relance un unique Dé de Blocage.
+[box]**Fureur Sylvestre :** Une fois par match, quand Willow effectue une Action de Blocage ayant pour conséquence qu'elle est [wiki=etat-des-joueurs#t-etre-plaque]Plaquée[/wiki], elle a le droit de relance un unique [wiki=actions-de-blocage#t-des-de-blocage]Dé de Blocage[/wiki].[/box]
 
 ---
 
@@ -1101,9 +1143,10 @@ La carte du livre écrit « Saut Solitaire », sans virgule ni valeur entre pare
 - **Joue pour** : Favoris de Nurgle
 - **Règle spéciale** : Attention !
 - **Mots-clés** : Homme-bête, Bloqueur
+- **imageSource** : https://www.warhammer-community.com/en-gb/articles/18merzj3/blood-bowl-star-player-withergrasp-doubledrool-denies-dodges-by-keeping-four-eyes-on-the-opposition/
 
 #### RÈGLE SPÉCIALE
-**Attention ! :** La première fois à chaque Phase que Withergrasp est la cible d'une Action de Blocage effectuée par un joueur adverse, il compte comme ayant la Compétence Esquive.
+[box]**Attention ! :** La première fois à chaque Phase que Withergrasp est la cible d'une Action de Blocage effectuée par un joueur adverse, il compte comme ayant la Compétence Esquive.[/box]
 
 ---
 
@@ -1117,9 +1160,10 @@ La carte du livre écrit « Saut Solitaire », sans virgule ni valeur entre pare
 - **Joue pour** : Ligue des Royaumes Elfiques, Super-ligue de Lustrie
 - **Règle spéciale** : "Excusez-moi, êtes-vous un Zoat ?"
 - **Mots-clés** : Zoat, Gros Bras
+- **imageSource** : https://www.warhammer-community.com/en-gb/articles/um5xxrsk/zolcath-the-enigma-revealed/
 
 #### RÈGLE SPÉCIALE
-**"Excusez-moi, êtes-vous un Zoat ?" :** Une fois par match, quand Zolcath est activé, il peut choisir un joueur adverse à 3 cases ou moins. Le joueur choisi perd immédiatement sa Zone de Tacle jusqu'à sa prochaine activation.
+[box]**"Excusez-moi, êtes-vous un Zoat ?" :** Une fois par match, quand Zolcath est activé, il peut choisir un joueur adverse à 3 cases ou moins. Le joueur choisi perd immédiatement sa [wiki=etat-des-joueurs#t-zones-de-tacle]Zone de Tacle[/wiki] jusqu'à sa prochaine activation.[/box]
 
 ---
 
@@ -1135,7 +1179,7 @@ La carte du livre écrit « Saut Solitaire », sans virgule ni valeur entre pare
 - **Mots-clés** : Humain, Bloqueur
 
 #### RÈGLE SPÉCIALE
-**Coup Destructeur :** Une fois par match, quand un joueur adverse est Plaqué suite à une Action de Blocage effectuée par Zug, vous pouvez appliquer un modificateur supplémentaire de +1 au Jet d'Armure. Ce modificateur peut être appliqué après avoir fait le jet.
+[box]**Coup Destructeur :** Une fois par match, quand un joueur adverse est [wiki=etat-des-joueurs#t-etre-plaque]Plaqué[/wiki] suite à une Action de Blocage effectuée par Zug, vous pouvez appliquer un modificateur supplémentaire de +1 au Jet d'Armure. Ce modificateur peut être appliqué après avoir fait le jet.[/box]
 
 ---
 
@@ -1149,6 +1193,7 @@ La carte du livre écrit « Saut Solitaire », sans virgule ni valeur entre pare
 - **Joue pour** : Favoris de Hashut
 - **Règle spéciale** : "La Poudre Résout tous les Problèmes"
 - **Mots-clés** : Nain, Spécial
+- **imageSource** : https://www.warhammer-community.com/en-gb/articles/2qtotgls/zzharg-madeye-is-locked-and-loaded-for-blood-bowl/
 
 #### RÈGLE SPÉCIALE
-**"La Poudre Résout tous les Problèmes" :** Une fois par mi-temps, au début de son activation, Zzharg peut choisir un joueur adverse Debout à 3 cases ou moins et jeter un D6. Sur 3+, le joueur choisi est touché. Sur 2, le Coach adverse choisit un joueur (de n'importe quelle équipe, mais pas Zzharg) à 3 cases ou moins de celui initialement choisi pour qu'il soit touché. Sur 1, Zzharg est touché. Faites un Jet d'Armure pour le joueur touché. Puis l'activation de Zzhard prend immédiatement fin.
+[box]**"La Poudre Résout tous les Problèmes" :** Une fois par mi-temps, au début de son activation, Zzharg peut choisir un joueur adverse [wiki=etat-des-joueurs#t-joueurs-debout]Debout[/wiki] à 3 cases ou moins et jeter un D6. Sur 3+, le joueur choisi est touché. Sur 2, le Coach adverse choisit un joueur (de n'importe quelle équipe, mais pas Zzharg) à 3 cases ou moins de celui initialement choisi pour qu'il soit touché. Sur 1, Zzharg est touché. Faites un Jet d'Armure pour le joueur touché. Puis l'activation de Zzharg prend immédiatement fin.[/box]

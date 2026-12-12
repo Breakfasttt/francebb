@@ -102,7 +102,7 @@ La Flame Eternal est une affaire exclusive, et si les tribunes sont ouvertes aux
 
 #### Règles Spéciales
 
-Pendant la Flame Eternal, les équipes adoptent des styles de jeu peu conventionnels afin de mieux honorer le dieu auquel elles se sont vouées. Pour le représenter, quand vous établissez la Liste d'Équipe de votre équipe, vous devez choisir un dieu elfique auquel vouer votre équipe pour toute la durée de la ligue. Le choix du dieu apporte des options et des restrictions supplémentaires lors du recrutement de l'équipe.
+Pendant la Flame Eternal, les équipes adoptent des styles de jeu peu conventionnels afin de mieux honorer le dieu auquel elles se sont vouées. Pour le représenter, quand vous établissez la [wiki=recruter-une-equipe#t-listes-d-equipe]Liste d'Équipe[/wiki] de votre équipe, vous devez choisir un dieu elfique auquel vouer votre équipe pour toute la durée de la ligue. Le choix du dieu apporte des options et des restrictions supplémentaires lors du recrutement de l'équipe.
 
 #### De Nombreux Prix Glorieux !
 
@@ -112,7 +112,7 @@ Les équipes qui parviennent à remporter une ligue de la Flame Eternal sont cou
 
 **Le Trophée :** En plus de son prix en argent, le vainqueur reçoit le prestigieux Flaming Goblet (Gobelet Ardent). Renfermant une étincelle de flamme inextinguible, on dit qu'il allume l'amour de la passe même chez les joueurs les plus égocentriques ! L'équipe qui détient le Trophée gagne la capacité suivante :
 
-Une fois par Phase, un joueur de votre équipe qui est en possession du ballon passe sa caractéristique CP à 2+. De plus, le joueur gagne les Compétences Passe et Précision s'il ne les a pas déjà. Cet effet dure jusqu'à la fin de votre Tour.
+Une fois par Phase, un joueur de votre équipe qui est en possession du ballon passe sa caractéristique [wiki=profils-de-joueurs-et-tests-de-caracteristiques#t-8-cp-capacite-de-passe]CP[/wiki] à 2+. De plus, le joueur gagne les Compétences Passe et Précision s'il ne les a pas déjà. Cet effet dure jusqu'à la fin de votre Tour.
 
 #### Dieux Elfiques
 
@@ -120,19 +120,19 @@ Une fois par Phase, un joueur de votre équipe qui est en possession du ballon p
 
 Une équipe vouée à Kurnous augmente de un la QTÉ maximale disponible d'un seul type de joueur ayant au moins l'un des mots-clés suivants : Coureur, Spécial. Les équipes d'Elfes Sylvains peuvent à la place augmenter la QTÉ du poste de Danseur de Guerre.
 
-Au début de chaque Phase, le Coach d'une équipe vouée à Kurnous désigne jusqu'à un joueur adverse qui est sur le terrain. Si un joueur désigné est Plaqué à la suite d'une Action de Blocage et est ensuite mis K.-O. ou subit une Élimination, alors le joueur qui l'a Plaqué gagne 1 PSP, en plus de tout autre PSP gagné. Chaque joueur adverse ne peut rapporter ce PSP qu'une fois par match. Un joueur qui met K.-O. ou inflige une Élimination en faisant Repousser un joueur adverse dans le Public gagne quand même ce PSP si le joueur est mis K.-O. ou subit une Élimination, bien qu'une Élimination causée de cette manière ne compte pas comme telle pour d'autres usages, comme les départages.
+Au début de chaque Phase, le Coach d'une équipe vouée à Kurnous désigne jusqu'à un joueur adverse qui est sur le terrain. Si un joueur désigné est [wiki=etat-des-joueurs#t-etre-plaque]Plaqué[/wiki] à la suite d'une Action de Blocage et est ensuite mis K.-O. ou subit une Élimination, alors le joueur qui l'a Plaqué gagne 1 [wiki=jeu-en-ligue#t-gagner-des-points-de-star-player]PSP[/wiki], en plus de tout autre PSP gagné. Chaque joueur adverse ne peut rapporter ce PSP qu'une fois par match. Un joueur qui met K.-O. ou inflige une Élimination en faisant Repousser un joueur adverse dans le Public gagne quand même ce PSP si le joueur est mis K.-O. ou subit une Élimination, bien qu'une Élimination causée de cette manière ne compte pas comme telle pour d'autres usages, comme les départages.
 
 #### Khaine
 
 Une équipe vouée à Khaine gagne la règle spéciale d'équipe Bagarreurs Brutaux. De plus, elle augmente de un la QTÉ maximale disponible d'un seul type de joueur ayant au moins l'un des mots-clés suivants : Blitzeur, Spécial. Les joueurs du type de joueur choisi gagnent Force comme catégorie de Compétences Principales.
 
-Si une équipe vouée à Khaine cause trois Éliminations ou plus pendant un match, elle gagne 15 000 pièces d'or supplémentaires de gains.
+Si une équipe vouée à Khaine cause trois Éliminations ou plus pendant un match, elle gagne 15 000 pièces d'or supplémentaires de [wiki=jeu-en-ligue#t-consigner-les-resultats-et-les-gains]gains[/wiki].
 
 #### Loec
 
-Une équipe vouée à Loec ne peut acheter de Relances d'Équipe pour aucune raison. De plus, aucun joueur ne peut gagner la Compétence Chef, sauf en tirant au hasard une Compétence Principale ou Secondaire. Tous les joueurs de l'équipe gagnent Scélérate comme catégorie de Compétences Principales s'ils ne l'ont pas déjà.
+Une équipe vouée à Loec ne peut acheter de [wiki=principes-generaux#t-relances-d-equipe]Relances d'Équipe[/wiki] pour aucune raison. De plus, aucun joueur ne peut gagner la Compétence Chef, sauf en tirant au hasard une Compétence Principale ou Secondaire. Tous les joueurs de l'équipe gagnent Scélérate comme catégorie de Compétences Principales s'ils ne l'ont pas déjà.
 
-Chaque fois qu'un joueur de votre équipe choisit une Compétence Scélérate, jetez un D6. Sur 5+, il peut immédiatement choisir gratuitement une autre Compétence Scélérate (ne jetez pas de nouveau le dé pour cette seconde Compétence). La seconde Compétence gagnée de cette manière n'augmente pas la Valeur Actuelle du joueur.
+Chaque fois qu'un joueur de votre équipe choisit une Compétence Scélérate, jetez un D6. Sur 5+, il peut immédiatement choisir gratuitement une autre Compétence Scélérate (ne jetez pas de nouveau le dé pour cette seconde Compétence). La seconde Compétence gagnée de cette manière n'augmente pas la [wiki=jeu-en-ligue#t-hausse-de-valeur]Valeur Actuelle[/wiki] du joueur.
 
 Quand il choisit une Compétence Secondaire comme amélioration (sans la tirer au hasard), un joueur peut choisir de prendre le Trait Farceur au lieu d'une autre Compétence. Cette amélioration compte comme une Compétence Principale pour déterminer la Valeur Actuelle du joueur.
 
@@ -142,25 +142,25 @@ Les Coachs d'une équipe vouée à Vaul peuvent acheter des Relances d'Équipe s
 
 Au début d'une Phase, avant de placer les joueurs, le Coach d'une équipe vouée à Vaul doit utiliser au moins une Relance d'Équipe pour Proclamer un Tribut, s'il en a une de disponible ; il n'y a pas de nombre maximal qu'il peut utiliser.
 
-Pour chaque Relance utilisée de cette manière, le Coach choisit un joueur de son équipe et détermine au hasard une Amélioration de Caractéristique pour lui. Chaque joueur ne peut être choisi qu'une fois par mi-temps. Les améliorations gagnées de cette manière durent jusqu'à la fin de la mi-temps. Les Relances d'Équipe utilisées pour Proclamer un Tribut sont renouvelées à la mi-temps normalement.
+Pour chaque Relance utilisée de cette manière, le Coach choisit un joueur de son équipe et détermine au hasard une [wiki=jeu-en-ligue#t-ameliorations-de-caracteristique]Amélioration de Caractéristique[/wiki] pour lui. Chaque joueur ne peut être choisi qu'une fois par mi-temps. Les améliorations gagnées de cette manière durent jusqu'à la fin de la mi-temps. Les Relances d'Équipe utilisées pour Proclamer un Tribut sont renouvelées à la mi-temps normalement.
 
 #### Hoeth
 
-Une fois par Phase, la première fois qu'un joueur d'une équipe vouée à Hoeth gagne des PSP, il gagne à la place le double du nombre de PSP approprié. Les Star Players sont ignorés pour cette règle, mais les Journaliers doublent les PSP gagnés.
+Une fois par Phase, la première fois qu'un joueur d'une équipe vouée à Hoeth gagne des PSP, il gagne à la place le double du nombre de PSP approprié. Les Star Players sont ignorés pour cette règle, mais les [wiki=jeu-en-ligue#t-prendre-des-journaliers]Journaliers[/wiki] doublent les PSP gagnés.
 
-Dans une équipe vouée à Hoeth, les améliorations de tous types ajoutent 10 000 pièces d'or de moins (avec un minimum de 5 000 pièces d'or) à la Valeur Actuelle d'un joueur. Cependant, un Coach ne peut pas renvoyer des joueurs de sa Liste d'Équipe s'ils ont gagné une amélioration ou ont accumulé 8 PSP ou plus, sauf si ce joueur a aussi subi deux réductions de Caractéristique ou plus à la suite de Blessures. Les joueurs peuvent toujours être mis en Retraite Temporaire.
+Dans une équipe vouée à Hoeth, les améliorations de tous types ajoutent 10 000 pièces d'or de moins (avec un minimum de 5 000 pièces d'or) à la Valeur Actuelle d'un joueur. Cependant, un Coach ne peut pas [wiki=jeu-en-ligue#t-embauches-renvois-et-retraite-temporaire]renvoyer[/wiki] des joueurs de sa Liste d'Équipe s'ils ont gagné une amélioration ou ont accumulé 8 PSP ou plus, sauf si ce joueur a aussi subi deux réductions de Caractéristique ou plus à la suite de Blessures. Les joueurs peuvent toujours être mis en [wiki=jeu-en-ligue#t-retraite-temporaire]Retraite Temporaire[/wiki].
 
 #### Ereth Khial
 
 Quand un joueur d'une équipe vouée à Ereth Khial choisit une Compétence Secondaire comme amélioration, il peut choisir de prendre le Trait Régénération au lieu d'une autre Compétence. Cette amélioration compte comme une Compétence Principale pour déterminer la Valeur Actuelle du joueur.
 
-Une fois par match, si un joueur Elfe subit un résultat Mort en jetant sur le Tableau d'Élimination, une équipe vouée à Ereth Khial peut immédiatement ajouter une unique Âme Elfique Asservie dans son Box des Réserves. Une Âme Elfique Asservie a le profil suivant :
+Une fois par match, si un joueur Elfe subit un résultat Mort en jetant sur le Tableau d'Élimination, une équipe vouée à Ereth Khial peut immédiatement ajouter une unique Âme Elfique Asservie dans son [wiki=le-sol-sacre-de-nuffle#t-fosses]Box des Réserves[/wiki]. Une Âme Elfique Asservie a le profil suivant :
 
 | Poste | Coût | M | F | AG | CP | AR | Compétences et Traits | Principal | Secondaire |
 |---|---|---|---|---|---|---|---|---|---|
 | Âme Elfique Asservie (Elfe, Trois-quarts, Mort-vivant, Zombie) | 50 000 | 5 | 3 | 3+ | 6+ | 8+ | Régénération, Instable | A, G | S, F |
 
-Pendant la Séquence d'Après-match, au moment d'engager de nouveaux joueurs dans l'équipe, le Coach peut engager définitivement et gratuitement l'Âme Elfique Asservie dans l'équipe, à condition que la Liste d'Équipe ne compte pas déjà 16 joueurs ; sinon, elle est perdue. Le joueur ajoute tout de même sa valeur complète à la Valeur d'Équipe.
+Pendant la [wiki=jeu-en-ligue#t-sequence-d-apres-match]Séquence d'Après-match[/wiki], au moment d'engager de nouveaux joueurs dans l'équipe, le Coach peut engager définitivement et gratuitement l'Âme Elfique Asservie dans l'équipe, à condition que la Liste d'Équipe ne compte pas déjà 16 joueurs ; sinon, elle est perdue. Le joueur ajoute tout de même sa valeur complète à la [wiki=recruter-une-equipe#t-valeur-d-equipe]Valeur d'Équipe[/wiki].
 
 #### Lileath
 
@@ -168,13 +168,13 @@ Les Coachs d'une équipe vouée à Lileath peuvent acheter des Relances d'Équip
 
 Au début d'une Phase, avant de placer les joueurs, le Coach d'une équipe vouée à Lileath doit utiliser au moins une Relance d'Équipe pour Déchiffrer les Prophéties, s'il en a une de disponible ; il n'y a pas de nombre maximal qu'il peut utiliser.
 
-Pour chaque relance utilisée de cette manière, le Coach génère une Paire Prophétique en jetant un D6 et un Dé de Blocage, puis en notant les résultats. Chaque fois qu'une équipe vouée à Lileath pourrait utiliser une Relance d'Équipe, elle peut à la place dépenser une Paire Prophétique. Le Coach échange l'un des dés jetés avec le résultat correspondant d'une Paire Prophétique (c.-à-d. un D6 contre un D6, un Dé de Blocage contre un Dé de Blocage). Aucune Relance d'Équipe ne peut être utilisée sur le jet modifié. Le résultat inutilisé de la Paire Prophétique est perdu.
+Pour chaque relance utilisée de cette manière, le Coach génère une Paire Prophétique en jetant un D6 et un [wiki=actions-de-blocage#t-des-de-blocage]Dé de Blocage[/wiki], puis en notant les résultats. Chaque fois qu'une équipe vouée à Lileath pourrait utiliser une Relance d'Équipe, elle peut à la place dépenser une Paire Prophétique. Le Coach échange l'un des dés jetés avec le résultat correspondant d'une Paire Prophétique (c.-à-d. un D6 contre un D6, un Dé de Blocage contre un Dé de Blocage). Aucune Relance d'Équipe ne peut être utilisée sur le jet modifié. Le résultat inutilisé de la Paire Prophétique est perdu.
 
 À la fin de chaque Phase, les Paires Prophétiques inutilisées sont perdues. Les Relances d'Équipe utilisées pour Déchiffrer les Prophéties sont renouvelées à la mi-temps normalement.
 
 #### Isha
 
-Lors du recrutement d'une équipe vouée à Isha, celle-ci gagne gratuitement un Apothicaire ; son prix complet est tout de même ajouté à la Valeur d'Équipe. Si un Jet de Blessure est effectué pour un joueur de l'équipe, et que l'équipe n'a pas encore utilisé son Apothicaire pour Rafistoler un joueur, tout résultat de 10 est traité comme un résultat K.-O.
+Lors du recrutement d'une équipe vouée à Isha, celle-ci gagne gratuitement un [wiki=armure-et-blessures#t-apothicaires]Apothicaire[/wiki] ; son prix complet est tout de même ajouté à la Valeur d'Équipe. Si un [wiki=armure-et-blessures#t-jets-de-blessure]Jet de Blessure[/wiki] est effectué pour un joueur de l'équipe, et que l'équipe n'a pas encore utilisé son Apothicaire pour Rafistoler un joueur, tout résultat de 10 est traité comme un résultat K.-O.
 
 **Notes du wiki (pas le texte officiel)** :
 

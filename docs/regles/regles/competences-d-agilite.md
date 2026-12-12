@@ -21,4 +21,4 @@
 
 **Notes du wiki (pas le texte officiel)** :
 
-Sur les feuilles d'équipe, la lettre **A** dans l'accès Principal ou Secondaire d'un joueur désigne cette catégorie. Le tableau ci-dessus est la colonne « Agilité » du tableau des Compétences (page 121) : il sert à tirer une Compétence au hasard (premier D6, puis deuxième D6). La liste sous le tableau est construite à partir de la catégorie indiquée dans chaque fiche de Compétence.
+Sur les feuilles d'équipe, la lettre **A** dans l'accès [wiki=profils-de-joueurs-et-tests-de-caracteristiques#t-11-principale-secondaire]Principal ou Secondaire[/wiki] d'un joueur désigne cette catégorie. Le tableau ci-dessus est la colonne « Agilité » du tableau des Compétences (page 121) : il sert à tirer une Compétence au hasard (premier D6, puis deuxième D6). La liste sous le tableau est construite à partir de la catégorie indiquée dans chaque fiche de Compétence.

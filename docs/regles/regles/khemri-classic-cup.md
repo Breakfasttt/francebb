@@ -94,10 +94,10 @@ Voir la fiche Vase Canope.
 
 | 2D6 | Résultat |
 |---|---|
-| 2 | **Canicule :** À la fin de chaque Phase lors de laquelle cette condition météo fait effet, un des Coachs jette un D3 et chaque Coach désigne au hasard parmi ses joueurs qui étaient sur le terrain à la fin de la Phase autant de joueurs que le résultat. Les joueurs désignés sont placés dans le Box des Réserves et ne peuvent pas être placés sur le terrain à la Phase suivante. |
-| 3 | **Très Ensoleillé :** Chaque fois qu'un joueur fait un Test de Capacité de Passe, appliquez un modificateur de -1 au jet. |
+| 2 | **Canicule :** À la fin de chaque Phase lors de laquelle cette condition météo fait effet, un des Coachs jette un D3 et chaque Coach désigne au hasard parmi ses joueurs qui étaient sur le terrain à la fin de la Phase autant de joueurs que le résultat. Les joueurs désignés sont placés dans le [wiki=le-sol-sacre-de-nuffle#t-fosses]Box des Réserves[/wiki] et ne peuvent pas être placés sur le terrain à la Phase suivante. |
+| 3 | **Très Ensoleillé :** Chaque fois qu'un joueur fait un Test de [wiki=profils-de-joueurs-et-tests-de-caracteristiques#t-8-cp-capacite-de-passe]Capacité de Passe[/wiki], appliquez un modificateur de -1 au jet. |
 | 4‑10 | **Conditions Idéales :** Il n'y a pas d'effet supplémentaire. |
-| 11 | **Tempête de Sable :** Aucune Action de Passe ni de Lancer de Coéquipier ne peut être effectuée, et aucun joueur ne peut tenter de Foncer. De plus, les joueurs ne peuvent pas être Expulsés pour avoir commis une Agression, même s'ils obtiennent un double naturel sur le Jet d'Armure ou sur le Jet de Blessure. |
+| 11 | **Tempête de Sable :** Aucune Action de Passe ni de Lancer de Coéquipier ne peut être effectuée, et aucun joueur ne peut tenter de [wiki=actions-de-mouvement#t-foncer]Foncer[/wiki]. De plus, les joueurs ne peuvent pas être [wiki=actions-d-agression#t-etre-expulse]Expulsés[/wiki] pour avoir commis une Agression, même s'ils obtiennent un double naturel sur le Jet d'Armure ou sur le [wiki=armure-et-blessures#t-jets-de-blessure]Jet de Blessure[/wiki]. |
 | 12 | **Nuée de Scarabées :** Chaque fois que l'armure d'un joueur est pénétrée, appliquez un modificateur de +1 au Jet de Blessure. |
 
 #### Tableau des Événements de Coup d'Envoi de Nehekhara
@@ -105,14 +105,14 @@ Voir la fiche Vase Canope.
 | 2D6 | Résultat |
 |---|---|
 | 2 | **Serpent ! :** Les deux Coachs jettent un D6. Le Coach qui a obtenu le résultat le plus bas, ou les deux Coachs en cas d'égalité, désigne au hasard un de ses joueurs sur le terrain. Pour la durée de la Phase, les joueurs désignés réduisent leur F de 1. |
-| 3 | **Sables Mouvants :** Les deux Coachs jettent un D6. Le Coach qui a le total le plus élevé, ou les deux Coachs en cas d'égalité, désigne au hasard trois de ses joueurs sur le terrain puis jette un D8. Chaque joueur se déplace immédiatement de deux cases dans la direction déterminée par le Gabarit de Direction Aléatoire. S'il devait se déplacer dans la case d'un autre joueur, ce joueur est Repoussé en s'éloignant de la case du joueur qui se déplace, dans une direction choisie par vous. Ce déplacement ignore les Zones de Tacle, peut faire Repousser un joueur dans le Public et peut emmener un joueur dans la moitié de terrain adverse. |
-| 4 | **Poignée de Sable :** En commençant par l'équipe qui engage, chaque Coach choisit un joueur adverse qui est Marqué par l'un de ses joueurs. Ce joueur choisi devient Déconcentré. |
+| 3 | **Sables Mouvants :** Les deux Coachs jettent un D6. Le Coach qui a le total le plus élevé, ou les deux Coachs en cas d'égalité, désigne au hasard trois de ses joueurs sur le terrain puis jette un D8. Chaque joueur se déplace immédiatement de deux cases dans la direction déterminée par le [wiki=l-equipement-du-sport#t-gabarit-de-direction-aleatoire]Gabarit de Direction Aléatoire[/wiki]. S'il devait se déplacer dans la case d'un autre joueur, ce joueur est [wiki=actions-de-blocage#t-repousse]Repoussé[/wiki] en s'éloignant de la case du joueur qui se déplace, dans une direction choisie par vous. Ce déplacement ignore les [wiki=etat-des-joueurs#t-zones-de-tacle]Zones de Tacle[/wiki], peut faire Repousser un joueur dans le [wiki=actions-de-blocage#t-pousse-dans-le-public]Public[/wiki] et peut emmener un joueur dans la moitié de terrain adverse. |
+| 4 | **Poignée de Sable :** En commençant par l'équipe qui engage, chaque Coach choisit un joueur adverse qui est [wiki=etat-des-joueurs#t-marquer-et-etre-marque]Marqué[/wiki] par l'un de ses joueurs. Ce joueur choisi devient [wiki=etat-des-joueurs#t-deconcentre]Déconcentré[/wiki]. |
 | 5 | **Chandelle :** Appliquez normalement le résultat Chandelle. |
 | 6 | **Fans en Folie :** Appliquez normalement le résultat Fans en Folie. |
 | 7 | **Coaching Brillant :** Appliquez normalement le résultat Coaching Brillant. |
-| 8 | **Météo Capricieuse :** Faites un nouveau jet sur le Tableau de Météo du Désert de Nehekhara et appliquez ce résultat. Si ce jet donne « Conditions Idéales », le ballon Valdingue (3) avant d'atterrir. |
+| 8 | **Météo Capricieuse :** Faites un nouveau jet sur le Tableau de Météo du Désert de Nehekhara et appliquez ce résultat. Si ce jet donne « Conditions Idéales », le ballon [wiki=principes-generaux#t-valdinguer]Valdingue[/wiki] (3) avant d'atterrir. |
 | 9 | **Surprise :** Appliquez normalement le résultat Surprise. |
-| 10 | **Silence de Mort :** Pour la durée du prochain Tour d'Équipe des deux Coachs, les joueurs qui commencent leur activation dans un Couloir Latéral ont le Trait Cerveau Lent jusqu'à la fin de leur activation. |
+| 10 | **Silence de Mort :** Pour la durée du prochain Tour d'Équipe des deux Coachs, les joueurs qui commencent leur activation dans un [wiki=le-sol-sacre-de-nuffle#t-le-terrain-de-blood-bowl]Couloir Latéral[/wiki] ont le Trait Cerveau Lent jusqu'à la fin de leur activation. |
 | 11 | **Domaine Maudit :** Pour la durée de la Phase, tous les joueurs gagnent le Trait Décomposition. |
 | 12 | **« Vous Savez Qui Je Suis ?! » :** Les deux Coachs gagnent immédiatement un Gardien des Tombes pour la durée de la Phase. Cela peut signifier que les équipes ont plus de 11 joueurs sur le terrain pour cette Phase. Ces Gardiens des Tombes peuvent être placés n'importe où dans la moitié de terrain de leur équipe, mais pas dans l'un des Couloirs Latéraux. À la fin de la Phase, retirez les Gardiens des Tombes du jeu, car ils s'en vont d'un pas lourd, vexés par le manque d'adoration qu'on leur témoigne. |
 

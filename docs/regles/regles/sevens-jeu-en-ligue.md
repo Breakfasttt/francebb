@@ -64,7 +64,7 @@ Desperate Measures are a new type of Inducement unique to Blood Bowl Sevens. The
 | 3 | **Hangover:** You may use this Desperate Measure before either team is set up at the start of the game. Choose one opposition player; the chosen player cannot take part in the first Drive of the game. |
 | 4 | **Grudge Match:** You may use this Desperate Measure when you Activate a player. The player can declare a Foul Action even if your team has already declared a Foul Action this Turn. Additionally, the player cannot be Sent-off when committing this Foul Action. |
 | 5 | **Set Piece:** You may use this Desperate Measure when one of your players performs a Pass Action. Ignore the PA of the throwing player; the Pass will automatically be an Accurate Pass on any roll of a 2+. Additionally, ignore the AG of the receiving player; they will automatically catch the ball on any roll of a 2+. |
-| 6 | **Sports Espionage:** You may use this Desperate Measure when your team suffers a Turnover. Your team gains two Team Re-rolls after the Turnover has been resolved (these cannot be used to re-roll the dice that caused the Turnover). |
+| 6 | **Sports Espionage:** You may use this Desperate Measure when your team suffers a [wiki=principes-generaux#t-le-turnover]Turnover[/wiki]. Your team gains two Team Re-rolls after the Turnover has been resolved (these cannot be used to re-roll the dice that caused the Turnover). |
 | 7 | **Discarded Banana Skin:** You may use this Desperate Measure when an opposition player enters the Tackle Zone of one of your players. The opposition player is immediately Placed Prone and their Activation immediately ends. This will not cause a Turnover unless the player was holding the ball. |
 | 8 | **Magic Scroll:** A suspicious-looking man from a betting syndicate has given you a strange scroll. You'd be foolish not to read it aloud... wouldn't you? You may use this Desperate Measure before either team is set up. Your team gains a single Sports-Wizard Inducement for free (see the *Blood Bowl Rulebook* page 149). |
 
@@ -74,7 +74,7 @@ In a Blood Bowl Sevens league, players do not earn Star Player Points for their 
 
 If you wish for a player to gain a Primary Skill, then during the Player Advancement step of the Post-game Sequence, select any player on your team that was not removed as a Casualty during the course of the game, and select which category you would like them to gain a Primary Skill from. Then, three Skills are selected from the chosen category - two by yourself, and one by your opponent (alternating who picks, starting with yourself). Once the three potential Skills have been chosen, randomly determine which of them the player learns. We would recommend using a D3 to do so.
 
-*For example: Tom's Bloodborn Marauder is gaining a new Skill after a game. Tom decides he would like them to gain a Mutation Skill, and first selects Claws as an option. His opponent, Jay, then selects Very Long Legs (no doubt to try to scupper Tom's plans!). Tom then selects Iron Hard Skin as the final choice. Tom assigns each of the choices a number between one and three, and rolls a D3. The result is a 2 which corresponds to Iron Hard Skin, and so Tom's Bloodborn Marauder gains that Skill.*
+[box]**For example:** Tom's Bloodborn Marauder is gaining a new Skill after a game. Tom decides he would like them to gain a Mutation Skill, and first selects Claws as an option. His opponent, Jay, then selects Very Long Legs (no doubt to try to scupper Tom's plans!). Tom then selects Iron Hard Skin as the final choice. Tom assigns each of the choices a number between one and three, and rolls a D3. The result is a 2 which corresponds to Iron Hard Skin, and so Tom's Bloodborn Marauder gains that Skill.[/box]
 
 Alternatively, if you wish for a player to gain a Secondary Skill, then during the Player Advancement step of the Post-game Sequence, you must randomly select any player on your team that was not removed as a Casualty during the course of the game. The chosen player gains a randomly selected Secondary Skill as explained on page 97 of the *Blood Bowl Rulebook*.
 
@@ -143,13 +143,13 @@ Une ligue de Blood Bowl Sevens fonctionne pour l'essentiel de la même façon qu
 
 #### Séquence d'Avant Match
 
-Avec moins de joueurs, et au bout du compte moins d'argent en circulation dans une ligue de Blood Bowl Sevens, quelques points de la Séquence d'Avant Match diffèrent.
+Avec moins de joueurs, et au bout du compte moins d'argent en circulation dans une ligue de Blood Bowl Sevens, quelques points de la [wiki=jeu-en-ligue#t-sequence-d-avant-match]Séquence d'Avant Match[/wiki] diffèrent.
 
 #### Prendre des Journaliers
 
 Comme pour toute équipe de Blood Bowl, au cours d'une ligue, des joueurs peuvent se blesser et un remplaçant temporaire sera nécessaire.
 
-Les équipes peuvent recruter des Journaliers de la façon décrite en page 94 du *Livre de règles de Blood Bowl*, à ceci près qu'elles peuvent le faire si leur équipe est incapable d'aligner 7 joueurs, au lieu des 11 habituels. Ceci ne peut pas amener le nombre de joueurs disponibles d'une équipe au-delà de 7.
+Les équipes peuvent recruter des [wiki=jeu-en-ligue#t-prendre-des-journaliers]Journaliers[/wiki] de la façon décrite en page 94 du *Livre de règles de Blood Bowl*, à ceci près qu'elles peuvent le faire si leur équipe est incapable d'aligner 7 joueurs, au lieu des 11 habituels. Ceci ne peut pas amener le nombre de joueurs disponibles d'une équipe au-delà de 7.
 
 De plus, comme ces Journaliers sont d'une qualité encore pire que ceux des équipes standard, tout Journalier embauché remplace le Trait Solitaire (4+) par le Trait Solitaire (5+).
 
@@ -157,7 +157,7 @@ De plus, comme ces Journaliers sont d'une qualité encore pire que ceux des équ
 
 Les équipes de Blood Bowl Sevens ont le droit d'acheter des Coups de Pouce de la même manière qu'une équipe de Blood Bowl standard, comme décrit en page 94 du *Livre de règles de Blood Bowl*. Toutefois, en raison de la nature amateur du Blood Bowl Sevens, la liste des Coups de Pouce disponibles est un peu plus courte, et leurs coûts peuvent même être différents.
 
-La liste des Coups de Pouce disponibles pour les équipes de Blood Bowl Sevens, et leurs coûts associés, figurent ci-dessous. Sauf s'il est inclus ici, les règles du Coup de Pouce associé se trouvent dans la section Coups de Pouce du *Livre de règles de Blood Bowl* (voir pages 142-149).
+La liste des Coups de Pouce disponibles pour les équipes de Blood Bowl Sevens, et leurs coûts associés, figurent ci-dessous. Sauf s'il est inclus ici, les règles du Coup de Pouce associé se trouvent dans la section Coups de Pouce du *Livre de règles de Blood Bowl* (voir [wiki=acheter-des-coups-de-pouce#t-coups-de-pouce-communs]pages 142-149[/wiki]).
 
 #### Liste des Coups de Pouce
 
@@ -179,13 +179,13 @@ Au Blood Bowl Sevens, le tableau des Prières à Nuffle est modifié : après to
 
 | D8 | Résultat |
 |---|---|
-| 1 | **Trappe Traîtresse :** Chaque fois qu'un joueur d'une des deux équipes entre sur une case contenant une Trappe, quelle qu'en soit la raison, jetez un D6. Sur 1, la Trappe s'ouvre et le joueur y tombe. Faites un Jet de Blessure pour le joueur exactement comme s'il avait été Poussé dans le Public. Si le joueur était en possession du ballon, celui-ci Rebondit depuis la case de la Trappe. |
+| 1 | **Trappe Traîtresse :** Chaque fois qu'un joueur d'une des deux équipes entre sur une case contenant une Trappe, quelle qu'en soit la raison, jetez un D6. Sur 1, la Trappe s'ouvre et le joueur y tombe. Faites un [wiki=armure-et-blessures#t-jets-de-blessure]Jet de Blessure[/wiki] pour le joueur exactement comme s'il avait été [wiki=actions-de-blocage#t-pousse-dans-le-public]Poussé dans le Public[/wiki]. Si le joueur était en possession du ballon, celui-ci [wiki=principes-generaux#t-ballons-rebondissants]Rebondit[/wiki] depuis la case de la Trappe. |
 | 2 | **Stylet :** Désignez au hasard 1 joueur de votre équipe qui joue à ce match. Le joueur désigné gagne le Trait Poignard pour la durée du match. |
 | 3 | **Homme de Fer :** Choisissez 1 joueur de votre équipe qui joue à ce match. Le joueur choisi améliore de 1 son AR (jusqu'à un maximum de 11+) pour la durée du match. |
 | 4 | **Gants Cloutés :** Choisissez 1 joueur de votre équipe qui joue à ce match. Le joueur choisi gagne la Compétence Châtaigne pour la durée du match. |
 | 5 | **Bénédiction de Nuffle :** Désignez au hasard 1 joueur de votre équipe qui joue à ce match. Le joueur désigné gagne la Compétence Pro pour la durée du match. |
-| 6 | **Des Taupes sous le Terrain :** Les joueurs adverses appliquent un modificateur de -1 au jet quand ils tentent de Foncer. |
-| 7 | **Sous Surveillance :** Tout joueur adverse qui effectue une Action d'Agression est automatiquement Expulsé s'il pénètre l'armure, qu'un double naturel ait été obtenu ou non. |
+| 6 | **Des Taupes sous le Terrain :** Les joueurs adverses appliquent un modificateur de -1 au jet quand ils tentent de [wiki=actions-de-mouvement#t-foncer]Foncer[/wiki]. |
+| 7 | **Sous Surveillance :** Tout joueur adverse qui effectue une Action d'Agression est automatiquement [wiki=actions-d-agression#t-etre-expulse]Expulsé[/wiki] s'il pénètre l'armure, qu'un double naturel ait été obtenu ou non. |
 | 8 | **Entraînement Intensif :** Désignez au hasard 1 joueur de votre équipe qui joue à ce match. Le joueur désigné gagne une unique Compétence Principale de votre choix pour la durée du match. |
 
 #### Mesures Désespérées
@@ -195,23 +195,23 @@ Les Mesures Désespérées sont un nouveau type de Coup de Pouce propre au Blood
 | D8 | Résultat |
 |---|---|
 | 1 | **Espèce de Dopé ! :** L'un de vos joueurs a fait des expériences avec des potions améliorant les performances. Vous pouvez utiliser cette Mesure Désespérée après que les deux équipes se sont placées, mais avant que le Coup d'Envoi ait lieu. Choisissez un joueur de votre équipe qui améliore de 1 sa F ou son AG (à votre choix) pour le reste du match. Toutefois, à la fin de chaque Phase à laquelle il a participé, jetez un D6. Sur 3+, il va bien et peut continuer. En revanche, sur 1‑2, le joueur tombe malade et est immédiatement K.-O. Vous ne pouvez pas faire de jet pour qu'il se rétablisse lors de cette fin de Phase. |
-| 2 | **Poudre aux Yeux :** Vous pouvez utiliser cette Mesure Désespérée quand vous Activez un joueur. Le joueur peut annoncer deux Actions lors de son activation au lieu d'une. Toutefois, il ne peut pas annoncer deux fois la même Action, ni annoncer deux Actions qui comprennent toutes deux une Action de Mouvement. |
+| 2 | **Poudre aux Yeux :** Vous pouvez utiliser cette Mesure Désespérée quand vous [wiki=le-tour-d-equipe#t-activation-des-joueurs]Activez[/wiki] un joueur. Le joueur peut annoncer deux Actions lors de son activation au lieu d'une. Toutefois, il ne peut pas annoncer deux fois la même Action, ni annoncer deux Actions qui comprennent toutes deux une Action de Mouvement. |
 | 3 | **Gueule de Bois :** Vous pouvez utiliser cette Mesure Désespérée avant que l'une ou l'autre équipe se place au début du match. Choisissez un joueur adverse ; le joueur choisi ne peut pas participer à la première Phase du match. |
 | 4 | **Match de la Rancune :** Vous pouvez utiliser cette Mesure Désespérée quand vous Activez un joueur. Le joueur peut annoncer une Action d'Agression même si votre équipe a déjà annoncé une Action d'Agression ce Tour-ci. De plus, le joueur ne peut pas être Expulsé quand il commet cette Action d'Agression. |
-| 5 | **Combinaison Répétée :** Vous pouvez utiliser cette Mesure Désespérée quand l'un de vos joueurs fait une Action de Passe. Ignorez la CP du joueur qui lance ; la Passe sera automatiquement une Passe Précise sur n'importe quel jet de 2+. De plus, ignorez l'AG du joueur qui réceptionne ; il réceptionnera automatiquement le ballon sur n'importe quel jet de 2+. |
-| 6 | **Espionnage Sportif :** Vous pouvez utiliser cette Mesure Désespérée quand votre équipe subit un Turnover. Votre équipe gagne deux Relances d'Équipe une fois le Turnover résolu (elles ne peuvent pas servir à relancer les dés qui ont causé le Turnover). |
-| 7 | **Peau de Banane Abandonnée :** Vous pouvez utiliser cette Mesure Désespérée quand un joueur adverse entre dans la Zone de Tacle de l'un de vos joueurs. Le joueur adverse est immédiatement Mis à Terre et son Activation prend immédiatement fin. Ceci ne cause pas de Turnover, sauf si le joueur était en possession du ballon. |
+| 5 | **Combinaison Répétée :** Vous pouvez utiliser cette Mesure Désespérée quand l'un de vos joueurs fait une Action de Passe. Ignorez la CP du joueur qui lance ; la Passe sera automatiquement une [wiki=actions-de-passe#t-passe-precise]Passe Précise[/wiki] sur n'importe quel jet de 2+. De plus, ignorez l'AG du joueur qui réceptionne ; il réceptionnera automatiquement le ballon sur n'importe quel jet de 2+. |
+| 6 | **Espionnage Sportif :** Vous pouvez utiliser cette Mesure Désespérée quand votre équipe subit un [wiki=principes-generaux#t-le-turnover]Turnover[/wiki]. Votre équipe gagne deux [wiki=principes-generaux#t-relances-d-equipe]Relances d'Équipe[/wiki] une fois le Turnover résolu (elles ne peuvent pas servir à relancer les dés qui ont causé le Turnover). |
+| 7 | **Peau de Banane Abandonnée :** Vous pouvez utiliser cette Mesure Désespérée quand un joueur adverse entre dans la [wiki=etat-des-joueurs#t-zones-de-tacle]Zone de Tacle[/wiki] de l'un de vos joueurs. Le joueur adverse est immédiatement [wiki=etat-des-joueurs#t-mis-a-terre]Mis à Terre[/wiki] et son Activation prend immédiatement fin. Ceci ne cause pas de Turnover, sauf si le joueur était en possession du ballon. |
 | 8 | **Parchemin Magique :** Un homme à l'air louche appartenant à un syndicat de paris vous a remis un étrange parchemin. Vous seriez bien bête de ne pas le lire à voix haute... non ? Vous pouvez utiliser cette Mesure Désespérée avant que l'une ou l'autre équipe se place. Votre équipe gagne gratuitement un unique Coup de Pouce de Sorcier-sportif (voir le *Livre de règles de Blood Bowl*, page 149). |
 
 #### Amélioration de Joueur
 
-Dans une ligue de Blood Bowl Sevens, les joueurs ne gagnent pas de Points de Star Player pour leurs exploits. À la place, après chaque match, un joueur de votre équipe gagne automatiquement une nouvelle Compétence Principale ou Secondaire déterminée au hasard. Il existe deux façons de déterminer le joueur et la Compétence gagnée, et le choix de l'une ou l'autre vous revient entièrement.
+Dans une ligue de Blood Bowl Sevens, les joueurs ne gagnent pas de [wiki=jeu-en-ligue#t-gagner-des-points-de-star-player]Points de Star Player[/wiki] pour leurs exploits. À la place, après chaque match, un joueur de votre équipe gagne automatiquement une nouvelle Compétence Principale ou Secondaire déterminée au hasard. Il existe deux façons de déterminer le joueur et la Compétence gagnée, et le choix de l'une ou l'autre vous revient entièrement.
 
-Si vous souhaitez qu'un joueur gagne une Compétence Principale, alors lors de l'étape d'Amélioration de Joueur de la Séquence d'Après Match, choisissez n'importe quel joueur de votre équipe qui n'a pas été retiré suite à une Élimination au cours du match, et choisissez la catégorie dans laquelle vous aimeriez qu'il gagne une Compétence Principale. Ensuite, trois Compétences de la catégorie choisie sont sélectionnées : deux par vous-même, et une par votre adversaire (en choisissant à tour de rôle, en commençant par vous). Une fois les trois Compétences possibles choisies, déterminez au hasard laquelle d'entre elles le joueur apprend. Nous recommandons d'utiliser un D3 pour ce faire.
+Si vous souhaitez qu'un joueur gagne une Compétence Principale, alors lors de l'étape d'[wiki=jeu-en-ligue#t-amelioration-de-joueur]Amélioration de Joueur[/wiki] de la [wiki=jeu-en-ligue#t-sequence-d-apres-match]Séquence d'Après Match[/wiki], choisissez n'importe quel joueur de votre équipe qui n'a pas été retiré suite à une Élimination au cours du match, et choisissez la catégorie dans laquelle vous aimeriez qu'il gagne une Compétence Principale. Ensuite, trois Compétences de la catégorie choisie sont sélectionnées : deux par vous-même, et une par votre adversaire (en choisissant à tour de rôle, en commençant par vous). Une fois les trois Compétences possibles choisies, déterminez au hasard laquelle d'entre elles le joueur apprend. Nous recommandons d'utiliser un D3 pour ce faire.
 
-*Par exemple : Le Maraudeur Sanglant de Tom gagne une nouvelle Compétence après un match. Tom décide qu'il aimerait qu'il gagne une Compétence de Mutation, et sélectionne d'abord Griffes comme option. Son adversaire, Jay, sélectionne ensuite Très Longues Jambes (sans doute pour tenter de contrecarrer les plans de Tom !). Tom sélectionne alors Peau de Fer comme dernier choix. Tom attribue à chacun des choix un numéro entre un et trois, et jette un D3. Le résultat est un 2, qui correspond à Peau de Fer, et le Maraudeur Sanglant de Tom gagne donc cette Compétence.*
+[box]**Par exemple :** Le Maraudeur Sanglant de Tom gagne une nouvelle Compétence après un match. Tom décide qu'il aimerait qu'il gagne une Compétence de Mutation, et sélectionne d'abord Griffes comme option. Son adversaire, Jay, sélectionne ensuite Très Longues Jambes (sans doute pour tenter de contrecarrer les plans de Tom !). Tom sélectionne alors Peau de Fer comme dernier choix. Tom attribue à chacun des choix un numéro entre un et trois, et jette un D3. Le résultat est un 2, qui correspond à Peau de Fer, et le Maraudeur Sanglant de Tom gagne donc cette Compétence.[/box]
 
-Sinon, si vous souhaitez qu'un joueur gagne une Compétence Secondaire, alors lors de l'étape d'Amélioration de Joueur de la Séquence d'Après Match, vous devez désigner au hasard n'importe quel joueur de votre équipe qui n'a pas été retiré suite à une Élimination au cours du match. Le joueur désigné gagne une Compétence Secondaire déterminée au hasard, comme expliqué en page 97 du *Livre de règles de Blood Bowl*.
+Sinon, si vous souhaitez qu'un joueur gagne une Compétence Secondaire, alors lors de l'étape d'Amélioration de Joueur de la Séquence d'Après Match, vous devez désigner au hasard n'importe quel joueur de votre équipe qui n'a pas été retiré suite à une Élimination au cours du match. Le joueur désigné gagne une Compétence Secondaire déterminée au hasard, comme expliqué en [wiki=jeu-en-ligue#t-nouvelles-competences]page 97[/wiki] du *Livre de règles de Blood Bowl*.
 
 Il est important de noter qu'en raison de la nature amateur du Blood Bowl Sevens, toutes les Compétences gagnées par les joueurs sont toujours déterminées au hasard. Les Coachs en chef peuvent faire ce qu'ils peuvent pour tenter d'améliorer la qualité de leurs joueurs et membres d'effectif, en grande partie ineptes, mais même eux ne peuvent pas grand-chose quand un joueur s'acharne à vouloir perfectionner un ensemble de compétences et de spécialités parfaitement inutiles !
 
@@ -221,7 +221,7 @@ Le Blood Bowl Sevens est un jeu généralement pratiqué par des réservistes et
 
 #### Hausse de Valeur
 
-Quand les joueurs gagnent de nouvelles Compétences, leur valeur augmente. Pour refléter cela, chaque fois qu'un joueur gagne une nouvelle Compétence, sa Valeur Actuelle doit être augmentée sur votre Liste d'Équipe de la valeur indiquée dans le tableau ci-dessous.
+Quand les joueurs gagnent de nouvelles Compétences, leur valeur augmente. Pour refléter cela, chaque fois qu'un joueur gagne une nouvelle Compétence, sa [wiki=jeu-en-ligue#t-hausse-de-valeur]Valeur Actuelle[/wiki] doit être augmentée sur votre [wiki=recruter-une-equipe#t-listes-d-equipe]Liste d'Équipe[/wiki] de la valeur indiquée dans le tableau ci-dessous.
 
 | Nouvelles Compétences | Première Nouvelle Compétence Gagnée | Chaque Nouvelle Compétence Gagnée Après la Première |
 |---|---|---|
@@ -232,7 +232,7 @@ Quand les joueurs gagnent de nouvelles Compétences, leur valeur augmente. Pour 
 
 Les équipes de Blood Bowl Sevens sont souvent constituées à partir de la lie d'une « vraie » équipe, et par conséquent ceux qui sont chargés d'entraîner une telle équipe ne peuvent pas vraiment se permettre d'être trop regardants sur ceux qui jouent pour eux : après tout, quand on n'a pas le choix, on prend ce qu'on trouve !
 
-Lors de cette étape de la Séquence d'Après Match, les Coachs ne peuvent pas choisir de renvoyer de joueurs ni de Staff de Banc de Touche. De plus, comme il n'y a pas de Blessures Persistantes au Blood Bowl Sevens, les joueurs ne peuvent jamais choisir d'être mis en Retraite Temporaire.
+Lors de cette étape de la Séquence d'Après Match, les Coachs ne peuvent pas choisir de renvoyer de joueurs ni de [wiki=recruter-une-equipe#t-embaucher-du-staff-de-banc-de-touche]Staff de Banc de Touche[/wiki]. De plus, comme il n'y a pas de Blessures Persistantes au Blood Bowl Sevens, les joueurs ne peuvent jamais choisir d'être mis en [wiki=jeu-en-ligue#t-retraite-temporaire]Retraite Temporaire[/wiki].
 
 #### Joueurs Recrutés
 
@@ -244,13 +244,13 @@ Si le résultat du jet est supérieur au nombre de Compétences supplémentaires
 
 Si le résultat est égal ou inférieur au nombre de Compétences supplémentaires du joueur, alors le joueur a reçu une offre d'une équipe professionnelle et a hâte de l'accepter !
 
-Quand un joueur reçoit une offre, il y a toutes les chances qu'il quitte l'équipe. Pour garder le joueur, vous devez dépenser de la Trésorerie de votre équipe une quantité de pièces d'or égale à la Valeur Actuelle du joueur. Si vous ne le pouvez pas, le joueur est retiré de votre Liste d'Équipe.
+Quand un joueur reçoit une offre, il y a toutes les chances qu'il quitte l'équipe. Pour garder le joueur, vous devez dépenser de la [wiki=recruter-une-equipe#t-tresorerie]Trésorerie[/wiki] de votre équipe une quantité de pièces d'or égale à la Valeur Actuelle du joueur. Si vous ne le pouvez pas, le joueur est retiré de votre Liste d'Équipe.
 
 Si l'argent est payé, le joueur reste dans l'équipe. Toutefois, pour refléter la hausse de son salaire, ainsi que l'ego et l'estime de soi grandissants du joueur, augmentez de 15 000 pièces d'or la Valeur Actuelle du joueur ; bonne chance pour le garder éternellement !
 
 #### Réenrôler une Équipe de Blood Bowl Sevens
 
-Si vous jouez une ligue sur plusieurs saisons, vous pouvez souhaiter Réenrôler votre équipe au début d'une saison ultérieure et poursuivre l'héritage de votre équipe. Les règles pour Réenrôler une équipe de Blood Bowl Sevens restent sensiblement les mêmes que celles présentées en pages 104-106 du *Livre de règles de Blood Bowl*, à quelques exceptions notables près.
+Si vous jouez une ligue sur plusieurs saisons, vous pouvez souhaiter Réenrôler votre équipe au début d'une saison ultérieure et poursuivre l'héritage de votre équipe. Les règles pour Réenrôler une équipe de Blood Bowl Sevens restent sensiblement les mêmes que celles présentées en [wiki=organiser-une-ligue#t-reenrolement]pages 104-106[/wiki] du *Livre de règles de Blood Bowl*, à quelques exceptions notables près.
 
 #### Repos & Récréation
 
@@ -266,7 +266,7 @@ Après l'étape Repos & Récréation, vous devez voir si certains de vos joueurs
 
 #### Levée de Fonds
 
-Quand un Coach Réenrôle une équipe, il dispose d'un budget de 600 000 pièces d'or ; on ajoute ensuite ce montant à ce qu'il reste dans la Trésorerie de l'équipe. Une équipe qui se Réenrôle reçoit aussi un bonus de 10 000 pièces d'or pour chaque Rencontre de Ligue qu'elle a remportée à la saison précédente. Le total final est le Budget de Réenrôlement de l'équipe.
+Quand un Coach Réenrôle une équipe, il dispose d'un budget de 600 000 pièces d'or ; on ajoute ensuite ce montant à ce qu'il reste dans la Trésorerie de l'équipe. Une équipe qui se Réenrôle reçoit aussi un bonus de 10 000 pièces d'or pour chaque [wiki=organiser-une-ligue#t-rencontres-de-ligue]Rencontre de Ligue[/wiki] qu'elle a remportée à la saison précédente. Le total final est le Budget de Réenrôlement de l'équipe.
 
 Toutefois, si le Budget de Réenrôlement d'une équipe dépasse 750 000 pièces d'or, alors tout l'or au-delà de ce total est exigé par le propriétaire de l'équipe pour venir en aide à l'équipe professionnelle. Tout cela est fait pour « le bien de l'équipe », à supposer que cet argent lui parvienne réellement, bien sûr ! En conséquence, le Budget de Réenrôlement d'une équipe de Sevens ne peut jamais dépasser 750 000 pièces d'or.
 

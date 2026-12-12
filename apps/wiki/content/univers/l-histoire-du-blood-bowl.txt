@@ -5,6 +5,7 @@ sortKey: 4
 sourceKind: GW_BOOK
 sourceRef: pages 4-5
 ---
+[b]BIENVENUE, AMIS SPORTIFS ![/b]
 [b]Vous êtes-vous déjà demandé comment le Blood Bowl était né ? Seriez-vous un de ces fans érudits pour lesquels l'histoire de ce sport ne se limite pas à l'année où [wiki=griff-oberwald]Griff Oberwald[/wiki] portait une coupe mulet ? Ou vous avez peut-être quelques minutes à tuer avant que le match ne commence ?[/b]
 
 [b]Eh bien, vous êtes au bon endroit ![/b]

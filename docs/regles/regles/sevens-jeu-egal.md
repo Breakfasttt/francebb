@@ -61,15 +61,15 @@ Le Jeu Égal est une excellente façon de jouer au Blood Bowl Sevens, et il est 
 
 Pour la majeure partie, sélectionner une équipe pour le Jeu Égal se fait de la même façon que pour le Jeu en Ligue, comme décrit en page 14. Toutefois, il existe quelques différences essentielles :
 
-En Jeu Égal, les Coachs reçoivent toujours un Budget de Sélection d'Équipe de 600 000 pièces d'or (même si, en de rares occasions, certains événements peuvent le fixer légèrement plus haut) ; un point important à noter, toutefois, est que toute pièce d'or non dépensée lors de la sélection de votre équipe est perdue, il vaut donc toujours la peine d'essayer de toutes les dépenser si vous le pouvez.
+En Jeu Égal, les Coachs reçoivent toujours un [wiki=jeu-egal#t-budget-de-selection-d-equipe]Budget de Sélection d'Équipe[/wiki] de 600 000 pièces d'or (même si, en de rares occasions, certains événements peuvent le fixer légèrement plus haut) ; un point important à noter, toutefois, est que toute pièce d'or non dépensée lors de la sélection de votre équipe est perdue, il vaut donc toujours la peine d'essayer de toutes les dépenser si vous le pouvez.
 
-Une Liste d'Équipe de Sevens doit faire figurer tout Staff de Banc de Touche et tous les Coups de Pouce achetés, afin que tous les Coachs sachent exactement ce qu'il en est.
+Une Liste d'Équipe de Sevens doit faire figurer tout [wiki=recruter-une-equipe#t-embaucher-du-staff-de-banc-de-touche]Staff de Banc de Touche[/wiki] et tous les Coups de Pouce achetés, afin que tous les Coachs sachent exactement ce qu'il en est.
 
-De plus, une Liste d'Équipe de Jeu Égal commence avec une Caractéristique de Fans Dévoués de 0, mais elle peut quand même acheter des Fans Dévoués supplémentaires normalement.
+De plus, une Liste d'Équipe de Jeu Égal commence avec une Caractéristique de [wiki=recruter-une-equipe#t-fans-devoues]Fans Dévoués[/wiki] de 0, mais elle peut quand même acheter des Fans Dévoués supplémentaires normalement.
 
 #### Coups de Pouce
 
-Puisqu'il faut dépenser toutes ses pièces d'or en établissant sa Liste d'Équipe, les Coups de Pouce fonctionnent légèrement différemment en Jeu Égal. Plutôt que de calculer leurs Valeurs d'Équipe Actuelles (VEA) puis d'octroyer de la Petite Monnaie comme en Jeu en Ligue, en Jeu Égal les Coachs ont simplement le droit d'acheter des Coups de Pouce pour leur Liste d'Équipe.
+Puisqu'il faut dépenser toutes ses pièces d'or en établissant sa Liste d'Équipe, les Coups de Pouce fonctionnent légèrement différemment en Jeu Égal. Plutôt que de calculer leurs [wiki=recruter-une-equipe#t-valeur-d-equipe]Valeurs d'Équipe Actuelles[/wiki] (VEA) puis d'octroyer de la [wiki=acheter-des-coups-de-pouce#t-coups-de-pouce-en-jeu-en-ligue]Petite Monnaie[/wiki] comme en Jeu en Ligue, en Jeu Égal les Coachs ont simplement le droit d'acheter des Coups de Pouce pour leur Liste d'Équipe.
 
 Les Coachs peuvent dépenser autant ou aussi peu qu'ils le souhaitent en Coups de Pouce, tant qu'ils ont toujours le minimum requis de sept joueurs sur leur Liste d'Équipe.
 
@@ -83,7 +83,7 @@ En ce qui concerne le Blood Bowl Sevens, le nombre réduit de joueurs et la tail
 
 #### Points de Star Player
 
-Tout comme en Jeu en Ligue, les joueurs ne gagnent pas de Points de Star Player en Jeu Égal. Toutes les Compétences qu'un joueur gagne auront déjà été décidées lors de l'établissement de votre Liste d'Équipe, et par conséquent les joueurs ne peuvent gagner aucune amélioration, de quelque sorte que ce soit, lors des matchs de Jeu Égal.
+Tout comme en Jeu en Ligue, les joueurs ne gagnent pas de [wiki=jeu-en-ligue#t-gagner-des-points-de-star-player]Points de Star Player[/wiki] en Jeu Égal. Toutes les Compétences qu'un joueur gagne auront déjà été décidées lors de l'établissement de votre Liste d'Équipe, et par conséquent les joueurs ne peuvent gagner aucune amélioration, de quelque sorte que ce soit, lors des matchs de Jeu Égal.
 
 #### Points de Compétence
 
@@ -102,9 +102,9 @@ Acheter une Compétence Principale à un joueur coûte 1 Point de Compétence. I
 
 Acheter une Compétence Secondaire à un joueur coûte 2 Points de Compétence. Toutefois, une équipe ne peut jamais acheter qu'une seule Compétence Secondaire pour son équipe, même s'il lui reste assez de Points de Compétence. De telles Compétences sont déjà assez rares au vrai Blood Bowl, alors au Blood Bowl Sevens !
 
-Chaque joueur peut recevoir au maximum une Compétence supplémentaire, mais il n'y a aucune limite au nombre de fois qu'on peut choisir une Compétence particulière. La seule exception concerne les Compétences d'Élite : on ne peut prendre qu'un maximum de deux Compétences d'Élite supplémentaires (quelle que soit la combinaison) sur une liste de Jeu Égal.
+Chaque joueur peut recevoir au maximum une Compétence supplémentaire, mais il n'y a aucune limite au nombre de fois qu'on peut choisir une Compétence particulière. La seule exception concerne les [wiki=jeu-egal#t-acheter-des-competences]Compétences d'Élite[/wiki] : on ne peut prendre qu'un maximum de deux Compétences d'Élite supplémentaires (quelle que soit la combinaison) sur une liste de Jeu Égal.
 
-Notez que, contrairement au Jeu en Ligue, les Compétences achetées pour les joueurs en Jeu Égal ne s'ajoutent pas à la Valeur Actuelle d'un joueur, si bien que la valeur de l'équipe n'en est pas augmentée.
+Notez que, contrairement au Jeu en Ligue, les Compétences achetées pour les joueurs en Jeu Égal ne s'ajoutent pas à la [wiki=jeu-en-ligue#t-hausse-de-valeur]Valeur Actuelle[/wiki] d'un joueur, si bien que la valeur de l'équipe n'en est pas augmentée.
 
 **Notes du wiki (pas le texte officiel)** :
 

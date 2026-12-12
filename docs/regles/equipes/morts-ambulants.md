@@ -8,12 +8,16 @@
 - **Ligues** : Spot de Sylvanie
 
 #### ÉQUIPES CÉLÈBRES : CHAMPIONS OF DEATH, HEL-FENN HELIONS, GRIM BAY HACKERS
-Cela risque d'en surprendre certains, mais les équipes de Morts ambulants sont ultrapopulaires dans les stades de Blood Bowl. Les fans adorent ces joueurs ressurgis de terre qui titubent sur le terrain et semblent se rire de tous les coups, sauf des plus terribles, et même alors, ils se remettent sur pied comme si de rien n'était ! Bien sûr, il existe de nombreux types de morts-vivants différents. Les Zombies fraîchement décédés et les antiques Squelettes forment l'ossature (au propre comme au figuré) de ces équipes, tandis que les féroces Goules font office de coureurs et vont volontiers marquer des touchdowns contre un peu de chair rance. Avec leur vitesse supérieure au squelette moyen, les Revenants font d'excellents blitzers. Les Momies sont quant à elles des bloqueurs idéaux: robustes, puissantes et enragées, elles sont capables d'envoyer les adversaires imprudents à la tombe plus tôt que prévu. Mais ce que les fans aiment par-dessus tout, c'est d'assister en direct au "recrutement" d'un joueur de l'équipe adverse !
+Cela risque d'en surprendre certains, mais les équipes de Morts ambulants sont ultrapopulaires dans les stades de Blood Bowl. Les fans adorent ces joueurs ressurgis de terre qui titubent sur le terrain et semblent se rire de tous les coups, sauf des plus terribles, et même alors, ils se remettent sur pied comme si de rien n'était !
 
-**LIGUES :** Spot de Sylvanie
+Bien sûr, il existe de nombreux types de morts-vivants différents. Les Zombies fraîchement décédés et les antiques Squelettes forment l'ossature (au propre comme au figuré) de ces équipes, tandis que les féroces Goules font office de coureurs et vont volontiers marquer des touchdowns contre un peu de chair rance. Avec leur vitesse supérieure au squelette moyen, les Revenants font d'excellents blitzers. Les Momies sont quant à elles des bloqueurs idéaux: robustes, puissantes et enragées, elles sont capables d'envoyer les adversaires imprudents à la tombe plus tôt que prévu.
+
+Mais ce que les fans aiment par-dessus tout, c'est d'assister en direct au "recrutement" d'un joueur de l'équipe adverse !
+
+[box]**LIGUES :** Spot de Sylvanie
 **RÈGLES SPÉCIALES :** Maîtres de la Non-vie
 
-0-8 relances d'équipe : 70 000 pièces d'or chacune. Apothicaire : NON
+0-8 relances d'équipe : 70 000 pièces d'or chacune. [wiki=armure-et-blessures#t-apothicaires]Apothicaire[/wiki] : NON[/box]
 
 **Notes du wiki (pas le texte officiel)** :
 

@@ -9,12 +9,14 @@
 #### APPROUVÉ PAR LA NAF
 
 #### ÉQUIPES CÉLÈBRES : LUSTRIA CROAKERS, NU'KROAX 'LUN, HUATL GREENBACKS
-Les Slanns sont une ancienne race qui, par le passé, parcourait la matière du Chaos dans leurs merveilleux vaisseaux spaciaux argentés. Mais tout cela est terminé. Les Slanns ont dégénéré depuis longtemps et l'incroyable technologie qu'ils fabriquaient fait désormais partie du passé. Ils ont sombré si bas dans la barbarie qu'il jouent même (frisson) au Blood Bowl. En fait, il y a peu d'équipes de Slanns en activité. Celles qui existent sont relativement bonnes, leur seule faiblesse résidant dans un mauvais jeu de passe et de pied. Ils impressionnent peu, à part pour leur capacité à sauter plus haut que les Storm Giants. Leur arrogance les fait choisir les matchs les plus difficiles, inclutant presque toujours les Darkside Cowboys, les Reikland Reavers, les Orcland Raiders et les Chaos All-Star sur leur intinéraire.
+Les Slanns sont une ancienne race qui, par le passé, parcourait la matière du Chaos dans leurs merveilleux vaisseaux spaciaux argentés. Mais tout cela est terminé. Les Slanns ont dégénéré depuis longtemps et l'incroyable technologie qu'ils fabriquaient fait désormais partie du passé. Ils ont sombré si bas dans la barbarie qu'il jouent même (frisson) au Blood Bowl.
 
-**LIGUES :** Super-ligue de Lustrie
+En fait, il y a peu d'équipes de Slanns en activité. Celles qui existent sont relativement bonnes, leur seule faiblesse résidant dans un mauvais jeu de passe et de pied. Ils impressionnent peu, à part pour leur capacité à sauter plus haut que les Storm Giants. Leur arrogance les fait choisir les matchs les plus difficiles, inclutant presque toujours les Darkside Cowboys, les Reikland Reavers, les Orcland Raiders et les Chaos All-Star sur leur intinéraire.
+
+[box]**LIGUES :** Super-ligue de Lustrie
 **RÈGLES SPÉCIALES :** Néant
 
-0-8 relances d'équipe : 50 000 pièces d'or chacune. Apothicaire : OUI
+0-8 relances d'équipe : 50 000 pièces d'or chacune. [wiki=armure-et-blessures#t-apothicaires]Apothicaire[/wiki] : OUI[/box]
 
 **Notes du wiki (pas le texte officiel)** :
 

@@ -7,14 +7,21 @@
 - **Apothicaire** : oui
 - **Règles spéciales** : Favoris de Khorne (si Clash du Chaos)
 - **Ligues** : Clash du Chaos, Classique du Vieux Monde
+- **imageSource** : https://www.warhammer-community.com/en-gb/articles/izw68lgb/touchline-tactics-how-to-play-norse-in-blood-bowl/
 
 #### ÉQUIPES CÉLÈBRES : NORSCA RAMPAGERS, SKJÄRLSBERG ICICLES, NEW FJORD JÖTNAR
-Au nord de l'Empire s'étend la Norsca ; un paysage de plaines désolées couvertes de neige et de glace. Les Nordiques qui y vivent sont des êtres robustes qui bravent quotidiennement les éléments pour survivre, ce qui les rend plus qu'adaptés à la nature violente du Blood Bowl ! Leur style de jeu repose essentiellement sur les blocages, car les Nordiques aiment autant la castagne qu'une bonne pinte, et leurs joueurs sont plus souvent recrutés pour leurs exploits dans les bastons de tavernes plus que pour leurs compétences sur le terrain ! Les équipes de Nordiques sont principalement composées de Pillards, mais elles recrutent aussi des Berserkers brutaux, des adorateurs frénétiques du Dieu Loup que sont les Ulfwereners, de nobles Valkyries pour garder l'équipe sous contrôle, et certaines parviennent même à apprivoiser un Yéti, bien que nul ne sache comment ils s'y prennent. Et bien entendu, aucune équipe de Nordiques ne s'aventurerait sur le terrain sans quelques Sangliers de Secours, pour assurer l'hydratation des joueurs avec leur bière de prédilection !
+Au nord de l'Empire s'étend la Norsca ; un paysage de plaines désolées couvertes de neige et de glace. Les Nordiques qui y vivent sont des êtres robustes qui bravent quotidiennement les éléments pour survivre, ce qui les rend plus qu'adaptés à la nature violente du Blood Bowl !
 
-**LIGUES :** Clash du Chaos ou Classique du Vieux Monde
+Leur style de jeu repose essentiellement sur les blocages, car les Nordiques aiment autant la castagne qu'une bonne pinte, et leurs joueurs sont plus souvent recrutés pour leurs exploits dans les bastons de tavernes plus que pour leurs compétences sur le terrain !
+
+Les équipes de Nordiques sont principalement composées de Pillards, mais elles recrutent aussi des Berserkers brutaux, des adorateurs frénétiques du Dieu Loup que sont les Ulfwereners, de nobles Valkyries pour garder l'équipe sous contrôle, et certaines parviennent même à apprivoiser un Yéti, bien que nul ne sache comment ils s'y prennent.
+
+Et bien entendu, aucune équipe de Nordiques ne s'aventurerait sur le terrain sans quelques Sangliers de Secours, pour assurer l'hydratation des joueurs avec leur bière de prédilection !
+
+[box]**LIGUES :** Clash du Chaos ou Classique du Vieux Monde
 **RÈGLES SPÉCIALES :** Si Clash du Chaos est choisi, l'équipe gagne Favoris de Khorne
 
-0-8 relances d'équipe : 60 000 pièces d'or chacune. Apothicaire : OUI
+0-8 relances d'équipe : 60 000 pièces d'or chacune. [wiki=armure-et-blessures#t-apothicaires]Apothicaire[/wiki] : OUI[/box]
 
 **Notes du wiki (pas le texte officiel)** :
 

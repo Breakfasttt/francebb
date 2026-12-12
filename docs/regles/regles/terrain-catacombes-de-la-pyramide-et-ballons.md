@@ -32,21 +32,21 @@ Les Rois des Tombes n'aimaient rien tant que construire pour leurs souverains de
 
 Le Terrain de la Pyramide des Rois des Tombes a deux faces : l'une représente le terrain bien éclairé au centre d'une pyramide, l'autre les niveaux inférieurs, tourbillonnant d'énergie arcanique et des cris de « Pourquoi m'avez-vous réveillé ? » poussés par les morts qui y dormaient !
 
-**Pièges Cachés :** Les pyramides étaient construites avec toutes sortes de pièges et de fosses destinés à protéger le trésor des défunts. Aujourd'hui, ils font de belles surprises pour les joueurs de Blood Bowl ! Si un joueur Chute en tentant d'Esquiver, de Bondir, de quitter une Zone de Tacle ou en Fonçant, le Coach adverse jette un D6 avant qu'un Jet d'Armure soit effectué. Sur 1, le joueur est tombé dans une fosse piégée : il est considéré comme Repoussé dans le Public.
+**Pièges Cachés :** Les pyramides étaient construites avec toutes sortes de pièges et de fosses destinés à protéger le trésor des défunts. Aujourd'hui, ils font de belles surprises pour les joueurs de Blood Bowl ! Si un joueur [wiki=etat-des-joueurs#t-chuter]Chute[/wiki] en tentant d'[wiki=actions-de-mouvement#t-esquiver]Esquiver[/wiki], de [wiki=actions-de-mouvement#t-bondir-par-dessus-des-joueurs]Bondir[/wiki], de quitter une [wiki=etat-des-joueurs#t-zones-de-tacle]Zone de Tacle[/wiki] ou en [wiki=actions-de-mouvement#t-foncer]Fonçant[/wiki], le Coach adverse jette un D6 avant qu'un Jet d'Armure soit effectué. Sur 1, le joueur est tombé dans une fosse piégée : il est considéré comme [wiki=actions-de-blocage#t-repousse]Repoussé[/wiki] dans le Public.
 
 De plus, à la fin de la première mi-temps, retournez le plateau sur la face Âmes Gémissantes, car tous ces fans qui hurlent et la clameur du Blood Bowl réveillent les dizaines d'âmes qui essayaient de se reposer !
 
-**Âmes Gémissantes :** Les occupants du temple-stade se sont réveillés, et tous ces cris et gémissements suffisent à terrifier les joueurs les plus braves. Si un joueur se déplace d'une case du Champ Centre vers une case des Couloirs Latéraux, son Coach jette un D6. Sur 1, l'activation de ce joueur prend fin immédiatement.
+**Âmes Gémissantes :** Les occupants du temple-stade se sont réveillés, et tous ces cris et gémissements suffisent à terrifier les joueurs les plus braves. Si un joueur se déplace d'une case du [wiki=le-sol-sacre-de-nuffle#t-le-terrain-de-blood-bowl]Champ Centre[/wiki] vers une case des Couloirs Latéraux, son Coach jette un D6. Sur 1, l'activation de ce joueur prend fin immédiatement.
 
 #### Ballons des Rois des Tombes
 
 #### Ballon Vase Canope
 
-Quand un joueur rate le ramassage d'un ballon Vase Canope, le ballon Valdingue (3) depuis la case du joueur. Si la case où il atterrit finalement est occupée par un joueur, et que ce joueur rate sa Réception du ballon, ce joueur est Mis À Terre et le ballon Rebondit normalement.
+Quand un joueur rate le [wiki=actions-de-mouvement#t-ramasser-le-ballon]ramassage[/wiki] d'un ballon Vase Canope, le ballon [wiki=principes-generaux#t-valdinguer]Valdingue[/wiki] (3) depuis la case du joueur. Si la case où il atterrit finalement est occupée par un joueur, et que ce joueur rate sa [wiki=actions-de-passe#t-receptionner-le-ballon]Réception[/wiki] du ballon, ce joueur est [wiki=etat-des-joueurs#t-mis-a-terre]Mis À Terre[/wiki] et le ballon [wiki=principes-generaux#t-ballons-rebondissants]Rebondit[/wiki] normalement.
 
 #### Ballon Sphinx
 
-Un joueur ne peut pas annoncer une Action de Sécurisation du Ballon pour tenter de ramasser un Ballon Sphinx. Si un joueur en possession du Ballon est Plaqué, appliquez un modificateur de +1 au Jet d'Armure qui s'ensuit, car le chat exprime son mécontentement d'avoir été lâché.
+Un joueur ne peut pas annoncer une Action de Sécurisation du Ballon pour tenter de ramasser un Ballon Sphinx. Si un joueur en possession du Ballon est [wiki=etat-des-joueurs#t-etre-plaque]Plaqué[/wiki], appliquez un modificateur de +1 au Jet d'Armure qui s'ensuit, car le chat exprime son mécontentement d'avoir été lâché.
 
 **Notes du wiki (pas le texte officiel)** :
 

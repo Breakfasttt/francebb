@@ -56,7 +56,7 @@ Errata : fiche de la FAQ, texte anglais d'origine.
 
 *Tout le monde est un expert ou, du moins, prétend l'être ! Les équipes ont l'habitude de payer une petite fortune ces soi-disant spécialistes afin qu'ils rejoignent les coachs titulaires et leur fassent part de leurs conseils.*
 
-Pour la durée du match, augmentez de 1 le nombre de vos Coachs Assistants pour chaque Coach Assistant à Temps Partiel acheté.
+Pour la durée du match, augmentez de 1 le nombre de vos [wiki=recruter-une-equipe#t-coachs-assistants]Coachs Assistants[/wiki] pour chaque Coach Assistant à Temps Partiel acheté.
 
 ---
 
@@ -70,7 +70,7 @@ Pour la durée du match, augmentez de 1 le nombre de vos Coachs Assistants pour 
 
 *Toutes les cheerleaders n'ont pas la chance d'avoir une place à demeure chez une équipe, et nombre d'aspirantes iront de stade en stade pour encourager les équipes locales dans l'espoir qu'on les remarque enfin.*
 
-Pour la durée du match, augmentez de 1 le nombre de vos Cheerleaders pour chaque Cheerleader Intérimaire achetée.
+Pour la durée du match, augmentez de 1 le nombre de vos [wiki=recruter-une-equipe#t-cheerleaders]Cheerleaders[/wiki] pour chaque Cheerleader Intérimaire achetée.
 
 ---
 
@@ -84,11 +84,14 @@ Pour la durée du match, augmentez de 1 le nombre de vos Cheerleaders pour chaqu
 
 *Les mascottes d'équipe sont incroyablement populaires, et la plupart des fans se délectent de voir leurs gesticulations hilarantes le long des lignes de touche. Invariablement vêtues d'atours grotesques, les mascottes d'équipe sont là pour chauffer le stade avec leurs pas de danse facétieux, leur humour potache et une malice sans borne !*
 
-Une équipe ayant une Mascotte d'Équipe gagne une Relance d'Équipe supplémentaire pour chaque mi-temps. Toutefois, chaque fois que l'équipe veut utiliser cette Relance d'Équipe, elle doit d'abord jeter un D6. Sur 4+, elle peut utiliser la Relance d'Équipe normalement. Sur 1-3, la Mascotte d'Équipe s'est avérée inefficace et la Relance d'Équipe est perdue pour cette mi-temps. On peut alors utiliser une autre Relance d'Équipe à la place.
+Une équipe ayant une Mascotte d'Équipe gagne une [wiki=principes-generaux#t-relances-d-equipe]Relance d'Équipe[/wiki] supplémentaire pour chaque mi-temps. Toutefois, chaque fois que l'équipe veut utiliser cette Relance d'Équipe, elle doit d'abord jeter un D6.
+
+- Sur 4+, elle peut utiliser la Relance d'Équipe normalement.
+- Sur 1-3, la Mascotte d'Équipe s'est avérée inefficace et la Relance d'Équipe est perdue pour cette mi-temps. On peut alors utiliser une autre Relance d'Équipe à la place.
 
 La règle du Capitaine d'Équipe s'applique aussi à la Mascotte d'Équipe. *[FAQ]*
 
-De plus, une équipe ayant une Mascotte d'Équipe peut relancer tout jet de 1 naturel lorsqu'elle jette le D6 pour le résultat Fans en Folie sur le Tableau d'Événement de Coup d'Envoi.
+De plus, une équipe ayant une Mascotte d'Équipe peut relancer tout jet de 1 naturel lorsqu'elle jette le D6 pour le résultat Fans en Folie sur le [wiki=le-debut-d-une-phase#t-tableau-des-evenements-de-coup-d-envoi]Tableau d'Événement de Coup d'Envoi[/wiki].
 
 **Historique des règles (errata et FAQ)** :
 
@@ -109,7 +112,7 @@ Passages ajoutés ou corrigés par cette FAQ, signalés dans le texte (le livre 
 
 *La météo est au mieux imprévisible, et certains propriétaires de stade paient rubis sur l'ongle un mage capable de contrôler le climat. Ainsi, ils s'assurent que les fans sont au chaud, au sec et contents, mais aussi que la météo est favorable à leur équipe sur le terrain !*
 
-Une fois par match, au début de n'importe lequel de vos Tours, vous pouvez immédiatement faire un jet sur le Tableau de Météo, en appliquant un modificateur de jusqu'à +2 ou -2 au jet. Les conditions météo qui en résultent sont immédiatement appliquées et durent jusqu'à la prochaine fois qu'on obtient un résultat Météo Capricieuse sur le Tableau d'Événement de Coup d'Envoi.
+Une fois par match, au début de n'importe lequel de vos Tours, vous pouvez immédiatement faire un jet sur le [wiki=un-match-en-deux-mi-temps#t-tableau-de-meteo]Tableau de Météo[/wiki], en appliquant un modificateur de jusqu'à +2 ou -2 au jet. Les conditions météo qui en résultent sont immédiatement appliquées et durent jusqu'à la prochaine fois qu'on obtient un résultat Météo Capricieuse sur le [wiki=le-debut-d-une-phase#t-tableau-des-evenements-de-coup-d-envoi]Tableau d'Événement de Coup d'Envoi[/wiki].
 
 ---
 
@@ -123,7 +126,7 @@ Une fois par match, au début de n'importe lequel de vos Tours, vous pouvez imm�
 
 *Rien n'incite plus un joueur à remettre le pied à l'étrier que la promesse d'une bonne pinte de Blitz Premium bien fraîche tout juste tirée du fût ! Certains joueurs font même mine d'être blessés seulement pour s'en jeter un petit coup derrière la cravate avant de retourner sur le terrain.*
 
-Pour la durée du match, pour chaque Fût de Blitz Premium acheté, appliquez un modificateur de +1 au jet chaque fois que vous faites un jet pour le rétablissement d'un joueur K.-O.
+Pour la durée du match, pour chaque Fût de Blitz Premium acheté, appliquez un modificateur de +1 au jet chaque fois que vous faites un jet pour le [wiki=la-fin-d-une-phase#t-retablissement-des-joueurs-k-o]rétablissement d'un joueur K.-O.[/wiki]
 
 ---
 
@@ -137,7 +140,12 @@ Pour la durée du match, pour chaque Fût de Blitz Premium acheté, appliquez un
 
 *Un sac d'or bien rempli peut transformer le plus évident des coups à la gorge en honnête plaquage en bonne et due forme, du moins aux yeux de l'arbitre qui reçoit ledit sac. En effet, quoi de mieux qu'une grosse quantité d'espèces pour apaiser un officiel en colère et l'aider à voir les choses à votre façon ?*
 
-Quand un joueur est Expulsé, après avoir tenté de Contester la Décision, vous pouvez utiliser un Pot-de-vin tant que vous en êtes capable. Si vous ne pouvez plus Contester la Décision, vous pouvez toujours utiliser un Pot-de-vin. *[FAQ]* Quand vous utilisez un Pot-de-vin, jetez un D6. Sur 2+, le joueur n'est pas Expulsé (et aucun Turnover ne survient). Sur un 1 naturel, l'arbitre empoche le Pot-de-vin mais expulse quand même le joueur: le joueur est quand même Expulsé et le Pot-de-vin est perdu.
+Quand un joueur est [wiki=actions-d-agression#t-etre-expulse]Expulsé[/wiki], après avoir tenté de [wiki=actions-d-agression#t-contester-la-decision]Contester la Décision[/wiki], vous pouvez utiliser un Pot-de-vin tant que vous en êtes capable. Si vous ne pouvez plus Contester la Décision, vous pouvez toujours utiliser un Pot-de-vin. *[FAQ]*
+
+Quand vous utilisez un Pot-de-vin, jetez un D6.
+
+- Sur 2+, le joueur n'est pas Expulsé (et aucun [wiki=principes-generaux#t-le-turnover]Turnover[/wiki] ne survient).
+- Sur un 1 naturel, l'arbitre empoche le Pot-de-vin mais expulse quand même le joueur: le joueur est quand même Expulsé et le Pot-de-vin est perdu.
 
 **Historique des règles (errata et FAQ)** :
 
@@ -158,7 +166,7 @@ Passages ajoutés ou corrigés par cette FAQ, signalés dans le texte (le livre 
 
 *Il est déjà compliqué de réunir l'équipe pour qu'elle s'entraîne en temps normal, alors imaginez quand le Coach souhaite la soumettre à des sessions d'entraînement supplémentaires. Un Coach qui veut inciter ses joueurs à se présenter à des entraînements exceptionnels devra vraisemblablement mettre la main à la poche.*
 
-Chaque Entraînement Supplémentaire confère une Relance d'Équipe supplémentaire pour la durée du match.
+Chaque Entraînement Supplémentaire confère une [wiki=principes-generaux#t-relances-d-equipe]Relance d'Équipe[/wiki] supplémentaire pour la durée du match.
 
 ---
 
@@ -186,7 +194,9 @@ Une fois par match, une équipe qui a acheté un Assistant Funéraire peut l'uti
 
 *On aperçoit souvent des Médecins de la Peste sur le banc de touche des équipes vouées à Nurgle. Ces experts médicaux sont coutumiers des souches virulentes qui affectent leurs joueurs, et bien placés pour s'en occuper le cas échéant.*
 
-Une fois par match, une équipe qui a acheté un Médecin de la Peste peut l'utiliser pour relancer un Jet de Régénération raté pour l'un de ses joueurs. Alternativement, une équipe qui a acheté un Médecin de la Peste peut l'utiliser de la même façon qu'un Apothicaire.
+Une fois par match, une équipe qui a acheté un Médecin de la Peste peut l'utiliser pour relancer un Jet de Régénération raté pour l'un de ses joueurs.
+
+Alternativement, une équipe qui a acheté un Médecin de la Peste peut l'utiliser de la même façon qu'un [wiki=armure-et-blessures#t-apothicaires]Apothicaire[/wiki].
 
 ---
 
@@ -200,7 +210,7 @@ Une fois par match, une équipe qui a acheté un Médecin de la Peste peut l'uti
 
 *Certains coachs renforcent les rangs de leur équipe en recrutant quelques heureux fans à qui ils offrent une chance de se faire connaître en échange d'une poignée de "haricots magiques" ou de babioles.*
 
-Après avoir ajouté le ou les Journaliers éventuels pour amener le compte de ses joueurs à 11, une équipe qui a acheté Débutants Déchaînés gagne 2D3+1 Journaliers supplémentaires pour le match. Ces Journaliers supplémentaires peuvent momentanément amener le nombre de joueurs sur votre Liste d'Équipe au-delà de 16. Ces Journaliers supplémentaires sont traités comme des Journaliers normaux à tous les égards et, sauf s'ils sont embauchés après le match, quitteront l'équipe à la fin du match.
+Après avoir ajouté le ou les [wiki=jeu-en-ligue#t-prendre-des-journaliers]Journaliers[/wiki] éventuels pour amener le compte de ses joueurs à 11, une équipe qui a acheté Débutants Déchaînés gagne 2D3+1 Journaliers supplémentaires pour le match. Ces Journaliers supplémentaires peuvent momentanément amener le nombre de joueurs sur votre [wiki=recruter-une-equipe#t-listes-d-equipe]Liste d'Équipe[/wiki] au-delà de 16. Ces Journaliers supplémentaires sont traités comme des Journaliers normaux à tous les égards et, sauf s'ils sont embauchés après le match, quitteront l'équipe à la fin du match.
 
 ---
 
@@ -214,7 +224,7 @@ Après avoir ajouté le ou les Journaliers éventuels pour amener le compte de s
 
 *Nombre de membres de la profession médicale exercent en indépendant, voyageant d'un stade à l'autre pour fournir, contre rémunération bien sûr, leurs services aux équipes dans le besoin.*
 
-Une équipe qui a acheté un Apothicaire Ambulant peut l'utiliser, une fois par partie, de la même façon qu'un Apothicaire normal.
+Une équipe qui a acheté un Apothicaire Ambulant peut l'utiliser, une fois par partie, de la même façon qu'un [wiki=armure-et-blessures#t-apothicaires]Apothicaire[/wiki] normal.
 
 ---
 
@@ -228,7 +238,9 @@ Une équipe qui a acheté un Apothicaire Ambulant peut l'utiliser, une fois par 
 
 *Certaines équipes voyagent avec des chefs émérites venus du Moot, qui leur préparent des mets exquis à toute heure. L'odeur de la nourriture fraîchement préparée qui dérive sur le terrain est tout aussi prompte à déconcentrer l'adversaire qu'à revigorer vos propres joueurs.*
 
-Au début de chaque mi-temps, avant le Coup d'Envoi, une équipe qui a acheté un Chef Cuistot Halfling peut jeter trois D6. Pour chaque 4+, l'équipe gagne une Relance d'Équipe supplémentaire pour la mi-temps et l'adversaire perd une Relance d'Équipe pour la mi-temps. On ne peut pas perdre ainsi les relances conférées par les Compétences, Traits et autres règles spéciales.
+Au début de chaque mi-temps, avant le [wiki=le-debut-d-une-phase#t-le-coup-d-envoi]Coup d'Envoi[/wiki], une équipe qui a acheté un Chef Cuistot Halfling peut jeter trois D6. Pour chaque 4+, l'équipe gagne une [wiki=principes-generaux#t-relances-d-equipe]Relance d'Équipe[/wiki] supplémentaire pour la mi-temps et l'adversaire perd une Relance d'Équipe pour la mi-temps.
+
+On ne peut pas perdre ainsi les relances conférées par les Compétences, Traits et autres règles spéciales.
 
 ---
 
@@ -253,10 +265,13 @@ Il est possible pour les deux équipes d'embaucher le même Arbitre Partial nomm
 Une équipe qui a embauché un Représentant de Ligue Louche gagne les bénéfices suivants :
 
 #### ŒIL ATTENTIF
-Immédiatement après qu'un joueur adverse a effectué une Action d'Agression, s'il n'a pas été Expulsé, jetez un D6. Sur 1-4, rien ne se passe. Sur 5+, le joueur adverse est immédiatement Expulsé.
+Immédiatement après qu'un joueur adverse a effectué une Action d'Agression, s'il n'a pas été [wiki=actions-d-agression#t-etre-expulse]Expulsé[/wiki], jetez un D6.
+
+- Sur 1-4, rien ne se passe.
+- Sur 5+, le joueur adverse est immédiatement Expulsé.
 
 #### "MOI JE N'AI RIEN VU !"
-Chaque fois que vous tentez de Contester la Décision, appliquez un modificateur de +1 au jet. Un jet de 1 naturel compte quand même comme "Dégagez !".
+Chaque fois que vous tentez de [wiki=actions-d-agression#t-contester-la-decision]Contester la Décision[/wiki], appliquez un modificateur de +1 au jet. Un jet de 1 naturel compte quand même comme "Dégagez !".
 
 ---
 
@@ -269,7 +284,9 @@ Chaque fois que vous tentez de Contester la Décision, appliquez un modificateur
 
 *Nombre de membres de staff sont devenus aussi célèbres que les joueurs qu'ils encadrent. La plupart d'entre eux sont si réputés qu'ils voyagent aux quatre coins du monde pour offrir leur expertise aux équipes en difficulté.*
 
-Le coût du Staff Célèbre dépend de son fonctionnement. Vous trouverez ici les règles et le coût de Josef Bugman, mais d'autres membres de Staff Célèbre nommés peuvent apparaître dans d'autres publications dédiées à Blood Bowl. Ces autres membres de Staff Célèbre ont leur propre entrée, qui liste leur coût, les équipes qui peuvent les embaucher et leurs règles spéciales. Il est possible pour les deux équipes d'embaucher le même membre de Staff Célèbre.
+Le coût du Staff Célèbre dépend de son fonctionnement. Vous trouverez ici les règles et le coût de Josef Bugman, mais d'autres membres de Staff Célèbre nommés peuvent apparaître dans d'autres publications dédiées à Blood Bowl. Ces autres membres de Staff Célèbre ont leur propre entrée, qui liste leur coût, les équipes qui peuvent les embaucher et leurs règles spéciales.
+
+Il est possible pour les deux équipes d'embaucher le même membre de Staff Célèbre.
 
 #### STAFF CÉLÈBRE : JOSEF BUGMAN
 #### 100 000 pièces d'or
@@ -279,10 +296,10 @@ Le coût du Staff Célèbre dépend de son fonctionnement. Vous trouverez ici le
 Une équipe qui a embauché Josef Bugman gagne les bénéfices suivants. De plus, elle ne peut pas recruter Josef Bugman en tant que Star Player :
 
 #### BUGMAN'S XXXXXX
-Pour la durée du match, appliquez un modificateur de +1 au jet chaque fois que vous faites un jet pour le rétablissement d'un joueur K.-O.
+Pour la durée du match, appliquez un modificateur de +1 au jet chaque fois que vous faites un jet pour le [wiki=la-fin-d-une-phase#t-retablissement-des-joueurs-k-o]rétablissement d'un joueur K.-O.[/wiki]
 
 #### SAGESSE DES NAINS
-Une fois par match, après que les équipes ont été placées mais avant le Coup d'Envoi, une équipe qui a embauché Josef Bugman peut retirer D3 de ses joueurs sur le terrain et les placer à nouveau selon toutes les restrictions habituelles.
+Une fois par match, après que les équipes ont été placées mais avant le [wiki=le-debut-d-une-phase#t-le-coup-d-envoi]Coup d'Envoi[/wiki], une équipe qui a embauché Josef Bugman peut retirer D3 de ses joueurs sur le terrain et les placer à nouveau selon toutes les restrictions habituelles.
 
 ---
 
@@ -295,11 +312,15 @@ Une fois par match, après que les équipes ont été placées mais avant le Cou
 
 *Pour chaque joueur contractuel, il y en a des dizaines d'autres prêts à revêtir un maillot contre rémunération. Ces mercenaires ne sont pas loyaux, mais ils n'hésitent pas à faire le sale boulot auquel rechigne le reste de l'équipe.*
 
-Toute équipe peut embaucher des Joueurs Mercenaires. Ce sont des joueurs issus de votre Fiche d'Équipe, mais ils coûtent 30 000 pièces d'or de plus. Par exemple, un Trois-quarts Humain Mercenaire coûte 80 000 pièces d'or : 50 000 pour son coût initial, plus 30 000 pour être un Mercenaire.
+Toute équipe peut embaucher des Joueurs Mercenaires. Ce sont des joueurs issus de votre Fiche d'Équipe, mais ils coûtent 30 000 pièces d'or de plus.
+
+[box]Par exemple, un Trois-quarts Humain Mercenaire coûte 80 000 pièces d'or : 50 000 pour son coût initial, plus 30 000 pour être un Mercenaire.[/box]
 
 Les Joueurs Mercenaires conservent le type de joueur auquel ils appartiennent, et ne peuvent donc pas servir à dépasser le nombre maximum d'un type de joueur donné pour votre équipe. Toutefois, les joueurs qui ratent leur prochain match ne comptent pas dans le nombre maximum de leur type de joueur pour leur équipe, et n'empêchent pas le recrutement d'un Joueur Mercenaire de leur type.
 
-Les Joueurs Mercenaires gagnent automatiquement le Trait Solitaire (4+) en plus de leurs Compétences et Traits habituels. Les Joueurs Mercenaires peuvent recevoir une unique Compétence Principale pour 50 000 pièces d'or. Contrairement aux Journaliers, on ne peut pas embaucher un Joueur Mercenaire à la Séquence d'Après Match.
+Les Joueurs Mercenaires gagnent automatiquement le Trait Solitaire (4+) en plus de leurs Compétences et Traits habituels.
+
+Les Joueurs Mercenaires peuvent recevoir une unique [wiki=profils-de-joueurs-et-tests-de-caracteristiques#t-11-principale-secondaire]Compétence Principale[/wiki] pour 50 000 pièces d'or. Contrairement aux [wiki=jeu-en-ligue#t-prendre-des-journaliers]Journaliers[/wiki], on ne peut pas embaucher un Joueur Mercenaire à la [wiki=jeu-en-ligue#t-sequence-d-apres-match]Séquence d'Après Match[/wiki].
 
 ---
 
@@ -318,7 +339,7 @@ Les Star Players qu'on doit recruter par paire comptent pour un seul choix de St
 
 Il est possible que les deux équipes aient embauché le même Star Player, auquel cas, les deux équipes peuvent aligner le Star Player: l'un d'eux est simplement un sosie très talentueux!
 
-Les Star Players ne peuvent pas gagner de Points de Star Players, être élu JDM, ni gagner d'Améliorations de Joueur, et les Jets d'Élimination qu'on fait contre eux n'ont pas de conséquence après la fin du match: les Star Players sont assez fortunés pour se payer les meilleurs traitements médicaux et sorts de résurrection !
+Les Star Players ne peuvent pas gagner de [wiki=jeu-en-ligue#t-gagner-des-points-de-star-player]Points de Star Players[/wiki], être élu [wiki=jeu-en-ligue#t-joueur-du-match]JDM[/wiki], ni gagner d'[wiki=jeu-en-ligue#t-amelioration-de-joueur]Améliorations de Joueur[/wiki], et les [wiki=armure-et-blessures#t-jets-d-elimination]Jets d'Élimination[/wiki] qu'on fait contre eux n'ont pas de conséquence après la fin du match: les Star Players sont assez fortunés pour se payer les meilleurs traitements médicaux et sorts de résurrection !
 
 La liste des Star Players disponibles se trouve en pages 193-196. Le profil de chaque Star Player indique quelles équipes peut les embaucher et combien de pièces d'or leur embauche coûte. Vous trouverez d'autres Star Players dans le PDF de Star Players sur warhammer-community.com
 
@@ -333,7 +354,9 @@ La liste des Star Players disponibles se trouve en pages 193-196. Le profil de c
 
 *Les Collèges de Magie sont de grands fans du Blood Bowl, et beaucoup de Sorciers s'intéressent de très près au sport. Certains d'entre eux en viennent à s'impliquer directement et se servent de leurs talents magiques pour aider une équipe particulière qui leur aurait graissé la patte.*
 
-Le coût des Sorciers varie. Nous vous fournissons ici les règles et le coût d'un Sorcier-sportif, mais d'autres Sorciers nommés peuvent apparaître dans d'autres publications dédiées à Blood Bowl. Les autres Sorciers ont leur propre entrée, qui liste leur coût, les équipes qui peuvent les embaucher et leurs règles spéciales. Il est possible pour les deux équipes d'embaucher le même Sorcier nommé.
+Le coût des Sorciers varie. Nous vous fournissons ici les règles et le coût d'un Sorcier-sportif, mais d'autres Sorciers nommés peuvent apparaître dans d'autres publications dédiées à Blood Bowl. Les autres Sorciers ont leur propre entrée, qui liste leur coût, les équipes qui peuvent les embaucher et leurs règles spéciales.
+
+Il est possible pour les deux équipes d'embaucher le même Sorcier nommé.
 
 #### SORCIER : SORCIER-SPORTIF
 #### 150 000 pièces d'or
@@ -343,12 +366,20 @@ Le coût des Sorciers varie. Nous vous fournissons ici les règles et le coût d
 Une fois par match, un Sorcier-sportif peut lancer un des deux sorts suivants :
 
 #### BOULE DE FEU
-À la fin de n'importe quel Tour, avant que le Tour suivant commence, vous pouvez choisir n'importe quelle case sur le terrain. Jetez un D6 pour chaque joueur sur ou adjacent à la case choisie. Sur 1-3, il évite la boule de feu rien ne se passe. Sur 4+, le joueur est touché par la boule de feu.
+À la fin de n'importe quel Tour, avant que le Tour suivant commence, vous pouvez choisir n'importe quelle case sur le terrain. Jetez un D6 pour chaque joueur sur ou adjacent à la case choisie.
 
-Tout joueur Debout touché par la boule de feu est immédiatement Plaqué et on applique un modificateur de +1 au Jet d'Armure. On fait immédiatement un Jet d'Armure pour tout joueur À Terre ou Sonné touché par une boule de feu, en appliquant un modificateur de +1 au Jet d'Armure. On doit toujours appliquer ces modificateurs.
+- Sur 1-3, il évite la boule de feu rien ne se passe.
+- Sur 4+, le joueur est touché par la boule de feu.
+
+Tout joueur [wiki=etat-des-joueurs#t-joueurs-debout]Debout[/wiki] touché par la boule de feu est immédiatement [wiki=etat-des-joueurs#t-etre-plaque]Plaqué[/wiki] et on applique un modificateur de +1 au Jet d'Armure. On fait immédiatement un Jet d'Armure pour tout joueur [wiki=etat-des-joueurs#t-a-terre]À Terre[/wiki] ou [wiki=etat-des-joueurs#t-sonne]Sonné[/wiki] touché par une boule de feu, en appliquant un modificateur de +1 au Jet d'Armure. On doit toujours appliquer ces modificateurs.
 
 #### ZAP !
-À la fin de n'importe quel Tour, avant que le Tour suivant commence, vous pouvez choisir n'importe quel joueur sur le terrain et jeter un D6. Si le jet sur le D6 est inférieur à la Force du joueur choisi, ou si le jet est un 1 naturel, alors rien ne se passe. Si le jet sur le D6 est supérieur ou égal à la Force du joueur choisi, ou si le jet est un 6 naturel, alors le joueur est changé en Grenouille. S'il était en possession du ballon, alors celui-ci Rebondit depuis sa case.
+À la fin de n'importe quel Tour, avant que le Tour suivant commence, vous pouvez choisir n'importe quel joueur sur le terrain et jeter un D6.
+
+- Si le jet sur le D6 est inférieur à la [wiki=profils-de-joueurs-et-tests-de-caracteristiques#t-6-f-force]Force[/wiki] du joueur choisi, ou si le jet est un 1 naturel, alors rien ne se passe.
+- Si le jet sur le D6 est supérieur ou égal à la Force du joueur choisi, ou si le jet est un 6 naturel, alors le joueur est changé en Grenouille.
+
+S'il était en possession du ballon, alors celui-ci [wiki=principes-generaux#t-ballons-rebondissants]Rebondit[/wiki] depuis sa case.
 
 Une Grenouille a le profil suivant :
 
@@ -356,7 +387,7 @@ Une Grenouille a le profil suivant :
 |---|---|---|---|---|---|---|
 | **Grenouille** (Grenouille, Spécial) | 5 | 1 | 2+ | - | 5+ | Esquive, Microbe, Minus, Sans Ballon, Saut, Très Longues Jambes |
 
-Si une Grenouille subit une Élimination, ne faites pas de Jet d'Élimination pour elle. À la place, elle subit automatiquement le résultat Commotion. On ne peut pas utiliser d'Apothicaire sur une Grenouille. À la fin de la Phase en cours, le joueur changé en Grenouille revient à la normale, sans effet secondaire, et est placé dans le Box des Réserves prêt pour la Phase suivante.
+Si une Grenouille subit une Élimination, ne faites pas de [wiki=armure-et-blessures#t-jets-d-elimination]Jet d'Élimination[/wiki] pour elle. À la place, elle subit automatiquement le résultat Commotion. On ne peut pas utiliser d'[wiki=armure-et-blessures#t-apothicaires]Apothicaire[/wiki] sur une Grenouille. À la fin de la Phase en cours, le joueur changé en Grenouille revient à la normale, sans effet secondaire, et est placé dans le [wiki=le-sol-sacre-de-nuffle#t-fosses]Box des Réserves[/wiki] prêt pour la Phase suivante.
 
 ---
 
@@ -384,11 +415,11 @@ At the end of any Turn, before the next Turn begins, you may select any square o
 
 #### (150 000 pièces d'or) Disponible pour toute équipe
 
-Une fois par match, une Damoiselle Bretonnienne peut lancer soit Zap ! (voir page 149 du livre de règles de Blood Bowl), soit Vents Violents :
+Une fois par match, une Damoiselle Bretonnienne peut lancer soit [wiki=sorcier#t-zap]Zap ![/wiki] (voir page 149 du livre de règles de Blood Bowl), soit Vents Violents :
 
 #### Vents Violents
 
-À la fin de n'importe quel Tour, avant que le Tour suivant ne commence, vous pouvez choisir n'importe quelle case du terrain. Jetez un D6 pour chaque joueur qui se trouve dans la case choisie ou qui lui est adjacent. Pour les joueurs adjacents, sur un résultat de 2+, le joueur est Repoussé en s'éloignant de la case choisie, dans une case de votre choix. Pour un joueur dans la case choisie, sur un résultat de 4+, il est immédiatement Plaqué. Sur tout autre résultat, il ne se passe rien.
+À la fin de n'importe quel Tour, avant que le Tour suivant ne commence, vous pouvez choisir n'importe quelle case du terrain. Jetez un D6 pour chaque joueur qui se trouve dans la case choisie ou qui lui est adjacent. Pour les joueurs adjacents, sur un résultat de 2+, le joueur est [wiki=actions-de-blocage#t-repousse]Repoussé[/wiki] en s'éloignant de la case choisie, dans une case de votre choix. Pour un joueur dans la case choisie, sur un résultat de 4+, il est immédiatement [wiki=etat-des-joueurs#t-etre-plaque]Plaqué[/wiki]. Sur tout autre résultat, il ne se passe rien.
 
 **Notes du wiki (pas le texte officiel)** :
 
@@ -416,7 +447,7 @@ Once per game, if a team has Bretonnian Pastries and a player on the team has be
 
 #### (15 000 pièces d'or) Disponible pour toute équipe
 
-Une fois par match, si une équipe a des Pâtisseries Bretonniennes et qu'un joueur de l'équipe a été mis K.-O., le Coach peut annoncer qu'il utilise les Pâtisseries Bretonniennes. Le Coach jette un D6 et, sur 2+, le joueur est placé à la place dans le Box des Réserves de sa Fosse. Sur un 1 naturel, le joueur se réveille, mange la pâtisserie et sombre aussitôt dans un coma digestif : il reste K.-O. et les Pâtisseries sont perdues.
+Une fois par match, si une équipe a des Pâtisseries Bretonniennes et qu'un joueur de l'équipe a été mis [wiki=la-fin-d-une-phase#t-retablissement-des-joueurs-k-o]K.-O.[/wiki], le Coach peut annoncer qu'il utilise les Pâtisseries Bretonniennes. Le Coach jette un D6 et, sur 2+, le joueur est placé à la place dans le [wiki=le-sol-sacre-de-nuffle#t-fosses]Box des Réserves de sa Fosse[/wiki]. Sur un 1 naturel, le joueur se réveille, mange la pâtisserie et sombre aussitôt dans un coma digestif : il reste K.-O. et les Pâtisseries sont perdues.
 
 **Notes du wiki (pas le texte officiel)** :
 
@@ -463,10 +494,10 @@ Une fois par match, au début de son tour d'équipe, une équipe qui a acheté u
 |---|---|
 | 1 | **Malédiction Impie :** Désignez au hasard deux de vos joueurs sur le terrain. Pour la durée de la Phase, ces joueurs réduisent leur M et leur AR de 1. |
 | 2 | **Bénédiction de Ptra :** Désignez au hasard deux de vos joueurs sur le terrain. Pour la durée de la Phase, ces joueurs gagnent la Compétence Présence Perturbante. |
-| 3 | **Bénédiction de Basth :** Choisissez un de vos joueurs sur le terrain. Une fois pendant la Phase, quand ce joueur rate un Jet d'Esquive, vous pouvez choisir de le réussir à la place. |
+| 3 | **Bénédiction de Basth :** Choisissez un de vos joueurs sur le terrain. Une fois pendant la Phase, quand ce joueur rate un [wiki=actions-de-mouvement#t-esquiver]Jet d'Esquive[/wiki], vous pouvez choisir de le réussir à la place. |
 | 4 | **Bénédiction de Qu'aph :** Désignez au hasard un de vos joueurs sur le terrain. Pour la durée de la Phase, ce joueur gagne le Trait Farceur. |
 | 5 | **Bénédiction de Gehep :** Désignez au hasard un de vos joueurs sur le terrain. Pour la durée de la Phase, ces joueurs augmentent leur AR de 1 et gagnent la Compétence Châtaigne. |
-| 6 | **Bénédictions de Khsar :** Jusqu'à la fin du tour d'équipe, tous les joueurs de votre équipe augmentent leur M de 1. Cependant, à la fin de la Phase, désignez au hasard un joueur qui était sur le terrain à la fin de la Phase. Le joueur désigné est placé dans le Box des Réserves et ne peut pas être placé sur le terrain à la Phase suivante. |
+| 6 | **Bénédictions de Khsar :** Jusqu'à la fin du tour d'équipe, tous les joueurs de votre équipe augmentent leur M de 1. Cependant, à la fin de la Phase, désignez au hasard un joueur qui était sur le terrain à la fin de la Phase. Le joueur désigné est placé dans le [wiki=le-sol-sacre-de-nuffle#t-fosses]Box des Réserves[/wiki] et ne peut pas être placé sur le terrain à la Phase suivante. |
 
 **Notes du wiki (pas le texte officiel)** :
 

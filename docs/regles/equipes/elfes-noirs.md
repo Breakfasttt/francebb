@@ -8,12 +8,16 @@
 - **Ligues** : Ligue des Royaumes Elfiques
 
 #### ÉQUIPES CÉLÈBRES : NAGGAROTH NIGHTMARES, DARKSIDE COWBOYS, DARK ARK SERPENTS
-Les Elfes Noirs ont tourné le dos aux valeurs elfiques traditionnelles de noblesse, de beau jeu, de passes gracieuses et de soin outrageusement maniaque porté à l'apparence. Au lieu de ça, ils cherchent activement la puissance et la gloire, et ne craignent pas d'aller au contact de l'adversaire sur le terrain. En raison de leur nature agressive, les équipes d'Elfes Noirs optent pour un style tout en course et rapidité. Une fois la balle en main, ils la transmettent au joueur le plus rapide, pendant que les autres membres de l'équipe emploient les piques qui ornent leurs armures pour enfoncer la ligne adverse. Ces équipes recrutent également les joueurs de Blood Bowl les plus vicieux qui soient en la présence des Assassins, afin que les cibles clés soient rapidement mises hors d'état de nuire, pendant que les Furies déchaînent leur férocité légendaire contre tous les malheureux qui se retrouvent à devoir les marquer !
+Les Elfes Noirs ont tourné le dos aux valeurs elfiques traditionnelles de noblesse, de beau jeu, de passes gracieuses et de soin outrageusement maniaque porté à l'apparence. Au lieu de ça, ils cherchent activement la puissance et la gloire, et ne craignent pas d'aller au contact de l'adversaire sur le terrain.
 
-**LIGUES :** Ligue des Royaumes Elfiques
+En raison de leur nature agressive, les équipes d'Elfes Noirs optent pour un style tout en course et rapidité. Une fois la balle en main, ils la transmettent au joueur le plus rapide, pendant que les autres membres de l'équipe emploient les piques qui ornent leurs armures pour enfoncer la ligne adverse.
+
+Ces équipes recrutent également les joueurs de Blood Bowl les plus vicieux qui soient en la présence des Assassins, afin que les cibles clés soient rapidement mises hors d'état de nuire, pendant que les Furies déchaînent leur férocité légendaire contre tous les malheureux qui se retrouvent à devoir les marquer !
+
+[box]**LIGUES :** Ligue des Royaumes Elfiques
 **RÈGLES SPÉCIALES :** Néant
 
-0-8 relances d'équipe : 50 000 pièces d'or chacune. Apothicaire : OUI
+0-8 relances d'équipe : 50 000 pièces d'or chacune. [wiki=armure-et-blessures#t-apothicaires]Apothicaire[/wiki] : OUI[/box]
 
 **Notes du wiki (pas le texte officiel)** :
 

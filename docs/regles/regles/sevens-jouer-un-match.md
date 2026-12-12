@@ -78,7 +78,7 @@ Whenever a Coach attempts to Argue the Call, use the following table instead of 
 | D6 | Result |
 |---|---|
 | 1‑4 | **"I Don't Care!":** The referee is not interested in your argument and sticks to their decision. The player is still Sent-off. |
-| 5‑6 | **"Well, When You Put It Like That...":** You make some good points and the referee is swayed. The player is placed back in the square they were in and is not Sent-off, though a Turnover is still caused. |
+| 5‑6 | **"Well, When You Put It Like That...":** You make some good points and the referee is swayed. The player is placed back in the square they were in and is not Sent-off, though a [wiki=principes-generaux#t-le-turnover]Turnover[/wiki] is still caused. |
 
 #### Throw-ins
 
@@ -98,7 +98,7 @@ Nous avons mentionné plus tôt que le Blood Bowl Sevens suit les règles standa
 
 #### Placement
 
-Lors du placement de ses joueurs, chaque équipe doit choisir sept joueurs pour qu'ils participent à la Phase, ou autant de joueurs que possible si elle en a moins de sept disponibles. Chaque joueur qui n'a pas été choisi afin d'être placé pour la Phase est mis dans le Box des Réserves. Une équipe ne peut pas placer plus de sept joueurs au début d'une Phase.
+Lors du [wiki=le-debut-d-une-phase#t-placement]placement[/wiki] de ses joueurs, chaque équipe doit choisir sept joueurs pour qu'ils participent à la Phase, ou autant de joueurs que possible si elle en a moins de sept disponibles. Chaque joueur qui n'a pas été choisi afin d'être placé pour la Phase est mis dans le Box des Réserves. Une équipe ne peut pas placer plus de sept joueurs au début d'une Phase.
 
 L'équipe qui engage doit se placer d'abord, suivie de l'équipe qui réceptionne. Les équipes se placent comme suit :
 
@@ -107,33 +107,33 @@ L'équipe qui engage doit se placer d'abord, suivie de l'équipe qui réceptionn
 - Chaque équipe doit placer un minimum de trois joueurs dans le Champ Centre, directement adjacents à sa propre Ligne d'Engagement.
 - Aucune des deux équipes ne peut placer de joueurs dans le No Man's Land, en aucune circonstance.
 
-Si une équipe est incapable de placer trois joueurs ou plus sur sa Ligne d'Engagement lors de n'importe quelle Séquence de Début de Phase, alors elle peut choisir de Concéder sans Pénalité. Ceci fonctionne exactement comme décrit en page 101 du *Livre de règles de Blood Bowl*, y compris en Jeu en Ligue.
+Si une équipe est incapable de placer trois joueurs ou plus sur sa Ligne d'Engagement lors de n'importe quelle [wiki=le-debut-d-une-phase#t-sequence-de-debut-de-phase]Séquence de Début de Phase[/wiki], alors elle peut choisir de [wiki=jeu-en-ligue#t-conceder-sans-penalite]Concéder sans Pénalité[/wiki]. Ceci fonctionne exactement comme décrit en page 101 du *Livre de règles de Blood Bowl*, y compris en Jeu en Ligue.
 
 Si une équipe incapable de placer trois joueurs ou plus sur sa Ligne d'Engagement souhaite poursuivre coûte que coûte, alors tous les joueurs disponibles doivent être placés sur la Ligne d'Engagement, comme décrit ci-dessus ; et nul doute qu'ils prieront Nuffle pour une forme de miracle !
 
 #### Le Coup d'Envoi
 
-Comme les joueurs désignés pour botter le ballon ne sont généralement pas très doués pour cela, il y a un petit changement dans le fonctionnement du coup d'envoi au Blood Bowl Sevens. Quand vous jetez les dés pour faire Dévier le Coup d'Envoi, jetez deux D6 pour la distance et utilisez le résultat le plus bas. Ceci représente le fait que les joueurs qui engagent sont tout simplement incapables de mettre autant de puissance dans leurs coups de pied, et causera aussi moins de Remises en Jeu.
+Comme les joueurs désignés pour botter le ballon ne sont généralement pas très doués pour cela, il y a un petit changement dans le fonctionnement du [wiki=le-debut-d-une-phase#t-le-coup-d-envoi]coup d'envoi[/wiki] au Blood Bowl Sevens. Quand vous jetez les dés pour faire [wiki=principes-generaux#t-devier]Dévier[/wiki] le Coup d'Envoi, jetez deux D6 pour la distance et utilisez le résultat le plus bas. Ceci représente le fait que les joueurs qui engagent sont tout simplement incapables de mettre autant de puissance dans leurs coups de pied, et causera aussi moins de [wiki=le-debut-d-une-phase#t-remises-en-jeu]Remises en Jeu[/wiki].
 
 De plus, si après avoir Dévié, le ballon a atterri dans le No Man's Land, cela ne cause pas de Remise en Jeu. Une Remise en Jeu n'a lieu que si le ballon quitte le terrain, ou franchit la Ligne d'Engagement de l'équipe qui engage.
 
 #### Le Tableau des Événements de Coup d'Envoi
 
-Le Tableau des Événements de Coup d'Envoi a été légèrement modifié pour mieux s'adapter au Blood Bowl Sevens.
+Le [wiki=le-debut-d-une-phase#t-tableau-des-evenements-de-coup-d-envoi]Tableau des Événements de Coup d'Envoi[/wiki] a été légèrement modifié pour mieux s'adapter au Blood Bowl Sevens.
 
 | 2D6 | Événement de Coup d'Envoi |
 |---|---|
 | 2 | **À Mort l'Arbitre :** Chaque équipe reçoit immédiatement 1 Coup de Pouce de Pot-de-vin gratuit. Ce Pot-de-vin doit être utilisé avant la fin du match, ou bien il est perdu. |
 | 3 | **Temps Mort :** Si le Marqueur de Tour de l'équipe qui engage est sur le 5 ou le 6 de la mi-temps, reculez de 1 case le Marqueur de Tour des deux équipes. Sinon, avancez de 1 case le Marqueur de Tour des deux équipes. |
-| 4 | **Solide Défense :** Le Coach de l'équipe qui engage choisit jusqu'à D3+1 joueurs Démarqués de son équipe. Les joueurs choisis peuvent immédiatement se déplacer de 1 case dans n'importe quelle direction, même si cela les fait entrer dans le No Man's Land. |
+| 4 | **Solide Défense :** Le Coach de l'équipe qui engage choisit jusqu'à D3+1 joueurs [wiki=etat-des-joueurs#t-joueurs-demarques]Démarqués[/wiki] de son équipe. Les joueurs choisis peuvent immédiatement se déplacer de 1 case dans n'importe quelle direction, même si cela les fait entrer dans le No Man's Land. |
 | 5 | **Chandelle :** Si le ballon doit atterrir sur une case située dans la zone entre la Zone d'En-but et la Ligne d'Engagement de l'équipe qui réceptionne (mais pas dans le No Man's Land), alors 1 joueur Démarqué de l'équipe qui réceptionne peut immédiatement être placé sur la case sur laquelle le ballon va atterrir. |
-| 6 | **Fans en Folie :** Chaque Coach jette un D6 et y ajoute le nombre de Cheerleaders sur sa Fiche d'Équipe. La première Action de Blocage effectuée lors du prochain Tour du Coach qui a obtenu le résultat le plus élevé reçoit un Soutien Offensif supplémentaire. Si les deux Coachs obtiennent le même résultat, les deux reçoivent ce bénéfice lors de leur prochain Tour. |
-| 7 | **Coaching Brillant :** Chaque Coach jette un D6 et y ajoute le nombre de Coachs Assistants sur sa Fiche d'Équipe. Le Coach qui a obtenu le total le plus élevé, ou les deux Coachs en cas d'égalité, gagne immédiatement une Relance d'Équipe gratuite pour la Phase à venir. Si cette Relance d'Équipe gratuite n'a pas été utilisée avant la fin de la Phase, elle est perdue. |
-| 8 | **Météo Capricieuse :** Faites immédiatement un nouveau jet sur le Tableau de Météo. Si le nouveau résultat est Conditions Idéales, le ballon Valdingue (3) dans les airs avant d'atterrir. |
+| 6 | **Fans en Folie :** Chaque Coach jette un D6 et y ajoute le nombre de [wiki=recruter-une-equipe#t-cheerleaders]Cheerleaders[/wiki] sur sa Fiche d'Équipe. La première Action de Blocage effectuée lors du prochain Tour du Coach qui a obtenu le résultat le plus élevé reçoit un [wiki=actions-de-blocage#t-soutiens-offensifs]Soutien Offensif[/wiki] supplémentaire. Si les deux Coachs obtiennent le même résultat, les deux reçoivent ce bénéfice lors de leur prochain Tour. |
+| 7 | **Coaching Brillant :** Chaque Coach jette un D6 et y ajoute le nombre de [wiki=recruter-une-equipe#t-coachs-assistants]Coachs Assistants[/wiki] sur sa Fiche d'Équipe. Le Coach qui a obtenu le total le plus élevé, ou les deux Coachs en cas d'égalité, gagne immédiatement une [wiki=principes-generaux#t-relances-d-equipe]Relance d'Équipe[/wiki] gratuite pour la Phase à venir. Si cette Relance d'Équipe gratuite n'a pas été utilisée avant la fin de la Phase, elle est perdue. |
+| 8 | **Météo Capricieuse :** Faites immédiatement un nouveau jet sur le [wiki=un-match-en-deux-mi-temps#t-tableau-de-meteo]Tableau de Météo[/wiki]. Si le nouveau résultat est Conditions Idéales, le ballon [wiki=principes-generaux#t-valdinguer]Valdingue[/wiki] (3) dans les airs avant d'atterrir. |
 | 9 | **Surprise :** Le Coach de l'équipe qui réceptionne choisit jusqu'à D3+1 joueurs Démarqués de son équipe. Les joueurs choisis peuvent immédiatement se déplacer de 1 case dans n'importe quelle direction, même si cela les fait entrer dans le No Man's Land. |
-| 10 | **Charge ! :** Le Coach de l'équipe qui engage choisit jusqu'à D3+1 joueurs Démarqués de son équipe. Les joueurs choisis peuvent alors être activés, un à la fois, exactement comme si c'était le Tour de leur équipe, et faire une Action de Mouvement gratuite. 1 des joueurs choisis peut à la place faire une Action de Blitz gratuite, 1 peut faire une Action de Lancer de Coéquipier gratuite, et 1 peut faire une Action de Botter de Coéquipier gratuite. Si un des joueurs choisis Chute ou est Plaqué à son activation, on ne peut plus activer de joueurs choisis et la Charge prend fin. |
+| 10 | **Charge ! :** Le Coach de l'équipe qui engage choisit jusqu'à D3+1 joueurs Démarqués de son équipe. Les joueurs choisis peuvent alors être activés, un à la fois, exactement comme si c'était le Tour de leur équipe, et faire une Action de Mouvement gratuite. 1 des joueurs choisis peut à la place faire une Action de Blitz gratuite, 1 peut faire une Action de Lancer de Coéquipier gratuite, et 1 peut faire une Action de Botter de Coéquipier gratuite. Si un des joueurs choisis [wiki=etat-des-joueurs#t-chuter]Chute[/wiki] ou est [wiki=etat-des-joueurs#t-etre-plaque]Plaqué[/wiki] à son activation, on ne peut plus activer de joueurs choisis et la Charge prend fin. |
 | 11 | **En-cas Suspect :** Chaque Coach jette un D6. Le Coach au résultat le plus bas, ou les deux Coachs en cas d'égalité, désigne au hasard 1 de ses joueurs sur le terrain et jette un D6. Sur 2+, l'en-cas d'avant Phase du joueur n'est pas bien passé, et pour la durée de la Phase, le joueur réduit de 1 son M et son AR. Sur 1, l'en-cas d'avant Phase du joueur ne lui a vraiment pas réussi ; placez le joueur dans le Box des Réserves tandis qu'il passe le reste de la Phase enfermé dans les latrines ! |
-| 12 | **Invasion du Terrain :** Chaque Coach jette un D6 et y ajoute son Facteur de Popularité. Le Coach au résultat le plus bas, ou les deux Coachs en cas d'égalité, désigne au hasard 1 de ses joueurs sur le terrain. Les joueurs choisis sont immédiatement Mis à Terre et deviennent Sonnés. |
+| 12 | **Invasion du Terrain :** Chaque Coach jette un D6 et y ajoute son [wiki=un-match-en-deux-mi-temps#t-facteur-de-popularite]Facteur de Popularité[/wiki]. Le Coach au résultat le plus bas, ou les deux Coachs en cas d'égalité, désigne au hasard 1 de ses joueurs sur le terrain. Les joueurs choisis sont immédiatement [wiki=etat-des-joueurs#t-mis-a-terre]Mis à Terre[/wiki] et deviennent [wiki=etat-des-joueurs#t-sonne]Sonnés[/wiki]. |
 
 #### Blessures
 
@@ -144,10 +144,10 @@ Au lieu du Tableau de Blessure standard du *Livre de règles de Blood Bowl*, les
 | 2D6 | Résultat |
 |---|---|
 | 2‑7 | **Sonné :** Le joueur est immédiatement Sonné. |
-| 8‑9 | **K.-O. :** Le joueur est immédiatement K.-O. Retirez-le du terrain et placez-le dans le Box des Joueurs K.-O. de sa Fosse. |
-| 10 | **Amoché :** Le joueur subit une Élimination. Retirez-le du terrain et placez-le dans le Box des Joueurs Éliminés de son équipe. Ne faites pas de Jet d'Élimination pour lui : à la place, il rate simplement le reste de ce match, mais ne subit aucun autre effet. |
+| 8‑9 | **K.-O. :** Le joueur est immédiatement K.-O. Retirez-le du terrain et placez-le dans le Box des Joueurs K.-O. de sa [wiki=le-sol-sacre-de-nuffle#t-fosses]Fosse[/wiki]. |
+| 10 | **Amoché :** Le joueur subit une Élimination. Retirez-le du terrain et placez-le dans le Box des Joueurs Éliminés de son équipe. Ne faites pas de [wiki=armure-et-blessures#t-jets-d-elimination]Jet d'Élimination[/wiki] pour lui : à la place, il rate simplement le reste de ce match, mais ne subit aucun autre effet. |
 | 11 | **Blessure Sérieuse :** Le joueur subit une Élimination. Retirez-le du terrain et placez-le dans le Box des Joueurs Éliminés de son équipe. Ne faites pas de Jet d'Élimination pour lui : à la place, il rate simplement le reste de ce match et, en Jeu en Ligue, doit aussi rater son prochain match. |
-| 12 | **Mort :** Le joueur subit une Élimination. Retirez-le du terrain et placez-le dans le Box des Joueurs Éliminés de son équipe. Ne faites pas de Jet d'Élimination pour lui : il est mort et ne prend plus part au match. En Jeu en Ligue, retirez définitivement le joueur de sa Liste d'Équipe. |
+| 12 | **Mort :** Le joueur subit une Élimination. Retirez-le du terrain et placez-le dans le Box des Joueurs Éliminés de son équipe. Ne faites pas de Jet d'Élimination pour lui : il est mort et ne prend plus part au match. En Jeu en Ligue, retirez définitivement le joueur de sa [wiki=recruter-une-equipe#t-listes-d-equipe]Liste d'Équipe[/wiki]. |
 
 #### Tableau de Blessure de Minus du Blood Bowl Sevens
 
@@ -165,16 +165,16 @@ Les arbitres corrects sont difficiles à trouver dans le monde du Blood Bowl, d'
 
 Par conséquent, les arbitres des matchs de Blood Bowl Sevens ont tendance à ne pas voir les tactiques les plus retorses que certaines équipes tenteront d'employer, et n'ont certainement pas le pouvoir d'expulser les coachs d'équipe en colère, si ceux-ci n'apprécient pas leurs décisions !
 
-Chaque fois qu'un Coach tente de Contester la Décision, utilisez le tableau suivant au lieu de celui du *Livre de règles de Blood Bowl*.
+Chaque fois qu'un Coach tente de [wiki=actions-d-agression#t-contester-la-decision]Contester la Décision[/wiki], utilisez le tableau suivant au lieu de celui du *Livre de règles de Blood Bowl*.
 
 | D6 | Résultat |
 |---|---|
-| 1‑4 | **« Je m'en fiche ! » :** L'arbitre se fiche de vos arguments et reste sur sa décision. Le joueur est quand même Expulsé. |
-| 5‑6 | **« Ah oui, présenté comme ça... » :** Certains de vos arguments font mouche, et l'arbitre se laisse influencer. Le joueur est replacé sur la case où il était et n'est pas Expulsé, même si cela provoque quand même un Turnover. |
+| 1‑4 | **« Je m'en fiche ! » :** L'arbitre se fiche de vos arguments et reste sur sa décision. Le joueur est quand même [wiki=actions-d-agression#t-etre-expulse]Expulsé[/wiki]. |
+| 5‑6 | **« Ah oui, présenté comme ça... » :** Certains de vos arguments font mouche, et l'arbitre se laisse influencer. Le joueur est replacé sur la case où il était et n'est pas Expulsé, même si cela provoque quand même un [wiki=principes-generaux#t-le-turnover]Turnover[/wiki]. |
 
 #### Renvois
 
-Du fait de la taille réduite du terrain, quand un Renvoi est nécessaire, ne jetez pas 2D6. Jetez plutôt un seul D6 et ajoutez 2 au résultat. Toutes les autres règles associées aux Renvois restent inchangées.
+Du fait de la taille réduite du terrain, quand un [wiki=actions-de-passe#t-renvois]Renvoi[/wiki] est nécessaire, ne jetez pas 2D6. Jetez plutôt un seul D6 et ajoutez 2 au résultat. Toutes les autres règles associées aux Renvois restent inchangées.
 
 #### Vétérans
 
@@ -182,7 +182,7 @@ Les joueurs qui jouent au Blood Bowl Sevens sont, au mieux, résolument moyens. 
 
 Quand vous établissez la Liste d'Équipe d'une équipe de Blood Bowl Sevens, vous devez choisir un joueur de votre équipe pour être votre Vétéran. Il doit s'agir d'un Trois-quarts. Votre Vétéran réduit immédiatement de 1 son M (à cause de tous les coups qu'il a encaissés au cours de sa carrière) ; toutefois, il gagne aussi la capacité suivante :
 
-Une fois par match, quand votre Vétéran rate un ramassage du ballon, une réception du ballon ou une Action de Passe, ou qu'il devrait être Plaqué par sa propre Action de Blocage, il peut relancer les dés.
+Une fois par match, quand votre Vétéran rate un [wiki=actions-de-mouvement#t-ramasser-le-ballon]ramassage du ballon[/wiki], une [wiki=actions-de-passe#t-receptionner-le-ballon]réception du ballon[/wiki] ou une Action de Passe, ou qu'il devrait être Plaqué par sa propre Action de Blocage, il peut relancer les dés.
 
 **Notes du wiki (pas le texte officiel)** :
 

@@ -9,14 +9,16 @@
 - **Ligues** : Clash du Chaos
 
 #### ÉQUIPES CÉLÈBRES : DOOM LORDS, EVERCHOSEN, SKULLS OF KATAM
-Le Blood Bowl semble encore plus populaire chez les adorateurs des Dieux du Chaos que chez les peuples civilisés. Cela tient peut-être à l'allure de secte des clubs de supporters, à la violence constante sur le terrain et en dehors, ou aux fanions bariolés aux couleurs d'un des quatre Dieux du Chaos. En tout cas, partout où on joue au Blood Bowl, leurs supporters vociférants amateurs de violence gratuite ne sont jamais bien loin! Les équipes d'Élus du Chaos sont principalement composées d'Hommes-bêtes, ces mutants hideux qui ont quitté leurs forêts pour une vie de sport, auxquels viennent s'ajouter des Élus surhumains, des Minotaures assoiffés de sang, de sinistres Ogres ou de fétides Trolls, tous déterminés à prouver leur valeur sur le terrain en écrasant tous leurs adversaires au nom de leur divinité tutélaire.
+Le Blood Bowl semble encore plus populaire chez les adorateurs des Dieux du Chaos que chez les peuples civilisés. Cela tient peut-être à l'allure de secte des clubs de supporters, à la violence constante sur le terrain et en dehors, ou aux fanions bariolés aux couleurs d'un des quatre Dieux du Chaos. En tout cas, partout où on joue au Blood Bowl, leurs supporters vociférants amateurs de violence gratuite ne sont jamais bien loin!
 
-**LIGUES :** Clash du Chaos
+Les équipes d'Élus du Chaos sont principalement composées d'Hommes-bêtes, ces mutants hideux qui ont quitté leurs forêts pour une vie de sport, auxquels viennent s'ajouter des Élus surhumains, des Minotaures assoiffés de sang, de sinistres Ogres ou de fétides Trolls, tous déterminés à prouver leur valeur sur le terrain en écrasant tous leurs adversaires au nom de leur divinité tutélaire.
+
+[box]**LIGUES :** Clash du Chaos
 **RÈGLES SPÉCIALES :** Favoris de (au choix)
 
 Une équipe d'Élus du Chaos peut inclure un seul Gros Bras, choisi parmi les suivants :
 
-0-8 relances d'équipes : 50 000 pièces d'or chacune. Apothicaire : OUI
+0-8 relances d'équipes : 50 000 pièces d'or chacune. [wiki=armure-et-blessures#t-apothicaires]Apothicaire[/wiki] : OUI[/box]
 
 **Notes du wiki (pas le texte officiel)** :
 

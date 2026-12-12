@@ -5,7 +5,7 @@
 **Un vrai match de Blood Bowl est un événement effréné, où des arbitres s'efforcent de constamment maîtriser le marasme qui s'est emparé du terrain et tentent d'exercer une once de contrôle sur les joueurs. Sur une table de jeu, le match est divisé en une série de Rounds et de Tours, afin que les Coachs ne perdent pas le fil de la partie et que tout le monde sache exactement ce qu'il se passe. À chaque Round, un Coach aura un Tour où il pourra activer ses joueurs et leur faire effectuer des actions, et profiter d'un peu d'ordre et de contrôle lors d'un match de Blood Bowl autrement totalement chaotique !**
 
 #### ROUNDS
-Chaque mi-temps d'un match de Blood Bowl est divisée en huit Rounds. À chaque Round, les deux Coachs auront un Tour. Vous entendrez souvent des Coachs en parler comme du "Tour 1 du Coach A". Ceci veut dire qu'il s'agit du Tour du Coach A lors du premier Round de la mi-temps. Ainsi, chaque équipe aura huit Tours à chaque mi-temps.
+Chaque [wiki=principes-generaux#t-mi-temps-rounds-et-tours]mi-temps[/wiki] d'un match de Blood Bowl est divisée en huit Rounds. À chaque Round, les deux Coachs auront un Tour. Vous entendrez souvent des Coachs en parler comme du "Tour 1 du Coach A". Ceci veut dire qu'il s'agit du Tour du Coach A lors du premier Round de la mi-temps. Ainsi, chaque équipe aura huit Tours à chaque mi-temps.
 
 Lors de chaque Round, l'équipe qui a réceptionné le ballon au début de la mi-temps aura le premier Tour, suivie par l'équipe qui a engagé. Ceci se poursuit jusqu'à ce que chaque équipe ait joué huit Tours pour la mi-temps.
 
@@ -13,15 +13,15 @@ Au début de la deuxième mi-temps, l'équipe qui a réceptionné le ballon au d
 
 Si une Phase se termine par un Touchdown, alors l'équipe qui a marqué le Touchdown engagera en bottant le ballon à l'adversaire avant que le Tour suivant commence.
 
-***Par exemple :** L'équipe bretonnienne réceptionne le ballon au début de la première mi-temps, ce qui signifie qu'elle a le premier Tour à chaque Round. Elle marque un Touchdown lors de son Tour 5, ce qui met fin à son Tour, et à la Phase. Les équipes se placent à nouveau et l'équipe bretonnienne engagera face à l'équipe de Rois des Tombes. Le jeu reprend avec le Tour 5 des Rois des Tombes.*
+[box]**Par exemple :** L'équipe bretonnienne réceptionne le ballon au début de la première mi-temps, ce qui signifie qu'elle a le premier Tour à chaque Round. Elle marque un Touchdown lors de son Tour 5, ce qui met fin à son Tour, et à la Phase. Les équipes se placent à nouveau et l'équipe bretonnienne engagera face à l'équipe de Rois des Tombes. Le jeu reprend avec le Tour 5 des Rois des Tombes.[/box]
 
 #### TOURS
-Pendant le Tour de chaque Coach, celui-ci aura l'occasion d'activer chacun de ses joueurs l'un après l'autre jusqu'à les avoir tous activés, ou jusqu'à ce qu'un Turnover survienne. Lors du Tour d'une équipe, on parle de celle-ci comme de l'équipe active, et de l'autre équipe comme l'équipe adverse ou l'équipe inactive.
+Pendant le Tour de chaque Coach, celui-ci aura l'occasion d'activer chacun de ses joueurs l'un après l'autre jusqu'à les avoir tous activés, ou jusqu'à ce qu'un [wiki=principes-generaux#t-le-turnover]Turnover[/wiki] survienne. Lors du Tour d'une équipe, on parle de celle-ci comme de l'équipe active, et de l'autre équipe comme l'équipe adverse ou l'équipe inactive.
 
-La première chose qu'une équipe doit faire à chaque Tour est d'avancer son Marqueur de Tour d'une case. C'est important, car chaque Coach sait ainsi exactement de quel Tour il s'agit. Si votre adversaire l'oublie, il convient de lui signaler courtoisement de le faire.
+La première chose qu'une équipe doit faire à chaque Tour est d'avancer son [wiki=l-equipement-du-sport#t-marqueur-de-tour]Marqueur de Tour[/wiki] d'une case. C'est important, car chaque Coach sait ainsi exactement de quel Tour il s'agit. Si votre adversaire l'oublie, il convient de lui signaler courtoisement de le faire.
 
 #### ACTIVATION DES JOUEURS
-Pendant votre Tour, vous pouvez activer chacun de vos joueurs une seule fois, à l'exception des joueurs qui ont commencé le Tour Sonné. Dans l'idéal, vous pourrez activer chaque joueur tour à tour sans problème ; toutefois, il n'est pas rare que le tour se termine par un Turnover avant que tous les joueurs aient été activés, alors prenez garde à l'ordre dans lequel vous activez vos joueurs !
+Pendant votre Tour, vous pouvez activer chacun de vos joueurs une seule fois, à l'exception des joueurs qui ont commencé le Tour [wiki=etat-des-joueurs#t-sonne]Sonné[/wiki]. Dans l'idéal, vous pourrez activer chaque joueur tour à tour sans problème ; toutefois, il n'est pas rare que le tour se termine par un Turnover avant que tous les joueurs aient été activés, alors prenez garde à l'ordre dans lequel vous activez vos joueurs !
 
 Quand vous activez un joueur, vous devez annoncer le type d'Action qu'il va effectuer. Pendant son activation, le joueur sera appelé le joueur actif. Vous ne pouvez pas changer d'avis sur l'Action annoncée lors de l'activation d'un joueur. Toutefois, vous n'êtes pas obligé d'annoncer l'Action si vous ne souhaitez plus l'effectuer, mais le joueur comptera comme ayant annoncé cette Action même s'il ne la résout pas. Ce point est important, car on ne peut annoncer certaines actions qu'une seule fois par Tour.
 
@@ -30,10 +30,10 @@ Si un joueur annonce une Action qu'on ne peut annoncer qu'une seule fois par Tou
 Voici ci-après la liste des Actions qu'un joueur peut annoncer lorsqu'on l'active, ainsi qu'une brève description de ce qu'elles font. Elles seront décrites plus en détail plus loin dans cette section.
 
 #### ACTION DE MOUVEMENT
-Probablement l'Action la plus basique de toutes, une Action de Mouvement permet à un joueur de se déplacer sur le plateau d'un nombre de cases égal à son Mouvement. Il n'y a pas de limite au nombre de joueurs pouvant annoncer une Action de Mouvement à chaque Tour. Les Actions de Mouvement sont couvertes en page 54.
+Probablement l'Action la plus basique de toutes, une Action de Mouvement permet à un joueur de se déplacer sur le plateau d'un nombre de cases égal à son [wiki=profils-de-joueurs-et-tests-de-caracteristiques#t-5-m-mouvement]Mouvement[/wiki]. Il n'y a pas de limite au nombre de joueurs pouvant annoncer une Action de Mouvement à chaque Tour. Les Actions de Mouvement sont couvertes en page 54.
 
 #### ACTION DE SÉCURISATION DU BALLON
-Un joueur peut tenter de récupérer sans encombre un ballon. Un joueur qui annonce une Action de Sécurisation du Ballon peut d'abord effectuer une Action de Mouvement gratuite. Toutefois, cette Action de Mouvement doit se finir sur la case contenant un ballon, et ce ballon ne peut pas être à 2 cases ou moins d'un joueur adverse Debout (et qui n'est pas Déconcentré). Si ce n'est pas possible, un joueur ne peut pas annoncer cette Action. On ne peut annoncer qu'une seule Action de Sécurisation du Ballon par Tour. Les joueurs avec le mot-clé **Gros Bras** ne peuvent pas annoncer cette Action. Les Actions de Sécurisation du Ballon sont couvertes en page 59.
+Un joueur peut tenter de récupérer sans encombre un ballon. Un joueur qui annonce une Action de Sécurisation du Ballon peut d'abord effectuer une Action de Mouvement gratuite. Toutefois, cette Action de Mouvement doit se finir sur la case contenant un ballon, et ce ballon ne peut pas être à 2 cases ou moins d'un joueur adverse [wiki=etat-des-joueurs#t-joueurs-debout]Debout[/wiki] (et qui n'est pas [wiki=etat-des-joueurs#t-deconcentre]Déconcentré[/wiki]). Si ce n'est pas possible, un joueur ne peut pas annoncer cette Action. On ne peut annoncer qu'une seule Action de Sécurisation du Ballon par Tour. Les joueurs avec le mot-clé **Gros Bras** ne peuvent pas annoncer cette Action. Les Actions de Sécurisation du Ballon sont couvertes en page 59.
 
 #### ACTION DE BLOCAGE
 Quand un joueur effectue une Action de Blocage, il attaque un joueur adverse. Une Action de Blocage permet à un joueur Debout d'effectuer un Blocage contre 1 joueur Debout adverse afin de le repousser, le plaquer, voire le blesser. Il n'y a pas de limite au nombre de joueurs qui peuvent annoncer une Action de Blocage à chaque Tour. Les Actions de Blocage sont couvertes en page 60.
@@ -59,7 +59,7 @@ Nombre de Compétences et de Traits offrent à un joueur l'option d'annoncer une
 Ces actions sont appelées Actions Spéciales et sont détaillées intégralement par la Compétence ou le Trait qui permet leur utilisation. La liste complète des Compétences et Traits et leur description se trouvent pages 123 à 138.
 
 #### RENONCER À UNE ACTIVATION
-Il peut arriver que vous ne souhaitiez pas activer un joueur de votre équipe, auquel cas vous pouvez annoncer qu'il va renoncer à son activation. En ce cas, le joueur n'est pas activé, et il ne sera sujet à aucune règle qui prend effet au début ou pendant son activation, hormis dans le cas d'une Intervention du Public, ou si le joueur est pris à Temporiser (voir page 80). Toutefois, une fois qu'on a annoncé qu'un joueur renonce à son activation, on ne peut pas l'activer plus tard au même Tour.
+Il peut arriver que vous ne souhaitiez pas activer un joueur de votre équipe, auquel cas vous pouvez annoncer qu'il va renoncer à son activation. En ce cas, le joueur n'est pas activé, et il ne sera sujet à aucune règle qui prend effet au début ou pendant son activation, hormis dans le cas d'une Intervention du Public, ou si le joueur est pris à [wiki=touchdown#t-temporiser]Temporiser[/wiki] (voir page 80). Toutefois, une fois qu'on a annoncé qu'un joueur renonce à son activation, on ne peut pas l'activer plus tard au même Tour.
 
 #### ANNONCER ET EFFECTUER
 Certaines règles entrent en jeu quand un joueur "annonce" une action spécifique, tandis que d'autres entrent en jeu quand un joueur "effectue" une action spécifique. C'est une distinction importante :
@@ -70,16 +70,18 @@ On effectue une action quand elle se produit concrètement, c'est-à-dire quand 
 
 Cette distinction est importante pour les actions qui en combinent plusieurs, comme une Action de Blitz (une Action de Mouvement plus une Action de Blocage) ou une Action de Passe (une Action de Mouvement plus une Action de Passe).
 
-Par exemple: Pendant une Action de Blitz :
+[box]**Par exemple:** Pendant une Action de Blitz :
 
 - Une règle qui entre en jeu quand un joueur annonce une Action de Blocage n'est pas censée entrer en jeu, car on n'a pas annoncé d'Action de Blocage : l'Action annoncée était une Action de Blitz.
 - Une règle qui entre en jeu quand un joueur effectue une Action de Blocage est censée entrer en jeu, et se déclenche quand on effectue l'Action de Blocage dans le cadre de l'Action de Blitz.
+[/box]
 
-Par exemple :
+[box]**Par exemple :**
 Pendant une Action de Passe :
 
 - Si une règle entre en jeu quand un joueur annonce une Action de Passe, elle prendra effet sitôt qu'on a annoncé l'Action de Passe.
 - Si une règle entre en jeu quand un joueur effectue une Action de Passe, alors elle n'est pas censée entrer en jeu sitôt que le joueur a annoncé l'Action de Passe. À la place, elle entre en jeu après que le joueur a effectué son Action de Mouvement, avant qu'il effectue l'Action de Passe.
+[/box]
 
 #### REMPLACER DES ACTIONS
 Certaines Actions Spéciales permettent à un joueur de remplacer l'Action de Blocage faite dans le cadre d'une Action de Blitz par ladite Action Spéciale. En ce cas, ceci comptera quand même comme l'unique Action de Blitz de l'équipe pour le Tour. De plus, notez bien que même si l'Action Spéciale remplace une Action de Blocage, elle n'en est pas une elle-même, si bien que les règles, Compétences et Traits qui affectent une Action de Blocage n'ont aucun effet.
@@ -87,4 +89,4 @@ Certaines Actions Spéciales permettent à un joueur de remplacer l'Action de Bl
 #### JOUEURS ACTIVÉS
 Au fil du Tour, on peut facilement perdre le fil des joueurs qui ont été activés par rapport aux autres.
 
-Pour vous aider avec ceci, au début de chacun de vos Tours, assurez-vous que chacun de vos joueurs pouvant être activés fait face à la Zone d'En-but adverse. Puis, après avoir activé un joueur, tournez-le pour qu'il fasse face à votre Zone d'En-but. Ainsi, les deux Coachs verront au premier coup d'oeil les joueurs qui ont été activés et ceux qui peuvent encore l'être.
+Pour vous aider avec ceci, au début de chacun de vos Tours, assurez-vous que chacun de vos joueurs pouvant être activés fait face à la [wiki=le-sol-sacre-de-nuffle#t-le-terrain-de-blood-bowl]Zone d'En-but[/wiki] adverse. Puis, après avoir activé un joueur, tournez-le pour qu'il fasse face à votre Zone d'En-but. Ainsi, les deux Coachs verront au premier coup d'oeil les joueurs qui ont été activés et ceux qui peuvent encore l'être.

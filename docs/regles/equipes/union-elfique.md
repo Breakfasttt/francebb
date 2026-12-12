@@ -8,12 +8,16 @@
 - **Ligues** : Ligue des Royaumes Elfiques
 
 #### ÉQUIPES CÉLÈBRES : ELFHEIM EAGLES, CELESTIAL COMETS, SAPHERY SKYHAWKS
-Les équipes de l'Union Elfique furent créées après la chute de la NAF, qui a eu pour conséquence de jeter de nombreux joueurs elfiques à la rue, expulsés comme des malpropres de leurs équipes, ou, en raison des petits caractères de leurs contrats, forcés à jouer aux côtés d'autres races pour rembourser les dettes de leur manager. Ces Elfes fondèrent alors leur propre fédération où tous ceux qui, comme eux, n'avaient pas été traités à leur juste valeur (du moins à leurs yeux) pouvaient jouer aux côtés d'autres Elfes. Ces équipes de l'Union Elfique rassemblent des joueurs capables d'émuler les meilleurs aspects des autres équipes: la grande vélocité des Elfes Sylvains, la violence des Elfes Noirs et le jeu de passe précis des Hauts Elfes. Elles forment donc des équipes polyvalentes et efficaces en toute circonstance.
+Les équipes de l'Union Elfique furent créées après la chute de la NAF, qui a eu pour conséquence de jeter de nombreux joueurs elfiques à la rue, expulsés comme des malpropres de leurs équipes, ou, en raison des petits caractères de leurs contrats, forcés à jouer aux côtés d'autres races pour rembourser les dettes de leur manager.
 
-**LIGUES :** Ligue des Royaumes Elfiques
+Ces Elfes fondèrent alors leur propre fédération où tous ceux qui, comme eux, n'avaient pas été traités à leur juste valeur (du moins à leurs yeux) pouvaient jouer aux côtés d'autres Elfes.
+
+Ces équipes de l'Union Elfique rassemblent des joueurs capables d'émuler les meilleurs aspects des autres équipes: la grande vélocité des Elfes Sylvains, la violence des Elfes Noirs et le jeu de passe précis des Hauts Elfes. Elles forment donc des équipes polyvalentes et efficaces en toute circonstance.
+
+[box]**LIGUES :** Ligue des Royaumes Elfiques
 **RÈGLES SPÉCIALES :** Néant
 
-0-8 relances d'équipe : 50 000 pièces d'or chacune. Apothicaire : OUI
+0-8 relances d'équipe : 50 000 pièces d'or chacune. [wiki=armure-et-blessures#t-apothicaires]Apothicaire[/wiki] : OUI[/box]
 
 **Notes du wiki (pas le texte officiel)** :
 

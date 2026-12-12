@@ -6,7 +6,7 @@
 
 - **Résultat du dé** : 1
 
-Chaque fois qu'un joueur d'une des deux équipes entre sur une case contenant une Trappe, quelle qu'en soit la raison, jetez un D6. Sur 1, la Trappe s'ouvre et le joueur y tombe. Faites un Jet de Blessure pour le joueur exactement comme s'il avait été Poussé dans le Public. Si le joueur était en possession du ballon, celui-ci Rebondit depuis la case de la Trappe.
+Chaque fois qu'un joueur d'une des deux équipes entre sur une case contenant une [wiki=le-sol-sacre-de-nuffle#t-le-terrain-de-blood-bowl]Trappe[/wiki], quelle qu'en soit la raison, jetez un D6. Sur 1, la Trappe s'ouvre et le joueur y tombe. Faites un [wiki=armure-et-blessures#t-jets-de-blessure]Jet de Blessure[/wiki] pour le joueur exactement comme s'il avait été [wiki=actions-de-blocage#t-pousse-dans-le-public]Poussé dans le Public[/wiki]. Si le joueur était en possession du ballon, celui-ci [wiki=principes-generaux#t-ballons-rebondissants]Rebondit[/wiki] depuis la case de la Trappe.
 
 ---
 
@@ -16,7 +16,7 @@ Chaque fois qu'un joueur d'une des deux équipes entre sur une case contenant un
 
 - **Résultat du dé** : 2
 
-Chaque fois que vous Contestez la Décision, traitez tout jet de 5 ou 6 comme "Ah oui, présenté comme ça..."
+Chaque fois que vous [wiki=actions-d-agression#t-contester-la-decision]Contestez la Décision[/wiki], traitez tout jet de 5 ou 6 comme "Ah oui, présenté comme ça..."
 
 ---
 
@@ -26,7 +26,7 @@ Chaque fois que vous Contestez la Décision, traitez tout jet de 5 ou 6 comme "A
 
 - **Résultat du dé** : 3
 
-Désignez au hasard 1 joueur de votre équipe qui joue à ce match. Le joueur désigné gagne le Trait Poignard pour la durée du match.
+[wiki=principes-generaux#t-designer-au-hasard-un-joueur]Désignez au hasard[/wiki] 1 joueur de votre équipe qui joue à ce match. Le joueur désigné gagne le Trait Poignard pour la durée du match.
 
 ---
 
@@ -36,7 +36,7 @@ Désignez au hasard 1 joueur de votre équipe qui joue à ce match. Le joueur d�
 
 - **Résultat du dé** : 4
 
-Choisissez 1 joueur de votre équipe qui joue à ce match. Le joueur choisi améliore de 1 sa Caractéristique d'Armure (jusqu'à un maximum de 11+) pour la durée du match.
+Choisissez 1 joueur de votre équipe qui joue à ce match. Le joueur choisi améliore de 1 sa [wiki=profils-de-joueurs-et-tests-de-caracteristiques#t-9-ar-armure]Caractéristique d'Armure[/wiki] (jusqu'à un maximum de 11+) pour la durée du match.
 
 ---
 
@@ -56,7 +56,7 @@ Choisissez 1 joueur de votre équipe qui joue à ce match. Le joueur désigné g
 
 - **Résultat du dé** : 6
 
-Désignez au hasard D3 joueurs adverses qui jouent à ce match. Les joueurs choisis gagnent le Trait Solitaire (2+) pour la durée du match.
+[wiki=principes-generaux#t-designer-au-hasard-un-joueur]Désignez au hasard[/wiki] D3 joueurs adverses qui jouent à ce match. Les joueurs choisis gagnent le Trait Solitaire (2+) pour la durée du match.
 
 ---
 
@@ -66,7 +66,7 @@ Désignez au hasard D3 joueurs adverses qui jouent à ce match. Les joueurs choi
 
 - **Résultat du dé** : 7
 
-Désignez au hasard 1 joueur adverse qui joue à ce match. Le joueur désigné réduit de 1 sa Caractéristique de Mouvement (jusqu'à un minimum de 1) pour la durée du match.
+[wiki=principes-generaux#t-designer-au-hasard-un-joueur]Désignez au hasard[/wiki] 1 joueur adverse qui joue à ce match. Le joueur désigné réduit de 1 sa [wiki=profils-de-joueurs-et-tests-de-caracteristiques#t-5-m-mouvement]Caractéristique de Mouvement[/wiki] (jusqu'à un minimum de 1) pour la durée du match.
 
 ---
 
@@ -76,7 +76,7 @@ Désignez au hasard 1 joueur adverse qui joue à ce match. Le joueur désigné r
 
 - **Résultat du dé** : 8
 
-Désignez au hasard 1 joueur de votre équipe qui joue à ce match. Le joueur désigné gagne la Compétence Pro pour la durée du match.
+[wiki=principes-generaux#t-designer-au-hasard-un-joueur]Désignez au hasard[/wiki] 1 joueur de votre équipe qui joue à ce match. Le joueur désigné gagne la Compétence Pro pour la durée du match.
 
 ---
 
@@ -86,7 +86,7 @@ Désignez au hasard 1 joueur de votre équipe qui joue à ce match. Le joueur d�
 
 - **Résultat du dé** : 9
 
-Les joueurs adverses appliquent un modificateur de -1 au jet quand ils tentent de Foncer.
+Les joueurs adverses appliquent un modificateur de -1 au jet quand ils tentent de [wiki=actions-de-mouvement#t-foncer]Foncer[/wiki].
 
 ---
 
@@ -96,7 +96,7 @@ Les joueurs adverses appliquent un modificateur de -1 au jet quand ils tentent d
 
 - **Résultat du dé** : 10
 
-Tout joueur de votre équipe qui accomplit une Réussite gagne 2PSP au lieu de 1PSP.
+Tout joueur de votre équipe qui accomplit une [wiki=jeu-en-ligue#t-reussites]Réussite[/wiki] gagne 2[wiki=jeu-en-ligue#t-gagner-des-points-de-star-player]PSP[/wiki] au lieu de 1PSP.
 
 ---
 
@@ -106,7 +106,7 @@ Tout joueur de votre équipe qui accomplit une Réussite gagne 2PSP au lieu de 1
 
 - **Résultat du dé** : 11
 
-Tout joueur de votre équipe qui Réceptionne avec succès le ballon suite à une Action de Passe gagne 1 PSP.
+Tout joueur de votre équipe qui [wiki=actions-de-passe#t-receptionner-le-ballon]Réceptionne[/wiki] avec succès le ballon suite à une Action de Passe gagne 1 [wiki=jeu-en-ligue#t-gagner-des-points-de-star-player]PSP[/wiki].
 
 ---
 
@@ -116,7 +116,7 @@ Tout joueur de votre équipe qui Réceptionne avec succès le ballon suite à un
 
 - **Résultat du dé** : 12
 
-Si un joueur adverse subit une Élimination en conséquence du fait d'avoir été Poussé dans le Public, le joueur qui l'a poussé dans le public gagne 2 PSP.
+Si un joueur adverse subit une [wiki=jeu-en-ligue#t-elimination]Élimination[/wiki] en conséquence du fait d'avoir été [wiki=actions-de-blocage#t-pousse-dans-le-public]Poussé dans le Public[/wiki], le joueur qui l'a poussé dans le public gagne 2 [wiki=jeu-en-ligue#t-gagner-des-points-de-star-player]PSP[/wiki].
 
 ---
 
@@ -126,7 +126,7 @@ Si un joueur adverse subit une Élimination en conséquence du fait d'avoir ét�
 
 - **Résultat du dé** : 13
 
-Tout joueur de votre équipe qui inflige une Élimination grâce à une Action d'Agression gagne 2 PSP.
+Tout joueur de votre équipe qui inflige une [wiki=jeu-en-ligue#t-elimination]Élimination[/wiki] grâce à une Action d'Agression gagne 2 [wiki=jeu-en-ligue#t-gagner-des-points-de-star-player]PSP[/wiki].
 
 ---
 
@@ -136,7 +136,7 @@ Tout joueur de votre équipe qui inflige une Élimination grâce à une Action d
 
 - **Résultat du dé** : 14
 
-Une fois par match, au début de n'importe lequel de vos Tours, avant d'activer le moindre joueur, vous pouvez désigner au hasard 1 joueur adverse sur le terrain et jeter un D6. Sur 4+, un fan en colère lui jette une pierre et le joueur désigné est immédiatement Plaqué.
+Une fois par match, au début de n'importe lequel de vos Tours, avant d'activer le moindre joueur, vous pouvez [wiki=principes-generaux#t-designer-au-hasard-un-joueur]désigner au hasard[/wiki] 1 joueur adverse sur le terrain et jeter un D6. Sur 4+, un fan en colère lui jette une pierre et le joueur désigné est immédiatement [wiki=etat-des-joueurs#t-etre-plaque]Plaqué[/wiki].
 
 ---
 
@@ -146,7 +146,7 @@ Une fois par match, au début de n'importe lequel de vos Tours, avant d'activer 
 
 - **Résultat du dé** : 15
 
-Tout joueur adverse qui effectue une Action d'Agression est automatiquement Expulsé s'il pénètre l'armure, qu'un double naturel ait été obtenu ou non.
+Tout joueur adverse qui effectue une Action d'Agression est automatiquement [wiki=actions-d-agression#t-etre-expulse]Expulsé[/wiki] s'il pénètre l'armure, qu'un [wiki=principes-generaux#t-jets-naturels]double naturel[/wiki] ait été obtenu ou non.
 
 ---
 
@@ -156,4 +156,4 @@ Tout joueur adverse qui effectue une Action d'Agression est automatiquement Expu
 
 - **Résultat du dé** : 16
 
-Désignez au hasard 1 joueur de votre équipe qui joue à ce match. Le joueur désigné gagne une unique Compétence Principale de votre choix pour la durée du match.
+[wiki=principes-generaux#t-designer-au-hasard-un-joueur]Désignez au hasard[/wiki] 1 joueur de votre équipe qui joue à ce match. Le joueur désigné gagne une unique [wiki=profils-de-joueurs-et-tests-de-caracteristiques#t-11-principale-secondaire]Compétence Principale[/wiki] de votre choix pour la durée du match.

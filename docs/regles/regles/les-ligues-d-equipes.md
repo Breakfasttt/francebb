@@ -1,14 +1,18 @@
 # Les Équipes et leurs Ligues
 
-*Source : Livre de règles 2025 (à jour de la FAQ de mai 2026), pages 152-153*
+*Source : Livre de règles 2025 (à jour de la FAQ de mai 2026), pages 151-153*
+
+**Les équipes de Blood Bowl sont aussi diverses que variées. Des Elfes élégants aux Nains stoïques, des petits Halflings aux colossaux Ogres, des Humains bien entraînés aux Skavens sournois : il existe une équipe pour tout le monde et tous les styles de jeu !**
+
+Ces espèces viennent des quatre coins du monde connu, et on ne compte plus les équipes de chaque type qui se sont affrontées sur le terrain au fil des années. Certaines sont composées de blancs-becs remplis d'espoir, d'autres sont des équipes au palmarès bien rempli et aux joueurs vétérans, mais la majeure partie d'entre elles sont un mélange d'un peu tout cela. Si certaines équipes atteignent parfois les sommets avant de sombrer dans les tréfonds des annales du Blood Bowl, la plupart ne seront jamais guère plus qu'une note de bas de page, condamnées à n'être qu'une réponse parmi d'autres lors du quiz d'une soirée à thème dans une taverne du Vieux Monde !
 
 #### LES ÉQUIPES DE BLOOD BOWL !
-**Dans cette section, nous présenterons toutes les différentes Fiches d'Équipe à partir desquelles vous pouvez composer vos équipes. Dans chaque Fiche d'Équipe, vous trouverez les différents types de joueurs que l'équipe peut aligner, leur profil, et combien on peut en embaucher. Une Fiche d'Équipe indique aussi le coût d'une Relance d'Équipe et si l'équipe peut embaucher un Apothicaire. Elle stipule aussi la ou les Ligues pour lesquelles joue l'équipe, et ses règles spéciales. Nous vous expliquons ceci ci-après.**
+**Dans cette section, nous présenterons toutes les différentes Fiches d'Équipe à partir desquelles vous pouvez composer vos équipes. Dans chaque Fiche d'Équipe, vous trouverez les différents types de joueurs que l'équipe peut aligner, leur profil, et combien on peut en embaucher. Une Fiche d'Équipe indique aussi le coût d'une [wiki=principes-generaux#t-relances-d-equipe]Relance d'Équipe[/wiki] et si l'équipe peut embaucher un [wiki=armure-et-blessures#t-apothicaires]Apothicaire[/wiki]. Elle stipule aussi la ou les Ligues pour lesquelles joue l'équipe, et ses règles spéciales. Nous vous expliquons ceci ci-après.**
 
 #### LES LIGUES D'ÉQUIPES !
 **Certains Coups de Pouce ne sont accessibles qu'aux équipes d'une Ligue donnée. C'est notamment le cas des Star Players, dont les cartes indiquent les Ligues pour lesquelles ils peuvent jouer. Ainsi, une équipe doit avoir choisi précisément cette Ligue pour acheter ces Coups de Pouce et embaucher ces Star Players.**
 
-La plupart des équipes n'auront qu'une seule Ligue, mais certaines peuvent en avoir plusieurs. Si une équipe a plusieurs Ligues, alors quand vous créez votre Liste d'Équipe pour celle-ci, vous devez choisir une de ces Ligues : vous ne pouvez pas choisir les deux. Voici ci-dessous la liste des Ligues auxquelles une équipe peut appartenir :
+La plupart des équipes n'auront qu'une seule Ligue, mais certaines peuvent en avoir plusieurs. Si une équipe a plusieurs Ligues, alors quand vous créez votre [wiki=recruter-une-equipe#t-listes-d-equipe]Liste d'Équipe[/wiki] pour celle-ci, vous devez choisir une de ces Ligues : vous ne pouvez pas choisir les deux. Voici ci-dessous la liste des Ligues auxquelles une équipe peut appartenir :
 
 #### BAGARRE DES TERRES ARIDES
 Foyer de nombre d'équipes de Peaux-vertes et d'Ogres, la Bagarre des Terres Arides est une affaire violente et brutale où les équipes font la part belle au carnage plutôt qu'aux touchdowns. Personne ne sera surpris d'apprendre que les matchs des Terres Arides sont malhonnêtes et truqués, et c'est d'ailleurs ce qui en fait la popularité !

@@ -26,9 +26,9 @@ Sevens teams can include no more than 4 total players without the **Lineman** Ke
 
 So long as the QTY of any player positions isn't exceeded, you may include any combination of non-Lineman players on your Team Draft List - so long as there is still no more than 4 players without the Lineman keyword, of course!
 
-*For example: A Human team hires 2 Blitzers (reaching their QTY limit), 1 Ogre and 1 Thrower. As all four non-Lineman have now been filled, any remaining players must be filled by Human Linemen and/or Halfling Hopefuls, the latter of which is still restricted by the 0-3 QTY.*
+[box]**For example:** A Human team hires 2 Blitzers (reaching their QTY limit), 1 Ogre and 1 Thrower. As all four non-Lineman have now been filled, any remaining players must be filled by Human Linemen and/or Halfling Hopefuls, the latter of which is still restricted by the 0-3 QTY.[/box]
 
-*For example: An Imperial Nobility team hires 4 Bodyguards. They may now not include any Imperial Throwers, Noble Blitzers or Ogres and must fill out their Team Draft with only players with the Lineman keyword - in this case, Imperial Retainers.*
+[box]**For example:** An Imperial Nobility team hires 4 Bodyguards. They may now not include any Imperial Throwers, Noble Blitzers or Ogres and must fill out their Team Draft with only players with the Lineman keyword - in this case, Imperial Retainers.[/box]
 
 #### Purchasing Team Re-rolls
 
@@ -68,11 +68,11 @@ Les équipes de Blood Bowl Sevens sont recrutées de manière similaire aux équ
 
 #### Budget de Sélection d'Équipe
 
-Quand il recrute une équipe de Blood Bowl Sevens, un Coach dispose d'un Budget de Sélection d'Équipe de 600 000 pièces d'or au lieu des 1 000 000 pièces d'or habituelles : après tout, il y a moins d'argent en jeu ! Le budget d'une équipe de Sevens peut être dépensé en tout ce qu'une équipe pourrait normalement acheter lors de son recrutement. Certains éléments d'une équipe, comme le Staff de Banc de Touche et les Relances d'Équipe, peuvent coûter plus cher que d'habitude quand on recrute une équipe de Sevens ; si c'est le cas, ce sera indiqué ici.
+Quand il recrute une équipe de Blood Bowl Sevens, un Coach dispose d'un [wiki=recruter-une-equipe#t-budget-de-selection-d-equipe]Budget de Sélection d'Équipe[/wiki] de 600 000 pièces d'or au lieu des 1 000 000 pièces d'or habituelles : après tout, il y a moins d'argent en jeu ! Le budget d'une équipe de Sevens peut être dépensé en tout ce qu'une équipe pourrait normalement acheter lors de son recrutement. Certains éléments d'une équipe, comme le [wiki=recruter-une-equipe#t-embaucher-du-staff-de-banc-de-touche]Staff de Banc de Touche[/wiki] et les [wiki=principes-generaux#t-relances-d-equipe]Relances d'Équipe[/wiki], peuvent coûter plus cher que d'habitude quand on recrute une équipe de Sevens ; si c'est le cas, ce sera indiqué ici.
 
 #### Embaucher des Joueurs
 
-Toute équipe de Blood Bowl a besoin de joueurs, et les équipes de Sevens ne font pas exception ! Chaque Fiche d'Équipe détaille tous les joueurs dont dispose ce type d'équipe, y compris leurs Frais d'Embauche, que vous devrez payer sur votre Budget de Sélection d'Équipe pour embaucher le joueur de façon permanente et l'ajouter à votre Liste d'Équipe.
+Toute équipe de Blood Bowl a besoin de joueurs, et les équipes de Sevens ne font pas exception ! Chaque Fiche d'Équipe détaille tous les joueurs dont dispose ce type d'équipe, y compris leurs [wiki=recruter-une-equipe#t-embaucher-des-joueurs]Frais d'Embauche[/wiki], que vous devrez payer sur votre Budget de Sélection d'Équipe pour embaucher le joueur de façon permanente et l'ajouter à votre [wiki=recruter-une-equipe#t-listes-d-equipe]Liste d'Équipe[/wiki].
 
 #### Nombre de Joueurs
 
@@ -84,13 +84,13 @@ Une équipe de Blood Bowl Sevens ne peut jamais avoir plus de 11 joueurs embauch
 
 En plus du nombre maximum de joueurs autorisés dans une équipe de Sevens, il existe aussi une limite aux types de joueurs qu'on peut inclure sur une Liste d'Équipe. Pour faire simple, du fait de la nature même du Blood Bowl Sevens, il n'y a tout simplement pas autant de joueurs de premier plan qui y jouent : s'ils l'étaient, ils joueraient sans doute déjà en équipe première !
 
-Les équipes de Sevens ne peuvent pas inclure plus de 4 joueurs au total sans le Mot-clé **Trois-quarts**. Toutefois, toute restriction de **QTÉ** des différents postes de joueur d'une Fiche d'Équipe reste en vigueur. Ainsi, si une équipe avait un type de joueur avec une QTÉ de 0-2, elle ne pourrait toujours inclure que 2 joueurs de ce type au maximum.
+Les équipes de Sevens ne peuvent pas inclure plus de 4 joueurs au total sans le [wiki=principes-generaux#t-mots-cles]Mot-clé[/wiki] **Trois-quarts**. Toutefois, toute restriction de **[wiki=profils-de-joueurs-et-tests-de-caracteristiques#t-3-qte-quantite]QTÉ[/wiki]** des différents postes de joueur d'une Fiche d'Équipe reste en vigueur. Ainsi, si une équipe avait un type de joueur avec une QTÉ de 0-2, elle ne pourrait toujours inclure que 2 joueurs de ce type au maximum.
 
 Tant que la QTÉ d'aucun poste de joueur n'est dépassée, vous pouvez inclure n'importe quelle combinaison de joueurs autres que des Trois-quarts sur votre Liste d'Équipe, du moment qu'il n'y a toujours pas plus de 4 joueurs sans le Mot-clé Trois-quarts, bien entendu !
 
-*Par exemple : Une équipe d'Humains embauche 2 Blitzeurs (atteignant leur limite de QTÉ), 1 Ogre et 1 Lanceur. Comme les quatre places de joueurs autres que des Trois-quarts sont désormais occupées, toutes les places restantes doivent être occupées par des Trois-quarts Humains et/ou des Aspirants Halflings, ces derniers restant limités par leur QTÉ de 0-3.*
+[box]**Par exemple :** Une équipe d'Humains embauche 2 Blitzeurs (atteignant leur limite de QTÉ), 1 Ogre et 1 Lanceur. Comme les quatre places de joueurs autres que des Trois-quarts sont désormais occupées, toutes les places restantes doivent être occupées par des Trois-quarts Humains et/ou des Aspirants Halflings, ces derniers restant limités par leur QTÉ de 0-3.[/box]
 
-*Par exemple : Une équipe de Noblesse Impériale embauche 4 Gardes du Corps. Elle ne peut plus inclure de Lanceurs Impériaux, de Blitzeurs Nobles ni d'Ogres, et doit compléter sa Liste d'Équipe uniquement avec des joueurs ayant le Mot-clé Trois-quarts, en l'occurrence des Valets Impériaux.*
+[box]**Par exemple :** Une équipe de Noblesse Impériale embauche 4 Gardes du Corps. Elle ne peut plus inclure de Lanceurs Impériaux, de Blitzeurs Nobles ni d'Ogres, et doit compléter sa Liste d'Équipe uniquement avec des joueurs ayant le Mot-clé Trois-quarts, en l'occurrence des Valets Impériaux.[/box]
 
 #### Acheter des Relances d'Équipe
 
@@ -104,15 +104,15 @@ Les équipes de Sevens ont moins de chances d'avoir un Staff de Banc de Touche �
 
 #### Coachs Assistants
 
-Quand ils recrutent une équipe de Sevens, ou plus tard au cours d'une ligue, les Coachs peuvent embaucher des Coachs Assistants au coût de 20 000 pièces d'or chacun. Une équipe de Sevens ne peut jamais avoir plus de 3 Coachs Assistants.
+Quand ils recrutent une équipe de Sevens, ou plus tard au cours d'une ligue, les Coachs peuvent embaucher des [wiki=recruter-une-equipe#t-coachs-assistants]Coachs Assistants[/wiki] au coût de 20 000 pièces d'or chacun. Une équipe de Sevens ne peut jamais avoir plus de 3 Coachs Assistants.
 
 #### Cheerleaders
 
-Quand ils recrutent une équipe de Sevens, ou plus tard au cours d'une ligue, les Coachs peuvent embaucher des Cheerleaders au coût de 20 000 pièces d'or chacune. Une équipe de Sevens ne peut jamais avoir plus de 3 Cheerleaders.
+Quand ils recrutent une équipe de Sevens, ou plus tard au cours d'une ligue, les Coachs peuvent embaucher des [wiki=recruter-une-equipe#t-cheerleaders]Cheerleaders[/wiki] au coût de 20 000 pièces d'or chacune. Une équipe de Sevens ne peut jamais avoir plus de 3 Cheerleaders.
 
 #### Apothicaire
 
-Quand elle est recrutée, ou plus tard au cours d'une ligue, une équipe de Sevens peut acheter un Apothicaire si sa Fiche d'Équipe le lui permet, au coût de 80 000 pièces d'or. Une équipe ne peut jamais avoir plus de 1 Apothicaire.
+Quand elle est recrutée, ou plus tard au cours d'une ligue, une équipe de Sevens peut acheter un [wiki=armure-et-blessures#t-apothicaires]Apothicaire[/wiki] si sa Fiche d'Équipe le lui permet, au coût de 80 000 pièces d'or. Une équipe ne peut jamais avoir plus de 1 Apothicaire.
 
 Les équipes capables d'embaucher un Apothicaire peuvent aussi embaucher des Apothicaires Ambulants supplémentaires pendant une ligue, en tant que Coups de Pouce, normalement.
 
@@ -120,7 +120,7 @@ Les équipes capables d'embaucher un Apothicaire peuvent aussi embaucher des Apo
 
 Tout comme les équipes de Blood Bowl plus connues, chaque équipe de Sevens a ses petits groupes de fans fanatiques, impatients de clamer haut et fort que leur équipe est la meilleure et qu'elle n'est qu'à un pas des grandes ligues.
 
-Quand on recrute une équipe de Sevens, elle a automatiquement une Caractéristique de Fans Dévoués de 1, ce qui représente 100 fans, probablement composés de parents trop enthousiastes et compétitifs, de conjoints qui s'ennuient et des clients de divers débits de boissons du coin !
+Quand on recrute une équipe de Sevens, elle a automatiquement une Caractéristique de [wiki=recruter-une-equipe#t-fans-devoues]Fans Dévoués[/wiki] de 1, ce qui représente 100 fans, probablement composés de parents trop enthousiastes et compétitifs, de conjoints qui s'ennuient et des clients de divers débits de boissons du coin !
 
 Quand il recrute une équipe de Sevens, un Coach peut améliorer de 1 la Caractéristique de Fans Dévoués, au coût de 20 000 pièces d'or par amélioration. Au cours d'une ligue, la Caractéristique de Fans Dévoués augmentera et diminuera normalement au fil des matchs joués ; toutefois, en Sevens, la Caractéristique de Fans Dévoués ne peut jamais être supérieure à 5 ni inférieure à 1.
 

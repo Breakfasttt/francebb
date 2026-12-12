@@ -34,13 +34,13 @@ Le terrain de la Caverne des Gobelins de la Nuit a deux faces : l'une représent
 
 #### Pluie de Stalactites :
 
-Au début du Tour d'un Coach, le Coach adverse choisit une case n'importe où sur le terrain, puis la fait Valdinguer (1) depuis cette case. À la fin du Tour, tout joueur Debout dans cette case est Plaqué. Si la case est occupée par un joueur qui est déjà À Terre ou Sonné, faites un Jet d'Armure pour ce joueur.
+Au début du Tour d'un Coach, le Coach adverse choisit une case n'importe où sur le terrain, puis la fait [wiki=principes-generaux#t-valdinguer]Valdinguer[/wiki] (1) depuis cette case. À la fin du Tour, tout joueur [wiki=etat-des-joueurs#t-joueurs-debout]Debout[/wiki] dans cette case est [wiki=etat-des-joueurs#t-etre-plaque]Plaqué[/wiki]. Si la case est occupée par un joueur qui est déjà [wiki=etat-des-joueurs#t-a-terre]À Terre[/wiki] ou [wiki=etat-des-joueurs#t-sonne]Sonné[/wiki], faites un Jet d'Armure pour ce joueur.
 
 À la fin de la première mi-temps, retournez le plateau sur sa face Champignons Luminescents.
 
 #### Champignons Luminescents :
 
-Tous les joueurs subissent un modificateur de -1 au test chaque fois qu'ils tentent de Foncer. De plus, chaque fois qu'un joueur est Repoussé dans le Public, appliquez un modificateur de +1 au Jet de Blessure effectué pour lui.
+Tous les joueurs subissent un modificateur de -1 au test chaque fois qu'ils tentent de [wiki=actions-de-mouvement#t-foncer]Foncer[/wiki]. De plus, chaque fois qu'un joueur est [wiki=actions-de-blocage#t-repousse]Repoussé[/wiki] dans le Public, appliquez un modificateur de +1 au [wiki=armure-et-blessures#t-jets-de-blessure]Jet de Blessure[/wiki] effectué pour lui.
 
 #### Ballons des Gobelins de la Nuit
 
@@ -50,7 +50,7 @@ Si, à la fin d'un Tour, un joueur en possession du ballon n'a pas été activé
 
 #### Ballon Squig Chauve-souris
 
-Chaque fois qu'un Ballon Squig Chauve-souris Dévie, le Coach qui fait le jet jette deux D6 pour déterminer le nombre de cases parcourues et doit choisir le résultat le plus élevé. Chaque fois qu'un Ballon Squig Chauve-souris Valdingue, le Coach de l'équipe inactive peut relancer le D8. Le second résultat doit être utilisé.
+Chaque fois qu'un Ballon Squig Chauve-souris [wiki=principes-generaux#t-devier]Dévie[/wiki], le Coach qui fait le jet jette deux D6 pour déterminer le nombre de cases parcourues et doit choisir le résultat le plus élevé. Chaque fois qu'un Ballon Squig Chauve-souris Valdingue, le Coach de l'équipe inactive peut relancer le D8. Le second résultat doit être utilisé.
 
 **Notes du wiki (pas le texte officiel)** :
 

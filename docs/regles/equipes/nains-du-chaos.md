@@ -7,14 +7,19 @@
 - **Apothicaire** : oui
 - **Règles spéciales** : Favoris de Hashut
 - **Ligues** : Bagarre des Terres Arides, Clash du Chaos
+- **imageSource** : https://www.warhammer-community.com/en-gb/articles/QcFGD3S7/saturday-pre-orders-chaos-dwarfs-denizens-of-the-underhells-and-more/
 
 #### ÉQUIPES CÉLÈBRES : ZHARR-NAGGRUND ZIGGURATS, UZKULAK UNDERTAKERS, ASH RIDGE INFERNOS
-À l'instar de leurs cousins des Montagnes du Bord du Monde, les Nains du Chaos sont des individus robustes et stoïques qui comptent sur leurs tripes pour remporter des victoires. Mais la comparaison s'arrête là, car les Nains du Chaos n'ont absolument aucun scrupule à briser les règles si le besoin s'en fait sentir, et font un usage excessif des armes secrètes, appareils incendiaires et toutes sortes de machineries létales. C'est pour cette raison que la NAF avait banni les équipes de Nains du Chaos de la compétition internationale, mais quand le corps gouvernant du Blood Bowl s'est effondré, celles-ci ont fait leur grand retour dans les tournois! Ces équipes n'emploient pas seulement des Nains du Chaos : l'ossature de l'équipe est formée de Hobgobelins, qui écopent du sale boulot, des Centaures-taureaux mutants endossent le rôle de blitzers, tandis que de terribles Minotaures déchaînent leur violence pour la gloire de Hashut.
+À l'instar de leurs cousins des Montagnes du Bord du Monde, les Nains du Chaos sont des individus robustes et stoïques qui comptent sur leurs tripes pour remporter des victoires. Mais la comparaison s'arrête là, car les Nains du Chaos n'ont absolument aucun scrupule à briser les règles si le besoin s'en fait sentir, et font un usage excessif des armes secrètes, appareils incendiaires et toutes sortes de machineries létales.
 
-**LIGUES :** Bagarre des Terres Arides ou Clash du Chaos
+C'est pour cette raison que la NAF avait banni les équipes de Nains du Chaos de la compétition internationale, mais quand le corps gouvernant du Blood Bowl s'est effondré, celles-ci ont fait leur grand retour dans les tournois!
+
+Ces équipes n'emploient pas seulement des Nains du Chaos : l'ossature de l'équipe est formée de Hobgobelins, qui écopent du sale boulot, des Centaures-taureaux mutants endossent le rôle de blitzers, tandis que de terribles Minotaures déchaînent leur violence pour la gloire de Hashut.
+
+[box]**LIGUES :** Bagarre des Terres Arides ou Clash du Chaos
 **RÈGLES SPÉCIALES :** Favoris de Hashut
 
-0-8 relances d'équipe : 70 000 pièces d'or chacune. Apothicaire : OUI
+0-8 relances d'équipe : 70 000 pièces d'or chacune. [wiki=armure-et-blessures#t-apothicaires]Apothicaire[/wiki] : OUI[/box]
 
 **Notes du wiki (pas le texte officiel)** :
 

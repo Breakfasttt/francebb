@@ -7,14 +7,19 @@
 - **Apothicaire** : oui
 - **Règles spéciales** : Maîtres de la Non-vie
 - **Ligues** : Spot de Sylvanie
+- **imageSource** : https://www.warhammer-community.com/en-gb/articles/a3sdN1u0/saturday-pre-orders-new-knights-rule-the-battlefield-and-vampires-dominate-the-gridiron/
 
 #### ÉQUIPES CÉLÈBRES : DRAKFANG THIRSTERS, SARTOSAN SHIPWRECKS, VARANHEIM VAMPIRES
-Cela fait bien longtemps que les Vampires jouent au Blood Bowl ; en fait, ce serait le nom même de ce sport qui aurait attiré ces individus aux longues canines sur les terrains! Grâce à leur vitesse, leur force et leur agilité surnaturelles, les Vampires constituent sans doute les meilleurs joueurs de Blood Bowl qui soient... ce serait du moins le cas si on omettait un léger détail: leur besoin absolu de se nourrir de sang frais quand la faim les tenaille. Cela pose à l'évidence certains problèmes au cours des matchs de Blood Bowl, car les fringales peuvent frapper au pire moment et forcer un Vampire à aller se nourrir au lieu de garder le ballon, de tacler leur cible ou de se souvenir du score. C'est pour cette raison que les équipes de Vampires ne vont jamais sur le terrain sans un certain nombre de Sbires ; ces sacs de sang sur pattes permettent à leurs maîtres Vampires de se sustenter et de rester concentrés sur le jeu.
+Cela fait bien longtemps que les Vampires jouent au Blood Bowl ; en fait, ce serait le nom même de ce sport qui aurait attiré ces individus aux longues canines sur les terrains!
 
-**LIGUES :** Spot de Sylvanie
+Grâce à leur vitesse, leur force et leur agilité surnaturelles, les Vampires constituent sans doute les meilleurs joueurs de Blood Bowl qui soient... ce serait du moins le cas si on omettait un léger détail: leur besoin absolu de se nourrir de sang frais quand la faim les tenaille.
+
+Cela pose à l'évidence certains problèmes au cours des matchs de Blood Bowl, car les fringales peuvent frapper au pire moment et forcer un Vampire à aller se nourrir au lieu de garder le ballon, de tacler leur cible ou de se souvenir du score. C'est pour cette raison que les équipes de Vampires ne vont jamais sur le terrain sans un certain nombre de Sbires ; ces sacs de sang sur pattes permettent à leurs maîtres Vampires de se sustenter et de rester concentrés sur le jeu.
+
+[box]**LIGUES :** Spot de Sylvanie
 **RÈGLES SPÉCIALES :** Maîtres de la Non-vie
 
-0-8 relances d'équipe : 60 000 pièces d'or chacune. Apothicaire : OUI
+0-8 relances d'équipe : 60 000 pièces d'or chacune. [wiki=armure-et-blessures#t-apothicaires]Apothicaire[/wiki] : OUI[/box]
 
 **Notes du wiki (pas le texte officiel)** :
 

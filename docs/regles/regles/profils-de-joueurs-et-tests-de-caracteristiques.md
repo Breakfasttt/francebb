@@ -11,10 +11,12 @@ Chaque joueur est doté d'une série de Caractéristiques, Compétences et Trait
 Pour faire simple, c'est le nom du type du joueur, et on l'utilise pour déterminer le profil dont on parle.
 
 #### 2. MOTS-CLÉS
-Ce sont les mots-clés du joueur. Ici, on peut voir que ce profil a les mots-clés Humain et Blitzer.
+Ce sont les [wiki=principes-generaux#t-mots-cles]mots-clés[/wiki] du joueur. Ici, on peut voir que ce profil a les mots-clés Humain et Blitzer.
 
 #### 3. QTÉ – QUANTITÉ
-Ceci indique combien de fois on peut prendre ce joueur dans une équipe. Par exemple, si le type d'un joueur a une Quantité de 0-2, alors on ne peut pas prendre plus de deux joueurs de ce type dans une équipe.
+Ceci indique combien de fois on peut prendre ce joueur dans une équipe.
+
+[box]**Par exemple**, si le type d'un joueur a une Quantité de 0-2, alors on ne peut pas prendre plus de deux joueurs de ce type dans une équipe.[/box]
 
 #### 4. COÛT
 Il s'agit du coût en pièces d'or nécessaire pour recruter ce joueur sur votre Fiche d'Équipe. On parle aussi de Frais d'Embauche du joueur.
@@ -26,7 +28,7 @@ Il s'agit du nombre de cases qu'un joueur peut parcourir lors d'une Action de Mo
 Il s'agit de la force physique d'un joueur. Plus la valeur est élevée, plus le joueur est fort. La Force est utilisée lors d'une Action de Blocage, détaillée en page 60.
 
 #### 7. AG – AGILITÉ
-Elle représente l'adresse et la dextérité d'un joueur, et est représentée par un résultat requis (ex : 3+). Quand on demande à un joueur de faire un Test d'Agilité, il jette un D6 et compare la valeur du résultat à sa Caractéristique d'Agilité pour voir si le test est réussi ou non.
+Elle représente l'adresse et la dextérité d'un joueur, et est représentée par un [wiki=principes-generaux#t-jets-a-resultat-requis]résultat requis[/wiki] (ex : 3+). Quand on demande à un joueur de faire un Test d'Agilité, il jette un [wiki=l-equipement-du-sport#t-d6]D6[/wiki] et compare la valeur du résultat à sa Caractéristique d'Agilité pour voir si le test est réussi ou non.
 
 #### 8. CP – CAPACITÉ DE PASSE
 Elle illustre l'aptitude du joueur à lancer le ballon, et est représentée par un résultat requis (ex : 3+). Si le joueur doit faire un Test de Capacité de Passe, il jette un D6 et compare la valeur du résultat à sa Caractéristique de Capacité de Passe pour voir si le test est réussi.

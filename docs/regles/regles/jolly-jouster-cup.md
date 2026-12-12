@@ -45,7 +45,7 @@ The following table is used to represent the effects playing in the various Duke
 | 5 | **Mousillon:** For the duration of the game, all players gain the Regeneration Skill if they do not already have it. |
 | 6 | **Bordeleaux:** For the duration of the game each team receives two Bordeleaux Caskets - for rules purposes, these function in the same way as Blitzer's Best Kegs. Neither team may purchase additional Blitzer's Best Kegs. |
 | 7 | **Quenelles:** Each Coach selects one player on their team; for the duration of the game the selected player gains the Trickster skill. At the end of a Drive in which that player takes part, even if they are not on the pitch at the end of the Drive, that player is placed in the Knocked-out box of the Dugout as the magic of the Elves sends them into a confused stupor! |
-| 8 | **Aquitaine:** When a player trips and Falls Over due to Rushing, no Injury roll is made. The player is placed Prone and a Turnover occurs as normal. |
+| 8 | **Aquitaine:** When a player trips and Falls Over due to Rushing, no Injury roll is made. The player is placed Prone and a [wiki=principes-generaux#t-le-turnover]Turnover[/wiki] occurs as normal. |
 
 #### Bretonnia Weather Table
 
@@ -112,38 +112,38 @@ Le tableau suivant sert à représenter les effets que jouer dans les différent
 | D8 | Résultat |
 |---|---|
 | 1 | **Brionne :** Pour la durée du match, chaque équipe gagne un Coup de Pouce Mascotte d'Équipe. |
-| 2 | **Couronne :** Pour la durée du match, tous les joueurs doivent appliquer un modificateur de -1 au jet chaque fois qu'ils tentent de Foncer. |
+| 2 | **Couronne :** Pour la durée du match, tous les joueurs doivent appliquer un modificateur de -1 au jet chaque fois qu'ils tentent de [wiki=actions-de-mouvement#t-foncer]Foncer[/wiki]. |
 | 3 | **Bastonne :** Pour la durée du match, chaque équipe gagne un Coup de Pouce Damoiselle Bretonnienne. |
 | 4 | **Parravon :** Au début de chaque Phase, les deux Coachs désignent au hasard un de leurs joueurs sur le terrain. Jusqu'à la fin de cette Phase, ces joueurs ont les Compétences Répulsion et Présence Perturbante. |
 | 5 | **Mousillon :** Pour la durée du match, tous les joueurs gagnent la Compétence Régénération s'ils ne l'ont pas déjà. |
 | 6 | **Bordeleaux :** Pour la durée du match, chaque équipe reçoit deux Tonnelets de Bordeleaux ; en termes de règles, ils fonctionnent de la même manière que les Fûts de Blitz Premium. Aucune équipe ne peut acheter de Fûts de Blitz Premium supplémentaires. |
 | 7 | **Quenelles :** Chaque Coach choisit un joueur de son équipe ; pour la durée du match, le joueur choisi gagne la compétence Farceur. À la fin d'une Phase à laquelle ce joueur prend part, même s'il n'est pas sur le terrain à la fin de la Phase, ce joueur est placé dans le Box des Joueurs K.-O. de la Fosse, car la magie des Elfes le plonge dans une torpeur confuse ! |
-| 8 | **Aquitaine :** Quand un joueur trébuche et Chute en Fonçant, aucun Jet de Blessure n'est effectué. Le joueur est placé À Terre et un Turnover se produit normalement. |
+| 8 | **Aquitaine :** Quand un joueur trébuche et [wiki=etat-des-joueurs#t-chuter]Chute[/wiki] en Fonçant, aucun [wiki=armure-et-blessures#t-jets-de-blessure]Jet de Blessure[/wiki] n'est effectué. Le joueur est placé [wiki=etat-des-joueurs#t-a-terre]À Terre[/wiki] et un [wiki=principes-generaux#t-le-turnover]Turnover[/wiki] se produit normalement. |
 
 #### Tableau de Météo de Bretonnie
 
 | 2D6 | Résultat |
 |---|---|
-| 2 | **Champs de Fleurs Sauvages :** À la fin du Tour d'un Coach, celui-ci désigne au hasard un de ses joueurs qui se trouve sur le terrain. Ce joueur devient Déconcentré. |
-| 3 | **Brume Enchantée :** Quand un joueur effectue une Action de Passe, il ne peut tenter qu'une Passe Rapide ou une Passe Courte. De plus, tous les joueurs appliquent un modificateur de -1 au test chaque fois qu'ils tentent de Foncer. |
+| 2 | **Champs de Fleurs Sauvages :** À la fin du Tour d'un Coach, celui-ci désigne au hasard un de ses joueurs qui se trouve sur le terrain. Ce joueur devient [wiki=etat-des-joueurs#t-deconcentre]Déconcentré[/wiki]. |
+| 3 | **Brume Enchantée :** Quand un joueur effectue une Action de Passe, il ne peut tenter qu'une [wiki=actions-de-passe#t-mesurer-la-portee]Passe Rapide ou une Passe Courte[/wiki]. De plus, tous les joueurs appliquent un modificateur de -1 au test chaque fois qu'ils tentent de Foncer. |
 | 4‑10 | **Conditions Idéales :** Il n'y a pas d'effet supplémentaire. |
-| 11 | **Averse :** Chaque fois qu'un joueur tente de ramasser ou de Réceptionner le ballon, ou d'Intercepter une Action de Passe, il subit un modificateur de -1 au jet. |
+| 11 | **Averse :** Chaque fois qu'un joueur tente de ramasser ou de Réceptionner le ballon, ou d'[wiki=actions-de-passe#t-interceptions]Intercepter[/wiki] une Action de Passe, il subit un modificateur de -1 au jet. |
 | 12 | **Un Peu Frisquet :** Appliquez un modificateur de -1 au jet pour voir si un joueur se rétablit d'un K.-O. |
 
 #### Tableau des Événements de Coup d'Envoi de Bretonnie
 
 | 2D6 | Résultat |
 |---|---|
-| 2 | **Ce Paysan Est Révoltant :** Les deux Coachs désignent au hasard un de leurs joueurs sur le terrain, puis jettent un D6 et ajoutent au résultat la valeur de M de ce joueur. Le Coach qui a le total le plus élevé gagne immédiatement une Relance d'Équipe gratuite pour la durée de la Phase, tandis que le joueur désigné par le Coach perdant est immédiatement Mis À Terre et devient Sonné. En cas d'égalité, les joueurs désignés des deux Coachs sont immédiatement Mis À Terre et deviennent Sonnés. |
+| 2 | **Ce Paysan Est Révoltant :** Les deux Coachs désignent au hasard un de leurs joueurs sur le terrain, puis jettent un D6 et ajoutent au résultat la valeur de M de ce joueur. Le Coach qui a le total le plus élevé gagne immédiatement une [wiki=principes-generaux#t-relances-d-equipe]Relance d'Équipe[/wiki] gratuite pour la durée de la Phase, tandis que le joueur désigné par le Coach perdant est immédiatement [wiki=etat-des-joueurs#t-mis-a-terre]Mis À Terre[/wiki] et devient [wiki=etat-des-joueurs#t-sonne]Sonné[/wiki]. En cas d'égalité, les joueurs désignés des deux Coachs sont immédiatement Mis À Terre et deviennent Sonnés. |
 | 3 | **Spécialités Locales :** Les deux Coachs désignent au hasard un de leurs joueurs n'ayant pas le Trait Solitaire (X+). Ces joueurs gagnent le Trait Gerbe de Vomi jusqu'à la fin de la Phase. |
 | 4 | **Moment de Gloire :** Le Coach de l'équipe qui engage désigne au hasard un de ses joueurs qui Marque un joueur adverse. Le joueur choisi doit immédiatement effectuer une Action de Blocage contre un joueur adverse ; le joueur gagne la Compétence Intrépide pendant qu'il effectue cette action. Cela ne provoque pas de Turnover. |
 | 5 | **Chandelle :** Appliquez normalement le résultat Chandelle. |
 | 6 | **Fans en Folie :** Appliquez normalement le résultat Fans en Folie. |
 | 7 | **Coaching Brillant :** Appliquez normalement le résultat Coaching Brillant. |
-| 8 | **Météo Capricieuse :** Faites un nouveau jet sur le Tableau de Météo de Bretonnie et appliquez ce résultat. Si le résultat est « Conditions Idéales », le ballon Valdingue (3) avant d'atterrir. |
+| 8 | **Météo Capricieuse :** Faites un nouveau jet sur le Tableau de Météo de Bretonnie et appliquez ce résultat. Si le résultat est « Conditions Idéales », le ballon [wiki=principes-generaux#t-valdinguer]Valdingue[/wiki] (3) avant d'atterrir. |
 | 9 | **Surprise :** Appliquez normalement le résultat Surprise. |
 | 10 | **Charge ! :** Appliquez normalement le résultat Charge !. |
-| 11 | **Joute ! :** Les deux Coachs désignent au hasard un de leurs joueurs sur le terrain et jettent un D6. Sur 2+, le joueur est renversé par le cheval : il est immédiatement Mis À Terre et devient Sonné. Sur 1, le joueur est embroché par la lance du Chevalier ; placez le joueur dans le Box des Joueurs K.-O. |
+| 11 | **Joute ! :** Les deux Coachs désignent au hasard un de leurs joueurs sur le terrain et jettent un D6. Sur 2+, le joueur est renversé par le cheval : il est immédiatement Mis À Terre et devient Sonné. Sur 1, le joueur est embroché par la lance du Chevalier ; placez le joueur dans le [wiki=le-sol-sacre-de-nuffle#t-fosses]Box des Joueurs K.-O.[/wiki] |
 | 12 | **La Chasse Sauvage :** Le Coach de l'équipe qui engage jette un D3. Les deux Coachs désignent ensuite au hasard autant de joueurs sur le terrain. Les joueurs désignés sont immédiatement Mis À Terre et deviennent Sonnés. |
 
 **Notes du wiki (pas le texte officiel)** :

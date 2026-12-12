@@ -3,8 +3,27 @@ type: LORE
 title: Publicités du Vieux Monde
 sortKey: 901
 sourceKind: GW_BOOK
-sourceRef: pages 139, 157, 191
+sourceRef: pages 41, 73, 107, 139, 157, 191
 ---
+[b]BUGMAN'S™[/b]
+La bière qui cogne aussi fort que les joueurs!
+
+Disponible partout près de chez vous!
+
+[b]SPIKE![/b]
+[b]LE PÉRIODIQUE DE PREMIER ORDRE POUR BLOOD BOWL ![/b]
+
+ANALYSES EXCLUSIVES • AVIS SANS CONCESSION • ASSERTIONS SANS SOURCE
+
+[b]L'INCONTOURNABLE FRÉNÉSIE DE SAVEURS ![/b]
+
+[b]L'EN-CAS DES JOURS DE MATCH[/b]
+À DÉVORER N'IMPORTE OÙ: DANS LES GRADINS, CHEZ VOUS, DANS LES ARÈNES DE COMBAT!
+
+[b]KHORNE FLAKES, ET LE LAIT DEVIENT TOUT SANGLANT ![/b]
+NOURRISSEZ VOTRE CORPS, CONDAMNEZ VOTRE ÂME!
+8 EXPERTS SUR 8 LE DISENT: NOURRISSANT, RICHE EN FER, RICHE EN GOÛT!
+
 [b]LIGHTNINGADE ![/b]
 [b]FATIGUÉ? MOROSE? À PLAT? IL VOUS FAUT LIGHTNINGADE![/b]
 
@@ -32,4 +51,4 @@ LA NOUVELLE BOULE "SCRYLITE" DE CABALVISION: UN MAX DE DÉTAILS POUR UN PRIX MIN
 *17 PIÈCES D'OR DE FRAIS D'INSTALLATION. DES FRAIS D'ABONNEMENT MENSUELS S'APPLIQUENT.
 
 === notes ===
-Trois publicités pour rire, chacune sur une page entière du livre : Lightningade (page 139), Burgers Pesto-lence de Nurgle Burger (page 157) et Cabalvision (page 191). Le texte est en capitales dans le livre.
+Six publicités pour rire : la bière Bugman's (page 41, page entière), le magazine Spike! (page 73, encart en bas de page, avec une couverture du numéro 18 en anglais), les céréales PopKhorne « Khorne Flakes » (page 107, page entière, boîtes marquées « POPKHORNE » et « OFFICIAL SNACK »), Lightningade (page 139), Burgers Pesto-lence de Nurgle Burger (page 157) et Cabalvision (page 191). Le texte est en capitales dans le livre, sauf Bugman's ; celui de Spike! est en petites capitales.

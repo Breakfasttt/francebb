@@ -12,10 +12,10 @@ Le "Coach", c'est vous : la personne qui jette physiquement les dés, déplace l
 Les figurines sur le terrain sont désignées comme des "joueurs", car ce sont eux qui jouent le match. De plus, les joueurs qui jouent dans la même équipe sont appelés "coéquipiers", et les joueurs de l'équipe adverse sont appelés "joueurs adverses".
 
 #### DÉSIGNER AU HASARD UN JOUEUR
-Parfois, les règles vous demanderont de désigner au hasard un joueur de votre équipe ou de l'équipe adverse. Dans ce cas, jetez simplement un D16 et comparez le résultat au numéro des joueurs sur la liste d'équipe correspondante. Le joueur correspondant sera celui désigné. S'il n'y a pas de joueur correspondant, relancez jusqu'à avoir désigné un joueur.
+Parfois, les règles vous demanderont de désigner au hasard un joueur de votre équipe ou de l'équipe adverse. Dans ce cas, jetez simplement un [wiki=l-equipement-du-sport#t-d16]D16[/wiki] et comparez le résultat au numéro des joueurs sur la [wiki=recruter-une-equipe#t-listes-d-equipe]liste d'équipe[/wiki] correspondante. Le joueur correspondant sera celui désigné. S'il n'y a pas de joueur correspondant, relancez jusqu'à avoir désigné un joueur.
 
 #### JETEZ LES DÉS
-Les dés que vous jetez détermineront l'issue des actions de vos joueurs: s'ils ont réussi à passer le ballon, plaquer un joueur adverse, esquiver la ligne adverse, et toutes sortes de situations qui se présenteront pendant un match. La majorité des actions utiliseront des dés à six faces ordinaires (D6) ou des dés de Blocage, mais parfois, vous aurez besoin d'en jeter d'autres, comme un dé à huit faces (D8) ou un dé à seize faces (D16).
+Les dés que vous jetez détermineront l'issue des actions de vos joueurs: s'ils ont réussi à passer le ballon, plaquer un joueur adverse, esquiver la ligne adverse, et toutes sortes de situations qui se présenteront pendant un match. La majorité des actions utiliseront des dés à six faces ordinaires ([wiki=l-equipement-du-sport#t-d6]D6[/wiki]) ou des [wiki=actions-de-blocage#t-des-de-blocage]dés de Blocage[/wiki], mais parfois, vous aurez besoin d'en jeter d'autres, comme un dé à huit faces ([wiki=l-equipement-du-sport#t-d8]D8[/wiki]) ou un dé à seize faces (D16).
 
 #### DÉS "CASSÉS"
 Parfois, vous jetterez un dé qui n'atterrira pas complètement à plat ou, pire, tombera de la table. Dans ces situations, relancez simplement le dé pour obtenir un résultat où il est à plat. Une piste à dés est idéale pour s'assurer que les dés tombent à plat. Les Coachs peuvent aussi se mettre d'accord sur ce qu'ils considèrent comme un dé "cassé" avant le début de la partie.
@@ -27,13 +27,19 @@ Les règles requièrent souvent que vous jetiez un seul dé. Dans ce cas, la rè
 Les règles demandent parfois à un Coach de "jeter 2D6". C'est un jet de plusieurs dés. Dans ce cas, on jette deux D6 et on additionne leurs résultats pour un total entre 2 et 12.
 
 #### GROUPES DE DÉS
-On vous demandera parfois de jeter deux dés ou plus et de choisir le résultat d'un de ces dés. Par exemple, un Coach aura parfois besoin de jeter deux ou trois dés de Blocage et de choisir un résultat. On parle alors d'un "groupe" de dés.
+On vous demandera parfois de jeter deux dés ou plus et de choisir le résultat d'un de ces dés.
+
+[box]**Par exemple**, un Coach aura parfois besoin de jeter deux ou trois dés de Blocage et de choisir un résultat. On parle alors d'un "groupe" de dés.[/box]
 
 #### JETS À RÉSULTAT REQUIS
-Souvent, lorsqu'on fait un jet de dé, les règles demandent d'obtenir un certain nombre suivi d'un +. Il s'agit d'un résultat requis, qui indique le score minimum nécessaire pour réussir dans une situation donnée. Par exemple, si une règle vous demande d'obtenir un 3+, alors tout jet de 3, 4, 5 ou 6 sera une réussite.
+Souvent, lorsqu'on fait un jet de dé, les règles demandent d'obtenir un certain nombre suivi d'un +. Il s'agit d'un résultat requis, qui indique le score minimum nécessaire pour réussir dans une situation donnée.
+
+[box]**Par exemple**, si une règle vous demande d'obtenir un 3+, alors tout jet de 3, 4, 5 ou 6 sera une réussite.[/box]
 
 #### MODIFIER UN JET DE DÉS
-Souvent, des règles appliquent des modificateurs au score d'un dé, en particulier lors d'un jet à résultat requis. Dans ce cas, jetez le dé normalement, et appliquez les modificateurs au score du dé. Par exemple, si un dé donne un 4 et qu'on applique au jet un modificateur de -1, alors il compte comme un 3, si un dé donne un 3 et qu'on applique au jet un modificateur de +1, il compte comme un 4, etc.
+Souvent, des règles appliquent des modificateurs au score d'un dé, en particulier lors d'un jet à résultat requis. Dans ce cas, jetez le dé normalement, et appliquez les modificateurs au score du dé.
+
+[box]**Par exemple**, si un dé donne un 4 et qu'on applique au jet un modificateur de -1, alors il compte comme un 3, si un dé donne un 3 et qu'on applique au jet un modificateur de +1, il compte comme un 4, etc.[/box]
 
 Le résultat d'un D6 ne peut jamais être modifié au-dessus de 6, quels que soient les modificateurs. *[Errata]*
 
@@ -60,13 +66,13 @@ Les relances proviendront en général de deux sources :
 Certains joueurs ont des Compétences ou Traits permettant de relancer des dés dans une situation spécifique. La description de la Compétence ou du Trait précise le ou les dés qu'on peut relancer, et dans quelles circonstances.
 
 #### RELANCES D'ÉQUIPE
-Les équipes de Blood Bowl ont souvent plusieurs Relances d'Équipe à disposition pendant le match, achetées pour leur fiche. Une équipe commence toujours le match avec toutes ses Relances d'Équipe, et celles utilisées à la première mi-temps d'un match sont restituées pour la seconde. Ceci signifie qu'une équipe commence toujours une mi-temps avec toutes ses Relances d'Équipe. Les Relances d'Équipe non utilisées ne se transmettent pas d'une mi-temps à l'autre, ni d'une rencontre à l'autre en Ligue.
+Les équipes de Blood Bowl ont souvent plusieurs Relances d'Équipe à disposition pendant le match, [wiki=recruter-une-equipe#t-acheter-des-relances-d-equipe]achetées pour leur fiche[/wiki]. Une équipe commence toujours le match avec toutes ses Relances d'Équipe, et celles utilisées à la première mi-temps d'un match sont restituées pour la seconde. Ceci signifie qu'une équipe commence toujours une mi-temps avec toutes ses Relances d'Équipe. Les Relances d'Équipe non utilisées ne se transmettent pas d'une mi-temps à l'autre, ni d'une rencontre à l'autre en Ligue.
 
 Plusieurs règles régissent l'usage des Relances d'Équipe :
 
 - On ne peut utiliser des Relances d'Équipe que lorsque l'équipe est active.
 - Quand on utilise une Relance d'Équipe pour relancer un groupe de dés, il faut relancer tous les dés du groupe.
-- On ne peut pas utiliser de Relance d'Équipe pour relancer les types de jets suivants: Valdingue, Armure, Blessure, Élimination, Renvoi, Pot-de-vin, Contester la Décision ou Intervention du Public.
+- On ne peut pas utiliser de Relance d'Équipe pour relancer les types de jets suivants: [goto=t-valdinguer]Valdingue[/goto], Armure, [wiki=armure-et-blessures#t-jets-de-blessure]Blessure[/wiki], [wiki=armure-et-blessures#t-jets-d-elimination]Élimination[/wiki], [wiki=actions-de-passe#t-renvois]Renvoi[/wiki], Pot-de-vin, [wiki=actions-d-agression#t-contester-la-decision]Contester la Décision[/wiki] ou Intervention du Public.
 - On ne peut pas utiliser de Relances d'Équipe pour relancer un dé du Coach adverse.
 - Un Coach peut utiliser autant de Relances d'Équipe qu'il le souhaite pendant son Tour, toutefois, il ne peut jamais relancer une relance. Faites attention toutefois, elles sont rares et précieuses !
 
@@ -74,22 +80,22 @@ Plusieurs règles régissent l'usage des Relances d'Équipe :
 Plusieurs termes servent à définir le temps écoulé lors d'un match. Clarifions ici chacun d'eux :
 
 - **MATCH –** La durée totale de la partie que vous jouez. Un match se compose de deux mi-temps.
-- **MI-TEMPS –** Il y a deux mi-temps dans un match, chacune composée de huit Rounds.
+- **MI-TEMPS –** Il y a deux mi-temps dans un match, chacune composée de huit [wiki=le-tour-d-equipe#t-rounds]Rounds[/wiki].
 - **ROUND –** Un Round consiste en deux Tours, un pour chaque Coach. Le Round 1 se composera du Tour 1 du Coach A et du Tour 1 du Coach B.
-- **TOUR –** Un Tour est le moment où un Coach peut activer chacun de ses joueurs sur le terrain. Un Coach a huit Tours par mi-temps, un par Round.
+- **TOUR –** Un [wiki=le-tour-d-equipe#t-tours]Tour[/wiki] est le moment où un Coach peut activer chacun de ses joueurs sur le terrain. Un Coach a huit Tours par mi-temps, un par Round.
 
 #### DÉVIER ET VALDINGUER
-Parfois, l'effet d'une règle demandera que quelque chose "Dévie" ou "Valdingue". Il s'agit en général du ballon, mais pas toujours: le Blood Bowl n'est vraiment pas un sport comme les autres !
+Parfois, l'effet d'une règle demandera que quelque chose "[goto=t-devier]Dévie[/goto]" ou "Valdingue". Il s'agit en général du ballon, mais pas toujours: le Blood Bowl n'est vraiment pas un sport comme les autres !
 
 #### DÉVIER
-Quand quelque chose dévie, jetez un D6 et un D8. L'objet se déplacera d'autant de cases que le résultat du D6, dans la direction déterminée par le D8 et le Gabarit de Direction Aléatoire. Quand quelque chose Dévie, les règles expliqueront ce qu'il se passe après avoir déplacé l'objet sur sa nouvelle case.
+Quand quelque chose dévie, jetez un D6 et un D8. L'objet se déplacera d'autant de cases que le résultat du D6, dans la direction déterminée par le D8 et le [wiki=l-equipement-du-sport#t-gabarit-de-direction-aleatoire]Gabarit de Direction Aléatoire[/wiki]. Quand quelque chose Dévie, les règles expliqueront ce qu'il se passe après avoir déplacé l'objet sur sa nouvelle case.
 
-*Ici, le ballon Dévie et on jette un D6 et un D8. Le ballon se déplacera ensuite de 3 cases (comme déterminé par le D6) dans la direction 7 (comme déterminé par le D8).*
+[box]Ici, le ballon Dévie et on jette un D6 et un D8. Le ballon se déplacera ensuite de 3 cases (comme déterminé par le D6) dans la direction 7 (comme déterminé par le D8).[/box]
 
 #### VALDINGUER
-Quand les règles demandent que quelque chose Valdingue, elles indiquent aussi un nombre entre parenthèses après, comme Valdingue (3). Quand quelque chose Valdingue, jetez un D8 autant de fois que le nombre entre parenthèses, un à la fois. Après chaque jet, déplacez l'objet sur la case déterminée par le Gabarit de Direction Aléatoire avant de faire le jet de dé suivant (le cas échéant). Après que l'objet a Valdingué le nombre de fois requis, il est placé sur la dernière case, et on résoudra les effets éventuels à cet endroit (comme un joueur tentant de Réceptionner un ballon qui a Valdingué).
+Quand les règles demandent que quelque chose Valdingue, elles indiquent aussi un nombre entre parenthèses après, comme Valdingue (3). Quand quelque chose Valdingue, jetez un D8 autant de fois que le nombre entre parenthèses, un à la fois. Après chaque jet, déplacez l'objet sur la case déterminée par le Gabarit de Direction Aléatoire avant de faire le jet de dé suivant (le cas échéant). Après que l'objet a Valdingué le nombre de fois requis, il est placé sur la dernière case, et on résoudra les effets éventuels à cet endroit (comme un joueur tentant de [wiki=actions-de-passe#t-receptionner-le-ballon]Réceptionner[/wiki] un ballon qui a Valdingué).
 
-*Ici, le ballon doit Valdinguer (3) à partir de sa position actuelle. Le premier jet de D8 donne un 3, le deuxième un 8, et le troisième un 5, ce qui signifie que le ballon Valdinguera comme indiqué ci-dessous avant d'atteindre la dernière case.*
+[box]Ici, le ballon doit Valdinguer (3) à partir de sa position actuelle. Le premier jet de D8 donne un 3, le deuxième un 8, et le troisième un 5, ce qui signifie que le ballon Valdinguera comme indiqué ci-dessous avant d'atteindre la dernière case.[/box]
 
 #### BALLONS REBONDISSANTS
 Les ballons de Blood Bowl sont des objets à la forme insolite, et prompts à rebondir dans tous les sens lorsqu'ils tombent au sol. Quand le ballon touche le sol, il Rebondit. Quand les règles vous disent que le ballon Rebondit, il Valdingue (1) depuis sa case actuelle pour s'arrêter sur une nouvelle case.
@@ -97,25 +103,31 @@ Les ballons de Blood Bowl sont des objets à la forme insolite, et prompts à re
 #### MOTS-CLÉS
 Chaque type de joueur a sur son profil des mots-clés associés. Ceci indique plusieurs choses, comme l'espèce du joueur, son poste et d'autres informations importantes.
 
-Certaines règles contiendront des mots ou des phrases en **gras** ; ceci montrera quels joueurs sont affectés par une règle donnée. Par exemple, un joueur peut avoir une Compétence qui affecte "tous les joueurs **Blitzers**", auquel cas, tout joueur avec le mot-clé **Blitzer** sera affecté. Les mots-clés seront parfois accordés en nombre ou en genre, néanmoins, ils resteront synonymes en termes de règles.
+Certaines règles contiendront des mots ou des phrases en **gras** ; ceci montrera quels joueurs sont affectés par une règle donnée.
 
-Si une règle liste plus d'un mot-clé, alors un joueur doit avoir tous les mots-clés associés pour être affecté. Par exemple, si une règle affecte "tous les joueurs **Blitzers Humains**", alors un joueur doit avoir à la fois le mot-clé **Humain** et le mot-clé **Blitzer** pour être affecté.
+[box]**Par exemple**, un joueur peut avoir une Compétence qui affecte "tous les joueurs **Blitzers**", auquel cas, tout joueur avec le mot-clé **Blitzer** sera affecté.[/box]
+
+Les mots-clés seront parfois accordés en nombre ou en genre, néanmoins, ils resteront synonymes en termes de règles.
+
+Si une règle liste plus d'un mot-clé, alors un joueur doit avoir tous les mots-clés associés pour être affecté.
+
+[box]**Par exemple**, si une règle affecte "tous les joueurs **Blitzers Humains**", alors un joueur doit avoir à la fois le mot-clé **Humain** et le mot-clé **Blitzer** pour être affecté.[/box]
 
 #### LE TURNOVER
 Une des plus importantes mécaniques de Blood Bowl est celle du "Turnover". Nombre d'événements malencontreux causeront un Turnover, et sonneront la fin prématurée du Tour de l'équipe active.
 
 Un Turnover se produit si:
 
-- Un joueur de l'équipe active Chute lors de sa propre activation.
-- Un joueur de l'équipe active est Plaqué lors du Tour de son équipe.
-- Un joueur de l'équipe active qui est en possession du ballon est Mis À Terre ou forcé de se déplacer hors du terrain, quelle qu'en soit la raison.
-- Un joueur de l'équipe active tente de ramasser le ballon au sol et échoue.
-- Un joueur de l'équipe active tente une Action de Passe et commet une Maladresse.
+- Un joueur de l'équipe active [wiki=etat-des-joueurs#t-chuter]Chute[/wiki] lors de sa propre activation.
+- Un joueur de l'équipe active est [wiki=etat-des-joueurs#t-etre-plaque]Plaqué[/wiki] lors du Tour de son équipe.
+- Un joueur de l'équipe active qui est en possession du ballon est Mis [wiki=etat-des-joueurs#t-a-terre]À Terre[/wiki] ou forcé de se déplacer hors du terrain, quelle qu'en soit la raison.
+- Un joueur de l'équipe active tente de [wiki=actions-de-mouvement#t-ramasser-le-ballon]ramasser le ballon[/wiki] au sol et échoue.
+- Un joueur de l'équipe active tente une Action de Passe et commet une [wiki=actions-de-passe#t-maladresse-sur-passe]Maladresse[/wiki].
 - Un joueur de l'équipe active tente de Réceptionner le ballon suite à une Action de Passe ou une Action de Transmission et échoue avec pour conséquence que le ballon s'immobilise au sol ; si le ballon Rebondit depuis le joueur qui a échoué à Réceptionner le ballon pour entrer directement sur une case où se trouve un joueur de l'équipe active qui réussit à Réceptionner le ballon, il n'y a pas de Turnover.
 - Un joueur de l'équipe active tente une Action de Passe et aucun joueur de l'équipe active ne réussit à Réceptionner le ballon, avec pour conséquence que le ballon touche le sol et Rebondit, ou s'immobilise au sol.
 - Un joueur de l'équipe inactive entre en possession du ballon après une tentative d'Action de Passe ou d'Action de Transmission, ou en réussissant à Intercepter le ballon. *[Errata]*
 - Un joueur de l'équipe active en possession du ballon est lancé par un coéquipier et échoue à atterrir sur ses pieds, atterrit dans le public ou est mangé.
-- Un joueur de l'équipe active est Expulsé pour avoir commis une Agression.
+- Un joueur de l'équipe active est [wiki=actions-d-agression#t-etre-expulse]Expulsé[/wiki] pour avoir commis une Agression.
 - Un Touchdown est marqué.
 
 Cette liste n'est pas exhaustive et d'autres règles peuvent entraîner un Turnover. Lorsque ce sera le cas, ce sera clairement stipulé.
