@@ -10,6 +10,11 @@
 .bbcode-content-wrapper {
   overflow-wrap: anywhere;
 }
+/* Sauf dans un tableau : « anywhere » réduirait chaque colonne à une lettre (« 2D6 » sur trois lignes) ; un tableau trop
+   large défile déjà dans son cadre. */
+.bbcode-content-wrapper table {
+  overflow-wrap: normal;
+}
 
 /* ---------- Accordéon : [accordion=Titre]…[/accordion] ---------- */
 .bb-accordion {

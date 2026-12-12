@@ -14,10 +14,10 @@ Bien sûr, il existe de nombreux types de morts-vivants différents. Les Zombies
 
 Mais ce que les fans aiment par-dessus tout, c'est d'assister en direct au "recrutement" d'un joueur de l'équipe adverse !
 
-[box]**LIGUES :** Spot de Sylvanie
-**RÈGLES SPÉCIALES :** Maîtres de la Non-vie
-
-0-8 relances d'équipe : 70 000 pièces d'or chacune. [wiki=armure-et-blessures#t-apothicaires]Apothicaire[/wiki] : NON[/box]
+> **LIGUES :** Spot de Sylvanie
+> **RÈGLES SPÉCIALES :** Maîtres de la Non-vie
+>
+> 0-8 relances d'équipe : 70 000 pièces d'or chacune. Apothicaire : NON
 
 **Notes du wiki (pas le texte officiel)** :
 

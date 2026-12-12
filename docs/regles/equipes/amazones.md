@@ -6,7 +6,6 @@
 - **Coût d'une relance** : 60 000 po
 - **Apothicaire** : oui
 - **Ligues** : Super-ligue de Lustrie
-- **imageSource** : https://www.warhammer-community.com/en-gb/articles/eoLhURqp/speed-savagery-and-slipperiness-the-amazons-return-to-the-blood-bowl/
 
 #### ÉQUIPES CÉLÈBRES : KARA TEMPLE HARPIES, PATRAXI PYTHONS, SKYWATCH SENTINELS
 Les équipes d'Amazones viennent du plus profond des jungles de Lustrie, et ces guerrières à l'exceptionnelle condition physique semblent taillées sur mesure pour jouer au Blood Bowl. Leur agilité naturelle leur permet de se frayer un chemin à travers les défenses adverses avant même que celles-ci n'aient découvert leur faille.
@@ -15,10 +14,10 @@ Sur le terrain, les Amazones s'inspirent des diverses créatures de la jungle po
 
 Bien que leurs méthodes d'entraînement demeurent un secret bien gardé, les résultats sont là, et les équipes d'Amazones se retrouvent fréquemment au sommet des classements à travers tout le Vieux Monde.
 
-[box]**LIGUES :** Super-ligue de Lustrie
-**RÈGLES SPÉCIALES :** Néant
-
-0-8 relances d'équipe : 60 000 pièces d'or chacune. [wiki=armure-et-blessures#t-apothicaires]Apothicaire[/wiki] : OUI[/box]
+> **LIGUES :** Super-ligue de Lustrie
+> **RÈGLES SPÉCIALES :** Néant
+>
+> 0-8 relances d'équipe : 60 000 pièces d'or chacune. Apothicaire : OUI
 
 **Notes du wiki (pas le texte officiel)** :
 

@@ -43,7 +43,8 @@ LABELS = {
     "rerollCost": "Coût d'une relance", "apothecary": "Apothicaire", "leagues": "Ligues", "specialRules": "Règles spéciales",
     "cost": "Coût", "skills": "Compétences et traits", "playsFor": "Joue pour", "specialRule": "Règle spéciale",
     "keywords": "Mots-clés", "max": "Nombre maximum", "access": "Accès", "skillCategory": "Catégorie de compétences",
-    "pairCost": "Coût de la paire", "roll": "Résultat du dé", "imageCaption": None, "image": None, "clarifies": "Règles précisées",
+    "pairCost": "Coût de la paire", "roll": "Résultat du dé", "imageCaption": None, "image": None, "imageSource": None, "clarifies": "Règles précisées",
+    "redirect": "Renvoie vers", "rubriques": "Rubriques", "group": None, "homeOrder": None, "homeHidden": None, "subgroups": None,
 }
 STATS = [("ma", "M"), ("st", "F"), ("ag", "AG"), ("pa", "CP"), ("av", "AR")]
 
@@ -83,7 +84,9 @@ def list_to_md(match):
 
 
 def inline(text):
-    text = re.sub(r"\[wiki(?:=[a-z0-9-]+)?\](.*?)\[/wiki\]", r"\1", text, flags=re.S)
+    text = re.sub(r"\[wiki(?:=[a-z0-9#-]+)?\](.*?)\[/wiki\]", r"\1", text, flags=re.S)
+    text = re.sub(r"\[goto=[a-z0-9-]+\](.*?)\[/goto\]", r"\1", text, flags=re.S)
+    text = re.sub(r"\[anchor=[a-z0-9-]+\]", "", text)
     text = re.sub(r"\[faq=([^\]]+)\](.*?)\[/faq\]", r"\2 *[FAQ \1, traduction non officielle]*", text, flags=re.S)
     text = re.sub(r"\[errata=([^\]]+)\](.*?)\[/errata\]", r"\2 *[Errata \1, traduction non officielle]*", text, flags=re.S)
     text = re.sub(r"\[faq\](.*?)\[/faq\]", r"\1 *[FAQ]*", text, flags=re.S)
@@ -100,6 +103,8 @@ def to_md(text):
         return ""
     text = re.sub(r"\[table\](.*?)\[/table\]", lambda m: table_to_md(m.group(1)), text, flags=re.S)
     text = re.sub(r"\[list(=1)?\](.*?)\[/list\]", list_to_md, text, flags=re.S)
+    # Encadré (exemple du livre, résumé) : une citation Markdown
+    text = re.sub(r"\[box\](.*?)\[/box\]", lambda m: "\n".join("> " + line if line.strip() else ">" for line in m.group(1).strip().split("\n")), text, flags=re.S)
     text = inline(text)
     text = re.sub(r"^\*\*([^*\n]{2,90})\*\*$", r"#### \1", text, flags=re.M)  # titre en gras seul sur sa ligne
     return re.sub(r"\n{3,}", "\n\n", text).strip()
@@ -184,7 +189,15 @@ def main():
                 index.append(f"- [{entry['title']}]({section}/{entry['slug']}.md)" + (f" — {entry['ref']}" if entry["ref"] else ""))
             index.append("")
         else:
-            body = f"# {label}\n\n" + "\n\n---\n\n".join(entry_md(e) for e in entries)
+            # Texte de la page de la rubrique (carte 232), s'il en a un : les tableaux des blessures, par exemple
+            page = CONTENT / "rubriques" / f"rubrique-{section}.txt"
+            head = ""
+            if page.exists():
+                rubric = parse(page)
+                if rubric.get("texte") or rubric.get("notes"):
+                    label = rubric["title"]
+                    head = entry_md({**rubric, "fields": {}}, "##").split("\n", 1)[1].strip() + "\n\n---\n\n"
+            body = f"# {label}\n\n" + head + "\n\n---\n\n".join(entry_md(e) for e in entries)
             write(OUT / f"{section}.md", body)
             index.append(f"## [{label}]({section}.md)\n\n{len(entries)} fiches : " + ", ".join(e["title"] for e in entries) + "\n")
     write(OUT / "README.md", "\n".join(index))

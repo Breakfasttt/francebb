@@ -1,14 +1,15 @@
 /**
  * Vérification des fiches de apps/wiki/content sans base de données (carte 229) : format, champs, doublons
- * d'adresse, liens [wiki=…] et pages parentes qui pointent vers une fiche existante. À lancer après chaque lot de saisie.
+ * d'adresse, liens [wiki=…] et pages parentes qui pointent vers une fiche existante, renvois (carte 232) vers une page
+ * et un repère qui existent. À lancer après chaque lot de saisie.
  *
  *   node --experimental-strip-types --no-warnings --import ../../scripts/test-loader/alias-loader.mjs scripts/check-content.ts
  */
 import { readdirSync, readFileSync, statSync } from "node:fs";
 import path from "node:path";
 import { parseContentFile } from "@/lib/contentFile";
-import { cleanFields } from "@/lib/entryFields";
-import { extractWikiSlugs } from "@/lib/wikiText";
+import { cleanFields, parseRedirect } from "@/lib/entryFields";
+import { extractHeadings, extractWikiSlugs } from "@/lib/wikiText";
 const dir = path.resolve("content");
 const files: import("@/lib/contentFile").ContentFile[] = [];
 let errors = 0;
@@ -32,6 +33,12 @@ for (const f of files) {
     if (!slugs.has(link)) { console.log(`LIEN ${f.slug} -> ${link}`); errors++; }
   }
   if (f.parent && !slugs.has(f.parent)) { console.log(`PARENT ${f.slug} -> ${f.parent}`); errors++; }
+  const redirect = f.fields.redirect === undefined ? null : parseRedirect(f.fields.redirect);
+  if (f.fields.redirect !== undefined) {
+    const target = redirect && files.find((other) => other.slug === redirect.slug);
+    if (!target) { console.log(`RENVOI ${f.slug} -> ${String(f.fields.redirect)} : page introuvable`); errors++; }
+    else if (redirect.anchor && !extractHeadings(target.translation || target.officialText).some((heading) => heading.id === redirect.anchor)) { console.log(`RENVOI ${f.slug} -> ${String(f.fields.redirect)} : repère introuvable`); errors++; }
+  }
 }
 const withText = files.filter((f) => f.officialText).length;
 console.log(`${files.length} fiches, ${withText} avec texte officiel, ${errors} problème(s)`);

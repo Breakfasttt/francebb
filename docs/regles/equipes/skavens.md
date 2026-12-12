@@ -14,10 +14,10 @@ Les Skavens sont rapides, agiles et sournois, et ils n'ont pas leur pareil pour 
 
 Mais en dehors de la vitesse, les Skavens aiment à employer la malepierre pour gagner un avantage sur l'adversaire. Sa consommation n'a parfois pas plus d'effet qu'une crise de paranoïa ou un frétillement de moustaches, mais en plus grandes quantités, elle peut engendrer toutes sortes de mutations bénéfiques ou ridicules pour l'équipe !
 
-[box]**LIGUES :** Défi des Bas-fonds
-**RÈGLES SPÉCIALES :** Néant
-
-0-8 relances d'équipe : 50 000 pièces d'or chacune. [wiki=armure-et-blessures#t-apothicaires]Apothicaire[/wiki] : OUI[/box]
+> **LIGUES :** Défi des Bas-fonds
+> **RÈGLES SPÉCIALES :** Néant
+>
+> 0-8 relances d'équipe : 50 000 pièces d'or chacune. Apothicaire : OUI
 
 **Notes du wiki (pas le texte officiel)** :
 

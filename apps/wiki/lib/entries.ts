@@ -3,11 +3,13 @@
  * la citent. Une page masquée ou sans version validée n'est jamais montrée au public.
  */
 import { prisma } from "@/lib/prisma";
-import { entryPath, linkSlugCandidates, sectionEntrySlug, typeInfo, type EntryTypeName } from "@/lib/entryTypes";
+import { ENTRY_TYPES, builtinSectionOf, entryPath, linkSlugCandidates, sectionEntrySlug, typeInfo, viewPath, type EntryTypeName } from "@/lib/entryTypes";
+import { parseRedirect } from "@/lib/entryFields";
 import { SECTION_GROUPS } from "@/lib/sectionGroups";
 import { SECTION_IMAGES } from "@/lib/sectionImages";
-import type { SectionSettings } from "@/lib/sections";
+import type { Rubric, SectionSettings } from "@/lib/sections";
 import { plainExcerpt } from "@/lib/preview";
+import { sectionText } from "@/lib/wikiText";
 import { BBCODE_TAG_PATTERN, HEADLINE_OPTIONS, INLINE_BBCODE_TAG_PATTERN } from "@bbfrance/search";
 
 /** Réglage : tout le texte de Games Workshop est-il masqué (demande de retrait) ? */
@@ -65,7 +67,48 @@ export async function getEntryPage(type: EntryTypeName, slug: string) {
 
 /** Type d'une page publiée, pour les liens [wiki=slug] (route /fiche/[slug]). */
 export async function findEntryType(slug: string) {
-  return prisma.entry.findFirst({ where: { slug, ...PUBLISHED }, select: { type: true, slug: true } });
+  return prisma.entry.findFirst({ where: { slug, ...PUBLISHED }, select: { type: true, slug: true, currentRevision: { select: { fields: true } } } });
+}
+
+/** Nombre de renvois suivis à la suite au plus : un renvoi vers un renvoi reste possible, une boucle non. */
+const MAX_REDIRECTS = 3;
+
+/**
+ * Où mène une page (carte 232) : son adresse, ou, si c'est une page-renvoi, l'adresse de la page visée avec son
+ * repère. null si la page n'existe pas. Un renvoi vers une page absente, ou une boucle, s'arrête sur la dernière
+ * page trouvée.
+ */
+export async function resolveEntryPath(slug: string): Promise<string | null> {
+  let current = await findEntryType(slug);
+  if (!current) return null;
+  let anchor: string | null = null;
+  const seen = new Set([current.slug]);
+  for (let hop = 0; hop < MAX_REDIRECTS; hop++) {
+    const target = parseRedirect(((current.currentRevision?.fields ?? {}) as Record<string, unknown>).redirect);
+    if (!target || seen.has(target.slug)) break;
+    const next = await findEntryType(target.slug);
+    if (!next) break;
+    seen.add(next.slug);
+    current = next;
+    anchor = target.anchor;
+  }
+  return `${viewPath(current.type as EntryTypeName, current.slug)}${anchor ? `#${anchor}` : ""}`;
+}
+
+/**
+ * Toutes les rubriques (carte 232) : celles d'origine (une par sorte de page, réglée par sa page `rubrique-…`, même
+ * absente de la base) et celles créées par les membres.
+ */
+export async function getRubrics(): Promise<Rubric[]> {
+  const pages = await prisma.entry.findMany({ where: { type: "SECTION", ...PUBLISHED }, orderBy: [{ sortKey: { sort: "asc", nulls: "last" } }, { title: "asc" }], select: { slug: true, title: true } });
+  const bySlug = new Map(pages.map((page) => [page.slug, page.title]));
+  const builtins: Rubric[] = ENTRY_TYPES.map((info) => {
+    const slug = sectionEntrySlug(info.type);
+    const title = bySlug.get(slug) ?? info.label;
+    return { slug, title, type: info.type, names: [slug, title, info.section, info.label] };
+  });
+  const custom: Rubric[] = pages.filter((page) => !builtinSectionOf(page.slug)).map((page) => ({ slug: page.slug, title: page.title, type: null, names: [page.slug, page.title] }));
+  return [...builtins, ...custom];
 }
 
 /** Une page, publiée ou non, pour la modifier. */
@@ -84,9 +127,10 @@ export async function getEntryForEdit(type: EntryTypeName, slug: string) {
 export async function searchEntries(q: string, limit = 30, type: EntryTypeName | null = null) {
   if (q.trim().length < 2) return [];
   const words = q.trim();
-  return prisma.$queryRaw<{ slug: string; title: string; type: EntryTypeName; headline: string }[]>`
+  // `redirect` : une page-renvoi reste dans les résultats (pour la retrouver et la modifier), avec la page visée
+  return prisma.$queryRaw<{ slug: string; title: string; type: EntryTypeName; headline: string; redirect: string | null }[]>`
     WITH query AS (SELECT websearch_to_tsquery('french_unaccent', ${q}) AS tsq)
-    SELECT e."slug", e."title", e."type"::text AS "type",
+    SELECT e."slug", e."title", e."type"::text AS "type", r."fields"->>'redirect' AS "redirect",
       ts_headline('french_unaccent', regexp_replace(regexp_replace(r."officialText" || ' ' || r."translation" || ' ' || r."body", ${INLINE_BBCODE_TAG_PATTERN}, '', 'gi'), ${BBCODE_TAG_PATTERN}, ' ', 'g'), query.tsq, ${HEADLINE_OPTIONS}) AS headline
     FROM "Entry" AS e
     JOIN "Revision" AS r ON r."id" = e."currentRevisionId"
@@ -176,18 +220,37 @@ export async function getRandomEntry() {
   return prisma.entry.findFirst({ where: PUBLISHED, skip: Math.floor(Math.random() * count), select: { slug: true, type: true } });
 }
 
-/** Page publiée pour sa petite carte (aperçu au survol d'un lien), ou null. */
-export async function getPreviewEntry(slug: string) {
-  const entry = await prisma.entry.findFirst({
-    where: { slug, ...PUBLISHED },
-    select: { slug: true, title: true, type: true, currentRevision: { select: { fields: true, officialText: true, translation: true, body: true, sourceKind: true } } },
-  });
-  if (!entry) return null;
-  const revision = entry.currentRevision;
-  // Texte montré dans l'aperçu : la traduction (affichée en premier sur la page), sinon le texte officiel, sinon les notes
+const PREVIEW_SELECT = { slug: true, title: true, type: true, currentRevision: { select: { fields: true, officialText: true, translation: true, body: true, sourceKind: true } } } as const;
+
+/** Texte montré dans l'aperçu : la traduction (affichée en premier sur la page), sinon le texte officiel, sinon les notes. */
+function previewText(revision: { officialText: string; translation: string; body: string; sourceKind: string } | null) {
   const text = revision?.translation || revision?.officialText || revision?.body || "";
   const gwText = Boolean(revision && !revision.translation && revision.officialText && (revision.sourceKind === "GW_BOOK" || revision.sourceKind === "GW_FAQ"));
-  return { slug: entry.slug, title: entry.title, type: entry.type as EntryTypeName, fields: (revision?.fields ?? {}) as Record<string, string | number | boolean | string[]>, text, gwText };
+  return { text, gwText };
+}
+
+/**
+ * Page publiée pour sa petite carte (aperçu au survol d'un lien), ou null. Une page-renvoi (carte 232) garde son titre
+ * et ses champs (« Résultat du dé ») ; son texte est le paragraphe visé de l'autre page (sinon le sien, sinon tout le
+ * texte visé), et la carte mène à ce paragraphe.
+ */
+export async function getPreviewEntry(slug: string) {
+  const entry = await prisma.entry.findFirst({ where: { slug, ...PUBLISHED }, select: PREVIEW_SELECT });
+  if (!entry) return null;
+  const revision = entry.currentRevision;
+  const fields = (revision?.fields ?? {}) as Record<string, string | number | boolean | string[]>;
+  const own = previewText(revision);
+  const base = { slug: entry.slug, title: entry.title, type: entry.type as EntryTypeName, fields, ...own };
+  const redirect = parseRedirect(fields.redirect);
+  if (!redirect) return base;
+  const target = await prisma.entry.findFirst({ where: { slug: redirect.slug, ...PUBLISHED }, select: PREVIEW_SELECT });
+  if (!target) return base;
+  const path = `${viewPath(target.type as EntryTypeName, target.slug)}${redirect.anchor ? `#${redirect.anchor}` : ""}`;
+  const targetText = previewText(target.currentRevision);
+  const section = redirect.anchor ? sectionText(targetText.text, redirect.anchor) : "";
+  if (section) return { ...base, path, within: target.title, text: section, gwText: targetText.gwText };
+  if (own.text) return { ...base, path, within: target.title };
+  return { ...base, path, within: target.title, text: targetText.text, gwText: targetText.gwText };
 }
 
 /**

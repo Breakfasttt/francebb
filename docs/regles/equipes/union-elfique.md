@@ -14,10 +14,10 @@ Ces Elfes fondèrent alors leur propre fédération où tous ceux qui, comme eux
 
 Ces équipes de l'Union Elfique rassemblent des joueurs capables d'émuler les meilleurs aspects des autres équipes: la grande vélocité des Elfes Sylvains, la violence des Elfes Noirs et le jeu de passe précis des Hauts Elfes. Elles forment donc des équipes polyvalentes et efficaces en toute circonstance.
 
-[box]**LIGUES :** Ligue des Royaumes Elfiques
-**RÈGLES SPÉCIALES :** Néant
-
-0-8 relances d'équipe : 50 000 pièces d'or chacune. [wiki=armure-et-blessures#t-apothicaires]Apothicaire[/wiki] : OUI[/box]
+> **LIGUES :** Ligue des Royaumes Elfiques
+> **RÈGLES SPÉCIALES :** Néant
+>
+> 0-8 relances d'équipe : 50 000 pièces d'or chacune. Apothicaire : OUI
 
 **Notes du wiki (pas le texte officiel)** :
 

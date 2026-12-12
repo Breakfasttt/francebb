@@ -1,4 +1,10 @@
-# Univers du Blood Bowl (histoire, ligues, anecdotes)
+# Univers du Blood Bowl
+
+**Notes du wiki (pas le texte officiel)** :
+
+L'histoire du jeu, ses légendes, ses ligues et les anecdotes du livre.
+
+---
 
 ## Salutations amis sportifs !
 
@@ -21,7 +27,7 @@
 "T'as la rancune tenace, hein, Bob ? Eh bien, il est temps pour nous d'accueillir les deux équipes qui entrent sur le terrain. Fleurs de lys contre sacs d'os, le choc est imminent ! **C'EST PARTI POUR LE BLOOD BOWL !**"
 
 [hr]
-[box]Cette version des Règles Officielles de Blood Bowl contient des règles additionnelles provenant de sources variées telles que Teams of Legend, Spike! The Fantasy Football Journal et les Almanachs du Blood Bowl, toutes éditées par Games Workshop. Plus important encore, elle est à jour avec le contenu de la FAQ Mai 2026. Pour finir, elle inclut aussi le roster Slann, le seul roster non-officiel approuvé pour les tournois officiels de la NAF. Toutes les pages contenant des règles ayant été modifiées ou ajoutées (quelle qu'en soit la source) sont marquées en en-tête d'un logo "FAQ" (ou un logo idoine). Les additions et modifications sont indiquées comme suit : les erratas sont écrits en - *italique* - et une sélection utile des Commentaires de Conception est écrite en - rose -. Bonne lecture !![/box]
+> Cette version des Règles Officielles de Blood Bowl contient des règles additionnelles provenant de sources variées telles que Teams of Legend, Spike! The Fantasy Football Journal et les Almanachs du Blood Bowl, toutes éditées par Games Workshop. Plus important encore, elle est à jour avec le contenu de la FAQ Mai 2026. Pour finir, elle inclut aussi le roster Slann, le seul roster non-officiel approuvé pour les tournois officiels de la NAF. Toutes les pages contenant des règles ayant été modifiées ou ajoutées (quelle qu'en soit la source) sont marquées en en-tête d'un logo "FAQ" (ou un logo idoine). Les additions et modifications sont indiquées comme suit : les erratas sont écrits en - *italique* - et une sélection utile des Commentaires de Conception est écrite en - rose -. Bonne lecture !!
 
 **Notes du wiki (pas le texte officiel)** :
 
@@ -38,7 +44,7 @@ Page 1 du livre (« Salutations amis sportifs ! ») : introduction, puis dialogu
 
 #### Eh bien, vous êtes au bon endroit !
 
-L'excitation monte dans tout le Vieux Monde, alors qu'à la surprise générale, les Nehekhara Nightmares et les Brionne Barons se sont qualifiés jusqu'en finale du [wiki=les-majeurs#t-blood-bowl-classic]Blood Bowl Classic[/wiki]. À chaque coin de rue, dans chaque taverne [wiki=publicites-du-vieux-monde#t-burgers-pesto-lence]Nurgle Burger[/wiki]™ et dans chaque troquet Bugmansson™, les spectateurs se demandent qui sortira vainqueur entre les vénérables joueurs d'outre-tombe et la nouvelle écurie de poulains qui montent ?
+L'excitation monte dans tout le Vieux Monde, alors qu'à la surprise générale, les Nehekhara Nightmares et les Brionne Barons se sont qualifiés jusqu'en finale du Blood Bowl Classic. À chaque coin de rue, dans chaque taverne Nurgle Burger™ et dans chaque troquet Bugmansson™, les spectateurs se demandent qui sortira vainqueur entre les vénérables joueurs d'outre-tombe et la nouvelle écurie de poulains qui montent ?
 
 Nous sommes là pour le découvrir, et bien plus encore.
 
@@ -52,7 +58,7 @@ Alors plongez avec nous dans l'histoire pour déterrer les origines du Jeu Sacr�
 
 **Il y a fort longtemps de cela, avant que les humains ne sortent de leurs grottes, que les Elfes ne découvrent les propriétés de fixation capillaire de la graisse de cocatrix, et avant même que les nains ne fassent l'expérience de leurs premières gueules de bois, vivaient les Anciens. Ces êtres mythiques jouissaient d'une puissance incroyable et ils laissèrent de nombreuses merveilles aux peuples du monde. Mais le plus grand de ces présents fut la connaissance de Saint Nuffle, dieu des sports violents, et de son Jeu Sacré.**
 
-Depuis lors, la vénération de Nuffle a connu des hauts et des bas. Les Stèles de [wiki=blood-bowl-a-travers-le-monde#t-lustrie]Lustrie[/wiki] nous révèlent que des parties ont été disputées sous les auspices des Slanns. Des hiéroglyphes de l'antique [wiki=blood-bowl-a-travers-le-monde#t-nehekhara]Nehekhara[/wiki] font état de prêtres-rois inhumés dans d'immenses stades afin d'y jouer pour l'éternité. Des parchemins des terres orientales nous parlent des "Neuf Ligues Célestes", lors desquelles les différends judiciaires se réglaient de la plus plaisante des manières.
+Depuis lors, la vénération de Nuffle a connu des hauts et des bas. Les Stèles de Lustrie nous révèlent que des parties ont été disputées sous les auspices des Slanns. Des hiéroglyphes de l'antique Nehekhara font état de prêtres-rois inhumés dans d'immenses stades afin d'y jouer pour l'éternité. Des parchemins des terres orientales nous parlent des "Neuf Ligues Célestes", lors desquelles les différends judiciaires se réglaient de la plus plaisante des manières.
 
 Mais les âges ont passé, les empires sont tombés et le Jeu Sacré de Nuffle a sombré dans l'oubli. Les passions violentes canalisées par le biais de ce sport ont trouvé des exutoires plus meurtriers, comme le pillage, les duels de sang et la guerre. Jugeant les guerres odieuses et sans intérêt, Nuffle tourna alors le dos à ce monde, attendant le jour où les races mortelles seraient de nouveau prêtes à profiter des joies de son Jeu Sacré...
 
@@ -87,7 +93,7 @@ Le Blitz Bowl, le Sevens et le Dungeon Bowl sont des variantes homologuées des 
 #### JORGE HELLHOUND ET L'ÈRE DE LA CORPORATION
 Djimm Thorp prit sa retraite en 2429 et fut remplacé par le cupide Jorge Hellhound, qui s'attela immédiatement à réaliser son noble rêve : engranger des montagnes d'argent.
 
-Suite à l'ascension du nouveau Commissaire Sacré, deux innovations vinrent bouleverser le monde du Blood Bowl. La première fut la CAMRA, un instrument extraordinaire créé en partenariat avec les Collèges de Magie, qui permet d'asservir un esprit à une boîte magique. Ce que voit cet esprit est ensuite retransmis vers des boules de cristal à travers le monde entier. En achetant un abonnement [wiki=publicites-du-vieux-monde#t-cabalvision]Cabalvision[/wiki], n'importe qui pouvait se relier à la vision de l'esprit et assister au Blood Bowl en direct depuis le confort de sa masure. Une grande partie du Vieux Monde eut désormais régulièrement accès aux matchs, et le Blood Bowl atteignit de nouveaux sommets de popularité.
+Suite à l'ascension du nouveau Commissaire Sacré, deux innovations vinrent bouleverser le monde du Blood Bowl. La première fut la CAMRA, un instrument extraordinaire créé en partenariat avec les Collèges de Magie, qui permet d'asservir un esprit à une boîte magique. Ce que voit cet esprit est ensuite retransmis vers des boules de cristal à travers le monde entier. En achetant un abonnement Cabalvision, n'importe qui pouvait se relier à la vision de l'esprit et assister au Blood Bowl en direct depuis le confort de sa masure. Une grande partie du Vieux Monde eut désormais régulièrement accès aux matchs, et le Blood Bowl atteignit de nouveaux sommets de popularité.
 
 L'augmentation du nombre de spectateurs apporta de belles opportunités publicitaires. Hellhound modifia le format du championnat en instaurant les divisions, les phases éliminatoires et les petites finales afin de créer encore plus d'espace pour les sponsors et de générer toujours plus de trésorerie. Quand la mort décida pour lui qu'il était temps de prendre sa retraite en 2477, la ferveur du Blood Bowl résonnait dans de nombreux foyers et auberges du Vieux Monde. Des ligues mineures à la grande finale du Blood Bowl, Cabalvision se mit à diffuser des matchs en quasi-permanence, et autant de publicités. La NAF devint plus riche que jamais et tous les commerces liés au Blood Bowl prospérèrent. Ainsi, malgré son obsession pour l'argent, Jorge Hellhound contribua largement à la cause de Nuffle.
 
@@ -100,7 +106,7 @@ On découvrit alors qu'elles avaient pris le large en compagnie de Nikk Threehor
 
 #### LES CONSÉQUENCES
 Le 3 de Brauzeit 2488, la NAF se mit en liquidation. Alors que la veille encore, ses représentants rencontraient leurs partenaires qui tentaient de maintenir le Blood Bowl à flot malgré l'absence de fonds, le temple de Nuffle fut barricadé, et le seul commentaire de ses prêtres fut :
-[box]*"Ce n'est pas à l'église de Nuffle d'administrer ce sport, et nous ne pouvons imaginer que quiconque pense autrement !"*[/box]
+> *"Ce n'est pas à l'église de Nuffle d'administrer ce sport, et nous ne pouvons imaginer que quiconque pense autrement !"*
 
 Le monde du Blood Bowl se retrouva dans une impasse. Des dizaines de milliers de salariés furent soudainement licenciés et le futur devint plus qu'incertain pour la machine à pognon qu'était le Blood Bowl, avec Cabalvision, les sponsors, les produits dérivés, les snacks, les joueurs, les clubs de supporters, les vêtements, et plus encore. Les économies nationales connurent des déficits historiques. Des émeutes et des pillages éclatèrent, de même que les conflits entre nations. Sans l'exutoire du Blood Bowl et de sa violence contrôlée, la guerre redevint une alternative attrayante.
 
@@ -118,13 +124,13 @@ Le livre écrit « e désastre culmina » (lettre L manquante) et « VARIANTES O
 
 *Source : Livre de règles 2025 (à jour de la FAQ de mai 2026), page 10*
 
-Le Blood Bowl était toujours pratiqué dans le monde entier, mais quelque chose manquait. Certains disaient que la petite flamme avait disparu, celle qui grossissait encore et encore jusqu'à la finale du Blood Bowl. D'autres regrettaient les richesses générées de façon organisée par la [wiki=une-longue-histoire#t-roze-el-et-la-creation-de-la-naf]NAF[/wiki]. En coulisses, les sponsors, patrons d'équipes, propriétaires de stades et cadres du réseau [wiki=publicites-du-vieux-monde#t-cabalvision]Cabalvision[/wiki] travaillaient à l'élaboration d'un nouveau format. Ils poussèrent à la création d'une série d'événements annuels qui canaliseraient l'engouement général pour le Blood Bowl.
+Le Blood Bowl était toujours pratiqué dans le monde entier, mais quelque chose manquait. Certains disaient que la petite flamme avait disparu, celle qui grossissait encore et encore jusqu'à la finale du Blood Bowl. D'autres regrettaient les richesses générées de façon organisée par la NAF. En coulisses, les sponsors, patrons d'équipes, propriétaires de stades et cadres du réseau Cabalvision travaillaient à l'élaboration d'un nouveau format. Ils poussèrent à la création d'une série d'événements annuels qui canaliseraient l'engouement général pour le Blood Bowl.
 
-Après quelques tâtonnements, trois événements s'imposèrent, trois Majeurs: la [wiki=les-majeurs#t-chaos-cup]Chaos Cup[/wiki], le Championnat de Blood Bowl (rebaptisé [wiki=les-majeurs#t-blood-bowl-classic]Blood Bowl Classic[/wiki]), et le Trophée Open de *Spike! Magazine*. Ces compétitions très attendues où seules les meilleures équipes s'affrontaient disposaient chacune d'un sponsor principal, et offraient d'innombrables espaces publicitaires pour les autres, tout en proposant de grands prix aux équipes gagnantes et finalistes. Des dizaines de matchs étaient disputés en une brève période, de quoi rassasier les fans de beau jeu, de publicités alléchantes et de bains de sang !
+Après quelques tâtonnements, trois événements s'imposèrent, trois Majeurs: la Chaos Cup, le Championnat de Blood Bowl (rebaptisé Blood Bowl Classic), et le Trophée Open de *Spike! Magazine*. Ces compétitions très attendues où seules les meilleures équipes s'affrontaient disposaient chacune d'un sponsor principal, et offraient d'innombrables espaces publicitaires pour les autres, tout en proposant de grands prix aux équipes gagnantes et finalistes. Des dizaines de matchs étaient disputés en une brève période, de quoi rassasier les fans de beau jeu, de publicités alléchantes et de bains de sang !
 
-Le [wiki=une-longue-histoire#t-variantes-offiicielles-et-non-officielles-du-blood]Dungeon Bowl[/wiki] vint remplir les longs mois d'hiver. Lors de cette compétition annuelle des ligues des Collèges de Magie, les étudiants s'affrontent dans les stades-laboratoires souterrains des collèges. Les fans peuvent ainsi assister aux matchs bien au chaud, et les joueurs universitaires ont l'opportunité de se faire repérer par des équipes professionnelles.
+Le Dungeon Bowl vint remplir les longs mois d'hiver. Lors de cette compétition annuelle des ligues des Collèges de Magie, les étudiants s'affrontent dans les stades-laboratoires souterrains des collèges. Les fans peuvent ainsi assister aux matchs bien au chaud, et les joueurs universitaires ont l'opportunité de se faire repérer par des équipes professionnelles.
 
-Avec un calendrier bien rempli de ligues et de tournois ponctués par les Majeurs, avec la [wiki=une-longue-histoire#t-djimm-thorp-et-le-livre-de-regles-officiel]GARR[/wiki] disposant du libre contrôle des règles et régulations, et avec le réseau Cabalvision et les sponsors en charge de la promotion, le Blood Bowl est entré dans une nouvelle ère, plus ouverte, libérée de la mainmise handicapante d'un corps gouvernant réactionnaire.
+Avec un calendrier bien rempli de ligues et de tournois ponctués par les Majeurs, avec la GARR disposant du libre contrôle des règles et régulations, et avec le réseau Cabalvision et les sponsors en charge de la promotion, le Blood Bowl est entré dans une nouvelle ère, plus ouverte, libérée de la mainmise handicapante d'un corps gouvernant réactionnaire.
 
 ---
 
@@ -141,7 +147,7 @@ Que veulent les fans ?
 
 ***DE LA VIOLENCE DÉBRIDÉE !***
 
-Venez profiter du cadre de violence ultime offert par les [wiki=blood-bowl-a-travers-le-monde#t-desolations-du-chaos]Dieux du Chaos[/wiki]. Découvrez des cieux déchirés par des phénomènes surnaturels, vibrez dans la cacophonie d'une foule d'hommes-bêtes et goûtez à des en-cas exotiques. Pour expérience de totale décadence, venez assister à la Chaos Cup, l'événement phare du printemps !
+Venez profiter du cadre de violence ultime offert par les Dieux du Chaos. Découvrez des cieux déchirés par des phénomènes surnaturels, vibrez dans la cacophonie d'une foule d'hommes-bêtes et goûtez à des en-cas exotiques. Pour expérience de totale décadence, venez assister à la Chaos Cup, l'événement phare du printemps !
 
 #### BLOOD BOWL CLASSIC
 ***LA PLUS GRANDE DES COMPÉTITIONS EST DE RETOUR !***
@@ -165,7 +171,7 @@ Le Trophée Open de *Spike! Magazine* : de l'évasion, du beau jeu et du grand s
 
 *Source : Livre de règles 2025 (à jour de la FAQ de mai 2026), pages 12-17*
 
-Le premier [wiki=les-majeurs#t-blood-bowl-classic]Blood Bowl Classic[/wiki] se tint en 2490, deux ans après les scandales de la finale du Championnat de 2488. Depuis lors, le Blood Bowl n'a cessé de se renforcer. Si la [wiki=une-longue-histoire#t-roze-el-et-la-creation-de-la-naf]NAF[/wiki] a énormément contribué à l'histoire du jeu, ses règles strictes sur qui avait le droit de posséder une équipe et sur la composition de ces dernières empêchaient l'apparition de sang neuf (c'est une métaphore, bien sûr, le vrai sang coulait en abondance!) et les compositions d'équipe novatrices se faisaient rares.
+Le premier Blood Bowl Classic se tint en 2490, deux ans après les scandales de la finale du Championnat de 2488. Depuis lors, le Blood Bowl n'a cessé de se renforcer. Si la NAF a énormément contribué à l'histoire du jeu, ses règles strictes sur qui avait le droit de posséder une équipe et sur la composition de ces dernières empêchaient l'apparition de sang neuf (c'est une métaphore, bien sûr, le vrai sang coulait en abondance!) et les compositions d'équipe novatrices se faisaient rares.
 
 L'Ère du Jeu Libre brisa toutes les chaînes et l'extravagance devint la norme ! Les équipes d'Orques, d'Humains, d'Elfes et de Skavens restaient présentes en nombre, mais de nouvelles équipes firent leur apparition : Gnomes, Nobles Impériaux, Orques Noirs, Snotlings et plus encore ! Cela permit non seulement d'entretenir l'engouement des fans (qui faisaient la queue par milliers pour voir quelle nouvelle flatulence fongique allaient libérer les Snotlings), mais aussi d'ouvrir de nouveaux marchés à exploiter.
 
@@ -186,7 +192,7 @@ La noblesse de Bretonnie snobait autrefois le Blood Bowl, car il n'y avait point
 
 D'Gonet déclara plus tard que c'était la Dame du Lac qui avait guidé son geste, afin d'encourager les chevaliers bretonniens à jouer au Blood Bowl, et cela demeure le credo national à ce jour. La quête du vrai Graal prend donc désormais place sur les terrains de sport, et certains chevaliers affirment qu'il s'agirait de la mythique coupe du Blood Bowl Classic. Chaque année, une poignée de Chevaliers de la Quête prétendent avoir porté les lèvres au Graal, mais le divin objet est toujours commodément perdu peu de temps après, forçant les autres Bretonniens à poursuivre leur quête.
 
-Les pécores n'ont désormais plus le droit de jouer au Blood Bowl (ils risqueraient de souiller le Graal !) et le terrain est réservé aux seuls chevaliers et à leurs écuyers. En conséquence, le [wiki=une-longue-histoire#t-variantes-offiicielles-et-non-officielles-du-blood]Gutter Bowl[/wiki] est devenu très populaire dans les basses couches. Les premières équipes bretonniennes affrontaient principalement des équipes de monstres sauvages lors des ligues de terres lointaines grouillantes de dangers. Mais l'Ère du Jeu Libre leur a ouvert maintes possibilités, et le pinacle fut atteint quand les Brionne Barons se qualifièrent en finale du XLVe Blood Bowl Classic.
+Les pécores n'ont désormais plus le droit de jouer au Blood Bowl (ils risqueraient de souiller le Graal !) et le terrain est réservé aux seuls chevaliers et à leurs écuyers. En conséquence, le Gutter Bowl est devenu très populaire dans les basses couches. Les premières équipes bretonniennes affrontaient principalement des équipes de monstres sauvages lors des ligues de terres lointaines grouillantes de dangers. Mais l'Ère du Jeu Libre leur a ouvert maintes possibilités, et le pinacle fut atteint quand les Brionne Barons se qualifièrent en finale du XLVe Blood Bowl Classic.
 
 #### ATHEL LOREN
 Le royaume sylvestre d'Athel Loren est connu pour trois choses : ses fiel-follets qui attirent et font disparaître les voyageurs, ses fascinants concours de sculpture d'arbre et ses incroyables équipes d'Elfes Sylvains. Leurs joueurs allient l'esprit sauvage de la nature à la grâce naturelle des Elfes pour ébahir les spectateurs. Esquives, courses en zigzag, esquives, saltos arrière, esquives, passes en profondeur, esquives : voici les marques de fabrique des Elfes Sylvains. Avec l'abondance de cabrioles, d'audace et d'arrogance qui les caractérise (qui d'autre oserait jouer au Blood Bowl en justaucorps ?), les Elfes Sylvains sont toujours les chouchous du public, car même en cas de contre-performance, leur massacre est plaisant à regarder !
@@ -209,7 +215,7 @@ Les Dieux du Chaos se sont largement mis en retrait, plus qu'heureux de lever le
 #### MONTAGNES DU BORD DU MONDE
 Jadis considérées comme les limites du monde connu, les Montagnes du Bord du Monde séparent le pays des hommes des terres orientales. Au coeur de ces immenses pics vivent les Nains, un peuple fier et robuste qui règne depuis des millénaires sur son empire souterrain. Chez es Nains, on ne plaisante pas avec le Blood Bowl. Après tout, le Commissaire Sacré Roze-El était un Nain, et quelqu'un doit montrer à ces jeunes races quelle est la vraie façon de jouer ! Les équipes de Nains sont à l'image des pierres dans lesquelles ils creusent leurs foyers, une force implacable qui broie patiemment son adversaire. Les Nains vivent pour la compétition, et ils feront tout pour gagner.
 
-Traditionalistes acharnés, les Nains adhèrent aux "vraies" règles du Blood Bowl édictées par les premiers prêtres de Nuffle, et quand la [wiki=une-longue-histoire#t-djimm-thorp-et-le-livre-de-regles-officiel]GARR[/wiki] affirme que de telles règles sont abusives, celle-ci fait l'objet d'insultes bien senties. Pourtant, certains Nains n'hésitent pas à jouer avec la règle, la tolérance du Roule-mort étant l'exemple le plus frappant. Les matchs qui ont lieu dans les forteresses naines sont mémorables, car leurs stades sont d'immenses monuments creusés à la gloire de Nuffle au cœur des montagnes, et l'inclinaison des Nains pour la bière et les festins permet de vivre des troisièmes mi-temps d'anthologie... à condition que les Nains aient gagné !
+Traditionalistes acharnés, les Nains adhèrent aux "vraies" règles du Blood Bowl édictées par les premiers prêtres de Nuffle, et quand la GARR affirme que de telles règles sont abusives, celle-ci fait l'objet d'insultes bien senties. Pourtant, certains Nains n'hésitent pas à jouer avec la règle, la tolérance du Roule-mort étant l'exemple le plus frappant. Les matchs qui ont lieu dans les forteresses naines sont mémorables, car leurs stades sont d'immenses monuments creusés à la gloire de Nuffle au cœur des montagnes, et l'inclinaison des Nains pour la bière et les festins permet de vivre des troisièmes mi-temps d'anthologie... à condition que les Nains aient gagné !
 
 #### TERRES SOMBRES
 À l'est des Montagnes du Bord du Monde se dressent les étendues sauvages connues sous le nom de Terres Sombres. Ce sont des lieux désolés où les volcans fleurissent et où la terre se craquelle. Par chance, les lieux terribles engendrent des êtres atroces, et les êtres atroces font de fantastiques joueurs de Blood Bowl !
@@ -269,9 +275,9 @@ Coquilles du livre recopiées telles quelles : « post modem », « Chez es Nain
 
 Remporter le Blood Bowl est sans doute le plus grand accomplissement qu'une équipe puisse espérer, et cette victoire est souvent synonyme de richesses, de partenariats juteux et de célébrité. Cet exploit suffit souvent à catapulter une équipe sous le feu des projecteurs. Celle-ci pourra vivre sur cette gloire des dizaines d'années durant, et sera toujours considéré comme une équipe majeure du Blood Bowl bien longtemps après cet exploit éphémère.
 
-Bien que le public retienne plus facilement les vainqueurs, les malheureux finalistes sont aussi souvent commémorés lors des rediffusions ou reconstitutions des finales mythiques pour [wiki=publicites-du-vieux-monde#t-cabalvision]Cabalvision[/wiki]. Même la défaite a ses côtés positifs, bien qu'ils suffisent rarement à faire oublier la douleur du faux pas sur la dernière marche du podium. Les finalistes gagnent tout de même une généreuse somme d'argent et leur nom refait occasionnellement surface à la faveur d'une obscure soirée-quiz dans une des innombrables tavernes du Vieux Monde !
+Bien que le public retienne plus facilement les vainqueurs, les malheureux finalistes sont aussi souvent commémorés lors des rediffusions ou reconstitutions des finales mythiques pour Cabalvision. Même la défaite a ses côtés positifs, bien qu'ils suffisent rarement à faire oublier la douleur du faux pas sur la dernière marche du podium. Les finalistes gagnent tout de même une généreuse somme d'argent et leur nom refait occasionnellement surface à la faveur d'une obscure soirée-quiz dans une des innombrables tavernes du Vieux Monde !
 
-À ce jour, 45 Championnats du Blood Bowl se sont tenus (même si celui de 2489 n'a pas pu être mené à bien en raison de l'[wiki=une-longue-histoire#t-nikk-threehorn-et-l-effondrement-de-la-naf]effondrement de la NAF[/wiki]), pour un total de 25 vainqueurs différents et une palanquée de matchs fabuleux. Nous vous présentons ici la liste de ces équipes qui ont brillé sur la pelouse du Stade de l'Empereur en quête de gloire éternelle, celles qui en sont sorties triomphantes, et celles qui ont subi la plus amère des défaites.
+À ce jour, 45 Championnats du Blood Bowl se sont tenus (même si celui de 2489 n'a pas pu être mené à bien en raison de l'effondrement de la NAF), pour un total de 25 vainqueurs différents et une palanquée de matchs fabuleux. Nous vous présentons ici la liste de ces équipes qui ont brillé sur la pelouse du Stade de l'Empereur en quête de gloire éternelle, celles qui en sont sorties triomphantes, et celles qui ont subi la plus amère des défaites.
 
 #### TABLEAU D'HONNEUR !
 
@@ -393,7 +399,7 @@ Coquilles du livre recopiées telles quelles : « JimJohnson », « B6genhafen B
 *Source : Livre de règles 2025 (à jour de la FAQ de mai 2026), page 152*
 
 #### BAGARRE DES TERRES ARIDES
-Foyer de nombre d'équipes de Peaux-vertes et d'Ogres, la Bagarre des Terres Arides est une affaire violente et brutale où les équipes font la part belle au carnage plutôt qu'aux touchdowns. Personne ne sera surpris d'apprendre que les matchs des [wiki=blood-bowl-a-travers-le-monde#t-terres-arides]Terres Arides[/wiki] sont malhonnêtes et truqués, et c'est d'ailleurs ce qui en fait la popularité !
+Foyer de nombre d'équipes de Peaux-vertes et d'Ogres, la Bagarre des Terres Arides est une affaire violente et brutale où les équipes font la part belle au carnage plutôt qu'aux touchdowns. Personne ne sera surpris d'apprendre que les matchs des Terres Arides sont malhonnêtes et truqués, et c'est d'ailleurs ce qui en fait la popularité !
 
 **Notes du wiki (pas le texte officiel)** :
 
@@ -458,7 +464,7 @@ Une ligue est un mot-clé des Fiches d'Équipe : elle décide des Coups de Pouce
 *Source : Livre de règles 2025 (à jour de la FAQ de mai 2026), page 153*
 
 #### CLASSIQUE DU VIEUX MONDE
-À l'[wiki=une-longue-histoire#t-nikk-threehorn-et-l-effondrement-de-la-naf]effondrement de la NAF[/wiki], le Blood Bowl s'est retrouvé en difficulté dans le Vieux Monde. Ce ne fut qu'à l'instauration de la Classique du Vieux Monde que les équipes du continent retrouvèrent une nouvelle ligue structurée dans laquelle jouer. Grâce aux dons de mécènes impériaux et la couverture constante de [wiki=publicites-du-vieux-monde#t-cabalvision]Cabalvision[/wiki], la Classique du Vieux Monde est devenue la ligue la plus influente du monde connu.
+À l'effondrement de la NAF, le Blood Bowl s'est retrouvé en difficulté dans le Vieux Monde. Ce ne fut qu'à l'instauration de la Classique du Vieux Monde que les équipes du continent retrouvèrent une nouvelle ligue structurée dans laquelle jouer. Grâce aux dons de mécènes impériaux et la couverture constante de Cabalvision, la Classique du Vieux Monde est devenue la ligue la plus influente du monde connu.
 
 **Notes du wiki (pas le texte officiel)** :
 
@@ -471,7 +477,7 @@ Une ligue est un mot-clé des Fiches d'Équipe : elle décide des Coups de Pouce
 *Source : Livre de règles 2025 (à jour de la FAQ de mai 2026), page 153*
 
 #### SPOT DE SYLVANIE
-Le Spot de Sylvanie est la ligue pour laquelle jouent la grande majorité des équipes de morts-vivants. Jadis, c'était uniquement dû au fait qu'il s'agissait de la seule ligue commode pour les équipes assoiffées de chair ou allergiques au soleil, mais ces dernières années, l'amélioration de la technologie magique pare-soleil a permis au Spot de Sylvanie de sortir de l'ombre pour se placer sous les projecteurs de [wiki=publicites-du-vieux-monde#t-cabalvision]Cabalvision[/wiki] !
+Le Spot de Sylvanie est la ligue pour laquelle jouent la grande majorité des équipes de morts-vivants. Jadis, c'était uniquement dû au fait qu'il s'agissait de la seule ligue commode pour les équipes assoiffées de chair ou allergiques au soleil, mais ces dernières années, l'amélioration de la technologie magique pare-soleil a permis au Spot de Sylvanie de sortir de l'ombre pour se placer sous les projecteurs de Cabalvision !
 
 **Notes du wiki (pas le texte officiel)** :
 
@@ -510,7 +516,7 @@ Une ligue est un mot-clé des Fiches d'Équipe : elle décide des Coups de Pouce
 *Source : Livre de règles 2025 (à jour de la FAQ de mai 2026), page 153*
 
 #### SUPER-LIGUE DU BORD DU MONDE
-Disputée sur les sommets et dans les forts alpestres des [wiki=blood-bowl-a-travers-le-monde#t-montagnes-du-bord-du-monde]Montagnes du Bord du Monde[/wiki], la Super-ligue est sans concession. Si elle n'était jadis qu'une ligue lors de laquelle les équipes de Nains faisaient étalage de leurs talents, ces dernières années, d'autres royaumes montagnards se sont joints à eux, la plupart du temps grâce à leur force brute et leur opiniâtreté !
+Disputée sur les sommets et dans les forts alpestres des Montagnes du Bord du Monde, la Super-ligue est sans concession. Si elle n'était jadis qu'une ligue lors de laquelle les équipes de Nains faisaient étalage de leurs talents, ces dernières années, d'autres royaumes montagnards se sont joints à eux, la plupart du temps grâce à leur force brute et leur opiniâtreté !
 
 **Notes du wiki (pas le texte officiel)** :
 
@@ -523,88 +529,88 @@ Une ligue est un mot-clé des Fiches d'Équipe : elle décide des Coups de Pouce
 *Source : Livre de règles 2025 (à jour de la FAQ de mai 2026), pages 8 à 215*
 
 #### LE SAVIEZ-VOUS...
-[box]Les rediffusions de matchs de la Ligue de Lustrie sur [wiki=publicites-du-vieux-monde#t-cabalvision]Cabalvision[/wiki] viendraient de Slanns endormis qui revivent leurs souvenirs sous une forme plus divertissante ![/box]
+> Les rediffusions de matchs de la Ligue de Lustrie sur Cabalvision viendraient de Slanns endormis qui revivent leurs souvenirs sous une forme plus divertissante !
 
 #### LE SAVIEZ-VOUS...
-[box]La plus célèbre équipe de l'histoire du Blood Bowl fut celle des Deadrock Dodgers. Ces Gobelins rusés et sournois sont parvenus à violer toutes les règles du Blood Bowl (jusqu'à la dernière des 14 000 pages !)... sauf une. Cracher sur les spectateurs, contaminer le réseau local d'eau courante... ils ont tout fait! La seule règle qu'ils n'ont jamais réussi à enfreindre ? L'interdiction d'utiliser sa barbe pour chatouiller l'arbitre ![/box]
+> La plus célèbre équipe de l'histoire du Blood Bowl fut celle des Deadrock Dodgers. Ces Gobelins rusés et sournois sont parvenus à violer toutes les règles du Blood Bowl (jusqu'à la dernière des 14 000 pages !)... sauf une. Cracher sur les spectateurs, contaminer le réseau local d'eau courante... ils ont tout fait! La seule règle qu'ils n'ont jamais réussi à enfreindre ? L'interdiction d'utiliser sa barbe pour chatouiller l'arbitre !
 
 #### LE SAVIEZ-VOUS...
-[box]Le débat fait rage entre les fans des Elfes sylvains et des Elfes Noirs pour savoir qui de Jordell Freshbreeze ou de Jeremiah Kool est le meilleur joueur. Les bastons qui en résultent sont souvent plus mémorables que les matchs eux-mêmes ![/box]
+> Le débat fait rage entre les fans des Elfes sylvains et des Elfes Noirs pour savoir qui de Jordell Freshbreeze ou de Jeremiah Kool est le meilleur joueur. Les bastons qui en résultent sont souvent plus mémorables que les matchs eux-mêmes !
 
 #### LE SAVIEZ-VOUS...
-[box]Les gagnants de la Full Beard Cup étaient jadis conviés à une fête démentielle avec de la bière [wiki=staff-celebre#t-bugman-s-xxxxxx]Bugman XXXXXX[/wiki] à volonté, et ce jusqu'à la victoire des Norsca Rampagers en 2498, qui faillirent détruire la taverne quand celle-ci tomba à court de boisson ![/box]
+> Les gagnants de la Full Beard Cup étaient jadis conviés à une fête démentielle avec de la bière Bugman XXXXXX à volonté, et ce jusqu'à la victoire des Norsca Rampagers en 2498, qui faillirent détruire la taverne quand celle-ci tomba à court de boisson !
 
 #### LE SAVIEZ-VOUS...
-[box]Grashnak Blackhoof avait autrefois sa ligne d'accessoires de natation, appelée "Hoofwear". Elle était très populaire chez les Hommes-bêtes pour la grande qualité de ses protège-cornes et ses bonnets de bain d'une taille prodigieuse.[/box]
+> Grashnak Blackhoof avait autrefois sa ligne d'accessoires de natation, appelée "Hoofwear". Elle était très populaire chez les Hommes-bêtes pour la grande qualité de ses protège-cornes et ses bonnets de bain d'une taille prodigieuse.
 
 #### LE SAVIEZ-VOUS...
-[box]Les Elfheim Eagles sont la seule équipe d'Elfes à avoir exprimé une rancune. Ils s'y sont résolus contre Mazdak l'Odorant, qui testait sa tristement célèbre Rune Maîtresse de Flatulence lors d'un match contre les Eagles : plusieurs Elfes s'en sont sentis malades et au moins l'un d'eux a succombé à la puanteur ![/box]
+> Les Elfheim Eagles sont la seule équipe d'Elfes à avoir exprimé une rancune. Ils s'y sont résolus contre Mazdak l'Odorant, qui testait sa tristement célèbre Rune Maîtresse de Flatulence lors d'un match contre les Eagles : plusieurs Elfes s'en sont sentis malades et au moins l'un d'eux a succombé à la puanteur !
 
 #### LES ANECDOTES DE HACKSPIT QUILLCHEWER...
-[box]Saviez-vous que les Nurgle's Rotters ont un stade pour jouer à domicile? Si vous n'en aviez jamais entendu parler, c'est normal. Ils n'ont encore jamais réussi à convaincre une autre équipe de venir y jouer...[/box]
+> Saviez-vous que les Nurgle's Rotters ont un stade pour jouer à domicile? Si vous n'en aviez jamais entendu parler, c'est normal. Ils n'ont encore jamais réussi à convaincre une autre équipe de venir y jouer...
 
 #### LE SAVIEZ-VOUS...
-[box]Depuis l'incident des Screaming Shrubberies en 2490, le Stadium de l'Empereur Luitpold I d'Altdorf déploie un régiment de jardiniers armés de tronçonneuses sur le terrain en présence d'équipes de Nurgle ![/box]
+> Depuis l'incident des Screaming Shrubberies en 2490, le Stadium de l'Empereur Luitpold I d'Altdorf déploie un régiment de jardiniers armés de tronçonneuses sur le terrain en présence d'équipes de Nurgle !
 
 #### LE SAVIEZ-VOUS...
-[box]Contrairement à la croyance populaire et aux rumeurs persistantes, la surface de jeu révolutionnaire en astrogranite n'est absolument pas faite des os de finalistes de Blood Bowl Vaincus. Enfin, c'est tout du moins ce qu'on nous a juré ![/box]
+> Contrairement à la croyance populaire et aux rumeurs persistantes, la surface de jeu révolutionnaire en astrogranite n'est absolument pas faite des os de finalistes de Blood Bowl Vaincus. Enfin, c'est tout du moins ce qu'on nous a juré !
 
 #### LE SAVIEZ-VOUS...
-[box]Suite à l'[wiki=une-longue-histoire#t-nikk-threehorn-et-l-effondrement-de-la-naf]effondrement de la NAF[/wiki], une poignée d'actionnaires et de prêtres acharnés ont formé un comité en exil, sous prétexte que des "gratte-papier ont arraché le sport des mains de ses honnêtes bienfaiteurs et fondateurs légitimes". Après nombre de manifestations, et guère de résultats, ils tentèrent de perturber la [wiki=les-majeurs#t-chaos-cup]Chaos Cup[/wiki] ; la rumeur prétend qu'à ce jour, ils errent encore dans la sinistre Chambre des Échos.[/box]
+> Suite à l'effondrement de la NAF, une poignée d'actionnaires et de prêtres acharnés ont formé un comité en exil, sous prétexte que des "gratte-papier ont arraché le sport des mains de ses honnêtes bienfaiteurs et fondateurs légitimes". Après nombre de manifestations, et guère de résultats, ils tentèrent de perturber la Chaos Cup ; la rumeur prétend qu'à ce jour, ils errent encore dans la sinistre Chambre des Échos.
 
 #### LES ANECDOTES DE HACKSPIT QUILLCHEWER !
-[box]Beaucoup d'équipes ont des règles très strictes quant à l'usage de substances destinées à améliorer les performances (ou altérer la réalité !). Par exemple, tout joueur des Lowdown Rats qui n'a pas sur lui au moins un sachet de Champignons Bonnets-de-fou s'expose à une lourde contravention![/box]
+> Beaucoup d'équipes ont des règles très strictes quant à l'usage de substances destinées à améliorer les performances (ou altérer la réalité !). Par exemple, tout joueur des Lowdown Rats qui n'a pas sur lui au moins un sachet de Champignons Bonnets-de-fou s'expose à une lourde contravention!
 
 #### LES POTINS DE VESTIAIRE DE BOB...
-[box]"La bleusaille, de nos jours, elle a la vie facile. De mon temps, il fallait battre un homme poisson enduit d'huile à la lutte rien que pour gagner sa place sur le banc des remplaçants !"[/box]
+> "La bleusaille, de nos jours, elle a la vie facile. De mon temps, il fallait battre un homme poisson enduit d'huile à la lutte rien que pour gagner sa place sur le banc des remplaçants !"
 
 #### LE SAVIEZ-VOUS...
-[box]L'équipe de Hauts Elfes des Dragon Princes était exclusivement composée de princes et de hauts seigneurs elfes si dédaigneux qu'ils refusèrent de jouer contre quiconque n'était pas d'un rang égal au leur. Par conséquent, ils n'ont jamais joué, et l'équipe fut dissoute après cinq saisons sans avoir disputé le moindre match ![/box]
+> L'équipe de Hauts Elfes des Dragon Princes était exclusivement composée de princes et de hauts seigneurs elfes si dédaigneux qu'ils refusèrent de jouer contre quiconque n'était pas d'un rang égal au leur. Par conséquent, ils n'ont jamais joué, et l'équipe fut dissoute après cinq saisons sans avoir disputé le moindre match !
 
 #### LE SAVIEZ-VOUS...
-[box]Aucune équipe de Halflings n'a jamais gagné de championnat majeur dans toute l'histoire de la discipline. Pourquoi s'obstinent-ils ? Pour le festin d'après match, pardi ![/box]
+> Aucune équipe de Halflings n'a jamais gagné de championnat majeur dans toute l'histoire de la discipline. Pourquoi s'obstinent-ils ? Pour le festin d'après match, pardi !
 
 #### LE SAVIEZ-VOUS...
-[box]L'équipe de Halflings des Stunted Stoutfellows a pu remercier sa bonne étoile lorsque ses adversaires, les Chaos All-Stars, ont été retardés pour leur match, n'arrivant qu'après la première mi-temps : à ce moment-là, les hardis petits Stoutfellows tenaient encore bon et n'étaient menés que 2 à 1 ![/box]
+> L'équipe de Halflings des Stunted Stoutfellows a pu remercier sa bonne étoile lorsque ses adversaires, les Chaos All-Stars, ont été retardés pour leur match, n'arrivant qu'après la première mi-temps : à ce moment-là, les hardis petits Stoutfellows tenaient encore bon et n'étaient menés que 2 à 1 !
 
 #### LE SAVIEZ-VOUS...
-[box]Les billets saisonniers pour les matchs de Blood Bowl varient de 220 couronnes pour un abonnement aux Reikland Reavers, à un gros panier de petits pains sucrés pour l'équipe de Halflings des Greenfield Grasshuggers, en passant par trois poulets et un sac de rats pour un accès à vie aux matchs des Scarcrag Snivellers ![/box]
+> Les billets saisonniers pour les matchs de Blood Bowl varient de 220 couronnes pour un abonnement aux Reikland Reavers, à un gros panier de petits pains sucrés pour l'équipe de Halflings des Greenfield Grasshuggers, en passant par trois poulets et un sac de rats pour un accès à vie aux matchs des Scarcrag Snivellers !
 
 #### LES POTIN DE VESTIAIRE DE BOB...
-[box]Un conseil de pro pour les taches de sang sur votre maillot : si on peut voir encore un peu de la couleur d'origine, c'est que vous ne jouez pas comme il faut ![/box]
+> Un conseil de pro pour les taches de sang sur votre maillot : si on peut voir encore un peu de la couleur d'origine, c'est que vous ne jouez pas comme il faut !
 
 #### LES POTINS DE VESTIAIRE DE BOB...
-[box]Pendant la grève de 2477, les Asgard Ravens en ont profité pour aligner leur escouade de [wiki=recruter-une-equipe#t-cheerleaders]cheerleaders[/wiki] face aux Lowdown Rats. Ça a été un des matchs les plus violents que j'ai pu voir ![/box]
+> Pendant la grève de 2477, les Asgard Ravens en ont profité pour aligner leur escouade de cheerleaders face aux Lowdown Rats. Ça a été un des matchs les plus violents que j'ai pu voir !
 
 #### LE SAVIEZ-VOUS...
-[box]L'agence de voyages de Kiroth Krakeneye, les Croisières Corsaires, promet de montrer à ses clients les merveilles du monde, Vieux et Nouveau. Les survivants ne manquent jamais de vanter leur aventure; sûrement parce qu'il faut donner un avis positif si on veut en revenir libre ![/box]
+> L'agence de voyages de Kiroth Krakeneye, les Croisières Corsaires, promet de montrer à ses clients les merveilles du monde, Vieux et Nouveau. Les survivants ne manquent jamais de vanter leur aventure; sûrement parce qu'il faut donner un avis positif si on veut en revenir libre !
 
 #### LE SAVIEZ-VOUS...
-[box]Quand les équipes de Skavens sont apparues, les érudits n'eurent plus d'arguments pour nier l'existence des hommes-rats. Pour compenser, ils commencèrent à prétendre que les Snotlings n'étaient que des Gobelins juvéniles, et qu'il fallait arrêter de les considérer comme deux espèces distinctes. Jusqu'ici, personne n'a osé se lancer dans l'étude de l'origine des Gobelins pour réfuter cette hypothèse.[/box]
+> Quand les équipes de Skavens sont apparues, les érudits n'eurent plus d'arguments pour nier l'existence des hommes-rats. Pour compenser, ils commencèrent à prétendre que les Snotlings n'étaient que des Gobelins juvéniles, et qu'il fallait arrêter de les considérer comme deux espèces distinctes. Jusqu'ici, personne n'a osé se lancer dans l'étude de l'origine des Gobelins pour réfuter cette hypothèse.
 
 #### LE SAVIEZ-VOUS...
-[box]Le nouveau menu salade de [wiki=publicites-du-vieux-monde#t-burgers-pesto-lence]Nurgle Burger[/wiki] est actuellement responsable de la moitié des pathologies associées au Blood Bowl.[/box]
+> Le nouveau menu salade de Nurgle Burger est actuellement responsable de la moitié des pathologies associées au Blood Bowl.
 
 #### LES RUMEURS DE MINDY PIEWHISTLE...
-[box]On peut en apprendre beaucoup sur une équipe en observant ce qu'elle fait entre deux saisons. Par exemple, les Reikland Reavers se consacrent à leurs tournées et leurs dédicaces. Sur cette seule année, Griff a publié sa dernière autobiographie et d'après les premiers chiffres, les ventes vont sûrement dépasser celles des 22 précédentes ![/box]
+> On peut en apprendre beaucoup sur une équipe en observant ce qu'elle fait entre deux saisons. Par exemple, les Reikland Reavers se consacrent à leurs tournées et leurs dédicaces. Sur cette seule année, Griff a publié sa dernière autobiographie et d'après les premiers chiffres, les ventes vont sûrement dépasser celles des 22 précédentes !
 
 #### LE SAVIEZ-VOUS...
-[box]Les Rejetons du Chaos sont considérés comme l'œuvre des dieux par les règles officielles du Blood Bowl, et aucune équipe ne saurait être disqualifiée d'une compétition en raison de ses actions. En 2426 ces deux préceptes ont permis l'émergence d'équipes entièrement composées de Rejetons, mais l'idée a vite été abandonnée. En effet, en raison de leur physique mutant et changeant, il était difficile de leur enfiler un maillot.[/box]
+> Les Rejetons du Chaos sont considérés comme l'œuvre des dieux par les règles officielles du Blood Bowl, et aucune équipe ne saurait être disqualifiée d'une compétition en raison de ses actions. En 2426 ces deux préceptes ont permis l'émergence d'équipes entièrement composées de Rejetons, mais l'idée a vite été abandonnée. En effet, en raison de leur physique mutant et changeant, il était difficile de leur enfiler un maillot.
 
 #### L'AVIS DE TATZINA...
-[box]"L'or n'est jamais vulgaire, mes chéris, et les Rois des Tombes savent porter leur extravagance. Je ne me lasse pas de ces somptueuses coiffes de [wiki=blood-bowl-a-travers-le-monde#t-nehekhara]Nehekhara[/wiki] ; attendez-vous à ce qu'elles partent comme des petits pains plus vite que la collection de heaumes de Borak la saison dernière.
-
-Joueur antique rime avec tenue rétro plus chaude que le soleil du désert. Les Rois des Tombes usent et abusent d'accessoires du meilleur goût, en combinant crânes dorés, somptueux scarabées et le lin au blanc cassé le plus impeccable. Après Geheimnistag, nul doute que ce style s'exportera de Praag à Nuln chez les fêtards !"[/box]
+> "L'or n'est jamais vulgaire, mes chéris, et les Rois des Tombes savent porter leur extravagance. Je ne me lasse pas de ces somptueuses coiffes de Nehekhara ; attendez-vous à ce qu'elles partent comme des petits pains plus vite que la collection de heaumes de Borak la saison dernière.
+>
+> Joueur antique rime avec tenue rétro plus chaude que le soleil du désert. Les Rois des Tombes usent et abusent d'accessoires du meilleur goût, en combinant crânes dorés, somptueux scarabées et le lin au blanc cassé le plus impeccable. Après Geheimnistag, nul doute que ce style s'exportera de Praag à Nuln chez les fêtards !"
 
 #### CITATIONS
 
-[box]*"Tapez-les jusk'à c'k'ils gigotent plus, pis vous pourrez aller marquer…" - Varag Mâche-goule*[/box]
+> *"Tapez-les jusk'à c'k'ils gigotent plus, pis vous pourrez aller marquer…" - Varag Mâche-goule*
 
-[box]*"J'agressais pô ! Et mêm' si k'j'agressais, j'vois pô l'problèm' !" – Le Gob' Noir*[/box]
+> *"J'agressais pô ! Et mêm' si k'j'agressais, j'vois pô l'problèm' !" – Le Gob' Noir*
 
-[box]*"La clé de la victoire est l'excellence. Fort heureusement, j'excelle à l'excellence !" – Griff Oberwald*[/box]
+> *"La clé de la victoire est l'excellence. Fort heureusement, j'excelle à l'excellence !" – Griff Oberwald*
 
-[box]*"Le plus grand joueur de l'histoire du Blood Bowl est, sans conteste, Lord Borak !" – Lord Borak*[/box]
+> *"Le plus grand joueur de l'histoire du Blood Bowl est, sans conteste, Lord Borak !" – Lord Borak*
 
 **Notes du wiki (pas le texte officiel)** :
 
@@ -792,7 +798,7 @@ Dos du livre (page sans numéro). Les mentions légales du bas de page (code pro
 #### Contenu de jeu :
 
 - Le terrain du Sevens et les fosses
-- Recruter une équipe de Sevens : budget, nombre de joueurs, postes, relances, personnel (Coachs Assistants, Cheerleaders, [wiki=armure-et-blessures#t-apothicaires]Apothicaire[/wiki], Fans Dévoués)
+- Recruter une équipe de Sevens : budget, nombre de joueurs, postes, relances, personnel (Coachs Assistants, Cheerleaders, Apothicaire, Fans Dévoués)
 - Jouer au Sevens : placement, coup d'envoi et tableau d'événements, blessures (tableaux du Sevens et des Minus), arbitres amateurs, remises en jeu, Vétérans
 - Jeu en Ligue : séquence d'avant-match, Journaliers, Coups de Pouce
 

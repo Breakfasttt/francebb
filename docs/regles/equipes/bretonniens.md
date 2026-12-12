@@ -6,7 +6,6 @@
 - **Coût d'une relance** : 60 000 po
 - **Apothicaire** : oui
 - **Ligues** : Classique du Vieux Monde
-- **imageSource** : https://www.warhammer-community.com/en-gb/articles/axbbe1m8/gallantry-and-gleaming-armour-abound-as-the-bretonnians-hit-the-gridiron/
 
 #### ÉQUIPES CÉLÈBRES : BRIONNE BARONS, COURONNE LIONS, CARCASSONNE LANCERS
 La Bretonnie est une terre où la chevalerie, les serments d'honneur et les hauts faits de bravoure sont tenus en bien plus haute estime que n'importe quelle autre forme de reconnaissance, surtout dans le Blood Bowl.
@@ -15,10 +14,10 @@ Bien que relativement récentes sur les terrains du Vieux Monde, les équipes de
 
 Au côté des Chevaliers adoubés se tiennent leurs écuyers ; de jeunes hommes et femmes capables et volontaires qui ont juré de soutenir leur maître contre tout adversaire, aussi terrible soit-il. Bien que certains considèrent la dévotion absolue des équipes de Bretonniens à leurs voeux comme une forme de stupidité, nul ne conteste que ces équipes comptent parmi les plus braves et intrépides du monde du Blood Bowl !
 
-[box]**LIGUES :** Classique du Vieux Monde
-**RÈGLES SPÉCIALES :** Néant
-
-0-8 relances d'équipe : 60 000 pièces d'or chacune. [wiki=armure-et-blessures#t-apothicaires]Apothicaire[/wiki] : OUI[/box]
+> **LIGUES :** Classique du Vieux Monde
+> **RÈGLES SPÉCIALES :** Néant
+>
+> 0-8 relances d'équipe : 60 000 pièces d'or chacune. Apothicaire : OUI
 
 **Notes du wiki (pas le texte officiel)** :
 

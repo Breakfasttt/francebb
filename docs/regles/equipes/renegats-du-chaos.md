@@ -13,12 +13,12 @@ Parias, désaxés, tricheurs invétérés, divas, boulets... autant de mots empl
 
 Heureusement pour ces joueurs, les Dieux du Chaos sont beaucoup moins regardants sur ceux qui jouent en leur nom, et ils accepteront volontiers ces déviants dans leurs équipes aux allures de sectes. Les joueurs qui y sont accueillis et qui prouvent leur valeur sur le terrain peuvent se voir offrir toute une panoplie de "dons" de la part des Puissances de la Ruine.
 
-[box]**LIGUES :** Clash du Chaos
-**RÈGLES SPÉCIALES :** Favoris de (au choix : Khorne, Nurgle, Slaanesh, Tzeentch ou Chaos Universel)
-
-Une équipe de Renégats du Chaos peut inclure jusqu'à trois Gros Bras, choisis parmi les suivants :
-
-0-8 relances d'équipe : 70 000 pièces d'or chacune. [wiki=armure-et-blessures#t-apothicaires]Apothicaire[/wiki] : OUI[/box]
+> **LIGUES :** Clash du Chaos
+> **RÈGLES SPÉCIALES :** Favoris de (au choix : Khorne, Nurgle, Slaanesh, Tzeentch ou Chaos Universel)
+>
+> Une équipe de Renégats du Chaos peut inclure jusqu'à trois Gros Bras, choisis parmi les suivants :
+>
+> 0-8 relances d'équipe : 70 000 pièces d'or chacune. Apothicaire : OUI
 
 **Notes du wiki (pas le texte officiel)** :
 

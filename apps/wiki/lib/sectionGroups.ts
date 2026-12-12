@@ -13,6 +13,7 @@ export const SECTION_GROUPS: { label: string; types: EntryTypeName[] }[] = [
 /** Outils du wiki, sous les rubriques. */
 export const WIKI_TOOLS: { href: string; label: string }[] = [
   { href: "/modifications-recentes", label: "Modifications récentes" },
+  { href: "/rubriques", label: "Toutes les rubriques" },
   { href: "/hasard", label: "Page au hasard" },
   { href: "/contribuer", label: "Contribuer" },
 ];

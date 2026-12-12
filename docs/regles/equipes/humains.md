@@ -13,10 +13,10 @@ Les équipes d'Humains sont souvent considérées comme les plus polyvalentes du
 
 La polyvalence des équipes d'Humains leur permet de s'adapter à n'importe quelle situation et à se spécialiser dans n'importe quel style de jeu. Face à une équipe de Skavens ultra rapides, les Humains peuvent adopter un jeu d'agression. À l'inverse, face à une équipe de Nains tentant d'engluer le jeu, ils peuvent essayer de déborder leurs adversaires et de les prendre de vitesse. Bien qu'elles ne soient les meilleures en rien, les équipes d'Humains sont bonnes en tout !
 
-[box]**LIGUES :** Classique du Vieux Monde
-**RÈGLES SPÉCIALES :** Capitaine
-
-0-8 relances d'équipe : 50 000 pièces d'or chacune. [wiki=armure-et-blessures#t-apothicaires]Apothicaire[/wiki] : OUI[/box]
+> **LIGUES :** Classique du Vieux Monde
+> **RÈGLES SPÉCIALES :** Capitaine
+>
+> 0-8 relances d'équipe : 50 000 pièces d'or chacune. Apothicaire : OUI
 
 **Notes du wiki (pas le texte officiel)** :
 

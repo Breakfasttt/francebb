@@ -130,3 +130,16 @@ export function mentionsBookFigure(text: string): boolean {
 export function expandWikiMarkup(text: string): string {
   return expandHeadings(softenLede(expandFaqMarks(text)));
 }
+
+/**
+ * Texte d'un paragraphe d'une page, du repère d'un intertitre (`t-mort`) jusqu'à l'intertitre suivant, sans
+ * l'intertitre : ce qu'un renvoi vers ce repère montre dans l'aperçu au survol (carte 232). Vide si le repère n'existe pas.
+ */
+export function sectionText(text: string, anchor: string): string {
+  const marked = walkHeadings(text, (heading, raw) => `\u0000${heading.id}\u0001${raw}\u0002`);
+  const start = marked.indexOf(`\u0000${anchor}\u0001`);
+  if (start < 0) return "";
+  const end = marked.indexOf("\u0000", start + 1);
+  // Le texte sous l'intertitre, sans l'intertitre lui-même (l'aperçu a déjà son titre)
+  return marked.slice(marked.indexOf("\u0002", start) + 1, end < 0 ? undefined : end).trim();
+}

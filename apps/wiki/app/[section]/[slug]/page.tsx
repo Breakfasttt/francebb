@@ -12,8 +12,12 @@ import { notFound, redirect } from "next/navigation";
 import { Fragment, type ReactNode } from "react";
 import { PageHeader, SiteLayout } from "@bbfrance/app-shell";
 import { Button } from "@bbfrance/ui";
-import { entryPath, typeFromSection, typeInfo, type EntryTypeName } from "@/lib/entryTypes";
-import { getEntryPage, getExcerpts, getWikiIndex, isGwContentHidden, linksForNames } from "@/lib/entries";
+import { entryPath, typeFromSection, typeInfo, viewPath, builtinSectionOf, type EntryTypeName } from "@/lib/entryTypes";
+import { getEntryPage, getExcerpts, getRubrics, getWikiIndex, isGwContentHidden, linksForNames, resolveEntryPath } from "@/lib/entries";
+import { META_KEYS, parseRedirect } from "@/lib/entryFields";
+import { rubricsOf } from "@/lib/sections";
+import RubricView from "../../components/RubricView";
+import RubricLine from "../../components/RubricLine";
 import type { EntryFieldValues } from "@/lib/entryFields";
 import { getWikiMember } from "@/lib/session";
 import AccessLetters, { AccessNames } from "../../components/AccessLetters";
@@ -27,12 +31,13 @@ import { SideToc, shouldShowToc, type TocItem } from "../../components/TableOfCo
 import WikiAside from "../../components/WikiAside";
 import WikiImage from "../../components/WikiImage";
 import WikiText from "../../components/WikiText";
-import { extractHeadings, hasFaqMarks, mentionsBookFigure, splitLede } from "@/lib/wikiText";
+import OfficialText, { isGw } from "../../components/OfficialText";
+import { extractHeadings } from "@/lib/wikiText";
 import { playsForTeam } from "@/lib/playsFor";
 import { inducementAccess } from "@/lib/inducements";
 import { reverseGroups } from "@/lib/reverseLinks";
 
-type Props = { params: Promise<{ section: string; slug: string }> };
+type Props = { params: Promise<{ section: string; slug: string }>; searchParams: Promise<Record<string, string | string[] | undefined>> };
 
 async function load(params: Props["params"]) {
   const { section, slug } = await params;
@@ -44,12 +49,6 @@ async function load(params: Props["params"]) {
 export async function generateMetadata({ params }: Props): Promise<Metadata> {
   const entry = await load(params);
   return { title: entry?.title ?? "Page introuvable" };
-}
-
-type Revision = NonNullable<NonNullable<Awaited<ReturnType<typeof getEntryPage>>>["currentRevision"]>;
-
-function isGw(kind: string) {
-  return kind === "GW_BOOK" || kind === "GW_FAQ";
 }
 
 /** Titre de section avec son lien « Modifier » (vers le bon champ du formulaire). */
@@ -69,81 +68,40 @@ function Section({ id, title, editHref, children }: { id: string; title: string;
   );
 }
 
-/**
- * Texte officiel, sa traduction, ou la mention du retrait si le texte de Games Workshop est masqué. Un texte officiel
- * en anglais (FAQ récente, NAF, Spike!) a une traduction : elle s'affiche en premier, l'anglais d'origine reste à
- * déplier dessous et fait foi.
- */
-function OfficialText({ revision, gwHidden }: { revision: Revision; gwHidden: boolean }) {
-  const hidden = gwHidden && isGw(revision.sourceKind);
-  if (hidden) return <p className="text-bb-text-muted">Le texte de Games Workshop n&apos;est plus affiché ici. Reporte-toi à ton livre de règles.</p>;
-  const legend = hasFaqMarks(revision.officialText) && (
-    <p className="text-sm text-bb-text-muted">
-      Passages surlignés : ajouts de la FAQ de Games Workshop. <span className="font-semibold">FAQ</span> : commentaire de conception ; <span className="font-semibold">Errata</span> : règle corrigée. Sans date, ils viennent de la FAQ de mai 2026, intégrée au livre ; datés (novembre 2026), ils traduisent une FAQ publiée en anglais seulement, et l&apos;historique en bas de page montre l&apos;avant et l&apos;après.
-    </p>
-  );
-  if (revision.translation) {
-    return (
-      <div className="flex flex-col gap-2 border-l-2 border-bb-border pl-4">
-        <p className="text-xs font-semibold text-bb-text-muted">Traduction non officielle : le texte anglais d&apos;origine, dessous, fait foi.</p>
-        <WikiText text={revision.translation} />
-        <details>
-          <summary className="min-h-11 cursor-pointer content-center text-sm font-semibold text-bb-text">Texte anglais d&apos;origine</summary>
-          <div lang="en" className="flex flex-col gap-2">
-            <WikiText text={revision.officialText} />
-            {legend}
-          </div>
-        </details>
-      </div>
-    );
-  }
-  const { lede, rest } = splitLede(revision.officialText);
-  const figures = mentionsBookFigure(revision.officialText) && (
-    <p className="text-sm text-bb-text-muted">
-      Les schémas et les icônes du livre ne sont pas repris ici{revision.sourceRef && !/^https:/.test(revision.sourceRef) ? ` : reporte-toi au livre, ${revision.sourceRef}` : ""}.
-    </p>
-  );
-  return (
-    <div className="flex flex-col gap-2 border-l-2 border-bb-border pl-4">
-      {lede && (
-        <>
-          {/* Sur téléphone, le chapeau d'ambiance se replie : la règle commence dans le premier écran */}
-          <details className="lg:hidden">
-            <summary className="min-h-11 cursor-pointer content-center text-sm font-semibold text-bb-text">Lire l&apos;introduction</summary>
-            <WikiText text={`[i]${lede}[/i]`} />
-          </details>
-          <div className="max-lg:hidden">
-            <WikiText text={`[i]${lede}[/i]`} />
-          </div>
-        </>
-      )}
-      <WikiText text={rest} />
-      {figures}
-      {legend}
-    </div>
-  );
-}
-
 const STAT_KEYS = ["ma", "st", "ag", "pa", "av"] as const;
 const STAT_LABELS = ["M", "F", "AG", "CP", "AR"];
 const STAT_NAMES = ["Mouvement", "Force", "Agilité", "Capacité de Passe", "Armure"];
 
-export default async function EntryPage({ params }: Props) {
+export default async function EntryPage({ params, searchParams }: Props) {
   const entry = await load(params);
   if (!entry || !entry.currentRevision) notFound();
-  // La page d'une rubrique se lit sur la rubrique elle-même (introduction et liste) ; on y va directement
-  if (entry.type === "SECTION") redirect(`/${entry.slug.replace(/^rubrique-/, "")}`);
+  const query = await searchParams;
   const revision = entry.currentRevision;
   const fieldValues = (revision.fields ?? {}) as EntryFieldValues;
+  // Page-renvoi (carte 232) : on va à la page visée, sauf avec ?renvoi=non (pour la relire, la modifier, son historique)
+  const redirectTarget = parseRedirect(fieldValues.redirect);
+  const showRedirectPage = query.renvoi === "non";
+  if (redirectTarget && !showRedirectPage) {
+    const target = await resolveEntryPath(entry.slug);
+    if (target && !target.startsWith(`${entryPath(entry.type as EntryTypeName, entry.slug)}#`)) redirect(target);
+  }
+  // La page d'une rubrique se lit sur la rubrique elle-même : celle d'origine à son adresse (/blessures), celle d'un
+  // membre ici même, texte puis liste
+  if (entry.type === "SECTION" && !redirectTarget) {
+    const builtin = builtinSectionOf(entry.slug);
+    if (builtin) redirect(`/${builtin.section}`);
+    return <RubricView slug={entry.slug} builtin={null} basePath={entryPath("SECTION", entry.slug)} query={query} />;
+  }
   const childSkills = entry.children.flatMap((child) => {
     const skills = ((child.currentRevision?.fields ?? {}) as Record<string, unknown>).skills;
     return Array.isArray(skills) ? skills.map(String) : [];
   });
   const listedNames = [...Object.values(fieldValues).filter(Array.isArray).flat().map(String), ...childSkills];
-  const [member, gwHidden, links, index] = await Promise.all([getWikiMember(), isGwContentHidden(), linksForNames(listedNames), getWikiIndex()]);
+  const [member, gwHidden, links, index, rubrics] = await Promise.all([getWikiMember(), isGwContentHidden(), linksForNames(listedNames), getWikiIndex(), getRubrics()]);
   const type = entry.type as EntryTypeName;
   const info = typeInfo(type);
   const path = entryPath(type, entry.slug);
+  const redirectPage = redirectTarget ? index.find((item) => item.slug === redirectTarget.slug) ?? null : null;
   const editHref = member ? `${path}/modifier` : `/connexion?callbackUrl=${encodeURIComponent(`${path}/modifier`)}`;
   const editAt = (field: string) => (member ? `${path}/modifier#${field}` : editHref);
   const clarifications = entry.linksTo.filter((link) => link.kind === "CLARIFIES" && link.from.currentRevision);
@@ -211,14 +169,16 @@ export default async function EntryPage({ params }: Props) {
   const showToc = shouldShowToc(toc);
   // L'encadré ne sert que s'il apporte quelque chose : image, page parente ou champs ; sinon la source passe sous le titre
   const image = typeof fieldValues.image === "string" && !(gwHidden && isGwImageUrl(fieldValues.image)) ? fieldValues.image : null;
-  const hasInfo = Boolean(image || parent || Object.entries(fieldValues).some(([key, value]) => !key.startsWith("image") && value !== undefined && value !== "" && !(Array.isArray(value) && value.length === 0)));
+  const hasInfo = Boolean(image || parent || Object.entries(fieldValues).some(([key, value]) => !key.startsWith("image") && !META_KEYS.has(key) && value !== undefined && value !== "" && !(Array.isArray(value) && value.length === 0)));
   const source = revision.officialText ? <SourceLine kind={revision.sourceKind} reference={revision.sourceRef} /> : undefined;
   const mentionGroups = [...new Set(mentions.map(({ from }) => from.type as EntryTypeName))].map((mentionType) => ({
     label: typeInfo(mentionType).label,
     items: mentions.filter(({ from }) => from.type === mentionType).map(({ from }) => from),
   }));
 
-  const breadcrumb = [{ label: "Règles", href: "/" }, { label: info.label, href: `/${info.section}` }];
+  // Nom de la rubrique de la page tel que sa page de rubrique le règle (« Tableau des Blessures & Éliminations »)
+  const rubricName = rubrics.find((rubric) => rubric.type === type)?.title ?? info.label;
+  const breadcrumb = [{ label: "Règles", href: "/" }, { label: rubricName, href: `/${info.section}` }];
   if (parent) breadcrumb.push({ label: parent.title, href: parent.href });
 
   return (
@@ -253,6 +213,19 @@ export default async function EntryPage({ params }: Props) {
           )}
 
           <article className="flex min-w-0 flex-col gap-7 lg:order-1">
+            {redirectTarget && (
+              <p className="rounded-bb-md border border-bb-border bg-bb-surface px-4 py-3 text-pretty text-bb-text">
+                Cette page renvoie vers{" "}
+                {redirectPage ? (
+                  <Link href={`${viewPath(redirectPage.type, redirectPage.slug)}${redirectTarget.anchor ? `#${redirectTarget.anchor}` : ""}`} className="font-semibold underline decoration-bb-border underline-offset-4 hover:text-bb-accent-text">
+                    {redirectPage.title}{redirectTarget.anchor ? `, paragraphe « ${redirectTarget.anchor.replace(/^t-/, "").replace(/-/g, " ")} »` : ""}
+                  </Link>
+                ) : (
+                  <span className="font-semibold">« {fieldValues.redirect} », une page qui n&apos;existe pas</span>
+                )}
+                . Ouvrir son adresse y mène directement ; pour changer le renvoi, modifie le champ « Renvoie vers ».
+              </p>
+            )}
             {!hasInfo && source}
             {showToc && <MobileTocBar items={toc} />}
 
@@ -670,6 +643,8 @@ export default async function EntryPage({ params }: Props) {
               </Section>
             )}
 
+            <RubricLine rubrics={rubricsOf({ slug: entry.slug, title: entry.title, type, fields: fieldValues }, rubrics)} />
+
             <p className="text-sm text-pretty text-bb-text-muted">
               Version validée le {(revision.reviewedAt ?? revision.createdAt).toLocaleDateString("fr-FR", { day: "numeric", month: "long", year: "numeric" })}
               {revision.author ? `, proposée par ${revision.author.name}` : ", issue de la saisie du livre"}.
@@ -677,7 +652,7 @@ export default async function EntryPage({ params }: Props) {
           </article>
         </div>
 
-        {navbox && <Navbox data={navbox} current={entry.slug} />}
+        {navbox && <Navbox data={navbox.kind === "groups" && navbox.title === info.label ? { ...navbox, title: rubricName, groups: navbox.groups.map((group) => (group.label === info.label ? { ...group, label: rubricName } : group)) } : navbox} current={entry.slug} />}
       </SiteLayout>
     </>
   );

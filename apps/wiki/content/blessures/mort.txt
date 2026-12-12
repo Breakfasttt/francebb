@@ -4,9 +4,6 @@ title: Mort
 sortKey: 8
 sourceKind: GW_BOOK
 sourceRef: page 67
-fields: {"roll": "15-16"}
+fields: {"roll": "15-16", "redirect": "rubrique-blessures#t-mort"}
 ---
 Le joueur est mort !
-
-[b]MORT[/b]
-Le joueur est mort. Retirez-le de votre fiche d'équipe.

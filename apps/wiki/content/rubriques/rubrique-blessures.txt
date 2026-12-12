@@ -1,10 +1,69 @@
 ---
 type: SECTION
-title: Blessures
+title: Tableau des Blessures & Éliminations
 sortKey: 80
-sourceKind: COMMUNITY
+sourceKind: GW_BOOK
+sourceRef: pages 66-67
 fields: {"group":"Le jeu","homeOrder":80,"image":"https://assets.warhammer-community.com/articles/0797a4d6-4742-4191-b517-22b9b916cb7b/aeopedyfovxzkgtp.jpg","imageSource":"https://www.warhammer-community.com/en-gb/articles/gLa38mIl/the-only-thing-arriving-with-a-bigger-bang-than-barik-farblasts-bazooka-is-todays-blood-bowl-faq/"}
 ---
+[b]TABLEAU DE BLESSURE[/b]
+Quand on doit faire un [wiki=armure-et-blessures#t-jets-de-blessure]Jet de Blessure[/wiki] pour un joueur, le Coach de l'équipe adverse jette 2D6 et consulte le Tableau de Blessure ci-dessous:
 
-=== notes ===
-Tableaux de blessure et d'élimination, blessures persistantes.
+[table]
+[tr][th]2D6[/th][th]Résultat[/th][/tr]
+[tr][td]2-7[/td][td][b]SONNÉ :[/b] Le joueur est immédiatement [wiki=etat-des-joueurs#t-sonne]Sonné[/wiki].[/td][/tr]
+[tr][td]8-9[/td][td][b]K.-O. :[/b] Le joueur est immédiatement [wiki=la-fin-d-une-phase#t-retablissement-des-joueurs-k-o]K.-O.[/wiki] Retirez-le du terrain et placez-le dans le Box des Joueurs K.-O. de sa [wiki=le-sol-sacre-de-nuffle#t-fosses]Fosse[/wiki].[/td][/tr]
+[tr][td]10-12[/td][td][b]ÉLIMINÉ :[/b] Le joueur subit une Élimination. Retirez-le du terrain et placez-le dans le Box des Joueurs Éliminés de sa Fosse. Le Coach de l'équipe adverse fait ensuite un [wiki=armure-et-blessures#t-jets-d-elimination]Jet d'Élimination[/wiki] contre lui.[/td][/tr]
+[/table]
+
+[b]TABLEAU DE BLESSURE DE MINUS[/b]
+S'il faut faire un [wiki=armure-et-blessures#t-jets-de-blessure]Jet de Blessure[/wiki] pour un joueur avec le Trait [wiki=minus]Minus[/wiki], alors utilisez le [goto=t-tableau-de-blessure]Tableau de Blessure[/goto] de Minus ci-dessous au lieu du tableau standard. Après tout, quand on est petit et fragile, on a plus de chance de se faire mal !
+
+[table]
+[tr][th]2D6[/th][th]Résultat[/th][/tr]
+[tr][td]2-6[/td][td][b]SONNÉ :[/b] Le joueur est immédiatement [wiki=etat-des-joueurs#t-sonne]Sonné[/wiki].[/td][/tr]
+[tr][td]7-8[/td][td][b]K.-O. :[/b] Le joueur est immédiatement [wiki=la-fin-d-une-phase#t-retablissement-des-joueurs-k-o]K.-O.[/wiki] Retirez-le du terrain et placez-le dans le Box des Joueurs K.-O. de sa [wiki=le-sol-sacre-de-nuffle#t-fosses]Fosse[/wiki].[/td][/tr]
+[tr][td]9[/td][td][b]COMMOTION :[/b] Le joueur subit une Élimination. Retirez-le du terrain et placez-le dans le Box des Joueurs Éliminés de sa Fosse. En [wiki=jeu-en-ligue]Jeu en Ligue[/wiki], on ne fait pas de [wiki=armure-et-blessures#t-jets-d-elimination]Jet d'Élimination[/wiki] pour lui : à la place, il subit automatiquement le résultat Commotion sur le [goto=t-tableau-d-elimination]Tableau d'Élimination[/goto].[/td][/tr]
+[tr][td]10-12[/td][td][b]ÉLIMINÉ :[/b] Le joueur subit une Élimination. Retirez-le du terrain et placez-le dans le Box des Joueurs Éliminés de sa Fosse. Le Coach de l'équipe adverse fait ensuite un Jet d'Élimination contre lui.[/td][/tr]
+[/table]
+
+[b]TABLEAU D'ÉLIMINATION[/b]
+Chaque fois qu'un joueur subit une Élimination, le Coach adverse fait un [wiki=armure-et-blessures#t-jets-d-elimination]Jet d'Élimination[/wiki] contre lui en jetant un D16 et en consultant le Tableau d'Élimination ci-dessous. Dans tous les cas, le joueur rate le reste du match en cours, mais il peut aussi subir des effets à long terme.
+
+En [wiki=jeu-hors-concours]Match Hors-concours[/wiki] et de [wiki=jeu-egal]Jeu Égal[/wiki], cela n'a que peu d'effet sur le match, et vous pouvez même sauter cette étape entièrement pour accélérer les choses. Toutefois, si votre adversaire a un [wiki=armure-et-blessures#t-apothicaires]Apothicaire[/wiki] ou une Règle Spéciale associée à un résultat spécifique du Tableau d'Élimination (en général le résultat Mort) alors faites le jet, au cas où.
+
+[table]
+[tr][th]D16[/th][th]Résultat[/th][/tr]
+[tr][td]1-8[/td][td]COMMOTION : Le joueur ne subit aucun effet à long terme.[/td][/tr]
+[tr][td]9-10[/td][td][goto=t-rate-le-prochain-match]AMOCHÉ[/goto] : Le joueur doit rater son prochain match.[/td][/tr]
+[tr][td]11-12[/td][td][goto=t-blessure-persistante]BLESSURE SÉRIEUSE[/goto] : Le joueur subit une Blessure Persistante et doit rater son prochain match.[/td][/tr]
+[tr][td]13-14[/td][td][goto=t-reduction-de-caracteristique]SÉQUELLE[/goto] : Le joueur subit une réduction de Caractéristique et doit rater son prochain match.[/td][/tr]
+[tr][td]15-16[/td][td][goto=t-mort]MORT[/goto] : Le joueur est mort ![/td][/tr]
+[/table]
+
+[b]RATE LE PROCHAIN MATCH[/b]
+En [wiki=jeu-en-ligue]Jeu en Ligue[/wiki], quand un joueur rate son prochain match, il n'est pas éligible pour la prochaine partie jouée avec son équipe. Notez-le sur votre fiche d'équipe.
+
+[b]BLESSURE PERSISTANTE[/b]
+Notez sur votre fiche d'équipe que le joueur a subi une Blessure Persistante. Lors d'un [wiki=armure-et-blessures#t-jets-d-elimination]Jet d'Élimination[/wiki] pour un joueur avec une Blessure Persistante, appliquez un modificateur de +1 au jet pour chacune des Blessures Persistantes qu'a le joueur.
+
+[b]RÉDUCTION DE CARACTÉRISTIQUE[/b]
+Le joueur voit une de ses Caractéristiques réduite de 1. Pour déterminer quelle Caractéristique a été réduite, jetez un D6 et consultez le Tableau de Séquelle ci-dessous :
+
+[table]
+[tr][th]D6[/th][th]Séquelle[/th][th]Réduction de Caractéristique[/th][/tr]
+[tr][td]1-2[/td][td]Traumatisme Crânien[/td][td]-1 AR[/td][/tr]
+[tr][td]3[/td][td]Genou Déboîté[/td][td]-1 M[/td][/tr]
+[tr][td]4[/td][td]Bras Cassé[/td][td]-1 CP[/td][/tr]
+[tr][td]5[/td][td]Hanche Disloquée[/td][td]-1 AG[/td][/tr]
+[tr][td]6[/td][td]Cou Brisé[/td][td]-1 F[/td][/tr]
+[/table]
+
+Dans le cas du [wiki=profils-de-joueurs-et-tests-de-caracteristiques#t-5-m-mouvement]Mouvement[/wiki] et de la [wiki=profils-de-joueurs-et-tests-de-caracteristiques#t-6-f-force]Force[/wiki], réduisez simplement de 1 la valeur.
+
+Les Caractéristiques représentées par un résultat requis sont affectées un peu différemment. Pour la [wiki=profils-de-joueurs-et-tests-de-caracteristiques#t-8-cp-capacite-de-passe]Capacité de Passe[/wiki] et l'[wiki=profils-de-joueurs-et-tests-de-caracteristiques#t-7-ag-agilite]Agilité[/wiki], augmentez de 1 le nombre devant le symbole +, pour rendre le test concerné plus difficile à réussir. Pour l'[wiki=profils-de-joueurs-et-tests-de-caracteristiques#t-9-ar-armure]Armure[/wiki], réduisez de 1 le nombre devant le +, pour rendre un [wiki=armure-et-blessures]Jet d'Armure[/wiki] contre le joueur affecté plus facile pour le Coach adverse.
+
+Si on ne peut pas appliquer la réduction de Caractéristique obtenue, par exemple si la Caractéristique ne peut pas être plus mauvaise qu'elle ne l'est, alors n'appliquez pas la réduction de Caractéristique et traitez le résultat comme [goto=t-rate-le-prochain-match]Rate le Prochain Match[/goto] à la place: Nuffle estime manifestement que ce joueur a assez souffert !
+
+[b]MORT[/b]
+Le joueur est mort. Retirez-le de votre fiche d'équipe.

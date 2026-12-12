@@ -14,7 +14,7 @@ import { uploadWikiImage } from "@/app/imageUploadActions";
 import ImageFieldInput from "./ImageFieldInput";
 import { Button, Field, Input, Select, Textarea, toast } from "@bbfrance/ui";
 import { ENTRY_FIELDS, formatFieldValue, type EntryFieldValues } from "@/lib/entryFields";
-import { ENTRY_TYPES, type EntryTypeName } from "@/lib/entryTypes";
+import { ENTRY_TYPES, SECTION_INFO, type EntryTypeName } from "@/lib/entryTypes";
 import type { ActionResult } from "@/lib/actionResult";
 
 export interface RevisionDefaults {
@@ -58,7 +58,7 @@ export default function RevisionForm({ type: initialType, defaults, submitLabel,
   const router = useRouter();
   const [type, setType] = useState<EntryTypeName>(initialType ?? "RULE");
   const [pending, startTransition] = useTransition();
-  // Page d'une rubrique (carte 230) : nom, réglages de l'accueil, introduction et sous-groupes ; pas de texte officiel
+  // Page d'une rubrique (cartes 230 et 232) : une page comme les autres, avec en plus ses réglages (accueil, sous-groupes)
   const isSection = type === "SECTION";
 
   const onSubmit = (event: React.FormEvent<HTMLFormElement>) => {
@@ -86,6 +86,7 @@ export default function RevisionForm({ type: initialType, defaults, submitLabel,
             {ENTRY_TYPES.map((info) => (
               <option key={info.type} value={info.type}>{info.label}</option>
             ))}
+            <option value={SECTION_INFO.type}>Nouvelle rubrique</option>
           </Select>
         </Field>
       )}
@@ -122,8 +123,6 @@ export default function RevisionForm({ type: initialType, defaults, submitLabel,
         </fieldset>
       )}
 
-      {isSection && <input type="hidden" name="sourceKind" value="COMMUNITY" />}
-      {!isSection && (
       <fieldset id="champ-officialText" className="flex scroll-mt-20 flex-col gap-4">
         <legend className="mb-2 font-bb-heading text-bb-text">Texte officiel</legend>
         <p className="text-sm text-bb-text-muted">Recopie le texte mot pour mot, sans le reformuler. Un mot illisible s&apos;écrit [?]. Ce qui vient de la FAQ s&apos;entoure de [faq]…[/faq] (commentaire de conception, en rose dans le livre) ou [errata]…[/errata] (règle corrigée, en italique).</p>
@@ -145,20 +144,17 @@ export default function RevisionForm({ type: initialType, defaults, submitLabel,
           <BBCodeEditor name="translation" defaultValue={defaults.translation} rows={6} ariaLabel="Traduction non officielle" services={EDITOR_SERVICES} />
         </details>
       </fieldset>
-      )}
 
       <fieldset id="champ-body" className="flex scroll-mt-20 flex-col gap-2">
         <legend className="mb-2 font-bb-heading text-bb-text">{isSection ? "Texte d'introduction" : "Notes et exemples"}</legend>
         <p className="text-sm text-bb-text-muted">
           {isSection
-            ? "Affiché en tête de la rubrique, au-dessus de la liste : à quoi elle sert, par où commencer. Lien vers une page : [wiki=esquive]Esquive[/wiki]."
+            ? "Affiché en tête de la rubrique, sous son texte officiel s'il y en a un et au-dessus de la liste : à quoi elle sert, par où commencer. Lien vers une page : [wiki=esquive]Esquive[/wiki]."
             : "Explications de la communauté, exemples de jeu, schémas. Lien vers une autre page : [wiki=esquive]Esquive[/wiki]."}
         </p>
         <BBCodeEditor name="body" defaultValue={defaults.body} rows={8} ariaLabel={isSection ? "Texte d'introduction" : "Notes et exemples"} services={EDITOR_SERVICES} />
       </fieldset>
 
-      {!isSection && (
-      <>
       <fieldset id="champ-tips" className="flex scroll-mt-20 flex-col gap-2">
         <legend className="mb-2 font-bb-heading text-bb-text">Conseils de jeu</legend>
         <p className="text-sm text-bb-text-muted">Quand s&apos;en servir, avec quoi la combiner, comment la contrer.</p>
@@ -170,8 +166,6 @@ export default function RevisionForm({ type: initialType, defaults, submitLabel,
         <p className="text-sm text-bb-text-muted">Ce qui a changé d&apos;une édition à l&apos;autre (Saison 2, Saison 3, FAQ…).</p>
         <BBCodeEditor name="history" defaultValue={defaults.history} rows={5} ariaLabel="Historique des règles" services={EDITOR_SERVICES} />
       </fieldset>
-      </>
-      )}
 
       <Field label="Résumé de ta modification" htmlFor="rev-summary" hint="Ce que tu as changé et pourquoi : il apparaît dans l'historique de la page.">
         <Input id="rev-summary" name="summary" maxLength={300} />

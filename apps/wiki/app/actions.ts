@@ -10,7 +10,7 @@ import { prisma } from "@/lib/prisma";
 import { getWikiMember } from "@/lib/session";
 import { MAX_EDITS_PER_HOUR, canEdit, isAdmin, overEditLimit, type WikiRoleName } from "@/lib/wikiRoles";
 import { cleanFields, fieldsFromForm } from "@/lib/entryFields";
-import { ENTRY_TYPES, SLUG_PATTERN, entryPath, slugify, type EntryTypeName } from "@/lib/entryTypes";
+import { ENTRY_TYPES, SLUG_PATTERN, entryPath, slugify, viewPath, type EntryTypeName } from "@/lib/entryTypes";
 import { publishRevision } from "@/lib/review";
 import type { ActionResult } from "@/lib/actionResult";
 
@@ -39,11 +39,13 @@ function readRevisionForm(type: EntryTypeName, form: FormData) {
     if (value.length > LIMITS[key as keyof typeof LIMITS]) return { ok: false as const, error: "Un des textes est trop long." };
   }
   if (!values.title) return { ok: false as const, error: "Donne un titre à la page." };
-  if (type !== "SECTION" && !values.officialText && !values.body && !values.tips && !values.history) return { ok: false as const, error: "La page est vide : ajoute le texte officiel ou des notes." };
   const sourceKind = String(form.get("sourceKind") ?? "GW_BOOK") as SourceKindName;
   if (!SOURCE_KINDS.includes(sourceKind)) return { ok: false as const, error: "Source inconnue." };
   const fields = cleanFields(type, fieldsFromForm(type, form));
   if (!fields.ok) return { ok: false as const, error: fields.error };
+  // Une rubrique peut n'avoir que sa liste, une page-renvoi que son renvoi (carte 232)
+  const isRedirect = typeof fields.fields.redirect === "string";
+  if (type !== "SECTION" && !isRedirect && !values.officialText && !values.body && !values.tips && !values.history) return { ok: false as const, error: "La page est vide : ajoute le texte officiel ou des notes." };
   return { ok: true as const, data: { ...values, sourceKind, fields: fields.fields } };
 }
 
@@ -72,7 +74,8 @@ export async function publishEdit(entryId: string, form: FormData): Promise<Acti
     const revision = await tx.revision.create({ data: { ...parsed.data, entryId: entry.id, authorId: member!.id, baseRevisionId: entry.currentRevisionId }, select: { id: true } });
     await publishRevision(tx, revision.id, null, null);
   });
-  const path = entryPath(entry.type as EntryTypeName, entry.slug);
+  // Après la modification d'une page-renvoi, on la montre elle-même (et non la page qu'elle vise)
+  const path = typeof parsed.data.fields.redirect === "string" ? `${entryPath(entry.type as EntryTypeName, entry.slug)}?renvoi=non` : viewPath(entry.type as EntryTypeName, entry.slug);
   revalidatePath("/", "layout");
   return { success: true, data: { path } };
 }
@@ -82,7 +85,7 @@ export async function publishNewEntry(form: FormData): Promise<ActionResult<{ pa
   const member = await getWikiMember();
   if (!canEdit(member)) return { success: false, error: "Connecte-toi pour créer une page." };
   const type = String(form.get("type") ?? "") as EntryTypeName;
-  if (!ENTRY_TYPES.some((info) => info.type === type)) return { success: false, error: "Choisis la rubrique de la page." };
+  if (!ENTRY_TYPES.some((info) => info.type === type) && type !== "SECTION") return { success: false, error: "Choisis la rubrique de la page." };
   if (await tooManyEdits(member!.id)) return { success: false, error: LIMIT_ERROR };
   const parsed = readRevisionForm(type, form);
   if (!parsed.ok) return { success: false, error: parsed.error };
@@ -97,7 +100,7 @@ export async function publishNewEntry(form: FormData): Promise<ActionResult<{ pa
     await publishRevision(tx, revision.id, null, null);
   });
   revalidatePath("/", "layout");
-  return { success: true, data: { path: entryPath(type, slug) } };
+  return { success: true, data: { path: typeof parsed.data.fields.redirect === "string" ? `${entryPath(type, slug)}?renvoi=non` : viewPath(type, slug) } };
 }
 
 /**

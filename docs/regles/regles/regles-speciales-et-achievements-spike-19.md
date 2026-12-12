@@ -36,23 +36,23 @@ Vous pouvez rendre votre match encore plus palpitant en utilisant les règles sp
 - **On Dirait Pas des Bretonniens ! :** Comment savoir qu'un Bretonnien n'est pas un Bretonnien ? Quand il vous mord, bien sûr !
 En deuxième mi-temps, les Chevaliers du Graal gagnent le Trait Haine (Vampire).
 - **Stade Délabré :** Mousillon n'est pas le plus prospère des Duchés et le stade le reflète, en particulier son sol marécageux qui se transforme en bourbier.
-Quand un joueur tente de [wiki=actions-de-mouvement#t-foncer]Foncer[/wiki] et obtient un 2, l'activation du joueur prend fin immédiatement ; il se sera quand même d'abord déplacé dans la nouvelle case.
+Quand un joueur tente de Foncer et obtient un 2, l'activation du joueur prend fin immédiatement ; il se sera quand même d'abord déplacé dans la nouvelle case.
 - **De Robuste Souche :** Les Sbires de Mousillon sont des gens endurcis qui prennent leur devoir au sérieux ; ils ne vont pas se laisser abattre par une petite morsure !
-Les trois premières fois qu'un Sbire est K.-O. à cause de la règle spéciale Soif de Sang (X+), il est placé dans le Box des Réserves de la [wiki=le-sol-sacre-de-nuffle#t-fosses]Fosse[/wiki] plutôt que dans la section des joueurs K.-O.
+Les trois premières fois qu'un Sbire est K.-O. à cause de la règle spéciale Soif de Sang (X+), il est placé dans le Box des Réserves de la Fosse plutôt que dans la section des joueurs K.-O.
 
 #### Exploits
 
 #### Brionne Barons
 
-- **Aucune Bête N'Est Trop Féroce :** Faites subir une [wiki=armure-et-blessures#t-jets-d-elimination]Élimination[/wiki] au Vargheist ou faites-le mettre K.-O. à la suite d'une Action de Blocage effectuée par un Chevalier du Graal.
+- **Aucune Bête N'Est Trop Féroce :** Faites subir une Élimination au Vargheist ou faites-le mettre K.-O. à la suite d'une Action de Blocage effectuée par un Chevalier du Graal.
 - **Bagarre ! :** Faites effectuer à Pierre the Ill-tempered une Action de Blocage contre un Lanceur Vampire ou un Blitzeur Vampire et pénétrer l'armure du joueur adverse.
 - **Une Paire de Héros :** Marquez un Touchdown avec Marguerite the Bold et avec Gaston of Brionne.
 
 #### Mousillon Gnashers
 
 - **Ça Donne Soif :** Causez au moins trois Éliminations parmi les Sbires à la suite d'un jet de Soif de Sang (X) raté.
-- **Regardez-moi dans les Yeux :** Ayez au moins trois joueurs adverses [wiki=etat-des-joueurs#t-deconcentre]Déconcentrés[/wiki] par le Trait Regard Hypnotique en même temps.
-- **Rapide comme une Chauve-souris :** Faites réussir à un joueur trois jets d'[wiki=actions-de-mouvement#t-esquiver]Esquive[/wiki] ou plus en une seule activation.
+- **Regardez-moi dans les Yeux :** Ayez au moins trois joueurs adverses Déconcentrés par le Trait Regard Hypnotique en même temps.
+- **Rapide comme une Chauve-souris :** Faites réussir à un joueur trois jets d'Esquive ou plus en une seule activation.
 
 **Notes du wiki (pas le texte officiel)** :
 

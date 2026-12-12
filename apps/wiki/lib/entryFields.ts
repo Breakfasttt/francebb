@@ -117,8 +117,30 @@ export const PICTURE_FIELDS: FieldSpec[] = [
 ];
 export const PICTURE_KEYS = new Set(PICTURE_FIELDS.map((spec) => spec.key));
 
+/**
+ * Champs de rangement, communs à toutes les pages (carte 232) : un renvoi vers une autre page (ou l'un de ses
+ * paragraphes), et les rubriques où la page se range en plus de celle de sa sorte. Ils ne s'affichent pas dans la
+ * fiche de résumé : la page les montre à part.
+ */
+export const META_FIELDS: FieldSpec[] = [
+  { key: "redirect", label: "Renvoie vers", kind: "text", maxText: 142, hint: "Adresse d'une page, avec un repère si besoin, ex. rubrique-blessures#t-mort. Ouvrir la page mène alors là ; laisse vide pour une page normale." },
+  { key: "rubriques", label: "Rubriques", kind: "list", maxItems: 12, hint: "Une rubrique par ligne (son nom ou son adresse) : la page y apparaît, en plus de la rubrique de sa sorte." },
+];
+export const META_KEYS = new Set(META_FIELDS.map((spec) => spec.key));
+
+/** Renvoi écrit dans le champ « Renvoie vers » : « page » ou « page#repère ». */
+const REDIRECT_PATTERN = /^([a-z0-9]+(?:-[a-z0-9]+)*)(?:#([a-z0-9]+(?:-[a-z0-9]+)*))?$/;
+
+/** Page et repère visés par une page-renvoi, ou null si la page n'en est pas une. */
+export function parseRedirect(value: unknown): { slug: string; anchor: string | null } | null {
+  if (typeof value !== "string") return null;
+  const match = REDIRECT_PATTERN.exec(value.trim());
+  if (!match || match[1].length > 80 || (match[2]?.length ?? 0) > 60) return null;
+  return { slug: match[1], anchor: match[2] ?? null };
+}
+
 export const ENTRY_FIELDS = Object.fromEntries(
-  (Object.entries(TYPE_FIELDS) as [EntryTypeName, FieldSpec[]][]).map(([type, specs]) => [type, [...specs, ...PICTURE_FIELDS]])
+  (Object.entries(TYPE_FIELDS) as [EntryTypeName, FieldSpec[]][]).map(([type, specs]) => [type, [...specs, ...PICTURE_FIELDS, ...META_FIELDS]])
 ) as Record<EntryTypeName, FieldSpec[]>;
 
 /** Adresse d'image acceptée : ImgBB ou un site de Games Workshop (règle commune, @bbfrance/wiki-preview/images). */
@@ -143,6 +165,14 @@ export function cleanFields(type: EntryTypeName, raw: unknown): { ok: true; fiel
     switch (spec.kind) {
       case "text":
         if (typeof value !== "string" && typeof value !== "number") return { ok: false, error: `« ${spec.label} » doit être un texte.` };
+        if (spec.key === "redirect") {
+          // On accepte aussi une adresse collée depuis le navigateur : /blessures/mort ou …/fiche/mort#t-mort
+          const pasted = String(value).trim().replace(/^.*\/(?=[a-z0-9-]+(?:#[a-z0-9-]+)?$)/, "");
+          if (!pasted) break;
+          if (!parseRedirect(pasted)) return { ok: false, error: `« ${spec.label} » : l'adresse d'une page, avec un repère si besoin (ex. rubrique-blessures#t-mort).` };
+          fields[spec.key] = pasted;
+          break;
+        }
         if (spec.key === "imageSource") {
           if (!isGwSourcePage(String(value).trim())) return { ok: false, error: `« ${spec.label} » : l'adresse d'une page d'un site de Games Workshop.` };
           fields[spec.key] = String(value).trim();

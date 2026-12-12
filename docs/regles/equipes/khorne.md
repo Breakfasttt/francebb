@@ -7,7 +7,6 @@
 - **Apothicaire** : oui
 - **Règles spéciales** : Bagarreurs Brutaux, Favoris de Khorne
 - **Ligues** : Clash du Chaos
-- **imageSource** : https://www.warhammer-community.com/en-gb/articles/itdneo94/touchline-tactics-how-to-play-khorne-in-blood-bowl/
 
 #### ÉQUIPES CÉLÈBRES : SKULL-TRIBE SLAUGHTERERS, BLOODSOAKED BRUISERS, KHORNE'S KILLERS
 De toutes les équipes qui vénèrent le Chaos, celles de Khorne sont de loin les plus violentes et les plus assoiffées de sang. Pour celles-ci, le Blood Bowl est avant tout une affaire de sang!
@@ -16,10 +15,10 @@ Les équipes de Khorne sont constituées des éléments les plus vicieux et dest
 
 En raison de leur appétence pour le carnage, la mutilation et le meurtre, les équipes de Khorne ont parfois tendance à oublier cette petite chose ovale que l'on nomme le ballon. Mais leurs fans n'en ont cure, car pour eux, les vrais vainqueurs sont ceux qui ont abattu tous leurs ennemis !
 
-[box]**LIGUES :** Clash du Chaos
-**RÈGLES SPÉCIALES :** Bagarreurs Brutaux, Favoris de Khorne
-
-0-8 relances d'équipe : 60 000 pièces d'or chacune. [wiki=armure-et-blessures#t-apothicaires]Apothicaire[/wiki] : OUI[/box]
+> **LIGUES :** Clash du Chaos
+> **RÈGLES SPÉCIALES :** Bagarreurs Brutaux, Favoris de Khorne
+>
+> 0-8 relances d'équipe : 60 000 pièces d'or chacune. Apothicaire : OUI
 
 **Notes du wiki (pas le texte officiel)** :
 

@@ -13,12 +13,12 @@ Le Blood Bowl semble encore plus populaire chez les adorateurs des Dieux du Chao
 
 Les équipes d'Élus du Chaos sont principalement composées d'Hommes-bêtes, ces mutants hideux qui ont quitté leurs forêts pour une vie de sport, auxquels viennent s'ajouter des Élus surhumains, des Minotaures assoiffés de sang, de sinistres Ogres ou de fétides Trolls, tous déterminés à prouver leur valeur sur le terrain en écrasant tous leurs adversaires au nom de leur divinité tutélaire.
 
-[box]**LIGUES :** Clash du Chaos
-**RÈGLES SPÉCIALES :** Favoris de (au choix)
-
-Une équipe d'Élus du Chaos peut inclure un seul Gros Bras, choisi parmi les suivants :
-
-0-8 relances d'équipes : 50 000 pièces d'or chacune. [wiki=armure-et-blessures#t-apothicaires]Apothicaire[/wiki] : OUI[/box]
+> **LIGUES :** Clash du Chaos
+> **RÈGLES SPÉCIALES :** Favoris de (au choix)
+>
+> Une équipe d'Élus du Chaos peut inclure un seul Gros Bras, choisi parmi les suivants :
+>
+> 0-8 relances d'équipes : 50 000 pièces d'or chacune. Apothicaire : OUI
 
 **Notes du wiki (pas le texte officiel)** :
 

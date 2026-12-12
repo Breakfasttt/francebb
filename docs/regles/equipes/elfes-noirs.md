@@ -14,10 +14,10 @@ En raison de leur nature agressive, les équipes d'Elfes Noirs optent pour un st
 
 Ces équipes recrutent également les joueurs de Blood Bowl les plus vicieux qui soient en la présence des Assassins, afin que les cibles clés soient rapidement mises hors d'état de nuire, pendant que les Furies déchaînent leur férocité légendaire contre tous les malheureux qui se retrouvent à devoir les marquer !
 
-[box]**LIGUES :** Ligue des Royaumes Elfiques
-**RÈGLES SPÉCIALES :** Néant
-
-0-8 relances d'équipe : 50 000 pièces d'or chacune. [wiki=armure-et-blessures#t-apothicaires]Apothicaire[/wiki] : OUI[/box]
+> **LIGUES :** Ligue des Royaumes Elfiques
+> **RÈGLES SPÉCIALES :** Néant
+>
+> 0-8 relances d'équipe : 50 000 pièces d'or chacune. Apothicaire : OUI
 
 **Notes du wiki (pas le texte officiel)** :
 

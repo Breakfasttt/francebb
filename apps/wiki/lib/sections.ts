@@ -69,3 +69,44 @@ export function homeGroups(sections: SectionSettings[]): { label: string; sectio
   }
   return groups;
 }
+
+/**
+ * Une rubrique (carte 232) : sa page `SECTION`, la sorte de pages qu'elle range d'office (rubriques d'origine :
+ * Compétences, Blessures…, null pour une rubrique créée par un membre) et les noms qui la désignent dans le champ
+ * « Rubriques » d'une page (adresse, titre, et pour une rubrique d'origine son segment d'adresse et son nom par défaut).
+ */
+export type Rubric = { slug: string; title: string; type: EntryTypeName | null; names: string[] };
+
+type Rangeable = { slug: string; title: string; type: EntryTypeName; fields: Record<string, unknown> };
+
+/** Noms écrits dans le champ « Rubriques » d'une page. */
+function rubricNames(item: Rangeable): string[] {
+  return Array.isArray(item.fields.rubriques) ? item.fields.rubriques.map((name) => plain(String(name))) : [];
+}
+
+/** La page est-elle rangée dans cette rubrique ? D'office (sa sorte), ou par son champ « Rubriques ». */
+export function isInRubric(item: Rangeable, rubric: Rubric): boolean {
+  if (item.slug === rubric.slug) return false;
+  if (rubric.type && item.type === rubric.type) return true;
+  const names = new Set(rubric.names.map(plain));
+  return rubricNames(item).some((name) => names.has(name));
+}
+
+/** Les rubriques d'une page, dans l'ordre de la liste donnée. */
+export function rubricsOf<R extends Rubric>(item: Rangeable, rubrics: R[]): R[] {
+  return rubrics.filter((rubric) => isInRubric(item, rubric));
+}
+
+/**
+ * Ce que liste la page d'une rubrique : ses sous-rubriques (pages `SECTION` rangées dedans) et ses pages. Un renvoi
+ * vers la rubrique elle-même n'est pas listé : son texte est déjà sur la page (ex. « Mort » dans les blessures).
+ */
+export function rubricContents<T extends Rangeable>(rubric: Rubric, items: T[]): { subRubrics: T[]; pages: T[] } {
+  const inside = items.filter((item) => isInRubric(item, rubric) && !redirectsInto(item, rubric.slug));
+  return { subRubrics: inside.filter((item) => item.type === "SECTION"), pages: inside.filter((item) => item.type !== "SECTION") };
+}
+
+function redirectsInto(item: Rangeable, slug: string): boolean {
+  const target = typeof item.fields.redirect === "string" ? item.fields.redirect.split("#")[0] : "";
+  return target === slug;
+}

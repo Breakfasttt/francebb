@@ -15,10 +15,10 @@ Tout d'abord, les Ogres ne sont pas des prodiges intellectuels, car leurs crâne
 
 Les équipes d'Ogres sont donc "renforcées" d'une masse de Gnoblars dont l'objectif principal est de pousser les Ogres à ne frapper que sur l'ennemi. Naturellement, leurs résultats sont très mitigés : tout dépend de si les Ogres choisissent d'écouter leurs alliés microscopiques et de répandre le carnage chez l'ennemi, ou s'ils restent stupidement sur place pendant que leurs adversaires courent autour d'eux !
 
-[box]**LIGUES :** Bagarre des Terres Arides ou Super-ligue du Bord du Monde
-**RÈGLES SPÉCIALES :** Bagarreurs Brutaux, Trois-quarts à Vil Prix
-
-0-8 relances d'équipe : 70 000 pièces d'or chacune. [wiki=armure-et-blessures#t-apothicaires]Apothicaire[/wiki] : OUI[/box]
+> **LIGUES :** Bagarre des Terres Arides ou Super-ligue du Bord du Monde
+> **RÈGLES SPÉCIALES :** Bagarreurs Brutaux, Trois-quarts à Vil Prix
+>
+> 0-8 relances d'équipe : 70 000 pièces d'or chacune. Apothicaire : OUI
 
 **Notes du wiki (pas le texte officiel)** :
 

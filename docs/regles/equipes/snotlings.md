@@ -7,7 +7,6 @@
 - **Apothicaire** : oui
 - **Règles spéciales** : Chantage et Corruption, Trois-quarts à Vil Prix, Déferlement
 - **Ligues** : Défi des Bas-fonds
-- **imageSource** : https://www.warhammer-community.com/en-gb/articles/oUGPVAkX/the-crud-creek-nosepickers-take-to-the-gridiron/
 
 **ÉQUIPES CÉLÈBRES : LES "REDOUTABLES" CRUD-CREEK NOSEPICKERS, LES "FUNESTES" DOOMSPIRE DEATH-DEALERS, LES "FABULEUX" PHEIFHOLM FUNGUS FARMERS**
 L'enthousiasme des Snotlings pour le Blood Bowl n'est égalé que par leur totale inutilité en jeu ! Mais vous aurez beau le leur répéter, cela ne servira rien, car les Snotlings entretiennent savamment le mythe de leur propre supériorité sur les autres races.
@@ -16,10 +15,10 @@ Tout le monde s'accorde également à dire que les équipes de Snotlings sont le
 
 Cela fait largement les affaires des Snotlings, qui en profitent pour faire entrer leurs Lance-champis, R'bondisseurs, Échassiers ainsi que leurs célèbres Chariots à Pompe sur le terrain !
 
-[box]**LIGUES :** Défi des Bas-fonds
-**RÈGLES SPÉCIALES :** Chantage et Corruption, Trois-quarts à Vil Prix, Déferlement
-
-0-8 relances d'équipe : 70 000 pièces d'or chacune. [wiki=armure-et-blessures#t-apothicaires]Apothicaire[/wiki] : OUI[/box]
+> **LIGUES :** Défi des Bas-fonds
+> **RÈGLES SPÉCIALES :** Chantage et Corruption, Trois-quarts à Vil Prix, Déferlement
+>
+> 0-8 relances d'équipe : 70 000 pièces d'or chacune. Apothicaire : OUI
 
 **Notes du wiki (pas le texte officiel)** :
 

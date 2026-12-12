@@ -3,7 +3,7 @@
  * tableau, comme sur une feuille d'équipe ; les autres champs une liste « nom : valeur ».
  */
 import Link from "next/link";
-import { ENTRY_FIELDS, PICTURE_KEYS, formatFieldValue, type EntryFieldValues } from "@/lib/entryFields";
+import { ENTRY_FIELDS, META_KEYS, PICTURE_KEYS, formatFieldValue, type EntryFieldValues } from "@/lib/entryFields";
 import { entryPath, skillCategoryPage, type EntryTypeName } from "@/lib/entryTypes";
 import AccessLetters from "./AccessLetters";
 
@@ -14,7 +14,7 @@ const STAT_KEYS = ["ma", "st", "ag", "pa", "av"];
  * qui a sa page devient un lien.
  */
 export default function EntryFields({ type, fields, links, compact = false }: { type: EntryTypeName; fields: EntryFieldValues; links?: Map<string, string>; compact?: boolean }) {
-  const specs = ENTRY_FIELDS[type].filter((spec) => !PICTURE_KEYS.has(spec.key) && fields[spec.key] !== undefined && !(spec.onlyWhenTrue && fields[spec.key] !== true));
+  const specs = ENTRY_FIELDS[type].filter((spec) => !PICTURE_KEYS.has(spec.key) && !META_KEYS.has(spec.key) && fields[spec.key] !== undefined && !(spec.onlyWhenTrue && fields[spec.key] !== true));
   if (specs.length === 0) return null;
   const stats = specs.filter((spec) => STAT_KEYS.includes(spec.key));
   const others = specs.filter((spec) => !STAT_KEYS.includes(spec.key));

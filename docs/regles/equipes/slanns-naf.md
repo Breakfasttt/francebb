@@ -13,10 +13,10 @@ Les Slanns sont une ancienne race qui, par le passé, parcourait la matière du 
 
 En fait, il y a peu d'équipes de Slanns en activité. Celles qui existent sont relativement bonnes, leur seule faiblesse résidant dans un mauvais jeu de passe et de pied. Ils impressionnent peu, à part pour leur capacité à sauter plus haut que les Storm Giants. Leur arrogance les fait choisir les matchs les plus difficiles, inclutant presque toujours les Darkside Cowboys, les Reikland Reavers, les Orcland Raiders et les Chaos All-Star sur leur intinéraire.
 
-[box]**LIGUES :** Super-ligue de Lustrie
-**RÈGLES SPÉCIALES :** Néant
-
-0-8 relances d'équipe : 50 000 pièces d'or chacune. [wiki=armure-et-blessures#t-apothicaires]Apothicaire[/wiki] : OUI[/box]
+> **LIGUES :** Super-ligue de Lustrie
+> **RÈGLES SPÉCIALES :** Néant
+>
+> 0-8 relances d'équipe : 50 000 pièces d'or chacune. Apothicaire : OUI
 
 **Notes du wiki (pas le texte officiel)** :
 

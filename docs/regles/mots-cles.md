@@ -1,4 +1,10 @@
-# Mots-clés des joueurs (postes et peuples)
+# Mots-clés
+
+**Notes du wiki (pas le texte officiel)** :
+
+Les mots-clés des joueurs : leur poste (Blitzeur, Gros Bras…) et leur peuple (Humain, Elfe…).
+
+---
 
 ## Trois-quarts
 
@@ -10,7 +16,7 @@
 
 **Notes du wiki (pas le texte officiel)** :
 
-[wiki=principes-generaux#t-mots-cles]Mot-clé[/wiki] de poste : il dit le rôle du joueur sur le terrain (voir Recruter une Équipe de Blood Bowl). Un poste ne peut pas être choisi pour le Trait Haine (X) gagné après une Élimination. Les joueurs et Star Players qui portent ce mot-clé sont listés plus bas, d'après leurs fiches.
+Mot-clé de poste : il dit le rôle du joueur sur le terrain (voir Recruter une Équipe de Blood Bowl). Un poste ne peut pas être choisi pour le Trait Haine (X) gagné après une Élimination. Les joueurs et Star Players qui portent ce mot-clé sont listés plus bas, d'après leurs fiches.
 
 ---
 
@@ -24,7 +30,7 @@
 
 **Notes du wiki (pas le texte officiel)** :
 
-[wiki=principes-generaux#t-mots-cles]Mot-clé[/wiki] de poste : il dit le rôle du joueur sur le terrain (voir Recruter une Équipe de Blood Bowl). Un poste ne peut pas être choisi pour le Trait Haine (X) gagné après une Élimination. Les joueurs et Star Players qui portent ce mot-clé sont listés plus bas, d'après leurs fiches.
+Mot-clé de poste : il dit le rôle du joueur sur le terrain (voir Recruter une Équipe de Blood Bowl). Un poste ne peut pas être choisi pour le Trait Haine (X) gagné après une Élimination. Les joueurs et Star Players qui portent ce mot-clé sont listés plus bas, d'après leurs fiches.
 
 ---
 
@@ -34,11 +40,11 @@
 
 - **keywordKind** : Poste
 
-**RECEVEUR :** Le **Receveur** a pour mission de se placer à l'autre bout d'une passe pour [wiki=actions-de-passe#t-receptionner-le-ballon]Réceptionner[/wiki] le ballon avant de l'emmener dans la Zone d'En-but pour marquer un Touchdown.
+**RECEVEUR :** Le **Receveur** a pour mission de se placer à l'autre bout d'une passe pour Réceptionner le ballon avant de l'emmener dans la Zone d'En-but pour marquer un Touchdown.
 
 **Notes du wiki (pas le texte officiel)** :
 
-[wiki=principes-generaux#t-mots-cles]Mot-clé[/wiki] de poste : il dit le rôle du joueur sur le terrain (voir Recruter une Équipe de Blood Bowl). Un poste ne peut pas être choisi pour le Trait Haine (X) gagné après une Élimination. Les joueurs et Star Players qui portent ce mot-clé sont listés plus bas, d'après leurs fiches.
+Mot-clé de poste : il dit le rôle du joueur sur le terrain (voir Recruter une Équipe de Blood Bowl). Un poste ne peut pas être choisi pour le Trait Haine (X) gagné après une Élimination. Les joueurs et Star Players qui portent ce mot-clé sont listés plus bas, d'après leurs fiches.
 
 ---
 
@@ -52,7 +58,7 @@
 
 **Notes du wiki (pas le texte officiel)** :
 
-[wiki=principes-generaux#t-mots-cles]Mot-clé[/wiki] de poste : il dit le rôle du joueur sur le terrain (voir Recruter une Équipe de Blood Bowl). Un poste ne peut pas être choisi pour le Trait Haine (X) gagné après une Élimination. Les joueurs et Star Players qui portent ce mot-clé sont listés plus bas, d'après leurs fiches.
+Mot-clé de poste : il dit le rôle du joueur sur le terrain (voir Recruter une Équipe de Blood Bowl). Un poste ne peut pas être choisi pour le Trait Haine (X) gagné après une Élimination. Les joueurs et Star Players qui portent ce mot-clé sont listés plus bas, d'après leurs fiches.
 
 ---
 
@@ -66,7 +72,7 @@
 
 **Notes du wiki (pas le texte officiel)** :
 
-[wiki=principes-generaux#t-mots-cles]Mot-clé[/wiki] de poste : il dit le rôle du joueur sur le terrain (voir Recruter une Équipe de Blood Bowl). Un poste ne peut pas être choisi pour le Trait Haine (X) gagné après une Élimination. Les joueurs et Star Players qui portent ce mot-clé sont listés plus bas, d'après leurs fiches.
+Mot-clé de poste : il dit le rôle du joueur sur le terrain (voir Recruter une Équipe de Blood Bowl). Un poste ne peut pas être choisi pour le Trait Haine (X) gagné après une Élimination. Les joueurs et Star Players qui portent ce mot-clé sont listés plus bas, d'après leurs fiches.
 
 ---
 
@@ -80,7 +86,7 @@
 
 **Notes du wiki (pas le texte officiel)** :
 
-[wiki=principes-generaux#t-mots-cles]Mot-clé[/wiki] de poste : il dit le rôle du joueur sur le terrain (voir Recruter une Équipe de Blood Bowl). Un poste ne peut pas être choisi pour le Trait Haine (X) gagné après une Élimination. Les joueurs et Star Players qui portent ce mot-clé sont listés plus bas, d'après leurs fiches.
+Mot-clé de poste : il dit le rôle du joueur sur le terrain (voir Recruter une Équipe de Blood Bowl). Un poste ne peut pas être choisi pour le Trait Haine (X) gagné après une Élimination. Les joueurs et Star Players qui portent ce mot-clé sont listés plus bas, d'après leurs fiches.
 
 ---
 
@@ -94,7 +100,7 @@
 
 **Notes du wiki (pas le texte officiel)** :
 
-[wiki=principes-generaux#t-mots-cles]Mot-clé[/wiki] de poste : il dit le rôle du joueur sur le terrain (voir Recruter une Équipe de Blood Bowl). Un poste ne peut pas être choisi pour le Trait Haine (X) gagné après une Élimination. Les joueurs et Star Players qui portent ce mot-clé sont listés plus bas, d'après leurs fiches.
+Mot-clé de poste : il dit le rôle du joueur sur le terrain (voir Recruter une Équipe de Blood Bowl). Un poste ne peut pas être choisi pour le Trait Haine (X) gagné après une Élimination. Les joueurs et Star Players qui portent ce mot-clé sont listés plus bas, d'après leurs fiches.
 
 ---
 
@@ -108,7 +114,7 @@
 
 **Notes du wiki (pas le texte officiel)** :
 
-[wiki=principes-generaux#t-mots-cles]Mot-clé[/wiki] de poste : il dit le rôle du joueur sur le terrain (voir Recruter une Équipe de Blood Bowl). Un poste ne peut pas être choisi pour le Trait Haine (X) gagné après une Élimination. Les joueurs et Star Players qui portent ce mot-clé sont listés plus bas, d'après leurs fiches.
+Mot-clé de poste : il dit le rôle du joueur sur le terrain (voir Recruter une Équipe de Blood Bowl). Un poste ne peut pas être choisi pour le Trait Haine (X) gagné après une Élimination. Les joueurs et Star Players qui portent ce mot-clé sont listés plus bas, d'après leurs fiches.
 
 ---
 
@@ -120,7 +126,7 @@
 
 **Notes du wiki (pas le texte officiel)** :
 
-[wiki=principes-generaux#t-mots-cles]Mot-clé[/wiki] de peuple, inscrit sur le profil des joueurs (voir Recruter une Équipe de Blood Bowl). Certaines règles visent un mot-clé, par exemple le Trait Haine (X). Les joueurs et Star Players qui portent ce mot-clé sont listés plus bas, d'après leurs fiches.
+Mot-clé de peuple, inscrit sur le profil des joueurs (voir Recruter une Équipe de Blood Bowl). Certaines règles visent un mot-clé, par exemple le Trait Haine (X). Les joueurs et Star Players qui portent ce mot-clé sont listés plus bas, d'après leurs fiches.
 
 ---
 
@@ -132,7 +138,7 @@
 
 **Notes du wiki (pas le texte officiel)** :
 
-[wiki=principes-generaux#t-mots-cles]Mot-clé[/wiki] de peuple, inscrit sur le profil des joueurs (voir Recruter une Équipe de Blood Bowl). Certaines règles visent un mot-clé, par exemple le Trait Haine (X). Les joueurs et Star Players qui portent ce mot-clé sont listés plus bas, d'après leurs fiches.
+Mot-clé de peuple, inscrit sur le profil des joueurs (voir Recruter une Équipe de Blood Bowl). Certaines règles visent un mot-clé, par exemple le Trait Haine (X). Les joueurs et Star Players qui portent ce mot-clé sont listés plus bas, d'après leurs fiches.
 
 ---
 
@@ -144,7 +150,7 @@
 
 **Notes du wiki (pas le texte officiel)** :
 
-[wiki=principes-generaux#t-mots-cles]Mot-clé[/wiki] de peuple, inscrit sur le profil des joueurs (voir Recruter une Équipe de Blood Bowl). Certaines règles visent un mot-clé, par exemple le Trait Haine (X). Les joueurs et Star Players qui portent ce mot-clé sont listés plus bas, d'après leurs fiches.
+Mot-clé de peuple, inscrit sur le profil des joueurs (voir Recruter une Équipe de Blood Bowl). Certaines règles visent un mot-clé, par exemple le Trait Haine (X). Les joueurs et Star Players qui portent ce mot-clé sont listés plus bas, d'après leurs fiches.
 
 ---
 
@@ -156,7 +162,7 @@
 
 **Notes du wiki (pas le texte officiel)** :
 
-[wiki=principes-generaux#t-mots-cles]Mot-clé[/wiki] de peuple, inscrit sur le profil des joueurs (voir Recruter une Équipe de Blood Bowl). Certaines règles visent un mot-clé, par exemple le Trait Haine (X). Les joueurs et Star Players qui portent ce mot-clé sont listés plus bas, d'après leurs fiches.
+Mot-clé de peuple, inscrit sur le profil des joueurs (voir Recruter une Équipe de Blood Bowl). Certaines règles visent un mot-clé, par exemple le Trait Haine (X). Les joueurs et Star Players qui portent ce mot-clé sont listés plus bas, d'après leurs fiches.
 
 ---
 
@@ -168,7 +174,7 @@
 
 **Notes du wiki (pas le texte officiel)** :
 
-[wiki=principes-generaux#t-mots-cles]Mot-clé[/wiki] de peuple, inscrit sur le profil des joueurs (voir Recruter une Équipe de Blood Bowl). Certaines règles visent un mot-clé, par exemple le Trait Haine (X). Les joueurs et Star Players qui portent ce mot-clé sont listés plus bas, d'après leurs fiches.
+Mot-clé de peuple, inscrit sur le profil des joueurs (voir Recruter une Équipe de Blood Bowl). Certaines règles visent un mot-clé, par exemple le Trait Haine (X). Les joueurs et Star Players qui portent ce mot-clé sont listés plus bas, d'après leurs fiches.
 
 ---
 
@@ -180,7 +186,7 @@
 
 **Notes du wiki (pas le texte officiel)** :
 
-[wiki=principes-generaux#t-mots-cles]Mot-clé[/wiki] de peuple, inscrit sur le profil des joueurs (voir Recruter une Équipe de Blood Bowl). Certaines règles visent un mot-clé, par exemple le Trait Haine (X). Les joueurs et Star Players qui portent ce mot-clé sont listés plus bas, d'après leurs fiches.
+Mot-clé de peuple, inscrit sur le profil des joueurs (voir Recruter une Équipe de Blood Bowl). Certaines règles visent un mot-clé, par exemple le Trait Haine (X). Les joueurs et Star Players qui portent ce mot-clé sont listés plus bas, d'après leurs fiches.
 
 ---
 
@@ -192,7 +198,7 @@
 
 **Notes du wiki (pas le texte officiel)** :
 
-[wiki=principes-generaux#t-mots-cles]Mot-clé[/wiki] de peuple, inscrit sur le profil des joueurs (voir Recruter une Équipe de Blood Bowl). Certaines règles visent un mot-clé, par exemple le Trait Haine (X). Les joueurs et Star Players qui portent ce mot-clé sont listés plus bas, d'après leurs fiches.
+Mot-clé de peuple, inscrit sur le profil des joueurs (voir Recruter une Équipe de Blood Bowl). Certaines règles visent un mot-clé, par exemple le Trait Haine (X). Les joueurs et Star Players qui portent ce mot-clé sont listés plus bas, d'après leurs fiches.
 
 ---
 
@@ -204,7 +210,7 @@
 
 **Notes du wiki (pas le texte officiel)** :
 
-[wiki=principes-generaux#t-mots-cles]Mot-clé[/wiki] de peuple, inscrit sur le profil des joueurs (voir Recruter une Équipe de Blood Bowl). Certaines règles visent un mot-clé, par exemple le Trait Haine (X). Les joueurs et Star Players qui portent ce mot-clé sont listés plus bas, d'après leurs fiches.
+Mot-clé de peuple, inscrit sur le profil des joueurs (voir Recruter une Équipe de Blood Bowl). Certaines règles visent un mot-clé, par exemple le Trait Haine (X). Les joueurs et Star Players qui portent ce mot-clé sont listés plus bas, d'après leurs fiches.
 
 ---
 
@@ -216,7 +222,7 @@
 
 **Notes du wiki (pas le texte officiel)** :
 
-[wiki=principes-generaux#t-mots-cles]Mot-clé[/wiki] de peuple, inscrit sur le profil des joueurs (voir Recruter une Équipe de Blood Bowl). Certaines règles visent un mot-clé, par exemple le Trait Haine (X). Les joueurs et Star Players qui portent ce mot-clé sont listés plus bas, d'après leurs fiches.
+Mot-clé de peuple, inscrit sur le profil des joueurs (voir Recruter une Équipe de Blood Bowl). Certaines règles visent un mot-clé, par exemple le Trait Haine (X). Les joueurs et Star Players qui portent ce mot-clé sont listés plus bas, d'après leurs fiches.
 
 ---
 
@@ -228,7 +234,7 @@
 
 **Notes du wiki (pas le texte officiel)** :
 
-[wiki=principes-generaux#t-mots-cles]Mot-clé[/wiki] de peuple, inscrit sur le profil des joueurs (voir Recruter une Équipe de Blood Bowl). Certaines règles visent un mot-clé, par exemple le Trait Haine (X). Les joueurs et Star Players qui portent ce mot-clé sont listés plus bas, d'après leurs fiches.
+Mot-clé de peuple, inscrit sur le profil des joueurs (voir Recruter une Équipe de Blood Bowl). Certaines règles visent un mot-clé, par exemple le Trait Haine (X). Les joueurs et Star Players qui portent ce mot-clé sont listés plus bas, d'après leurs fiches.
 
 ---
 
@@ -240,7 +246,7 @@
 
 **Notes du wiki (pas le texte officiel)** :
 
-[wiki=principes-generaux#t-mots-cles]Mot-clé[/wiki] de peuple, inscrit sur le profil des joueurs (voir Recruter une Équipe de Blood Bowl). Certaines règles visent un mot-clé, par exemple le Trait Haine (X). Les joueurs et Star Players qui portent ce mot-clé sont listés plus bas, d'après leurs fiches.
+Mot-clé de peuple, inscrit sur le profil des joueurs (voir Recruter une Équipe de Blood Bowl). Certaines règles visent un mot-clé, par exemple le Trait Haine (X). Les joueurs et Star Players qui portent ce mot-clé sont listés plus bas, d'après leurs fiches.
 
 ---
 
@@ -252,7 +258,7 @@
 
 **Notes du wiki (pas le texte officiel)** :
 
-[wiki=principes-generaux#t-mots-cles]Mot-clé[/wiki] de peuple, inscrit sur le profil des joueurs (voir Recruter une Équipe de Blood Bowl). Certaines règles visent un mot-clé, par exemple le Trait Haine (X). Les joueurs et Star Players qui portent ce mot-clé sont listés plus bas, d'après leurs fiches.
+Mot-clé de peuple, inscrit sur le profil des joueurs (voir Recruter une Équipe de Blood Bowl). Certaines règles visent un mot-clé, par exemple le Trait Haine (X). Les joueurs et Star Players qui portent ce mot-clé sont listés plus bas, d'après leurs fiches.
 
 ---
 
@@ -264,7 +270,7 @@
 
 **Notes du wiki (pas le texte officiel)** :
 
-[wiki=principes-generaux#t-mots-cles]Mot-clé[/wiki] de peuple, inscrit sur le profil des joueurs (voir Recruter une Équipe de Blood Bowl). Certaines règles visent un mot-clé, par exemple le Trait Haine (X). Les joueurs et Star Players qui portent ce mot-clé sont listés plus bas, d'après leurs fiches.
+Mot-clé de peuple, inscrit sur le profil des joueurs (voir Recruter une Équipe de Blood Bowl). Certaines règles visent un mot-clé, par exemple le Trait Haine (X). Les joueurs et Star Players qui portent ce mot-clé sont listés plus bas, d'après leurs fiches.
 
 ---
 
@@ -276,7 +282,7 @@
 
 **Notes du wiki (pas le texte officiel)** :
 
-[wiki=principes-generaux#t-mots-cles]Mot-clé[/wiki] de peuple, inscrit sur le profil des joueurs (voir Recruter une Équipe de Blood Bowl). Certaines règles visent un mot-clé, par exemple le Trait Haine (X). Les joueurs et Star Players qui portent ce mot-clé sont listés plus bas, d'après leurs fiches.
+Mot-clé de peuple, inscrit sur le profil des joueurs (voir Recruter une Équipe de Blood Bowl). Certaines règles visent un mot-clé, par exemple le Trait Haine (X). Les joueurs et Star Players qui portent ce mot-clé sont listés plus bas, d'après leurs fiches.
 
 ---
 
@@ -288,7 +294,7 @@
 
 **Notes du wiki (pas le texte officiel)** :
 
-[wiki=principes-generaux#t-mots-cles]Mot-clé[/wiki] de peuple, inscrit sur le profil des joueurs (voir Recruter une Équipe de Blood Bowl). Certaines règles visent un mot-clé, par exemple le Trait Haine (X). Les joueurs et Star Players qui portent ce mot-clé sont listés plus bas, d'après leurs fiches.
+Mot-clé de peuple, inscrit sur le profil des joueurs (voir Recruter une Équipe de Blood Bowl). Certaines règles visent un mot-clé, par exemple le Trait Haine (X). Les joueurs et Star Players qui portent ce mot-clé sont listés plus bas, d'après leurs fiches.
 
 ---
 
@@ -300,7 +306,7 @@
 
 **Notes du wiki (pas le texte officiel)** :
 
-[wiki=principes-generaux#t-mots-cles]Mot-clé[/wiki] de peuple, inscrit sur le profil des joueurs (voir Recruter une Équipe de Blood Bowl). Certaines règles visent un mot-clé, par exemple le Trait Haine (X). Les joueurs et Star Players qui portent ce mot-clé sont listés plus bas, d'après leurs fiches.
+Mot-clé de peuple, inscrit sur le profil des joueurs (voir Recruter une Équipe de Blood Bowl). Certaines règles visent un mot-clé, par exemple le Trait Haine (X). Les joueurs et Star Players qui portent ce mot-clé sont listés plus bas, d'après leurs fiches.
 
 ---
 
@@ -312,7 +318,7 @@
 
 **Notes du wiki (pas le texte officiel)** :
 
-[wiki=principes-generaux#t-mots-cles]Mot-clé[/wiki] de peuple, inscrit sur le profil des joueurs (voir Recruter une Équipe de Blood Bowl). Certaines règles visent un mot-clé, par exemple le Trait Haine (X). Les joueurs et Star Players qui portent ce mot-clé sont listés plus bas, d'après leurs fiches.
+Mot-clé de peuple, inscrit sur le profil des joueurs (voir Recruter une Équipe de Blood Bowl). Certaines règles visent un mot-clé, par exemple le Trait Haine (X). Les joueurs et Star Players qui portent ce mot-clé sont listés plus bas, d'après leurs fiches.
 
 ---
 
@@ -324,7 +330,7 @@
 
 **Notes du wiki (pas le texte officiel)** :
 
-[wiki=principes-generaux#t-mots-cles]Mot-clé[/wiki] de peuple, inscrit sur le profil des joueurs (voir Recruter une Équipe de Blood Bowl). Certaines règles visent un mot-clé, par exemple le Trait Haine (X). Les joueurs et Star Players qui portent ce mot-clé sont listés plus bas, d'après leurs fiches.
+Mot-clé de peuple, inscrit sur le profil des joueurs (voir Recruter une Équipe de Blood Bowl). Certaines règles visent un mot-clé, par exemple le Trait Haine (X). Les joueurs et Star Players qui portent ce mot-clé sont listés plus bas, d'après leurs fiches.
 
 ---
 
@@ -336,7 +342,7 @@
 
 **Notes du wiki (pas le texte officiel)** :
 
-[wiki=principes-generaux#t-mots-cles]Mot-clé[/wiki] de peuple, inscrit sur le profil des joueurs (voir Recruter une Équipe de Blood Bowl). Certaines règles visent un mot-clé, par exemple le Trait Haine (X). Les joueurs et Star Players qui portent ce mot-clé sont listés plus bas, d'après leurs fiches.
+Mot-clé de peuple, inscrit sur le profil des joueurs (voir Recruter une Équipe de Blood Bowl). Certaines règles visent un mot-clé, par exemple le Trait Haine (X). Les joueurs et Star Players qui portent ce mot-clé sont listés plus bas, d'après leurs fiches.
 
 ---
 
@@ -348,7 +354,7 @@
 
 **Notes du wiki (pas le texte officiel)** :
 
-[wiki=principes-generaux#t-mots-cles]Mot-clé[/wiki] de peuple, inscrit sur le profil des joueurs (voir Recruter une Équipe de Blood Bowl). Certaines règles visent un mot-clé, par exemple le Trait Haine (X). Les joueurs et Star Players qui portent ce mot-clé sont listés plus bas, d'après leurs fiches.
+Mot-clé de peuple, inscrit sur le profil des joueurs (voir Recruter une Équipe de Blood Bowl). Certaines règles visent un mot-clé, par exemple le Trait Haine (X). Les joueurs et Star Players qui portent ce mot-clé sont listés plus bas, d'après leurs fiches.
 
 ---
 
@@ -360,7 +366,7 @@
 
 **Notes du wiki (pas le texte officiel)** :
 
-[wiki=principes-generaux#t-mots-cles]Mot-clé[/wiki] de peuple, inscrit sur le profil des joueurs (voir Recruter une Équipe de Blood Bowl). Certaines règles visent un mot-clé, par exemple le Trait Haine (X). Les joueurs et Star Players qui portent ce mot-clé sont listés plus bas, d'après leurs fiches.
+Mot-clé de peuple, inscrit sur le profil des joueurs (voir Recruter une Équipe de Blood Bowl). Certaines règles visent un mot-clé, par exemple le Trait Haine (X). Les joueurs et Star Players qui portent ce mot-clé sont listés plus bas, d'après leurs fiches.
 
 ---
 
@@ -372,7 +378,7 @@
 
 **Notes du wiki (pas le texte officiel)** :
 
-[wiki=principes-generaux#t-mots-cles]Mot-clé[/wiki] de peuple, inscrit sur le profil des joueurs (voir Recruter une Équipe de Blood Bowl). Certaines règles visent un mot-clé, par exemple le Trait Haine (X). Les joueurs et Star Players qui portent ce mot-clé sont listés plus bas, d'après leurs fiches.
+Mot-clé de peuple, inscrit sur le profil des joueurs (voir Recruter une Équipe de Blood Bowl). Certaines règles visent un mot-clé, par exemple le Trait Haine (X). Les joueurs et Star Players qui portent ce mot-clé sont listés plus bas, d'après leurs fiches.
 
 ---
 
@@ -384,7 +390,7 @@
 
 **Notes du wiki (pas le texte officiel)** :
 
-[wiki=principes-generaux#t-mots-cles]Mot-clé[/wiki] de peuple, inscrit sur le profil des joueurs (voir Recruter une Équipe de Blood Bowl). Certaines règles visent un mot-clé, par exemple le Trait Haine (X). Les joueurs et Star Players qui portent ce mot-clé sont listés plus bas, d'après leurs fiches.
+Mot-clé de peuple, inscrit sur le profil des joueurs (voir Recruter une Équipe de Blood Bowl). Certaines règles visent un mot-clé, par exemple le Trait Haine (X). Les joueurs et Star Players qui portent ce mot-clé sont listés plus bas, d'après leurs fiches.
 
 ---
 
@@ -396,7 +402,7 @@
 
 **Notes du wiki (pas le texte officiel)** :
 
-[wiki=principes-generaux#t-mots-cles]Mot-clé[/wiki] de peuple, inscrit sur le profil des joueurs (voir Recruter une Équipe de Blood Bowl). Certaines règles visent un mot-clé, par exemple le Trait Haine (X). Les joueurs et Star Players qui portent ce mot-clé sont listés plus bas, d'après leurs fiches.
+Mot-clé de peuple, inscrit sur le profil des joueurs (voir Recruter une Équipe de Blood Bowl). Certaines règles visent un mot-clé, par exemple le Trait Haine (X). Les joueurs et Star Players qui portent ce mot-clé sont listés plus bas, d'après leurs fiches.
 
 ---
 
@@ -408,7 +414,7 @@
 
 **Notes du wiki (pas le texte officiel)** :
 
-[wiki=principes-generaux#t-mots-cles]Mot-clé[/wiki] de peuple, inscrit sur le profil des joueurs (voir Recruter une Équipe de Blood Bowl). Certaines règles visent un mot-clé, par exemple le Trait Haine (X). Les joueurs et Star Players qui portent ce mot-clé sont listés plus bas, d'après leurs fiches.
+Mot-clé de peuple, inscrit sur le profil des joueurs (voir Recruter une Équipe de Blood Bowl). Certaines règles visent un mot-clé, par exemple le Trait Haine (X). Les joueurs et Star Players qui portent ce mot-clé sont listés plus bas, d'après leurs fiches.
 
 ---
 
@@ -420,7 +426,7 @@
 
 **Notes du wiki (pas le texte officiel)** :
 
-[wiki=principes-generaux#t-mots-cles]Mot-clé[/wiki] de peuple, inscrit sur le profil des joueurs (voir Recruter une Équipe de Blood Bowl). Certaines règles visent un mot-clé, par exemple le Trait Haine (X). Les joueurs et Star Players qui portent ce mot-clé sont listés plus bas, d'après leurs fiches.
+Mot-clé de peuple, inscrit sur le profil des joueurs (voir Recruter une Équipe de Blood Bowl). Certaines règles visent un mot-clé, par exemple le Trait Haine (X). Les joueurs et Star Players qui portent ce mot-clé sont listés plus bas, d'après leurs fiches.
 
 ---
 
@@ -432,7 +438,7 @@
 
 **Notes du wiki (pas le texte officiel)** :
 
-[wiki=principes-generaux#t-mots-cles]Mot-clé[/wiki] de peuple, inscrit sur le profil des joueurs (voir Recruter une Équipe de Blood Bowl). Certaines règles visent un mot-clé, par exemple le Trait Haine (X). Les joueurs et Star Players qui portent ce mot-clé sont listés plus bas, d'après leurs fiches.
+Mot-clé de peuple, inscrit sur le profil des joueurs (voir Recruter une Équipe de Blood Bowl). Certaines règles visent un mot-clé, par exemple le Trait Haine (X). Les joueurs et Star Players qui portent ce mot-clé sont listés plus bas, d'après leurs fiches.
 
 ---
 
@@ -444,7 +450,7 @@
 
 **Notes du wiki (pas le texte officiel)** :
 
-[wiki=principes-generaux#t-mots-cles]Mot-clé[/wiki] de peuple, inscrit sur le profil des joueurs (voir Recruter une Équipe de Blood Bowl). Certaines règles visent un mot-clé, par exemple le Trait Haine (X). Les joueurs et Star Players qui portent ce mot-clé sont listés plus bas, d'après leurs fiches.
+Mot-clé de peuple, inscrit sur le profil des joueurs (voir Recruter une Équipe de Blood Bowl). Certaines règles visent un mot-clé, par exemple le Trait Haine (X). Les joueurs et Star Players qui portent ce mot-clé sont listés plus bas, d'après leurs fiches.
 
 ---
 
@@ -468,7 +474,7 @@ Mot-clé de peuple des Squigs de l'équipe des Gobelins de la Nuit (Spike! Journ
 
 **Notes du wiki (pas le texte officiel)** :
 
-[wiki=principes-generaux#t-mots-cles]Mot-clé[/wiki] de peuple, inscrit sur le profil des joueurs (voir Recruter une Équipe de Blood Bowl). Certaines règles visent un mot-clé, par exemple le Trait Haine (X). Les joueurs et Star Players qui portent ce mot-clé sont listés plus bas, d'après leurs fiches.
+Mot-clé de peuple, inscrit sur le profil des joueurs (voir Recruter une Équipe de Blood Bowl). Certaines règles visent un mot-clé, par exemple le Trait Haine (X). Les joueurs et Star Players qui portent ce mot-clé sont listés plus bas, d'après leurs fiches.
 
 ---
 
@@ -480,7 +486,7 @@ Mot-clé de peuple des Squigs de l'équipe des Gobelins de la Nuit (Spike! Journ
 
 **Notes du wiki (pas le texte officiel)** :
 
-[wiki=principes-generaux#t-mots-cles]Mot-clé[/wiki] de peuple, inscrit sur le profil des joueurs (voir Recruter une Équipe de Blood Bowl). Certaines règles visent un mot-clé, par exemple le Trait Haine (X). Les joueurs et Star Players qui portent ce mot-clé sont listés plus bas, d'après leurs fiches.
+Mot-clé de peuple, inscrit sur le profil des joueurs (voir Recruter une Équipe de Blood Bowl). Certaines règles visent un mot-clé, par exemple le Trait Haine (X). Les joueurs et Star Players qui portent ce mot-clé sont listés plus bas, d'après leurs fiches.
 
 ---
 
@@ -492,7 +498,7 @@ Mot-clé de peuple des Squigs de l'équipe des Gobelins de la Nuit (Spike! Journ
 
 **Notes du wiki (pas le texte officiel)** :
 
-[wiki=principes-generaux#t-mots-cles]Mot-clé[/wiki] de peuple, inscrit sur le profil des joueurs (voir Recruter une Équipe de Blood Bowl). Certaines règles visent un mot-clé, par exemple le Trait Haine (X). Les joueurs et Star Players qui portent ce mot-clé sont listés plus bas, d'après leurs fiches.
+Mot-clé de peuple, inscrit sur le profil des joueurs (voir Recruter une Équipe de Blood Bowl). Certaines règles visent un mot-clé, par exemple le Trait Haine (X). Les joueurs et Star Players qui portent ce mot-clé sont listés plus bas, d'après leurs fiches.
 
 ---
 
@@ -504,7 +510,7 @@ Mot-clé de peuple des Squigs de l'équipe des Gobelins de la Nuit (Spike! Journ
 
 **Notes du wiki (pas le texte officiel)** :
 
-[wiki=principes-generaux#t-mots-cles]Mot-clé[/wiki] de peuple, inscrit sur le profil des joueurs (voir Recruter une Équipe de Blood Bowl). Certaines règles visent un mot-clé, par exemple le Trait Haine (X). Les joueurs et Star Players qui portent ce mot-clé sont listés plus bas, d'après leurs fiches.
+Mot-clé de peuple, inscrit sur le profil des joueurs (voir Recruter une Équipe de Blood Bowl). Certaines règles visent un mot-clé, par exemple le Trait Haine (X). Les joueurs et Star Players qui portent ce mot-clé sont listés plus bas, d'après leurs fiches.
 
 ---
 
@@ -516,7 +522,7 @@ Mot-clé de peuple des Squigs de l'équipe des Gobelins de la Nuit (Spike! Journ
 
 **Notes du wiki (pas le texte officiel)** :
 
-[wiki=principes-generaux#t-mots-cles]Mot-clé[/wiki] de peuple, inscrit sur le profil des joueurs (voir Recruter une Équipe de Blood Bowl). Certaines règles visent un mot-clé, par exemple le Trait Haine (X). Les joueurs et Star Players qui portent ce mot-clé sont listés plus bas, d'après leurs fiches.
+Mot-clé de peuple, inscrit sur le profil des joueurs (voir Recruter une Équipe de Blood Bowl). Certaines règles visent un mot-clé, par exemple le Trait Haine (X). Les joueurs et Star Players qui portent ce mot-clé sont listés plus bas, d'après leurs fiches.
 
 ---
 
@@ -528,4 +534,4 @@ Mot-clé de peuple des Squigs de l'équipe des Gobelins de la Nuit (Spike! Journ
 
 **Notes du wiki (pas le texte officiel)** :
 
-[wiki=principes-generaux#t-mots-cles]Mot-clé[/wiki] de peuple, inscrit sur le profil des joueurs (voir Recruter une Équipe de Blood Bowl). Certaines règles visent un mot-clé, par exemple le Trait Haine (X). Les joueurs et Star Players qui portent ce mot-clé sont listés plus bas, d'après leurs fiches.
+Mot-clé de peuple, inscrit sur le profil des joueurs (voir Recruter une Équipe de Blood Bowl). Certaines règles visent un mot-clé, par exemple le Trait Haine (X). Les joueurs et Star Players qui portent ce mot-clé sont listés plus bas, d'après leurs fiches.

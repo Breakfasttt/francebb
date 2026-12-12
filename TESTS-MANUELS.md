@@ -441,3 +441,9 @@ Base locale `pnpm dev exemple` ; changer de compte avec « Mode Développement �
 - [ ] **Vrais comptes.** Discord, puis Google, via le hub (adresses de retour sur le hub) ; lien de connexion reçu par un vrai service d'email.
 - [ ] **Passeport.** « Retirer l'accès » d'une application et « Supprimer mon compte » ouvrent la fenêtre de confirmation du site ; « Annuler la suppression » remet le compte en état ; « Déconnecter » un autre appareil le déconnecte ; « Télécharger mes données » donne un fichier `passeport-francebb-….json` avec les données du site.
 - [ ] **Site en mode hub.** Profil > Réglages : seule la carte « Passeport Blood Bowl » parle des moyens de connexion (plus de boutons « Associer Discord / Google »).
+
+## Wiki : rubriques et renvois (carte 232)
+
+- [ ] **Ordinateur, membre du wiki.** Créer une rubrique (« Créer une page », choix « Nouvelle rubrique »), y ranger une page par son champ « Rubriques » : la page apparaît dans la liste de la rubrique et sa ligne « Rubrique : … » en bas la cite.
+- [ ] **Ordinateur, membre du wiki.** Ranger cette rubrique dans une autre (son champ « Rubriques ») : elle apparaît dans « Sous-rubriques ».
+- [ ] **Téléphone, membre du wiki.** Chercher « mort », toucher « Ouvrir la page-renvoi », modifier son champ « Renvoie vers » : après la publication, on revient sur la page-renvoi et son nouveau lien mène au bon paragraphe.

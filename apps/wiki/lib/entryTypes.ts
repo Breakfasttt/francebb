@@ -76,9 +76,28 @@ export function typeFromSection(section: string): EntryTypeInfo | null {
   return BY_SECTION.get(section) ?? null;
 }
 
-/** Adresse d'une page du wiki. */
+/** Adresse d'une page du wiki (ses pages « modifier » et « historique » s'y ajoutent). */
 export function entryPath(type: EntryTypeName, slug: string): string {
   return `/${typeInfo(type).section}/${slug}`;
+}
+
+/**
+ * Rubrique d'origine réglée par une page `SECTION` (« rubrique-blessures » → Blessures), ou null pour une rubrique
+ * créée par un membre (carte 232).
+ */
+export function builtinSectionOf(slug: string): EntryTypeInfo | null {
+  if (!slug.startsWith("rubrique-")) return null;
+  const info = BY_SECTION.get(slug.slice("rubrique-".length));
+  return info && info.type !== "SECTION" ? info : null;
+}
+
+/**
+ * Adresse où se lit une page : la page d'une rubrique d'origine se lit sur la rubrique elle-même (/blessures), une
+ * rubrique créée par un membre à /rubriques/<adresse>, toute autre page à son adresse habituelle.
+ */
+export function viewPath(type: EntryTypeName, slug: string): string {
+  const builtin = type === "SECTION" ? builtinSectionOf(slug) : null;
+  return builtin ? `/${builtin.section}` : entryPath(type, slug);
 }
 
 /**

@@ -15,10 +15,10 @@ Les Orques frappent incroyablement fort et préfèrent taper sur l'adversaire ju
 
 Mais tout ne tourne pas autour de la bagarre, et certaines équipes progressistes aiment emporter un ou deux Gobelins afin qu'ils s'occupent de cette chose qu'on appelle le ballon pendant que les grands peaux-vertes s'adonnent à la bonne vieille baston !
 
-[box]**LIGUES :** Bagarre des Terres Arides
-**RÈGLES SPÉCIALES :** Bagarreurs Brutaux, Capitaine
-
-0-8 relances d'équipe : 60 000 pièces d'or chacune. [wiki=armure-et-blessures#t-apothicaires]Apothicaire[/wiki] : OUI[/box]
+> **LIGUES :** Bagarre des Terres Arides
+> **RÈGLES SPÉCIALES :** Bagarreurs Brutaux, Capitaine
+>
+> 0-8 relances d'équipe : 60 000 pièces d'or chacune. Apothicaire : OUI
 
 **Notes du wiki (pas le texte officiel)** :
 

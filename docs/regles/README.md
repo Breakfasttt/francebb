@@ -117,7 +117,7 @@ Chercher un terme : `Grep` sur ce dossier (les termes de jeu ont une majuscule :
 
 68 fiches : Akhorne l'Écureuil, Anqi Panqi, Barik Farblast, Bilerot Vomitflesh, Boa Kon'ssstriktr, Bomber Dribblesnot, Cap'taine Karina von Riesz, Cindy Piewhistle, Comte Luthor von Drakenborg, Crumbleberry, Da Red Gobbo's Squigmobile, Deeproot Strongbranch, Dribl, Drull, Eldril Sidewinder, Estelle la Veneaux, Fungus le Cinglé, Glart Smashrip, Gloriel Summerbloom, Glotl Stop, Grak, Grashnak Blackhoof, Gretchen Wächter, Griff Oberwald, Grim Ironjaw, Grombrindal, Guffle Pusmaw, H'thark l'Implacable, Hakflem Skuttlespike, Helmut Wulf, Ivan 'l'Animal' Deathshroud, Ivar Eriksson, Jeremiah Kool, Jordell Freshbreeze, Josef Bugman, Karla von Kill, Kiroth Krakeneye, Kreek Rustgouger, Kria the Shatterer, Le Gob' Noir, Lord Borak le Destructeur, Lucien Swift, Maple Highgrove, Max Spleenripper, Morg 'n' Thorg, Nobbla Blackwart, Puggy Baconbreath, Rashnak Backstabber, Ripper Bolgrot, Rodney Roachbait, Rowana Forestfoot, Roxanna Darknail, Rumbelow Sheepskin, Scrappa Sorehead, Scyla Anfingrimm, Skitter Stab-Stab, Skrorg Snowpelt, Skrull Halfheight, Swiftvine Glimmershard, Thorsson Stoutmead, Valen Swift, Varag Mâche-Goule, Wilhelm Chaney, Willow Rosebark, Withergrasp Doubledrool, Zolcath le Zoat, Zug la Bête, Zzharg Madeye
 
-## [Mots-clés des joueurs (postes et peuples)](mots-cles.md)
+## [Mots-clés](mots-cles.md)
 
 43 fiches : Trois-quarts, Lanceur, Receveur, Coureur, Blitzeur, Bloqueur, Gros Bras, Spécial, Amalgame, Animal, Dryade, Elfe, Fiel-follet, Gnoblar, Gnome, Gobelin, Goule, Halfling, Homme-arbre, Homme-bête, Homme-lézard, Homme-serpent, Humain, Loup-garou, Minotaure, Mort-vivant, Nain, Ogre, Orque, Rejeton, Sbire, Skaven, Skink, Snotling, Spectre, Squelette, Squig, Troll, Vampire, Yéti, Zoat, Zombie, Écureuil
 
@@ -129,7 +129,7 @@ Chercher un terme : `Grep` sur ce dossier (les termes de jeu ont une majuscule :
 
 22 fiches : Prières à Nuffle, Coachs Assistants à Temps Partiel, Cheerleaders Intérimaires, Mascotte d'Équipe, Mage Météo, Fûts de Blitz Premium, Pot-de-vin, Entraînement Supplémentaire, Assistant Funéraire, Médecin de la Peste, Débutants Déchaînés, Apothicaire Ambulant, Chef Cuistot Halfling, Arbitre Partial, Staff Célèbre, Joueurs Mercenaires, Star Players, Sorcier, Damoiselle Bretonnienne, Pâtisseries Bretonniennes, Vase Canope, Spécialiste des Paris Clandestins
 
-## [Règles spéciales d'équipe](regles-speciales.md)
+## [Règles spéciales](regles-speciales.md)
 
 7 fiches : Bagarreurs Brutaux, Chantage et Corruption, Favori de..., Trois-quarts à Vil Prix, Maîtres de la Non-vie, Déferlement, Capitaine
 
@@ -137,15 +137,15 @@ Chercher un terme : `Grep` sur ce dossier (les termes de jeu ont une majuscule :
 
 5 fiches : Canicule, Très Ensoleillé, Conditions Idéales, Averse, Blizzard
 
-## [Événements de coup d'envoi](coup-d-envoi.md)
+## [Coup d'envoi](coup-d-envoi.md)
 
 11 fiches : À Mort l'Arbitre, Temps Mort, Solide Défense, Chandelle, Fans en Folie, Coaching Brillant, Météo Capricieuse, Surprise, Charge !, En-cas Suspect, Invasion du Terrain
 
-## [Blessures](blessures.md)
+## [Tableau des Blessures & Éliminations](blessures.md)
 
 8 fiches : Tableau de Blessure, Tableau de Blessure de Minus, Tableau d'Élimination, Commotion, Amoché, Blessure Sérieuse, Séquelle, Mort
 
-## [Univers du Blood Bowl (histoire, ligues, anecdotes)](univers.md)
+## [Univers du Blood Bowl](univers.md)
 
 27 fiches : Salutations amis sportifs !, L'Histoire du Blood Bowl, Une longue histoire, L'Ère du jeu libre, Les Majeurs, Blood Bowl à travers le monde, Le Panthéon du Blood Bowl, Les Statistiques de Jim Johnson, Bagarre des Terres Arides, Clash du Chaos, Ligue des Royaumes Elfiques, Coupe Dé à Coudre Halfling, Super-ligue de Lustrie, Classique du Vieux Monde, Spot de Sylvanie, Défi des Bas-fonds, Ligue Sylvestre, Super-ligue du Bord du Monde, Anecdotes du livre, Publicités du Vieux Monde, Kit de nouvelle saison, Quatrième de couverture, Spike! Journal 19 – Bretonniens, Spike! Journal 20 – Rois des Tombes, Spike! Journal 21 – Hauts Elfes, Spike! Journal 22 – Blood Bowl Sevens, Spike! Journal 23 – Gobelins de la Nuit
 

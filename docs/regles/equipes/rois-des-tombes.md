@@ -6,7 +6,6 @@
 - **Coût d'une relance** : 60 000 po
 - **Règles spéciales** : Maîtres de la Non-vie
 - **Ligues** : Spot de Sylvanie
-- **imageSource** : https://www.warhammer-community.com/en-gb/articles/rwplhmn6/the-tomb-kings-dust-off-their-blitzers-and-big-guys-as-they-return-to-blood-bowl/
 
 #### ÉQUIPES CÉLÈBRES : NEHEKHARA NIGHTMARES, MAHRAK MONOLITHS, KA-SABAR SCORPIONS
 Les Rois des Tombes viennent des déserts arides de l'antique Nehekhara, un paysage désolé recouvert de sable auss loin que porte le regard. Ces terres sont certes hostiles à toute forme de vie, mais les équipes de Rois des Tombes sont faites des vestiges squelettiques réanimés de joueurs morts depuis des lustres, des joueurs qui se sont relevés pour rejouer au sport des ancêtres et redorer une fois de plus l'antique gloire de Nehekhara.
@@ -15,10 +14,10 @@ Maintenus par une combinaison de magie, de scarabées, de bandages et d'armures 
 
 À leurs côtés se dressent les Gardiens des Tombes, ces immenses êtres momifiés qui montaient jadis la garde devant les tombeaux de leurs souverains viennent désormais dominer le centre des terrains de Blood Bowl.
 
-[box]**LIGUES :** Spot de Sylvanie
-**RÈGLES SPÉCIALES :** Maîtres de la Non-vie
-
-0-8 relances d'équipe : 60 000 pièces d'or chacune. [wiki=armure-et-blessures#t-apothicaires]Apothicaire[/wiki] : NON[/box]
+> **LIGUES :** Spot de Sylvanie
+> **RÈGLES SPÉCIALES :** Maîtres de la Non-vie
+>
+> 0-8 relances d'équipe : 60 000 pièces d'or chacune. Apothicaire : NON
 
 **Notes du wiki (pas le texte officiel)** :
 

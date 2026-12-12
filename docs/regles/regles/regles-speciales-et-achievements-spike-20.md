@@ -31,17 +31,17 @@ Pour rendre votre match encore plus palpitant, et plus difficile encore, pourquo
 
 #### Règles spéciales
 
-- **Et c'est parti ! :** Pour ce match, ne jetez pas de dé pour déterminer quelle équipe engage et quelle équipe réceptionne. À la place, les Itza Nokouts sont automatiquement l'équipe qui engage en première mi-temps. De plus, ne faites pas de jet sur le [wiki=un-match-en-deux-mi-temps#t-tableau-de-meteo]Tableau de Météo[/wiki] au début du match ; la météo est automatiquement « Conditions Idéales » au début du match.
+- **Et c'est parti ! :** Pour ce match, ne jetez pas de dé pour déterminer quelle équipe engage et quelle équipe réceptionne. À la place, les Itza Nokouts sont automatiquement l'équipe qui engage en première mi-temps. De plus, ne faites pas de jet sur le Tableau de Météo au début du match ; la météo est automatiquement « Conditions Idéales » au début du match.
 - **L'humidité, pire ennemie de la peau ! :** Pendant ce match, les Gardiens des Tombes ne peuvent pas utiliser leur Trait Régénération.
-- **Pour la gloire de Setti the Impervious :** Si les Nehekhara Nightmares marquent un Touchdown en première mi-temps, ne faites pas de jet sur le [wiki=le-debut-d-une-phase#t-tableau-des-evenements-de-coup-d-envoi]Tableau des Événements de Coup d'Envoi[/wiki] lors de la première Phase de la deuxième mi-temps. À la place, le résultat Charge ! est automatiquement appliqué.
-- **Superprédateur :** Si le Gardien des Tombes Ra'Cophagus the Unmoving subit une [wiki=armure-et-blessures#t-jets-d-elimination]Élimination[/wiki] ou est mis K.-O., alors le Kroxigor Oautli'Botki perd Cerveau Lent pour le reste du match. Si l'Élimination ou le K.-O. a été causé par un joueur autre qu'Oautli'Botki, le Kroxigor perd Cerveau Lent et gagne Sauvagerie Animale à la place.
+- **Pour la gloire de Setti the Impervious :** Si les Nehekhara Nightmares marquent un Touchdown en première mi-temps, ne faites pas de jet sur le Tableau des Événements de Coup d'Envoi lors de la première Phase de la deuxième mi-temps. À la place, le résultat Charge ! est automatiquement appliqué.
+- **Superprédateur :** Si le Gardien des Tombes Ra'Cophagus the Unmoving subit une Élimination ou est mis K.-O., alors le Kroxigor Oautli'Botki perd Cerveau Lent pour le reste du match. Si l'Élimination ou le K.-O. a été causé par un joueur autre qu'Oautli'Botki, le Kroxigor perd Cerveau Lent et gagne Sauvagerie Animale à la place.
 
 #### Exploits
 
 #### Nehekhara Nightmares
 
 - **Un deuxième round ? :** Faites subir une Élimination au Kroxigor Oautli'Botki ou faites-le mettre K.-O. à la suite d'une Action de Blocage effectuée par le Gardien des Tombes Ra'Cophagus the Unmoving.
-- **Cache-toi de ça :** Ayez les deux Skinks Caméléons [wiki=etat-des-joueurs#t-a-terre]À Terre[/wiki] et [wiki=etat-des-joueurs#t-sonne]Sonnés[/wiki], K.-O. et/ou dans le [wiki=le-sol-sacre-de-nuffle#t-fosses]Box des Joueurs Éliminés[/wiki] en même temps. Les Skinks Caméléons n'ont pas besoin d'être dans le même état, mais chacun doit être dans l'un d'eux.
+- **Cache-toi de ça :** Ayez les deux Skinks Caméléons À Terre et Sonnés, K.-O. et/ou dans le Box des Joueurs Éliminés en même temps. Les Skinks Caméléons n'ont pas besoin d'être dans le même état, mais chacun doit être dans l'un d'eux.
 - **Rapide comme la mort :** Effectuez une Action de Blitz avec Akhenateb the Harefooted et réussissez une Esquive pendant cette Action.
 
 #### Itza Nokouts

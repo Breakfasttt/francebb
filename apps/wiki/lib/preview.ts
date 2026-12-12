@@ -5,7 +5,7 @@
  */
 import type { WikiPreview, WikiPreviewFact } from "@bbfrance/wiki-preview";
 import { isGwImageUrl, isWikiImageUrl } from "@bbfrance/wiki-preview/images";
-import { ENTRY_FIELDS, PICTURE_KEYS, formatFieldValue, type EntryFieldValues } from "./entryFields";
+import { ENTRY_FIELDS, META_KEYS, PICTURE_KEYS, formatFieldValue, type EntryFieldValues } from "./entryFields";
 import { entryPath, typeInfo, type EntryTypeName } from "./entryTypes";
 import { splitLede } from "./wikiText";
 
@@ -35,7 +35,7 @@ export function plainExcerpt(bbcode: string, length = EXCERPT_LENGTH): string | 
 }
 
 /** `gwHidden` : réglage qui masque le contenu de Games Workshop ; ses images sont alors retirées de la carte. */
-export function buildPreview(entry: { slug: string; title: string; type: EntryTypeName; fields: EntryFieldValues; text?: string; gwText?: boolean }, gwHidden = false): WikiPreview {
+export function buildPreview(entry: { slug: string; title: string; type: EntryTypeName; fields: EntryFieldValues; text?: string; gwText?: boolean; path?: string; within?: string }, gwHidden = false): WikiPreview {
   const specs = ENTRY_FIELDS[entry.type];
   const values = entry.fields;
   const stats: WikiPreviewFact[] = specs
@@ -44,7 +44,7 @@ export function buildPreview(entry: { slug: string; title: string; type: EntryTy
   const facts: WikiPreviewFact[] = [];
   for (const spec of specs) {
     if (facts.length >= MAX_FACTS) break;
-    if (STAT_KEYS.includes(spec.key) || PICTURE_KEYS.has(spec.key) || spec.key === "clarifies") continue;
+    if (STAT_KEYS.includes(spec.key) || PICTURE_KEYS.has(spec.key) || META_KEYS.has(spec.key) || spec.key === "clarifies") continue;
     const value = values[spec.key];
     if (value === undefined || (spec.kind === "flag" && value !== true)) continue;
     const text = Array.isArray(value)
@@ -57,8 +57,9 @@ export function buildPreview(entry: { slug: string; title: string; type: EntryTy
   return {
     slug: entry.slug,
     title: entry.title,
-    kind: typeInfo(entry.type).singular,
-    path: entryPath(entry.type, entry.slug),
+    // Une page-renvoi (carte 232) dit où elle mène : « blessure · Tableau des Blessures & Éliminations »
+    kind: entry.within ? `${typeInfo(entry.type).singular} · ${entry.within}` : typeInfo(entry.type).singular,
+    path: entry.path ?? entryPath(entry.type, entry.slug),
     image,
     imageCaption: image && typeof values.imageCaption === "string" ? values.imageCaption : undefined,
     imageCredit: image && gwImage ? "© Games Workshop" : undefined,
