@@ -104,3 +104,9 @@ test("[anchor] et [goto] : repère et renvoi dans la même page (carte 229)", ()
   assert.equal(parseBBCode('[anchor=x" onmouseover="alert(1)]').includes("onmouseover=\""), false);
   assert.equal(parseBBCode("[goto=javascript:alert(1)]x[/goto]").includes("<a"), false);
 });
+
+test("un intertitre ne perd sa marge haute que s'il ouvre le texte ou un bloc", () => {
+  assert.match(parseBBCode("[title=a]A[/title]\nTexte"), /^<h3 id="a" class="bb-title bb-title-first">/);
+  assert.match(parseBBCode("Texte.\n\n[title=b]B[/title]\nSuite"), /Texte\.<h3 id="b" class="bb-title">/);
+  assert.match(parseBBCode("[box][title=c]C[/title]\nExemple[/box]"), /<div class="bb-box"><h3 id="c" class="bb-title bb-title-first">/);
+});

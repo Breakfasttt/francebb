@@ -26,6 +26,13 @@ export const HEADLINE_OPTIONS = `StartSel="${HEADLINE_START}", StopSel="${HEADLI
  */
 export const BBCODE_TAG_PATTERN = "\\[[^\\]]*\\]";
 
+/**
+ * Balises BBCode dans le fil d'une phrase (gras, italique, liens, renvois, marques de la FAQ…) : pour un extrait, on
+ * les retire sans laisser d'espace, sinon « d'[wiki=esquive]Esquiver[/wiki], » s'affiche « d' Esquiver , ». Les
+ * autres balises (listes, tableaux, encadrés) séparent des blocs : elles restent remplacées par une espace.
+ */
+export const INLINE_BBCODE_TAG_PATTERN = "\\[/?(b|i|u|s|sup|sub|wiki|url|goto|faq|errata|color|size|anchor)(=[^\\]]*)?\\]";
+
 /** Longueur de l'extrait quand on cherche sans mot-clé (seulement par auteur ou par forum). */
 const SNIPPET_LENGTH = 200;
 

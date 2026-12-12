@@ -8,7 +8,7 @@ import { SECTION_GROUPS } from "@/lib/sectionGroups";
 import { SECTION_IMAGES } from "@/lib/sectionImages";
 import type { SectionSettings } from "@/lib/sections";
 import { plainExcerpt } from "@/lib/preview";
-import { BBCODE_TAG_PATTERN, HEADLINE_OPTIONS } from "@bbfrance/search";
+import { BBCODE_TAG_PATTERN, HEADLINE_OPTIONS, INLINE_BBCODE_TAG_PATTERN } from "@bbfrance/search";
 
 /** Réglage : tout le texte de Games Workshop est-il masqué (demande de retrait) ? */
 export async function isGwContentHidden(): Promise<boolean> {
@@ -87,7 +87,7 @@ export async function searchEntries(q: string, limit = 30, type: EntryTypeName |
   return prisma.$queryRaw<{ slug: string; title: string; type: EntryTypeName; headline: string }[]>`
     WITH query AS (SELECT websearch_to_tsquery('french_unaccent', ${q}) AS tsq)
     SELECT e."slug", e."title", e."type"::text AS "type",
-      ts_headline('french_unaccent', regexp_replace(r."officialText" || ' ' || r."translation" || ' ' || r."body", ${BBCODE_TAG_PATTERN}, ' ', 'g'), query.tsq, ${HEADLINE_OPTIONS}) AS headline
+      ts_headline('french_unaccent', regexp_replace(regexp_replace(r."officialText" || ' ' || r."translation" || ' ' || r."body", ${INLINE_BBCODE_TAG_PATTERN}, '', 'gi'), ${BBCODE_TAG_PATTERN}, ' ', 'g'), query.tsq, ${HEADLINE_OPTIONS}) AS headline
     FROM "Entry" AS e
     JOIN "Revision" AS r ON r."id" = e."currentRevisionId"
     CROSS JOIN query

@@ -453,6 +453,10 @@ export function parseBBCode(text: string, postStatusMap?: QuoteStatusMap, curren
   // 14. Replace Newlines with <br />
   html = html.replace(/\r\n|\r|\n/g, "<br />");
 
+  // 15. Un intertitre qui ouvre le texte ou un bloc n'a pas de marge haute. La CSS ne peut pas le savoir seule :
+  // `:first-child` ignore le texte qui précède, et un intertitre placé après un paragraphe perdait sa marge.
+  html = html.replace(/(^|<div[^>]*>|<blockquote[^>]*>)<h3 id="([^"]+)" class="bb-title">/g, '$1<h3 id="$2" class="bb-title bb-title-first">');
+
   return html;
 }
 
