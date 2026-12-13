@@ -38,4 +38,4 @@ Le but : un forum et site de tournois **beau, simple, cohérent partout, impecca
 
 ## Poste (Windows, sans Docker)
 
-pnpm passe par corepack (`corepack pnpm …`). Le dépôt est sur `C:\dev\bbfrance` (SSD NVMe) depuis le 21/11/2026 ; l'ancienne copie sur D: (SSD SATA lent, recompilations de plusieurs minutes) ne sert plus. Regrouper quand même les modifications avant de capturer. Un script Python qui réécrit un fichier l'ouvre avec `newline=''` et respecte ses fins de ligne. Scripts ponctuels : `apps/site/scripts/`, journaux dans `logs/`. Rechercher sans `node_modules`.
+pnpm passe par corepack (`corepack pnpm …`). Le dépôt est sur `D:\devperso\antigravity\bbfrance` (D: est un NVMe depuis le 13/12/2026), ouvert par `bbfrance.code-workspace` ; la copie `C:\dev\bbfrance` (21/11 au 13/12) ne sert plus. Regrouper quand même les modifications avant de capturer. Un script Python qui réécrit un fichier l'ouvre avec `newline=''` et respecte ses fins de ligne. Scripts ponctuels : `apps/site/scripts/`, journaux dans `logs/`. Rechercher sans `node_modules`.
